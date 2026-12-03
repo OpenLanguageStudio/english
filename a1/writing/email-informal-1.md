@@ -33,8 +33,6 @@ Sophie has a new flat in Bristol, and she writes to her friend Tom in Leeds.
 
 The email opens with a question about Tom, then gives the news in short sentences. The invitation in the second paragraph asks for a reply. *Love* is a common goodbye between close friends, and *Best wishes* fits friends who are less close.
 
-### Hear it in practice
-
 :::{audio-examples}
 :track: a1/writing/email-informal-1
 :title: An email to a friend

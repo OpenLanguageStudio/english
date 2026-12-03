@@ -103,8 +103,6 @@ We {verb}`are` cold.
 - *\*I'm hungry? Yes, I'm.* → Yes, I **am**. (no short form at the end)
 :::
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/grammar/the-verb-be
 :title: The verb be

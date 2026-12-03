@@ -69,8 +69,6 @@ Eat in or take away? Take away, please.
 
 In a British pub, nobody comes to the table: drinks are ordered and paid for at the bar. Many cafés work the same way. In a restaurant, a tip of about ten percent is usual unless the bill already includes a service charge. *Cheers* means thank you as well as a toast.
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/concepts/ordering-food-and-drink
 :title: Ordering food and drink

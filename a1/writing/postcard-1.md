@@ -29,8 +29,6 @@ Maria is on holiday in Cornwall with her husband. She writes a postcard to her c
 
 The first line says where the card is from. Then come the place, the weather, the days and the food, one sentence each. The day of return is useful news for a colleague. *Wish you were here!* closes the card before the goodbye.
 
-### Hear it in practice
-
 :::{audio-examples}
 :track: a1/writing/postcard-1
 :title: A holiday postcard

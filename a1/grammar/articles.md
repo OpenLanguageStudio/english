@@ -83,8 +83,6 @@ Life is beautiful.
 - *\*The life is beautiful.* → Life is beautiful. (no article in general statements)
 :::
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/grammar/articles
 :title: A, an and the

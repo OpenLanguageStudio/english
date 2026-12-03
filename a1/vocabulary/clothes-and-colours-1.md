@@ -37,8 +37,6 @@ A colour is an {term}`adjective`, and in English it always stands before the {te
 
 *Trousers* and *jeans* name one piece of clothing, but they are plural words: *my jeans are new*. A learner never says *a trouser*. To count them, English uses *a pair of*: *a pair of trousers*, *two pairs of jeans*. *Pants* means trousers in American English, but underwear in British English.
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/vocabulary/clothes-and-colours-1
 :title: Clothes and Colours 1

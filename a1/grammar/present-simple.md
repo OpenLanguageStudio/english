@@ -99,8 +99,6 @@ She {verb}`loves` music.
 - *\*Like you coffee?* → **Do** you like coffee? (questions need *do*)
 :::
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/grammar/present-simple
 :title: The present simple

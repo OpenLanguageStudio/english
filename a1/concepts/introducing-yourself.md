@@ -77,8 +77,6 @@ How old are you? I'm twenty-two. And you?
 : What is your age? I am twenty-two years old. How old are you?
 :::
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/concepts/introducing-yourself
 :title: Introducing yourself

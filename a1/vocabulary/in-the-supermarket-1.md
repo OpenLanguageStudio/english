@@ -36,10 +36,6 @@ Some food words count. *An egg*, *two eggs* and *an apple*, *three apples* are e
 
 *Some* goes with uncountable nouns and with plurals in a positive sentence: *some milk*, *some apples*. Questions and negatives usually use *any*: *Is there any bread?* and *We don't have any eggs.* *Tomato* and *potato* add *-es* in the plural, not just *-s*.
 
-## Hear it in practice
-
-The sentences follow a shopping trip: the list at home, the aisles, and the basket at the till.
-
 :::{audio-examples}
 :track: a1/vocabulary/in-the-supermarket-1
 :title: In the Supermarket 1
