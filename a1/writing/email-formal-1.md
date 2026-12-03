@@ -33,8 +33,6 @@ Paul Wagner lives in Hamburg. He wants to learn English in Brighton in the summe
 
 The first paragraph says who is writing and why. The second asks three direct questions, one per line of thought. *Could you please* is the polite way to ask for something. The full name goes under *Kind regards*.
 
-### Hear it in practice
-
 :::{audio-examples}
 :track: a1/writing/email-formal-1
 :title: Asking for information

@@ -35,10 +35,6 @@ The words fall into three groups: the furniture, the table setting and the thing
 
 Most plurals just add *-s*: *a cup, two cups*. *Glass* adds *-es*, because the word already ends in *-s*: *glasses*. *Knife* changes its ending: *one knife, two knives*. The *k* at the start of *knife* is never spoken.
 
-## Hear it in practice
-
-The sentences walk through the kitchen the way an evening does: laying the table, cooking and finding things where they live.
-
 :::{audio-examples}
 :track: a1/vocabulary/in-the-kitchen-1
 :title: In the Kitchen 1

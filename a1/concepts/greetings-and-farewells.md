@@ -74,8 +74,6 @@ Bye, Tom. Have a nice evening.
 
 *How are you?* in a shop or at work is a polite ritual, not a request for news. A long answer about a bad week surprises people. *Fine, thanks* is enough, even on a bad day. In British English, *Are you all right?* or *You all right?* often just means *hello*, and *Yes, fine, thanks* answers it.
 
-## Hear it in practice
-
 :::{audio-examples}
 :track: a1/concepts/greetings-and-farewells
 :title: Greetings and farewells
