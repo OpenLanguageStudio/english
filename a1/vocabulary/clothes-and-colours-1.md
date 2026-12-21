@@ -11,10 +11,6 @@ myst:
 (a1-vocabulary-clothes-and-colours-1)=
 # Clothes and colours
 
-Clothes and colours in English go together in nearly every sentence about them: *a blue shirt*, *black shoes*. This pack names the everyday clothes and the colours that describe them.
-
-A colour is an {term}`adjective`, and in English it always stands before the {term}`noun` it describes: *a red dress*, never *a dress red*. It also never changes its ending, so *red* is the same for one shirt and for ten. Some clothes come in pairs and are always {term}`plural`: *trousers*, *jeans* and *shoes* take *are*, not *is*.
-
 ## The words
 
 | Word | Notes |
@@ -24,25 +20,26 @@ A colour is an {term}`adjective`, and in English it always stands before the {te
 | {stack}`a jumper \| a warm top with sleeves` | plural *jumpers*; American English *a sweater* |
 | {stack}`a jacket \| a short coat` | plural *jackets* |
 | {stack}`a dress \| one piece of clothing for the top and legs` | plural *dresses* |
-| {stack}`trousers \| clothing for the legs` | always plural; American English *pants* |
+| {stack}`trousers \| clothing for the legs` | always plural; American English *pants*² |
 | {stack}`jeans \| blue cotton trousers` | always plural |
 | {stack}`shoes \| clothing for the feet` | singular *a shoe* |
-| {stack}`red \| the colour of blood` | |
+| {stack}`red \| the colour of blood` |¹ |
 | {stack}`blue \| the colour of the sky` | |
 | {stack}`green \| the colour of grass` | |
 | {stack}`black \| the colour of the night` | |
 | {stack}`white \| the colour of snow` | |
 | {stack}`grey \| between black and white` | American English *gray* |
 
-## Trousers and jeans are plural
+¹ A colour is an {term}`adjective`, and in English it stands before the {term}`noun` it describes: *a red dress*, never *a dress red*. It never changes its ending, so *red* is the same for one shirt and for ten.
 
-*Trousers* and *jeans* name one piece of clothing, but they are plural words: *my jeans are new*. A learner never says *a trouser*. To count them, English uses *a pair of*: *a pair of trousers*, *two pairs of jeans*. *Pants* means trousers in American English, but underwear in British English.
+² *Trousers*, *jeans* and *shoes* come in pairs and are always {term}`plural`: *my jeans are new*, never *a trouser*. To count them, use *a pair of*: *a pair of trousers*, *two pairs of jeans*. *Pants* means trousers in American English, but underwear in British English.
 
 :::{audio-examples}
 :track: a1/vocabulary/clothes-and-colours-1
 :presenters: amelia
 :title: Clothes and Colours 1
 :title-en: Clothes and Colours 1
+:display: inline
 :tags: clothes, colours
 
 I'm wearing a white shirt.
@@ -99,10 +96,6 @@ Her favourite colour is green.
 Red or blue?
 : Do you want red or blue?
 :::
-
-## Summary
-
-The pack names eight everyday clothes and six basic colours. A colour goes before the noun and never changes its ending, and *trousers*, *jeans* and *shoes* are always plural.
 
 ## Related articles
 

@@ -11,15 +11,11 @@ myst:
 (a1-vocabulary-in-the-supermarket-1)=
 # In the supermarket
 
-Supermarket words in English fill the first shopping list: bread, milk, eggs, apples. This pack covers a weekly shop and the two kinds of food words it needs.
-
-Some food words count. *An egg*, *two eggs* and *an apple*, *three apples* are each a {term}`countable noun`, with *a* or *an* and a {term}`plural`. Others do not count. *Milk*, *bread*, *rice* and *cheese* are each an {term}`uncountable noun`: they take no *a* and no *-s*, and they go with *some* instead. *A bottle of milk* and *a loaf of bread* turn them into something that counts.
-
 ## The words
 
 | Word | Notes |
 |---|---|
-| {stack}`bread \| food made from flour and baked` | uncountable; *a loaf of bread* |
+| {stack}`bread \| food made from flour and baked` | uncountable; *a loaf of bread*¹ |
 | {stack}`milk \| the white drink from cows` | uncountable; *a bottle of milk* |
 | {stack}`cheese \| a solid food made from milk` | uncountable |
 | {stack}`butter \| a yellow fat made from milk` | uncountable |
@@ -27,21 +23,22 @@ Some food words count. *An egg*, *two eggs* and *an apple*, *three apples* are e
 | {stack}`an egg \| what a chicken lays` | plural *eggs*; *an* before a vowel sound |
 | {stack}`an apple \| a round red or green fruit` | plural *apples* |
 | {stack}`a banana \| a long yellow fruit` | plural *bananas* |
-| {stack}`a tomato \| a soft red fruit for salads` | plural *tomatoes* |
+| {stack}`a tomato \| a soft red fruit for salads` | plural *tomatoes*² |
 | {stack}`a potato \| a vegetable that grows under the ground` | plural *potatoes* |
 | {stack}`a biscuit \| a small, flat, sweet baked snack` | plural *biscuits*; American English *a cookie* |
 | {stack}`a bottle \| a tall container for drinks` | plural *bottles* |
 | {stack}`a basket \| a container to carry the shopping` | plural *baskets* |
 
-## *Some* and *any*
+¹ Some food words are an {term}`uncountable noun`: *bread*, *milk*, *cheese*, *butter* and *rice*. They take no *a* and no *-s*, and go with *some*: *some milk*. *A bottle of milk* and *a loaf of bread* make them countable. A {term}`countable noun` such as *egg* or *apple* takes *a* or *an* and has a {term}`plural`. *Some* goes with uncountable nouns and plurals in a positive sentence: *some milk*, *some apples*. Questions and negatives usually use *any*: *Is there any bread?* and *We don't have any eggs.*
 
-*Some* goes with uncountable nouns and with plurals in a positive sentence: *some milk*, *some apples*. Questions and negatives usually use *any*: *Is there any bread?* and *We don't have any eggs.* *Tomato* and *potato* add *-es* in the plural, not just *-s*.
+² *Tomato* and *potato* add *-es* in the plural, not just *-s*.
 
 :::{audio-examples}
 :track: a1/vocabulary/in-the-supermarket-1
 :presenters: amelia
 :title: In the Supermarket 1
 :title-en: In the Supermarket 1
+:display: inline
 :tags: food, shopping
 
 We need some bread.
@@ -98,10 +95,6 @@ Take a basket at the door.
 My basket is full.
 : My basket is full.
 :::
-
-## Summary
-
-The pack fills a weekly shopping list. *Bread*, *milk*, *cheese*, *butter* and *rice* are uncountable and take *some*. *Egg*, *apple*, *banana*, *tomato*, *potato* and *biscuit* count, with *a* or *an* and a plural. *A bottle of* and *a loaf of* make the uncountable ones countable.
 
 ## Related articles
 

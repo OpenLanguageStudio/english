@@ -11,10 +11,6 @@ myst:
 (a1-vocabulary-in-the-kitchen-1)=
 # In the kitchen
 
-Kitchen words in English come up every day: laying the table, finding the milk, asking for a spoon. This pack furnishes the room and sets the table.
-
-The words fall into three groups: the furniture, the table setting and the things used for cooking. *Cook* is the one {term}`verb` in the pack. Every {term}`noun` here takes *a* in the singular and adds *-s* in the {term}`plural`, except *knife*, which becomes *knives*. The nouns go well with place phrases such as *on the table* and *in the fridge*.
-
 ## The words
 
 | Word | Notes |
@@ -23,8 +19,8 @@ The words fall into three groups: the furniture, the table setting and the thing
 | {stack}`a chair \| a seat for one person` | plural *chairs* |
 | {stack}`a plate \| a flat dish for food` | plural *plates* |
 | {stack}`a cup \| a small bowl with a handle, for drinks` | plural *cups*; for tea or coffee |
-| {stack}`a glass \| a container for drinks, made of glass` | plural *glasses* |
-| {stack}`a knife \| a tool for cutting food` | plural *knives*; the *k* is silent |
+| {stack}`a glass \| a container for drinks, made of glass` | plural *glasses*¹ |
+| {stack}`a knife \| a tool for cutting food` | plural *knives*; the *k* is silent² |
 | {stack}`a fork \| a tool with points, for picking up food` | plural *forks* |
 | {stack}`a spoon \| a tool with a small bowl, for soup` | plural *spoons* |
 | {stack}`a pan \| a metal pot for cooking` | plural *pans*; also *a saucepan* |
@@ -32,15 +28,16 @@ The words fall into three groups: the furniture, the table setting and the thing
 | {stack}`a cooker \| the machine with hot plates and an oven` | plural *cookers*; American English *a stove* |
 | {stack}`to cook \| to make food hot to eat it` | *she cooks* |
 
-## Words that change in the plural
+¹ Most plurals add *-s*: *a cup, two cups*. *Glass* adds *-es*, because the word already ends in *-s*: *glasses*.
 
-Most plurals just add *-s*: *a cup, two cups*. *Glass* adds *-es*, because the word already ends in *-s*: *glasses*. *Knife* changes its ending: *one knife, two knives*. The *k* at the start of *knife* is never spoken.
+² *Knife* changes its ending: *one knife, two knives*.
 
 :::{audio-examples}
 :track: a1/vocabulary/in-the-kitchen-1
 :presenters: amelia
 :title: In the Kitchen 1
 :title-en: In the Kitchen 1
+:display: inline
 :tags: kitchen, home
 
 The table is in the kitchen.
@@ -103,10 +100,6 @@ Who cooks on Sundays?
 My dad cooks very well.
 : My dad cooks very well.
 :::
-
-## Summary
-
-The pack covers the furniture (*table*, *chair*, *fridge*, *cooker*), the table setting (*plate*, *cup*, *glass*, *knife*, *fork*, *spoon*) and the cooking pair *pan* and *cook*. Place phrases such as *on the table* and *in the fridge* put each thing where it belongs.
 
 ## Related articles
 
