@@ -1,4 +1,4 @@
-_commit: v0.1.0
+_commit: v0.2.0
 _src_path: gh:OpenLanguageStudio/coursebook-template
 coverage_detail: the first steps in English
 custom_roles:
@@ -10,7 +10,6 @@ custom_roles:
 - prep
 - conj
 - article
-engine_version: v0.36.0
 language: English
 language_code: en
 levels:
