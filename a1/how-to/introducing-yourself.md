@@ -2,13 +2,13 @@
 myst:
   html_meta:
     description: "A1 concept: introducing yourself in English. Say your name, where you're from, where you live, your job and age, and ask the same questions back."
-    keywords: "english, a1, concepts, introducing yourself, my name is, where are you from, nice to meet you, self introduction english"
+    keywords: "english, a1, how to, introducing yourself, my name is, where are you from, nice to meet you, self introduction english"
     "property=og:title": "Introducing yourself"
     "property=og:description": "A1 concept: introducing yourself in English. Say your name, where you're from, where you live, your job and age, and ask the same questions back."
     "property=og:type": "article"
     author: "Open Language - English"
 ---
-(a1-concepts-introducing-yourself)=
+(a1-how-to-introducing-yourself)=
 # Introducing yourself
 
 Introducing yourself in English rests on five short sentences: name, origin, home, job and age. The same five come back as questions, and *Nice to meet you* closes the exchange.
@@ -79,7 +79,7 @@ How old are you? I'm twenty-two. And you?
 :::
 
 :::{audio-examples}
-:track: a1/concepts/introducing-yourself
+:track: a1/how-to/introducing-yourself
 :title: Introducing yourself
 :title-en: Introducing yourself
 :tags: introductions, be

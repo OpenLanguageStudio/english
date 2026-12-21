@@ -97,6 +97,6 @@ The informal frame, ready to reuse with any news:
 
 :::{related-articles}
 a1-grammar-the-verb-be
-a1-concepts-greetings-and-farewells
+a1-how-to-greetings-and-farewells
 a1-writing-postcard-1
 :::

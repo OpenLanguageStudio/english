@@ -192,6 +192,6 @@ Is it your phone?
 ## Related articles
 
 :::{related-articles}
-a1-concepts-introducing-yourself
-a1-concepts-greetings-and-farewells
+a1-how-to-introducing-yourself
+a1-how-to-greetings-and-farewells
 :::

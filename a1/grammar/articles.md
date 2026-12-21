@@ -166,7 +166,7 @@ He's an engineer.
 ## Related articles
 
 :::{related-articles}
-a1-concepts-ordering-food-and-drink
+a1-how-to-ordering-food-and-drink
 a1-vocabulary-in-the-kitchen-1
 a1-vocabulary-in-the-supermarket-1
 :::

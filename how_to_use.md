@@ -7,7 +7,7 @@ myst:
 (how-to-use-page)=
 # How to use
 
-The coursebook is organised by level and then by category. Work through a level's concepts in order, since each one builds on the last, and use its grammar articles as a reference alongside them. Writing and vocabulary articles stand alone and can be read in any order.
+The coursebook is organised by level and then by category. Work through a level's articles in any order, and use the grammar articles as a reference alongside them. Every article stands alone.
 
 ## How an article is laid out
 

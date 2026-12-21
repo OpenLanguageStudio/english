@@ -1,5 +1,33 @@
 ---
 html_theme.sidebar_secondary.remove:
+skills:
+  - id: "a1-articles"
+    kind: know
+    text: "The articles a, an and the, and when to leave them out."
+  - id: "a1-be"
+    kind: know
+    text: "The forms of be in statements, questions and short answers."
+  - id: "a1-present-simple"
+    kind: know
+    text: "The present simple for habits, facts and likes, with do and does."
+  - id: "a1-everyday-words"
+    kind: know
+    text: "Words for food, the kitchen, clothes and colours."
+  - id: "a1-greet"
+    kind: can
+    text: "Greet people and say goodbye, formally and casually."
+  - id: "a1-introduce"
+    kind: can
+    text: "Introduce themselves and give basic personal details."
+  - id: "a1-order"
+    kind: can
+    text: "Order food and drink in a café and ask for the bill."
+  - id: "a1-write-email"
+    kind: can
+    text: "Write a short email to a friend or a simple formal email."
+  - id: "a1-write-postcard"
+    kind: can
+    text: "Write a postcard about a holiday."
 ---
 
 (a1-index)=
@@ -9,27 +37,57 @@ A1 is the first CEFR level, for learners starting English from nothing. It cover
 
 ## What learners know
 
-- The articles *a*, *an* and *the*, and when to leave them out.
-- The forms of *be* in statements, questions and short answers.
-- The present simple for habits, facts and likes, with *do* and *does*.
-- Words for food, the kitchen, clothes and colours.
+:::{skills} know
+:::
 
 ## What learners can do
 
-- Greet people and say goodbye, formally and casually.
-- Introduce themselves and give basic personal details.
-- Order food and drink in a café and ask for the bill.
-- Write a short email to a friend or a simple formal email.
-- Write a postcard about a holiday.
+:::{skills} can
+:::
 
 ```{toctree}
 :maxdepth: 2
+:hidden:
 
-concepts/index
+how-to/index
 grammar/index
 writing/index
 vocabulary/index
 ```
+
+## Categories
+
+::::{grid} 1 1 2 2
+:gutter: 3
+
+:::{grid-item-card} How to
+:link: how-to/index
+:link-type: doc
+
+Everyday tasks, such as greeting someone or ordering a coffee.
+:::
+
+:::{grid-item-card} Grammar
+:link: grammar/index
+:link-type: doc
+
+How the language is built, one topic per page.
+:::
+
+:::{grid-item-card} Writing
+:link: writing/index
+:link-type: doc
+
+Model emails and postcards for everyday messages.
+:::
+
+:::{grid-item-card} Vocabulary
+:link: vocabulary/index
+:link-type: doc
+
+Word packs on one theme, such as the kitchen or clothes.
+:::
+::::
 
 ## Additional reading
 

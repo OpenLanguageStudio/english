@@ -6,7 +6,7 @@ myst:
 ---
 
 (terminology-page)=
-# Terminology
+# Glossary
 
 Grammar has its own words, and English textbooks and teachers use them all the time. Each entry here gives one term in plain language and one example. Articles in the course link to this page the first time they use a term.
 

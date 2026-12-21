@@ -112,5 +112,5 @@ The pack covers the furniture (*table*, *chair*, *fridge*, *cooker*), the table 
 :::{related-articles}
 a1-vocabulary-in-the-supermarket-1
 a1-grammar-articles
-a1-concepts-ordering-food-and-drink
+a1-how-to-ordering-food-and-drink
 :::

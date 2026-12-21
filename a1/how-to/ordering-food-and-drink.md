@@ -2,13 +2,13 @@
 myst:
   html_meta:
     description: "A1 concept: ordering food and drink in English. Order in a café or pub, ask for the menu and the bill, and pay with can I have and I'd like."
-    keywords: "english, a1, concepts, ordering food, ordering in english, can i have, i'd like, the bill please, cafe english"
+    keywords: "english, a1, how to, ordering food, ordering in english, can i have, i'd like, the bill please, cafe english"
     "property=og:title": "Ordering food and drink"
     "property=og:description": "A1 concept: ordering food and drink in English. Order in a café or pub, ask for the menu and the bill, and pay with can I have and I'd like."
     "property=og:type": "article"
     author: "Open Language - English"
 ---
-(a1-concepts-ordering-food-and-drink)=
+(a1-how-to-ordering-food-and-drink)=
 # Ordering food and drink
 
 Ordering food and drink in English runs on two polite openers: *Can I have …?* and *I'd like …*. With *please* and *thank you*, they cover a café, a pub and a restaurant from the first order to the bill.
@@ -71,7 +71,7 @@ Eat in or take away? Take away, please.
 In a British pub, nobody comes to the table: drinks are ordered and paid for at the bar. Many cafés work the same way. In a restaurant, a tip of about ten percent is usual unless the bill already includes a service charge. *Cheers* means thank you as well as a toast.
 
 :::{audio-examples}
-:track: a1/concepts/ordering-food-and-drink
+:track: a1/how-to/ordering-food-and-drink
 :title: Ordering food and drink
 :title-en: Ordering food and drink
 :tags: ordering, food, drink
@@ -162,7 +162,7 @@ Cheers.
 ## Related articles
 
 :::{related-articles}
-a1-concepts-greetings-and-farewells
+a1-how-to-greetings-and-farewells
 a1-grammar-articles
 a1-vocabulary-in-the-supermarket-1
 :::
