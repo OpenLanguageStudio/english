@@ -36,6 +36,7 @@ The email opens with a question about Tom, then gives the news in short sentence
 
 :::{audio-examples}
 :track: a1/writing/email-informal-1
+:presenters: amelia
 :title: An email to a friend
 :title-en: An email to a friend
 :multiline:

@@ -40,6 +40,7 @@ A colour is an {term}`adjective`, and in English it always stands before the {te
 
 :::{audio-examples}
 :track: a1/vocabulary/clothes-and-colours-1
+:presenters: amelia
 :title: Clothes and Colours 1
 :title-en: Clothes and Colours 1
 :tags: clothes, colours

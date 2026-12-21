@@ -32,6 +32,7 @@ The first line says where the card is from. Then come the place, the weather, th
 
 :::{audio-examples}
 :track: a1/writing/postcard-1
+:presenters: amelia
 :title: A holiday postcard
 :title-en: A holiday postcard
 :multiline:

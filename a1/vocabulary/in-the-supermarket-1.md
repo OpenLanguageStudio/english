@@ -39,6 +39,7 @@ Some food words count. *An egg*, *two eggs* and *an apple*, *three apples* are e
 
 :::{audio-examples}
 :track: a1/vocabulary/in-the-supermarket-1
+:presenters: amelia
 :title: In the Supermarket 1
 :title-en: In the Supermarket 1
 :tags: food, shopping

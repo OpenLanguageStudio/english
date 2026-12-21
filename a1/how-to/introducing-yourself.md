@@ -3,15 +3,15 @@ myst:
   html_meta:
     description: "A1 concept: introducing yourself in English. Say your name, where you're from, where you live, your job and age, and ask the same questions back."
     keywords: "english, a1, how to, introducing yourself, my name is, where are you from, nice to meet you, self introduction english"
-    "property=og:title": "Introducing yourself"
+    "property=og:title": "Introduce yourself"
     "property=og:description": "A1 concept: introducing yourself in English. Say your name, where you're from, where you live, your job and age, and ask the same questions back."
     "property=og:type": "article"
     author: "Open Language - English"
 ---
 (a1-how-to-introducing-yourself)=
-# Introducing yourself
+# Introduce yourself
 
-Introducing yourself in English rests on five short sentences: name, origin, home, job and age. The same five come back as questions, and *Nice to meet you* closes the exchange.
+Introduce yourself in English rests on five short sentences: name, origin, home, job and age. The same five come back as questions, and *Nice to meet you* closes the exchange.
 
 Four of the sentences use the {term}`verb` *be*: *I'm Anna*, *I'm from Germany*, *I'm a nurse* and *I'm thirty*. Only home takes another verb, *live*: *I live in Leeds*. The questions turn the same sentences around with a {term}`question word`, such as *What's your name?* or *Where are you from?* A job always takes *a* or *an* in front of it.
 
@@ -48,9 +48,8 @@ Four of the sentences use the {term}`verb` *be*: *I'm Anna*, *I'm from Germany*,
 
 *I'm* is the short form of *I am*, and speech nearly always uses it. Countries and cities take *from* for origin and *in* for home.
 
-**Examples:**
-
-:::{div} ol-examples
+:::{ol-examples}
+:presenters: amelia
 I'm Anna. I'm from Germany.
 : My name is Anna. I come from Germany.
 
@@ -65,9 +64,8 @@ I'm a nurse, and I'm thirty.
 
 A conversation goes both ways. The quickest way to return any question is *And you?* The full questions use *what*, *where* and *how*.
 
-**Examples:**
-
-:::{div} ol-examples
+:::{ol-examples}
+:presenters: amelia
 Where are you from? I'm from Spain.
 : What country do you come from? I come from Spain.
 
@@ -80,9 +78,10 @@ How old are you? I'm twenty-two. And you?
 
 :::{audio-examples}
 :track: a1/how-to/introducing-yourself
-:title: Introducing yourself
-:title-en: Introducing yourself
-:tags: introductions, be
+:presenters: amelia
+:title: Introduce yourself
+:title-en: Introduce yourself
+:tags: introductions
 
 Hello, I'm Anna.
 : Hello, my name is Anna.

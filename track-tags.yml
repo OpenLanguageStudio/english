@@ -9,6 +9,24 @@
 # writing block only; a :duplicate: block carries none. Add a tag here before
 # using it, and never rename one that is in use.
 
-grammar: []
+grammar:
+  - definite article
+  - indefinite article
+  - present tense
+  - auxiliary verb
 
-themes: []
+themes:
+  - greetings
+  - farewells
+  - introductions
+  - ordering food
+  - drink
+  - kitchen
+  - home
+  - food
+  - shopping
+  - clothes
+  - colours
+  - email
+  - postcard
+  - holidays

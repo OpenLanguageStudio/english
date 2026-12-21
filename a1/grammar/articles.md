@@ -11,9 +11,9 @@ myst:
 (a1-grammar-articles)=
 # *A*, *an* and *the*
 
-English has three articles: *a*, *an* and *the*. They come before a {term}`noun` and say whether it is new or already known.
+English has three articles: *a*, *an* and *the*. They come before a noun and say whether it is new or already known.
 
-The {term}`indefinite article` *a* or *an* marks one thing that is new or not specific: *a sandwich*. The {term}`definite article` *the* marks something specific or already known: *the sandwich on the table*. English articles never change for the noun, so *the* fits every noun, one or many. The choice between *a* and *an* depends only on the first sound of the next word. A general {term}`plural` or an {term}`uncountable noun` often takes no article at all.
+The {term}`indefinite article` *a* or *an* marks one thing that is new or not specific: *a sandwich*. The {term}`definite article` *the* marks something specific or already known: *the sandwich on the table*. English articles never change for the noun, so *the* fits every noun, one or many. The choice between *a* and *an* depends only on the first sound of the next word. A general {term}`plural` noun or an {term}`uncountable noun` often takes no article at all.
 
 ## *A* or *an*: the first sound decides
 
@@ -24,9 +24,8 @@ The {term}`indefinite article` *a* or *an* marks one thing that is new or not sp
 | a | a consonant sound | a cup, a house, a uniform |
 | an | a vowel sound | an apple, an egg, an hour |
 
-**Examples:**
-
-:::{div} ol-examples
+:::{ol-examples}
+:presenters: amelia
 I'd like {article}`a` coffee.
 : I would like one coffee, please.
 
@@ -41,9 +40,8 @@ We have {article}`an` hour.
 
 *The* marks something mentioned before, the only one of its kind, or the one everyone can see. The first mention is often *a*, and after that it becomes *the*.
 
-**Examples:**
-
-:::{div} ol-examples
+:::{ol-examples}
+:presenters: amelia
 I have {article}`a` dog. {article}`The` dog is called Max.
 : I have a dog. That dog is called Max.
 
@@ -62,9 +60,8 @@ Where is {article}`the` station?
 
 A plural or an uncountable noun in a general statement takes no article. This holds for ideas too: *Life is beautiful*, never *The life is beautiful*.
 
-**Examples:**
-
-:::{div} ol-examples
+:::{ol-examples}
+:presenters: amelia
 I like dogs.
 : I like dogs in general.
 
@@ -86,9 +83,10 @@ Life is beautiful.
 
 :::{audio-examples}
 :track: a1/grammar/articles
+:presenters: amelia
 :title: A, an and the
 :title-en: A, an and the
-:tags: articles
+:tags: definite article, indefinite article
 
 I'd like a coffee.
 : I would like one coffee, please.

@@ -38,6 +38,7 @@ Most plurals just add *-s*: *a cup, two cups*. *Glass* adds *-es*, because the w
 
 :::{audio-examples}
 :track: a1/vocabulary/in-the-kitchen-1
+:presenters: amelia
 :title: In the Kitchen 1
 :title-en: In the Kitchen 1
 :tags: kitchen, home
