@@ -6,10 +6,11 @@ Open Language - English is a free, open coursebook for adults learning English. 
 
 ## What is inside
 
-- **Concepts**: what to say in an everyday situation, such as greeting someone or ordering a coffee.
+- **How to**: one everyday task per page, such as greeting someone or ordering a coffee.
 - **Grammar**: how English is built, one topic per page.
 - **Writing**: model emails, messages and postcards, ready to adapt.
 - **Vocabulary**: word packs on one theme, each word used in a sentence.
+- **Topics**: the nouns and verbs of one field, such as family or food.
 
 Every page stands on its own. Start anywhere, in any order, with no account and no sign-up.
 
