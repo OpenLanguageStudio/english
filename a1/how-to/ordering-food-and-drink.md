@@ -2,15 +2,16 @@
 myst:
   html_meta:
     description: "A1 concept: ordering food and drink in English. Order in a café or pub, ask for the menu and the bill, and pay with can I have and I'd like."
-    keywords: "english, a1, concepts, ordering food, ordering in english, can i have, i'd like, the bill please, cafe english"
-    "property=og:title": "Ordering food and drink"
+    keywords: "english, a1, how to, ordering food, ordering in english, can i have, i'd like, the bill please, cafe english"
+    "property=og:title": "Order food and drink"
     "property=og:description": "A1 concept: ordering food and drink in English. Order in a café or pub, ask for the menu and the bill, and pay with can I have and I'd like."
     "property=og:type": "article"
     author: "Open Language - English"
 ---
-# Ordering food and drink
+(a1-how-to-ordering-food-and-drink)=
+# Order food and drink
 
-Ordering food and drink in English runs on two polite openers: *Can I have …?* and *I'd like …*. With *please* and *thank you*, they cover a café, a pub and a restaurant from the first order to the bill.
+Order food and drink in English runs on two polite openers: *Can I have …?* and *I'd like …*. With *please* and *thank you*, they cover a café, a pub and a restaurant from the first order to the bill.
 
 A café visit follows a short, predictable script. The staff ask *What can I get you?*, the order follows, and the bill or the payment closes it. *I'd like* is the short form of *I would like*, a softer way of saying *I want*. *I want* sounds rude when ordering, so English avoids it here. A drink or a dish takes *a*, *an* or a number in front: *a coffee*, *two teas*.
 
@@ -52,9 +53,8 @@ A café visit follows a short, predictable script. The staff ask *What can I get
 
 The staff's questions need only short answers. *Yes, please* and *No, thanks* do most of the work, and a size or a choice can stand alone.
 
-**Examples:**
-
-:::{div} ol-examples
+:::{ol-examples}
+:presenters: amelia
 Anything else? No, that's all, thanks.
 : Would you like anything more? No, I do not want anything more, thank you.
 
@@ -70,10 +70,11 @@ Eat in or take away? Take away, please.
 In a British pub, nobody comes to the table: drinks are ordered and paid for at the bar. Many cafés work the same way. In a restaurant, a tip of about ten percent is usual unless the bill already includes a service charge. *Cheers* means thank you as well as a toast.
 
 :::{audio-examples}
-:track: a1/concepts/ordering-food-and-drink
-:title: Ordering food and drink
-:title-en: Ordering food and drink
-:tags: ordering, food, drink
+:track: a1/how-to/ordering-food-and-drink
+:presenters: amelia
+:title: Order food and drink
+:title-en: Order food and drink
+:tags: ordering food, drink
 
 What can I get you?
 : What would you like?
@@ -160,6 +161,8 @@ Cheers.
 
 ## Related articles
 
-- [A1 > Concepts > Greetings and farewells](/a1/concepts/greetings-and-farewells.md)
-- [A1 > Grammar > A, an and the](/a1/grammar/articles.md)
-- [A1 > Vocabulary > In the supermarket](/a1/vocabulary/in-the-supermarket-1.md)
+:::{related-articles}
+a1-how-to-greetings-and-farewells
+a1-grammar-articles
+a1-vocabulary-in-the-supermarket-1
+:::

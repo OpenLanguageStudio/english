@@ -8,44 +8,12 @@ myst:
     "property=og:type": "article"
     author: "Open Language - English"
 ---
+(a1-writing-postcard-1)=
 # A holiday postcard
 
 A holiday postcard in English is short and cheerful. It says where the writer is, what the weather is like and what happens every day, then ends with a warm goodbye.
 
 A postcard has little space, so every sentence carries one piece of news. The {term}`present tense` does most of the work: *The hotel is lovely*, *We swim every morning*. The greeting is casual, often *Dear* or *Hi* with the first name. The classic last line is *Wish you were here!*, a fixed phrase that every English speaker knows.
-
-## Example: A week in Cornwall
-
-Maria is on holiday in Cornwall with her husband. She writes a postcard to her colleague Jane at the office.
-
-> Dear Jane,
->
-> Greetings from Cornwall! We are in a small hotel by the sea in St Ives. The weather is sunny and warm, and the sea is beautiful. Every morning we swim, and in the afternoon we walk on the beach. The food is very good, and the fish is fresh every day. We come home on Saturday.
->
-> Wish you were here!
->
-> Love,
-> Maria
-
-The first line says where the card is from. Then come the place, the weather, the days and the food, one sentence each. The day of return is useful news for a colleague. *Wish you were here!* closes the card before the goodbye.
-
-:::{audio-examples}
-:track: a1/writing/postcard-1
-:title: A holiday postcard
-:title-en: A holiday postcard
-:multiline:
-
-Dear Jane,
-Greetings from Cornwall! We are in a small hotel by the sea in St Ives. The weather is sunny and warm, and the sea is beautiful. Every morning we swim, and in the afternoon we walk on the beach. The food is very good, and the fish is fresh every day. We come home on Saturday.
-Wish you were here!
-Love,
-Maria
-: Dear Jane,
-: Hello from Cornwall! We are in a small hotel next to the sea in St Ives. The weather is sunny and warm, and the sea is beautiful. We swim every morning, and in the afternoon we walk on the beach. The food is very good, and the fish is fresh every day. We come home on Saturday.
-: I wish you were here with me!
-: With love,
-: Maria
-:::
 
 ## Building blocks
 
@@ -62,6 +30,35 @@ The postcard frame, ready for any holiday:
 | {stack}`Wish you were here! \| I wish you were here with me!` | fixed last line |
 | {stack}`See you soon, \| I hope to see you soon,` | casual goodbye |
 | {stack}`Love, \| With love (a warm goodbye)` | warm goodbye |
+
+## Example: A week in Cornwall
+
+:::{scene}
+Maria is on holiday in Cornwall with her husband. She writes a postcard to her colleague Jane at the office.
+:::
+
+The first line says where the card is from. Then come the place, the weather, the days and the food, one sentence each. *Wish you were here!* closes the card before the goodbye.
+
+:::{audio-examples}
+:track: a1/writing/postcard-1
+:presenters: amelia
+:title: A holiday postcard
+:title-en: A holiday postcard
+:mode: passage
+:display: inline
+:tags: postcard, holidays
+
+Dear Jane,
+Greetings from Cornwall! We are in a small hotel by the sea in St Ives. The weather is sunny and warm, and the sea is beautiful. Every morning we swim, and in the afternoon we walk on the beach. The food is very good, and the fish is fresh every day. We come home on Saturday.
+Wish you were here!
+Love,
+Maria
+: Dear Jane,
+: Hello from Cornwall! We are in a small hotel next to the sea in St Ives. The weather is sunny and warm, and the sea is beautiful. We swim every morning, and in the afternoon we walk on the beach. The food is very good, and the fish is fresh every day. We come home on Saturday.
+: I wish you were here with me!
+: With love,
+: Maria
+:::
 
 ## Summary
 
@@ -85,6 +82,8 @@ The postcard frame, ready for any holiday:
 
 ## Related articles
 
-- [A1 > Grammar > The present simple](/a1/grammar/present-simple.md)
-- [A1 > Writing > An email to a friend](/a1/writing/email-informal-1.md)
-- [A1 > Vocabulary > Clothes and colours](/a1/vocabulary/clothes-and-colours-1.md)
+:::{related-articles}
+a1-grammar-present-simple
+a1-writing-email-informal-1
+a1-vocabulary-clothes-and-colours-1
+:::

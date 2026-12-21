@@ -8,52 +8,12 @@ myst:
     "property=og:type": "article"
     author: "Open Language - English"
 ---
+(a1-writing-email-formal-1)=
 # Asking for information
 
 A formal email asking for information goes to a school, an office or a company, and in English it follows a fixed frame. It opens with *Dear*, asks a few clear questions and closes with *Kind regards*.
 
 The register here is formal, because the writer does not know the reader. A name is not always known, so *Dear Sir or Madam* stands in for it. The full forms *I am* and *I would* replace the short forms of a casual email. Each question is short and polite, and the phrase *I would like* makes a request softer than *I want*.
-
-## Example: Writing to a language school
-
-Paul Wagner lives in Hamburg. He wants to learn English in Brighton in the summer, so he writes to a language school.
-
-> **Subject:** English course in July
->
-> Dear Sir or Madam,
->
-> My name is Paul Wagner and I am from Hamburg in Germany. I would like to take an English course at your school in July. I am a beginner.
->
-> Could you please send me some information? How many hours are the lessons every day? How much does the course cost? Is there a room with a family near the school?
->
-> Thank you very much.
->
-> Kind regards,
-> Paul Wagner
-
-The first paragraph says who is writing and why. The second asks three direct questions, one per line of thought. *Could you please* is the polite way to ask for something. The full name goes under *Kind regards*.
-
-:::{audio-examples}
-:track: a1/writing/email-formal-1
-:title: Asking for information
-:title-en: Asking for information
-:multiline:
-
-Subject: English course in July.
-Dear Sir or Madam,
-My name is Paul Wagner and I am from Hamburg in Germany. I would like to take an English course at your school in July. I am a beginner.
-Could you please send me some information? How many hours are the lessons every day? How much does the course cost? Is there a room with a family near the school?
-Thank you very much.
-Kind regards,
-Paul Wagner
-: Subject: An English course in July.
-: Dear Sir or Madam (a formal greeting when the name is not known),
-: My name is Paul Wagner and I am from Hamburg in Germany. I want to do an English course at your school in July. I am a beginner.
-: Please can you send me some information? How many hours of lessons are there every day? What is the price of the course? Can I stay with a family near the school?
-: Thank you very much.
-: Kind regards (a polite formal goodbye),
-: Paul Wagner
-:::
 
 ## Building blocks
 
@@ -70,6 +30,39 @@ The formal frame, ready to reuse for any request:
 | {stack}`Thank you very much. \| Thank you very much.` | before the goodbye |
 | {stack}`Kind regards, \| A polite formal goodbye` | the usual formal goodbye |
 | {stack}`Yours faithfully, \| A very formal goodbye, when the name is not known` | very formal, after *Dear Sir or Madam* |
+
+## Example: Writing to a language school
+
+:::{scene}
+Paul Wagner lives in Hamburg. He wants to learn English in Brighton in the summer, so he writes to a language school.
+:::
+
+The first paragraph says who is writing and why. The second asks three direct questions, one per line of thought. *Could you please* is the polite way to ask for something. The full name goes under *Kind regards*.
+
+:::{audio-examples}
+:track: a1/writing/email-formal-1
+:presenters: amelia
+:title: Asking for information
+:title-en: Asking for information
+:mode: passage
+:display: inline
+:tags: email
+
+Subject: English course in July.
+Dear Sir or Madam,
+My name is Paul Wagner and I am from Hamburg in Germany. I would like to take an English course at your school in July. I am a beginner.
+Could you please send me some information? How many hours are the lessons every day? How much does the course cost? Is there a room with a family near the school?
+Thank you very much.
+Kind regards,
+Paul Wagner
+: Subject: An English course in July.
+: Dear Sir or Madam (a formal greeting when the name is not known),
+: My name is Paul Wagner and I am from Hamburg in Germany. I want to do an English course at your school in July. I am a beginner.
+: Please can you send me some information? How many hours of lessons are there every day? What is the price of the course? Can I stay with a family near the school?
+: Thank you very much.
+: Kind regards (a polite formal goodbye),
+: Paul Wagner
+:::
 
 ## Summary
 
@@ -94,5 +87,7 @@ The formal frame, ready to reuse for any request:
 
 ## Related articles
 
-- [A1 > Grammar > The present simple](/a1/grammar/present-simple.md)
-- [A1 > Concepts > Introducing yourself](/a1/concepts/introducing-yourself.md)
+:::{related-articles}
+a1-grammar-present-simple
+a1-how-to-introducing-yourself
+:::

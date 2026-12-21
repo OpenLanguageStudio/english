@@ -113,6 +113,7 @@ exclude_patterns = [
     ".github",
     "README.md",
     "AGENTS.md",
+    "standards",
 ]
 
 # The reST default role (used for this markup: `text`) to use for all documents.
@@ -179,13 +180,6 @@ custom_roles = [
     "prep",
     "conj",
     "article",
-    "te",
-    "ka",
-    "mo",
-    "lo",
-    "subj",
-    "dativ",
-    "akk",
 ]
 
 
@@ -201,8 +195,3 @@ html_use_smartypants = True
 # Additional templates that should be rendered to pages, maps page names to
 # template names.
 # html_additional_pages = {}
-
-
-
-
-

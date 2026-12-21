@@ -2,12 +2,13 @@
 myst:
   html_meta:
     description: "A1 concept: greetings and farewells in English. Hello, hi, good morning, how are you, goodbye and see you, from formal to casual."
-    keywords: "english, a1, concepts, greetings, hello, how are you, goodbye, see you, saying hello in english"
+    keywords: "english, a1, how to, greetings, hello, how are you, goodbye, see you, saying hello in english"
     "property=og:title": "Greetings and farewells"
     "property=og:description": "A1 concept: greetings and farewells in English. Hello, hi, good morning, how are you, goodbye and see you, from formal to casual."
     "property=og:type": "article"
     author: "Open Language - English"
 ---
+(a1-how-to-greetings-and-farewells)=
 # Greetings and farewells
 
 Greetings in English start with *hello* or *hi*, and farewells end with *goodbye* or *bye*. Between them sits one short question, *How are you?*, which expects an equally short answer.
@@ -57,9 +58,8 @@ English has one *you* for everyone, so the choice of greeting is what makes it f
 
 *Good evening* opens a meeting in the evening, and *good night* closes one. Arriving at a restaurant at eight is *good evening*. Leaving it at eleven is *good night* or simply *bye*.
 
-**Examples:**
-
-:::{div} ol-examples
+:::{ol-examples}
+:presenters: amelia
 Good evening. A table for two, please.
 : Good evening. We would like a table for two people, please.
 
@@ -75,7 +75,8 @@ Bye, Tom. Have a nice evening.
 *How are you?* in a shop or at work is a polite ritual, not a request for news. A long answer about a bad week surprises people. *Fine, thanks* is enough, even on a bad day. In British English, *Are you all right?* or *You all right?* often just means *hello*, and *Yes, fine, thanks* answers it.
 
 :::{audio-examples}
-:track: a1/concepts/greetings-and-farewells
+:track: a1/how-to/greetings-and-farewells
+:presenters: amelia
 :title: Greetings and farewells
 :title-en: Greetings and farewells
 :tags: greetings, farewells
@@ -165,6 +166,8 @@ Good night.
 
 ## Related articles
 
-- [A1 > Grammar > The verb be](/a1/grammar/the-verb-be.md)
-- [A1 > Concepts > Ordering food and drink](/a1/concepts/ordering-food-and-drink.md)
-- [A1 > Writing > An email to a friend](/a1/writing/email-informal-1.md)
+:::{related-articles}
+a1-grammar-the-verb-be
+a1-how-to-ordering-food-and-drink
+a1-writing-email-informal-1
+:::

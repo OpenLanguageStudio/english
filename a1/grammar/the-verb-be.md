@@ -8,15 +8,16 @@ myst:
     "property=og:type": "article"
     author: "Open Language - English"
 ---
+(a1-grammar-the-verb-be)=
 # The verb *be*
 
-The {term}`verb` *be* is the most common verb in English, and it has three forms in the present: *am*, *is* and *are*. It carries names, jobs, ages, feelings and places.
+The verb *be* is the most common verb in English, and it has three forms in the present: *am*, *is* and *are*. It carries names, jobs, ages, feelings and places.
 
-The form depends on the {term}`subject`, the person or thing the sentence is about. *I* takes *am*, *he*, *she* and *it* take *is*, and *you*, *we* and *they* take *are*. Speech nearly always uses the short form, the {term}`contraction`: *I'm*, *she's*, *we're*. For a question, *be* moves in front of the subject, and for a negative, *not* follows it. So *be* never needs the helper *do*.
+The form of the {term}`verb` depends on the {term}`subject`, the person or thing the sentence is about. *I* takes *am*, *he*, *she* and *it* take *is*, and *you*, *we* and *they* take *are*. Speech nearly always uses the short form, the {term}`contraction`: *I'm*, *she's*, *we're*. For a question, *be* moves in front of the subject, and for a negative, *not* follows it. So *be* never needs the helper *do*.
 
 ## The forms: *am*, *is*, *are*
 
-Every {term}`personal pronoun` has one form of *be*. The short forms join the pronoun and the verb with an apostrophe.
+Every personal {term}`pronoun` has one form of *be*. The short forms join the pronoun and the verb with an apostrophe.
 
 | | Full form | Short form |
 |---|---|---|
@@ -26,9 +27,8 @@ Every {term}`personal pronoun` has one form of *be*. The short forms join the pr
 
 A name or a {term}`noun` takes the same form as its pronoun: *Tom is* like *he is*, *my parents are* like *they are*.
 
-**Examples:**
-
-:::{div} ol-examples
+:::{ol-examples}
+:presenters: amelia
 I {verb}`am` Anna.
 : I am Anna.
 
@@ -43,9 +43,8 @@ They {verb}`are` my friends.
 
 A question swaps the subject and the verb: *You are tired* becomes *Are you tired?* The answer is often a short answer, with the pronoun and *be* alone.
 
-**Examples:**
-
-:::{div} ol-examples
+:::{ol-examples}
+:presenters: amelia
 {verb}`Are` you a student? Yes, I {verb}`am`.
 : Are you a student? Yes, I am (a student).
 
@@ -64,9 +63,8 @@ A short answer with *yes* always uses the full form: *Yes, I am*, never *Yes, I'
 
 {term}`Negation <negation>` puts *not* straight after *be*. Speech shortens it in one of two ways: *she isn't* or *she's not*. Both are correct. *I am not* has only one short form, *I'm not*.
 
-**Examples:**
-
-:::{div} ol-examples
+:::{ol-examples}
+:presenters: amelia
 I am {verb}`not` hungry.
 : I am not hungry.
 
@@ -81,9 +79,8 @@ We {verb}`aren't` ready.
 
 *Be* says who someone is, what they do, where something is and how someone feels. English also uses *be* for age, and for being hungry, thirsty, cold or right. Many languages use *have* for these, but English uses *be*.
 
-**Examples:**
-
-:::{div} ol-examples
+:::{ol-examples}
+:presenters: amelia
 She {verb}`is` a nurse.
 : She is a nurse.
 
@@ -105,9 +102,10 @@ We {verb}`are` cold.
 
 :::{audio-examples}
 :track: a1/grammar/the-verb-be
+:presenters: amelia
 :title: The verb be
 :title-en: The verb be
-:tags: be, present
+:tags: present tense
 
 I'm Anna.
 : I am Anna.
@@ -190,5 +188,7 @@ Is it your phone?
 
 ## Related articles
 
-- [A1 > Concepts > Introducing yourself](/a1/concepts/introducing-yourself.md)
-- [A1 > Concepts > Greetings and farewells](/a1/concepts/greetings-and-farewells.md)
+:::{related-articles}
+a1-how-to-introducing-yourself
+a1-how-to-greetings-and-farewells
+:::
