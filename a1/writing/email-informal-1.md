@@ -15,48 +15,6 @@ An informal email to a friend in English has a simple frame: a casual greeting, 
 
 The register is the level of formality, and between friends it is casual. The greeting is *Hi* or *Hello* with the first name, and the goodbye is *Love*, *Best wishes* or *See you soon*. Short forms such as *I'm* and *it's* are normal here. The frame stays the same for any topic, so only the news in the middle changes.
 
-## Example: News about a new flat
-
-Sophie has a new flat in Bristol, and she writes to her friend Tom in Leeds.
-
-> **Subject:** My new flat
->
-> Hi Tom,
->
-> How are you? I'm in my new flat in Bristol now! It's small, but it's very nice. The kitchen is new and there's a big window in the living room. My neighbours are friendly. I work near the flat, so I walk to work every day.
->
-> Are you free in June? Come and visit me! Bristol is great in the summer.
->
-> Write soon!
->
-> Love,
-> Sophie
-
-The email opens with a question about Tom, then gives the news in short sentences. The invitation in the second paragraph asks for a reply. *Love* is a common goodbye between close friends, and *Best wishes* fits friends who are less close.
-
-:::{audio-examples}
-:track: a1/writing/email-informal-1
-:presenters: amelia
-:title: An email to a friend
-:title-en: An email to a friend
-:multiline:
-
-Subject: My new flat.
-Hi Tom,
-How are you? I'm in my new flat in Bristol now! It's small, but it's very nice. The kitchen is new and there's a big window in the living room. My neighbours are friendly. I work near the flat, so I walk to work every day.
-Are you free in June? Come and visit me! Bristol is great in the summer.
-Write soon!
-Love,
-Sophie
-: Subject: My new flat.
-: Hello Tom,
-: How are you? I am in my new flat in Bristol now! It is small, but it is very nice. The kitchen is new and there is a big window in the living room. My neighbours are friendly. I work near the flat, so I walk to work every day.
-: Do you have time in June? Please come and visit me! Bristol is very nice in the summer.
-: Please write to me soon!
-: With love,
-: Sophie
-:::
-
 ## Building blocks
 
 The informal frame, ready to reuse with any news:
@@ -73,6 +31,39 @@ The informal frame, ready to reuse with any news:
 | {stack}`See you soon! \| I hope to see you soon!` | closing line |
 | {stack}`Love, \| With love (a warm goodbye)` | close friends and family |
 | {stack}`Best wishes, \| I wish you well (a friendly goodbye)` | any friend |
+
+## Example: News about a new flat
+
+:::{scene}
+Sophie has a new flat in Bristol, and she writes to her friend Tom in Leeds.
+:::
+
+The email opens with a question about Tom, then gives the news in short sentences. The invitation in the second paragraph asks for a reply. *Love* is a common goodbye between close friends, and *Best wishes* fits friends who are less close.
+
+:::{audio-examples}
+:track: a1/writing/email-informal-1
+:presenters: amelia
+:title: An email to a friend
+:title-en: An email to a friend
+:mode: passage
+:display: inline
+:tags: email
+
+Subject: My new flat.
+Hi Tom,
+How are you? I'm in my new flat in Bristol now! It's small, but it's very nice. The kitchen is new and there's a big window in the living room. My neighbours are friendly. I work near the flat, so I walk to work every day.
+Are you free in June? Come and visit me! Bristol is great in the summer.
+Write soon!
+Love,
+Sophie
+: Subject: My new flat.
+: Hello Tom,
+: How are you? I am in my new flat in Bristol now! It is small, but it is very nice. The kitchen is new and there is a big window in the living room. My neighbours are friendly. I work near the flat, so I walk to work every day.
+: Do you have time in June? Please come and visit me! Bristol is very nice in the summer.
+: Please write to me soon!
+: With love,
+: Sophie
+:::
 
 ## Summary
 

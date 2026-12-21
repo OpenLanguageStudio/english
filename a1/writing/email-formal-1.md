@@ -15,22 +15,27 @@ A formal email asking for information goes to a school, an office or a company, 
 
 The register here is formal, because the writer does not know the reader. A name is not always known, so *Dear Sir or Madam* stands in for it. The full forms *I am* and *I would* replace the short forms of a casual email. Each question is short and polite, and the phrase *I would like* makes a request softer than *I want*.
 
+## Building blocks
+
+The formal frame, ready to reuse for any request:
+
+| Phrase | Notes |
+|---|---|
+| {stack}`Dear Sir or Madam, \| Dear Sir or Madam,` | when the name is not known |
+| {stack}`Dear Ms Smith, \| Dear Ms Smith,` | when the name is known |
+| {stack}`My name is … \| My name is …` | first line: who is writing |
+| {stack}`I would like to … \| I want to … (polite)` | polite way to say what is wanted |
+| {stack}`Could you please …? \| Please can you …? (polite)` | polite request |
+| {stack}`How much does … cost? \| What is the price of …?` | asking about a price |
+| {stack}`Thank you very much. \| Thank you very much.` | before the goodbye |
+| {stack}`Kind regards, \| A polite formal goodbye` | the usual formal goodbye |
+| {stack}`Yours faithfully, \| A very formal goodbye, when the name is not known` | very formal, after *Dear Sir or Madam* |
+
 ## Example: Writing to a language school
 
+:::{scene}
 Paul Wagner lives in Hamburg. He wants to learn English in Brighton in the summer, so he writes to a language school.
-
-> **Subject:** English course in July
->
-> Dear Sir or Madam,
->
-> My name is Paul Wagner and I am from Hamburg in Germany. I would like to take an English course at your school in July. I am a beginner.
->
-> Could you please send me some information? How many hours are the lessons every day? How much does the course cost? Is there a room with a family near the school?
->
-> Thank you very much.
->
-> Kind regards,
-> Paul Wagner
+:::
 
 The first paragraph says who is writing and why. The second asks three direct questions, one per line of thought. *Could you please* is the polite way to ask for something. The full name goes under *Kind regards*.
 
@@ -39,7 +44,9 @@ The first paragraph says who is writing and why. The second asks three direct qu
 :presenters: amelia
 :title: Asking for information
 :title-en: Asking for information
-:multiline:
+:mode: passage
+:display: inline
+:tags: email
 
 Subject: English course in July.
 Dear Sir or Madam,
@@ -56,22 +63,6 @@ Paul Wagner
 : Kind regards (a polite formal goodbye),
 : Paul Wagner
 :::
-
-## Building blocks
-
-The formal frame, ready to reuse for any request:
-
-| Phrase | Notes |
-|---|---|
-| {stack}`Dear Sir or Madam, \| Dear Sir or Madam,` | when the name is not known |
-| {stack}`Dear Ms Smith, \| Dear Ms Smith,` | when the name is known |
-| {stack}`My name is … \| My name is …` | first line: who is writing |
-| {stack}`I would like to … \| I want to … (polite)` | polite way to say what is wanted |
-| {stack}`Could you please …? \| Please can you …? (polite)` | polite request |
-| {stack}`How much does … cost? \| What is the price of …?` | asking about a price |
-| {stack}`Thank you very much. \| Thank you very much.` | before the goodbye |
-| {stack}`Kind regards, \| A polite formal goodbye` | the usual formal goodbye |
-| {stack}`Yours faithfully, \| A very formal goodbye, when the name is not known` | very formal, after *Dear Sir or Madam* |
 
 ## Summary
 
