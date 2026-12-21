@@ -4,6 +4,7 @@ myst:
     description: "How to help improve Open Language - English: report a problem, ask for an article, or change a page."
     keywords: "english, contributing, open source, coursebook"
 ---
+(contributing-page)=
 # Contributing
 
 Open Language - English is open, and anyone can help improve it. The most useful help is a report of something wrong: an unnatural example, a wrong translation or an explanation that does not make sense.

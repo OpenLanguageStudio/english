@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - English"
 ---
+(a1-writing-email-formal-1)=
 # Asking for information
 
 A formal email asking for information goes to a school, an office or a company, and in English it follows a fixed frame. It opens with *Dear*, asks a few clear questions and closes with *Kind regards*.
@@ -94,5 +95,7 @@ The formal frame, ready to reuse for any request:
 
 ## Related articles
 
-- [A1 > Grammar > The present simple](/a1/grammar/present-simple.md)
-- [A1 > Concepts > Introducing yourself](/a1/concepts/introducing-yourself.md)
+:::{related-articles}
+a1-grammar-present-simple
+a1-concepts-introducing-yourself
+:::

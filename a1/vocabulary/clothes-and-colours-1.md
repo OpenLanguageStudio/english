@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - English"
 ---
+(a1-vocabulary-clothes-and-colours-1)=
 # Clothes and colours
 
 Clothes and colours in English go together in nearly every sentence about them: *a blue shirt*, *black shoes*. This pack names the everyday clothes and the colours that describe them.
@@ -104,5 +105,7 @@ The pack names eight everyday clothes and six basic colours. A colour goes befor
 
 ## Related articles
 
-- [A1 > Grammar > The verb be](/a1/grammar/the-verb-be.md)
-- [A1 > Writing > A holiday postcard](/a1/writing/postcard-1.md)
+:::{related-articles}
+a1-grammar-the-verb-be
+a1-writing-postcard-1
+:::

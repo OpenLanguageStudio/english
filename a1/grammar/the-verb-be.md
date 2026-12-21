@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - English"
 ---
+(a1-grammar-the-verb-be)=
 # The verb *be*
 
 The {term}`verb` *be* is the most common verb in English, and it has three forms in the present: *am*, *is* and *are*. It carries names, jobs, ages, feelings and places.
@@ -190,5 +191,7 @@ Is it your phone?
 
 ## Related articles
 
-- [A1 > Concepts > Introducing yourself](/a1/concepts/introducing-yourself.md)
-- [A1 > Concepts > Greetings and farewells](/a1/concepts/greetings-and-farewells.md)
+:::{related-articles}
+a1-concepts-introducing-yourself
+a1-concepts-greetings-and-farewells
+:::

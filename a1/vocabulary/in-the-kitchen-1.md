@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - English"
 ---
+(a1-vocabulary-in-the-kitchen-1)=
 # In the kitchen
 
 Kitchen words in English come up every day: laying the table, finding the milk, asking for a spoon. This pack furnishes the room and sets the table.
@@ -108,6 +109,8 @@ The pack covers the furniture (*table*, *chair*, *fridge*, *cooker*), the table 
 
 ## Related articles
 
-- [A1 > Vocabulary > In the supermarket](/a1/vocabulary/in-the-supermarket-1.md)
-- [A1 > Grammar > A, an and the](/a1/grammar/articles.md)
-- [A1 > Concepts > Ordering food and drink](/a1/concepts/ordering-food-and-drink.md)
+:::{related-articles}
+a1-vocabulary-in-the-supermarket-1
+a1-grammar-articles
+a1-concepts-ordering-food-and-drink
+:::

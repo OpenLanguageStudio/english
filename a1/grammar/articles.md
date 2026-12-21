@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - English"
 ---
+(a1-grammar-articles)=
 # *A*, *an* and *the*
 
 English has three articles: *a*, *an* and *the*. They come before a {term}`noun` and say whether it is new or already known.
@@ -164,6 +165,8 @@ He's an engineer.
 
 ## Related articles
 
-- [A1 > Concepts > Ordering food and drink](/a1/concepts/ordering-food-and-drink.md)
-- [A1 > Vocabulary > In the kitchen](/a1/vocabulary/in-the-kitchen-1.md)
-- [A1 > Vocabulary > In the supermarket](/a1/vocabulary/in-the-supermarket-1.md)
+:::{related-articles}
+a1-concepts-ordering-food-and-drink
+a1-vocabulary-in-the-kitchen-1
+a1-vocabulary-in-the-supermarket-1
+:::

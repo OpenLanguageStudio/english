@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - English"
 ---
+(a1-vocabulary-in-the-supermarket-1)=
 # In the supermarket
 
 Supermarket words in English fill the first shopping list: bread, milk, eggs, apples. This pack covers a weekly shop and the two kinds of food words it needs.
@@ -103,6 +104,8 @@ The pack fills a weekly shopping list. *Bread*, *milk*, *cheese*, *butter* and *
 
 ## Related articles
 
-- [A1 > Vocabulary > In the kitchen](/a1/vocabulary/in-the-kitchen-1.md)
-- [A1 > Grammar > A, an and the](/a1/grammar/articles.md)
-- [A1 > Concepts > Ordering food and drink](/a1/concepts/ordering-food-and-drink.md)
+:::{related-articles}
+a1-vocabulary-in-the-kitchen-1
+a1-grammar-articles
+a1-concepts-ordering-food-and-drink
+:::

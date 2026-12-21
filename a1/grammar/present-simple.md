@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - English"
 ---
+(a1-grammar-present-simple)=
 # The present simple
 
 The present simple is the English {term}`present tense` for habits, facts and likes: *I work in a shop*, *She likes tea*. It also covers how questions and negatives are made with *do* and *does*.
@@ -180,5 +181,7 @@ They usually walk to work.
 
 ## Related articles
 
-- [A1 > Concepts > Introducing yourself](/a1/concepts/introducing-yourself.md)
-- [A1 > Writing > An email to a friend](/a1/writing/email-informal-1.md)
+:::{related-articles}
+a1-concepts-introducing-yourself
+a1-writing-email-informal-1
+:::

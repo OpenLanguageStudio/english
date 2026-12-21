@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - English"
 ---
+(a1-writing-email-informal-1)=
 # An email to a friend
 
 An informal email to a friend in English has a simple frame: a casual greeting, a question, some news and a warm goodbye.
@@ -94,6 +95,8 @@ The informal frame, ready to reuse with any news:
 
 ## Related articles
 
-- [A1 > Grammar > The verb be](/a1/grammar/the-verb-be.md)
-- [A1 > Concepts > Greetings and farewells](/a1/concepts/greetings-and-farewells.md)
-- [A1 > Writing > A holiday postcard](/a1/writing/postcard-1.md)
+:::{related-articles}
+a1-grammar-the-verb-be
+a1-concepts-greetings-and-farewells
+a1-writing-postcard-1
+:::

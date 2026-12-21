@@ -4,6 +4,7 @@ myst:
     description: "How the articles of Open Language - English are laid out, and how to read and hear them."
     keywords: "english, how to use, coursebook, audio, english grammar"
 ---
+(how-to-use-page)=
 # How to use
 
 The coursebook is organised by level and then by category. Work through a level's concepts in order, since each one builds on the last, and use its grammar articles as a reference alongside them. Writing and vocabulary articles stand alone and can be read in any order.

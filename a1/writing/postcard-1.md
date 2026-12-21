@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - English"
 ---
+(a1-writing-postcard-1)=
 # A holiday postcard
 
 A holiday postcard in English is short and cheerful. It says where the writer is, what the weather is like and what happens every day, then ends with a warm goodbye.
@@ -85,6 +86,8 @@ The postcard frame, ready for any holiday:
 
 ## Related articles
 
-- [A1 > Grammar > The present simple](/a1/grammar/present-simple.md)
-- [A1 > Writing > An email to a friend](/a1/writing/email-informal-1.md)
-- [A1 > Vocabulary > Clothes and colours](/a1/vocabulary/clothes-and-colours-1.md)
+:::{related-articles}
+a1-grammar-present-simple
+a1-writing-email-informal-1
+a1-vocabulary-clothes-and-colours-1
+:::

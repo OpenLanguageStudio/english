@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - English"
 ---
+(a1-concepts-introducing-yourself)=
 # Introducing yourself
 
 Introducing yourself in English rests on five short sentences: name, origin, home, job and age. The same five come back as questions, and *Nice to meet you* closes the exchange.
@@ -172,6 +173,8 @@ I'm new here.
 
 ## Related articles
 
-- [A1 > Grammar > The verb be](/a1/grammar/the-verb-be.md)
-- [A1 > Grammar > A, an and the](/a1/grammar/articles.md)
-- [A1 > Writing > Asking for information](/a1/writing/email-formal-1.md)
+:::{related-articles}
+a1-grammar-the-verb-be
+a1-grammar-articles
+a1-writing-email-formal-1
+:::

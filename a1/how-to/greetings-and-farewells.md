@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - English"
 ---
+(a1-concepts-greetings-and-farewells)=
 # Greetings and farewells
 
 Greetings in English start with *hello* or *hi*, and farewells end with *goodbye* or *bye*. Between them sits one short question, *How are you?*, which expects an equally short answer.
@@ -165,6 +166,8 @@ Good night.
 
 ## Related articles
 
-- [A1 > Grammar > The verb be](/a1/grammar/the-verb-be.md)
-- [A1 > Concepts > Ordering food and drink](/a1/concepts/ordering-food-and-drink.md)
-- [A1 > Writing > An email to a friend](/a1/writing/email-informal-1.md)
+:::{related-articles}
+a1-grammar-the-verb-be
+a1-concepts-ordering-food-and-drink
+a1-writing-email-informal-1
+:::

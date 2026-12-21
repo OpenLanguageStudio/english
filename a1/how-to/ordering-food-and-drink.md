@@ -8,6 +8,7 @@ myst:
     "property=og:type": "article"
     author: "Open Language - English"
 ---
+(a1-concepts-ordering-food-and-drink)=
 # Ordering food and drink
 
 Ordering food and drink in English runs on two polite openers: *Can I have …?* and *I'd like …*. With *please* and *thank you*, they cover a café, a pub and a restaurant from the first order to the bill.
@@ -160,6 +161,8 @@ Cheers.
 
 ## Related articles
 
-- [A1 > Concepts > Greetings and farewells](/a1/concepts/greetings-and-farewells.md)
-- [A1 > Grammar > A, an and the](/a1/grammar/articles.md)
-- [A1 > Vocabulary > In the supermarket](/a1/vocabulary/in-the-supermarket-1.md)
+:::{related-articles}
+a1-concepts-greetings-and-farewells
+a1-grammar-articles
+a1-vocabulary-in-the-supermarket-1
+:::
