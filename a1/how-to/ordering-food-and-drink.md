@@ -54,7 +54,7 @@ A café visit follows a short, predictable script. The staff ask *What can I get
 The staff's questions need only short answers. *Yes, please* and *No, thanks* do most of the work, and a size or a choice can stand alone.
 
 :::{ol-examples}
-:presenters: amelia
+:presenters: tom
 Anything else? No, that's all, thanks.
 : Would you like anything more? No, I do not want anything more, thank you.
 
@@ -71,7 +71,7 @@ In a British pub, nobody comes to the table: drinks are ordered and paid for at 
 
 :::{audio-examples}
 :track: a1/how-to/ordering-food-and-drink
-:presenters: amelia
+:presenters: tom
 :title: Order food and drink
 :title-en: Order food and drink
 :tags: ordering food, drink

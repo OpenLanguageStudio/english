@@ -28,9 +28,9 @@ Only *he*, *she* and *it* change the verb. A name or a singular {term}`noun` act
 A consonant before *-y* changes it to *-ies*: *study*, *she studies*. *Have* is irregular: *she has*.
 
 :::{ol-examples}
-:presenters: amelia
-I {verb}`live` in Bristol.
-: I live in Bristol.
+:presenters: mark
+I {verb}`live` in London.
+: I live in London.
 
 She {verb}`works` in a café.
 : She works in a café.
@@ -44,7 +44,7 @@ He {verb}`goes` to school by bus.
 A question puts *do* or *does* before the {term}`subject`, and the main verb goes back to its basic form. A short answer repeats the helper: *Yes, I do* or *No, she doesn't*.
 
 :::{ol-examples}
-:presenters: amelia
+:presenters: mark
 {verb}`Do` you like coffee? Yes, I do.
 : Do you like coffee? Yes, I like coffee.
 
@@ -60,7 +60,7 @@ Where {verb}`do` they live?
 {term}`Negation <negation>` puts *don't* or *doesn't* before the main verb, which again stays in its basic form. The full forms *do not* and *does not* sound formal, so speech nearly always uses the short ones.
 
 :::{ol-examples}
-:presenters: amelia
+:presenters: mark
 I {verb}`don't` eat meat.
 : I do not eat meat.
 
@@ -76,7 +76,7 @@ We {verb}`don't` work on Sundays.
 The present simple is for habits, routines, facts and likes. Words like *every day*, *usually* and *on Mondays* often go with it. Something happening right now uses a different form, *I'm reading*, even where other languages use one form for both.
 
 :::{ol-examples}
-:presenters: amelia
+:presenters: mark
 I {verb}`drink` tea every morning.
 : I drink tea every morning.
 
@@ -98,13 +98,13 @@ She {verb}`loves` music.
 
 :::{audio-examples}
 :track: a1/grammar/present-simple
-:presenters: amelia
+:presenters: mark
 :title: The present simple
 :title-en: The present simple
 :tags: present tense, auxiliary verb
 
-I live in Bristol.
-: I live in Bristol.
+I live in London.
+: I live in London.
 
 She works in a café.
 : She works in a café.

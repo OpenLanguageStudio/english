@@ -42,7 +42,7 @@ The email opens with a question about Tom, then gives the news in short sentence
 
 :::{audio-examples}
 :track: a1/writing/email-informal-1
-:presenters: amelia
+:presenters: emily
 :title: An email to a friend
 :title-en: An email to a friend
 :mode: passage

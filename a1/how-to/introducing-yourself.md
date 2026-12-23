@@ -13,7 +13,7 @@ myst:
 
 Introduce yourself in English rests on five short sentences: name, origin, home, job and age. The same five come back as questions, and *Nice to meet you* closes the exchange.
 
-Four of the sentences use the {term}`verb` *be*: *I'm Anna*, *I'm from Germany*, *I'm a nurse* and *I'm thirty*. Only home takes another verb, *live*: *I live in Leeds*. The questions turn the same sentences around with a {term}`question word`, such as *What's your name?* or *Where are you from?* A job always takes *a* or *an* in front of it.
+Four of the sentences use the {term}`verb` *be*: *I'm Sarah*, *I'm from Germany*, *I'm a doctor* and *I'm thirty-six*. Only home takes another verb, *live*: *I live in south London*. The questions turn the same sentences around with a {term}`question word`, such as *What's your name?* or *Where are you from?* A job always takes *a* or *an* in front of it.
 
 ## When to use it
 
@@ -49,15 +49,15 @@ Four of the sentences use the {term}`verb` *be*: *I'm Anna*, *I'm from Germany*,
 *I'm* is the short form of *I am*, and speech nearly always uses it. Countries and cities take *from* for origin and *in* for home.
 
 :::{ol-examples}
-:presenters: amelia
-I'm Anna. I'm from Germany.
-: My name is Anna. I come from Germany.
+:presenters: sarah
+I'm Sarah. I'm from Germany.
+: My name is Sarah. I come from Germany.
 
-I live in Leeds.
-: My home is in Leeds.
+I live in south London.
+: My home is in south London.
 
-I'm a nurse, and I'm thirty.
-: My job is nurse, and I am thirty years old.
+I'm a doctor, and I'm thirty-six.
+: My job is doctor, and I am thirty-six years old.
 :::
 
 ## Asking the questions back
@@ -65,29 +65,29 @@ I'm a nurse, and I'm thirty.
 A conversation goes both ways. The quickest way to return any question is *And you?* The full questions use *what*, *where* and *how*.
 
 :::{ol-examples}
-:presenters: amelia
-Where are you from? I'm from Spain.
-: What country do you come from? I come from Spain.
+:presenters: sarah
+Where are you from? I'm German.
+: What country do you come from? I am German.
 
-What do you do? I'm a student.
-: What is your job? I am a student.
+What do you do? I'm a GP.
+: What is your job? I am a GP.
 
-How old are you? I'm twenty-two. And you?
-: What is your age? I am twenty-two years old. How old are you?
+How old are you? I'm thirty-six. And you?
+: What is your age? I am thirty-six years old. How old are you?
 :::
 
 :::{audio-examples}
 :track: a1/how-to/introducing-yourself
-:presenters: amelia
+:presenters: sarah
 :title: Introduce yourself
 :title-en: Introduce yourself
 :tags: introductions
 
-Hello, I'm Anna.
-: Hello, my name is Anna.
+Hello, I'm Sarah.
+: Hello, my name is Sarah.
 
-My name is Tom Baker.
-: My name is Tom Baker.
+My name is Sarah Neumann.
+: My name is Sarah Neumann.
 
 I'm from Germany.
 : I come from Germany.
@@ -95,20 +95,20 @@ I'm from Germany.
 I'm from Berlin.
 : I come from Berlin.
 
-I live in Leeds.
-: My home is in Leeds.
+I live in south London.
+: My home is in south London.
 
-I'm a nurse.
-: My job is nurse.
+I'm a doctor.
+: My job is doctor.
 
-I'm an engineer.
-: My job is engineer.
+I work in Lewisham.
+: I work in Lewisham.
 
-I'm thirty.
-: I am thirty years old.
+I'm thirty-six.
+: I am thirty-six years old.
 
-I'm twenty-five years old.
-: I am twenty-five years old.
+I'm thirty-six years old.
+: I am thirty-six years old.
 
 What's your name?
 : What is your name?
@@ -116,8 +116,8 @@ What's your name?
 Where are you from?
 : What country or city do you come from?
 
-I'm from Spain.
-: I come from Spain.
+I'm German.
+: I am German.
 
 Where do you live?
 : Where is your home?
@@ -128,8 +128,8 @@ I live in London.
 What do you do?
 : What is your job?
 
-I'm a student.
-: I am a student.
+I'm a GP.
+: I am a GP.
 
 How old are you?
 : What is your age?
@@ -143,11 +143,11 @@ Nice to meet you.
 Nice to meet you too.
 : I am happy to meet you too.
 
-I speak German and a little English.
-: I speak German and a little English.
+I speak German and English.
+: I speak German and English.
 
-I'm new here.
-: I am new here.
+I live with my husband.
+: I live with my husband.
 :::
 
 ## Summary
@@ -156,7 +156,7 @@ I'm new here.
 :class: note
 
 - Five sentences carry a self-introduction: *I'm …*, *I'm from …*, *I live in …*, *I'm a …*, *I'm … years old*.
-- A job always takes *a* or *an*: *I'm a nurse*.
+- A job always takes *a* or *an*: *I'm a doctor*.
 - Return any question with *And you?*
 - *Nice to meet you* opens; *Nice to meet you too* answers.
 :::

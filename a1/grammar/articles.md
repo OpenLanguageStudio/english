@@ -25,7 +25,7 @@ The {term}`indefinite article` *a* or *an* marks one thing that is new or not sp
 | an | a vowel sound | an apple, an egg, an hour |
 
 :::{ol-examples}
-:presenters: amelia
+:presenters: emeka
 I'd like {article}`a` coffee.
 : I would like one coffee, please.
 
@@ -41,7 +41,7 @@ We have {article}`an` hour.
 *The* marks something mentioned before, the only one of its kind, or the one everyone can see. The first mention is often *a*, and after that it becomes *the*.
 
 :::{ol-examples}
-:presenters: amelia
+:presenters: emeka
 I have {article}`a` dog. {article}`The` dog is called Max.
 : I have a dog. That dog is called Max.
 
@@ -61,7 +61,7 @@ Where is {article}`the` station?
 A plural or an uncountable noun in a general statement takes no article. This holds for ideas too: *Life is beautiful*, never *The life is beautiful*.
 
 :::{ol-examples}
-:presenters: amelia
+:presenters: emeka
 I like dogs.
 : I like dogs in general.
 
@@ -83,7 +83,7 @@ Life is beautiful.
 
 :::{audio-examples}
 :track: a1/grammar/articles
-:presenters: amelia
+:presenters: emeka
 :title: A, an and the
 :title-en: A, an and the
 :tags: definite article, indefinite article

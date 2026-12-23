@@ -59,7 +59,7 @@ English has one *you* for everyone, so the choice of greeting is what makes it f
 *Good evening* opens a meeting in the evening, and *good night* closes one. Arriving at a restaurant at eight is *good evening*. Leaving it at eleven is *good night* or simply *bye*.
 
 :::{ol-examples}
-:presenters: amelia
+:presenters: jordan
 Good evening. A table for two, please.
 : Good evening. We would like a table for two people, please.
 
@@ -76,7 +76,7 @@ Bye, Tom. Have a nice evening.
 
 :::{audio-examples}
 :track: a1/how-to/greetings-and-farewells
-:presenters: amelia
+:presenters: jordan
 :title: Greetings and farewells
 :title-en: Greetings and farewells
 :tags: greetings, farewells

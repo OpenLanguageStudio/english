@@ -35,7 +35,7 @@ myst:
 
 :::{audio-examples}
 :track: a1/vocabulary/in-the-supermarket-1
-:presenters: amelia
+:presenters: sam
 :title: In the Supermarket 1
 :title-en: In the Supermarket 1
 :display: inline

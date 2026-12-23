@@ -28,7 +28,7 @@ Every personal {term}`pronoun` has one form of *be*. The short forms join the pr
 A name or a {term}`noun` takes the same form as its pronoun: *Tom is* like *he is*, *my parents are* like *they are*.
 
 :::{ol-examples}
-:presenters: amelia
+:presenters: anna
 I {verb}`am` Anna.
 : I am Anna.
 
@@ -44,7 +44,7 @@ They {verb}`are` my friends.
 A question swaps the subject and the verb: *You are tired* becomes *Are you tired?* The answer is often a short answer, with the pronoun and *be* alone.
 
 :::{ol-examples}
-:presenters: amelia
+:presenters: anna
 {verb}`Are` you a student? Yes, I {verb}`am`.
 : Are you a student? Yes, I am (a student).
 
@@ -64,7 +64,7 @@ A short answer with *yes* always uses the full form: *Yes, I am*, never *Yes, I'
 {term}`Negation <negation>` puts *not* straight after *be*. Speech shortens it in one of two ways: *she isn't* or *she's not*. Both are correct. *I am not* has only one short form, *I'm not*.
 
 :::{ol-examples}
-:presenters: amelia
+:presenters: anna
 I am {verb}`not` hungry.
 : I am not hungry.
 
@@ -80,12 +80,12 @@ We {verb}`aren't` ready.
 *Be* says who someone is, what they do, where something is and how someone feels. English also uses *be* for age, and for being hungry, thirsty, cold or right. Many languages use *have* for these, but English uses *be*.
 
 :::{ol-examples}
-:presenters: amelia
+:presenters: anna
 She {verb}`is` a nurse.
 : She is a nurse.
 
-I {verb}`am` twenty-five.
-: I am twenty-five years old.
+I {verb}`am` fifty-four.
+: I am fifty-four years old.
 
 We {verb}`are` cold.
 : We feel cold.
@@ -102,7 +102,7 @@ We {verb}`are` cold.
 
 :::{audio-examples}
 :track: a1/grammar/the-verb-be
-:presenters: amelia
+:presenters: anna
 :title: The verb be
 :title-en: The verb be
 :tags: present tense
@@ -110,8 +110,8 @@ We {verb}`are` cold.
 I'm Anna.
 : I am Anna.
 
-I'm from Leeds.
-: I am from Leeds.
+I'm from Kraków.
+: I am from Kraków.
 
 She's a nurse.
 : She is a nurse.
@@ -149,8 +149,8 @@ Where is the station?
 How old are you?
 : How old are you?
 
-I'm twenty-five.
-: I am twenty-five years old.
+I'm fifty-four.
+: I am fifty-four years old.
 
 I'm not hungry.
 : I am not hungry.
