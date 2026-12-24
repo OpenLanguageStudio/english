@@ -3,7 +3,7 @@ skills: [a1-everyday-words]
 tags: [home]
 myst:
   html_meta:
-    description: "Twenty words for the home: flat, house, room, bedroom, kitchen, garden, door, stairs, lift, key, and the verbs live, open, close, clean. With a track."
+    description: "Twenty-one words for the home: flat, house, room, bedroom, kitchen, garden, door, stairs, lift, key, and the verbs live, open, close, clean. With a track."
     keywords: "english, a1, vocabulary, home, home words in english, flat, apartment, house, room, living room, bedroom, bathroom, kitchen, garden, door, window, floor, stairs, lift, elevator, key, bed, sofa, cupboard, live, open, close, clean"
     "property=og:type": "article"
     author: "Open Language - English"
@@ -153,7 +153,7 @@ It's on the table.
 : It is on the table.
 
 Don't lose your keys.
-: Don't lose your keys.
+: Do not lose your keys.
 
 There are two keys by the door.
 : There are two keys by the door.
@@ -188,8 +188,8 @@ Is there a lift in the building?
 No, there isn't. We take the stairs.
 : No, there is not. We take the stairs.
 
-The stairs are long.
-: The stairs are long.
+There are a lot of stairs.
+: There are a lot of stairs.
 
 I carry my tools up the stairs.
 : I carry my tools up the stairs.
@@ -233,8 +233,8 @@ Meera cleans her room.
 I'm cleaning the bathroom now.
 : I am cleaning the bathroom now.
 
-I clean the windows in the garden.
-: I clean the windows in the garden.
+I clean the windows from the garden.
+: I clean the windows from the garden.
 
 Clean the floor, please.
 : Clean the floor, please.
