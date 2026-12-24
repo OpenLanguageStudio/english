@@ -81,14 +81,14 @@ I need a pen and an envelope.
 There's an orange on the table.
 : There is an orange on the table.
 
-A taxi is here.
-: A taxi is here.
+I need a taxi.
+: I need a taxi.
 
 It's a university.
 : It is a university.
 
-My brother studies at a university.
-: My brother studies at a university.
+My brother is a student at a university in London.
+: My brother is a student at a university in London.
 :::
 
 ## *the*

@@ -130,8 +130,8 @@ The bus is slow, but it's cheap.
 I like London, but I miss Kraków.
 : I like London, but I miss Kraków.
 
-The soup is good, but it's hot.
-: The soup is good, but it is hot.
+The soup is good, but it's expensive.
+: The soup is good, but it is expensive.
 
 Sorry, but I can't come.
 : Sorry, but I cannot come.

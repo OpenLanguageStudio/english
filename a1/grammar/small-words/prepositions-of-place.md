@@ -171,10 +171,6 @@ I'm {prep}`from` Kochi.
 : I am from Kochi.
 :::
 
-:::{note}
-There is no *to* before *home*. We say *I go home*, not *I go to home*.
-:::
-
 :::{audio-examples}
 :track: a1/grammar/prepositions-of-place-to-from
 :presenters: anjali

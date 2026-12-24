@@ -19,12 +19,6 @@ A {term}`preposition` of time says when something happens. *At*, *on* and *in* e
 
 ## *at*
 
-| Preposition | Used with |
-|---|---|
-| *at* | clock times, night, the weekend |
-| *on* | days, dates |
-| *in* | months, years, parts of the day |
-
 *At* goes with a clock time. It also goes with *night* and *the weekend*. *At eight* and *at half past seven* are ways to [tell the time](#a1-how-to-tell-the-time-and-day).
 
 :::{ol-examples}
