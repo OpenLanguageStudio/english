@@ -162,8 +162,8 @@ Babies sleep a lot.
 : Babies sleep a lot.
 A baby is a very young child.
 : A baby is a very young child.
-Mum's visiting the children's ward today.
-: Mum is visiting the children's ward today.
+Mum sees a lot of children at work.
+: Mum sees a lot of children at work.
 Is your family big?
 : Is your family big?
 No, it isn't.
