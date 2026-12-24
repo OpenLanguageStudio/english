@@ -57,7 +57,7 @@ mark: Thanks. And your number?
 sam: Zero seven seven zero zero, nine zero zero, four five six.
 : 07700 900456.
 mark: Great. See you on Thursday, then.
-: Great. I will see you on Thursday, then.
+: Great. See you on Thursday, then.
 sam: See you on Thursday. Bye!
 : See you on Thursday. Goodbye!
 :::

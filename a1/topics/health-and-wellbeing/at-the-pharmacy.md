@@ -38,7 +38,7 @@ meera: How much are they?
 emeka: Three pounds fifty.
 : £3.50.
 meera: OK. I'll take them. How many do I take?
-: OK. I will buy them. How many do I take?
+: OK. I want to buy them. How many do I take?
 emeka: Take two tablets, three times a day.
 : Take two tablets, three times in one day.
 
