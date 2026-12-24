@@ -148,8 +148,6 @@ Do you like films?
 Yes, I do.
 : Yes, I do.
 
-Americans say movie.
-: Americans say movie.
 
 Are you watching a film now?
 : Are you watching a film now?
@@ -166,8 +164,6 @@ My mum watches a programme on TV in the evening.
 She watches the news.
 : She watches the news.
 
-Americans say program.
-: Americans say program.
 
 My stepdad reads a newspaper.
 : My stepdad reads a newspaper.
@@ -208,8 +204,6 @@ My college has a theatre.
 A theatre is a place for a play.
 : A theatre is a place for a play.
 
-Americans say theater.
-: Americans say theater.
 
 We go to the theatre in the winter.
 : We go to the theatre in the winter.

@@ -99,8 +99,6 @@ The toilet is closed today.
 In Manchester we say toilet too.
 : In Manchester we say toilet too.
 
-Americans say restroom.
-: Americans say restroom.
 
 There's a lift at this station.
 : There is a lift at this station.
@@ -120,8 +118,6 @@ Yes, it's working today.
 I have a heavy bag, so I take the lift.
 : I have a heavy bag, so I take the lift.
 
-Americans say elevator.
-: Americans say elevator.
 
 The stairs are long.
 : The stairs are long.

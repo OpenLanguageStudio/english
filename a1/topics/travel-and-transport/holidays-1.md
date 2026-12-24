@@ -92,8 +92,6 @@ On holiday I don't go to work.
 I have a holiday in August.
 : I have a holiday in August.
 
-Americans say vacation.
-: Americans say vacation.
 
 In August we visit my uncle by the sea.
 : In August we visit my uncle by the sea.

@@ -99,8 +99,8 @@ I take a photo of the squirrel.
 I feed the ducks in the park on Saturday.
 : I feed the ducks in the park on Saturday.
 
-Ducks like bread.
-: Ducks like bread.
+I give them seeds, not bread.
+: I give them seeds, not bread.
 
 A duck can swim.
 : A duck can swim.

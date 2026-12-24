@@ -25,14 +25,16 @@ myst:
 | {stack}`a cloud \| a white or grey shape in the sky` | clouds |
 | {stack}`an umbrella \| you hold it over your head in the rain` | umbrellas |
 | {stack}`a season \| spring, summer, autumn or winter` | seasons |
-| {stack}`spring \| the season with new flowers` | springs |
-| {stack}`summer \| the warm season` | summers |
-| {stack}`autumn \| the season with brown leaves` | autumns² |
-| {stack}`winter \| the cold season` | winters |
+| {stack}`spring \| the season with new flowers` | ³ |
+| {stack}`summer \| the warm season` | ³ |
+| {stack}`autumn \| the season with brown leaves`² | ³ |
+| {stack}`winter \| the cold season` | ³ |
 
 ¹ Only one form: some rain, some snow.
 
 ² American English: fall.
+
+³ We almost never use the seasons in the plural.
 
 ### Verbs
 
@@ -149,8 +151,8 @@ I have a hat and a coat.
 There are four seasons in a year.
 : There are four seasons in a year.
 
-Spring is my season for fishing.
-: Spring is my season for fishing.
+Summer is my season for fishing.
+: Summer is my season for fishing.
 
 In spring the garden is green.
 : In spring the garden is green.
@@ -176,8 +178,6 @@ I drink a lot of water.
 Autumn is wet and windy.
 : Autumn is wet and windy.
 
-Americans say fall.
-: Americans say fall.
 
 In autumn the leaves are brown.
 : In autumn the leaves are brown.

@@ -219,8 +219,6 @@ My team plays on Sunday.
 I like sport, but I love football.
 : I like sport, but I love football.
 
-Americans say soccer.
-: Americans say soccer.
 
 What sport do you like?
 : What sport do you like?
