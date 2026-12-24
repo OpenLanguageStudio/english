@@ -13,7 +13,7 @@ myst:
 (a1-grammar-present-simple)=
 # Present simple
 
-The present simple, also called the simple present, is the tense for habits, facts and likes. *I work in a café. She likes tea.*
+The present simple, also called the simple present, is the tense for habits, facts and likes.
 
 The {term}`verb` stays in its basic form. Only *he*, *she* and *it* add *-s*. For questions and negatives, English uses the helper *do*. So *She works* becomes *Does she work?* and *She doesn't work*.
 
@@ -317,7 +317,7 @@ We don't have a TV in the house.
 
 ## Habits, facts & likes
 
-Use the present simple for things you do again and again. Use it for facts and for what you like. Words like *usually* often go with it. For these words, see [adverbs of frequency](#a1-grammar-small-words-adverbs-of-frequency). For something happening now, use the [present continuous](#a1-grammar-verbs-present-continuous). To talk about your day, see [describe a daily routine](#a1-how-to-describe-a-daily-routine).
+Use the present simple for habits, the things people do again and again. Use it for facts and likes too. Words like *usually* often go with it. For these words, see [adverbs of frequency](#a1-grammar-small-words-adverbs-of-frequency). For something happening now, use the [present continuous](#a1-grammar-verbs-present-continuous). To talk about your day, see [describe a daily routine](#a1-how-to-describe-a-daily-routine).
 
 :::{ol-examples}
 :presenters: mark
@@ -377,8 +377,8 @@ I repair bikes at the weekend.
 Anjali cooks on Sundays.
 : Anjali cooks on Sundays.
 
-My uncle lives in Manchester.
-: My uncle lives in Manchester.
+Meera plays football on Sundays.
+: Meera plays football on Sundays.
 
 Water freezes at zero.
 : Water freezes at zero degrees.
