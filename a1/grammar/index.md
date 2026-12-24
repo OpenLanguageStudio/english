@@ -19,4 +19,5 @@ present-simple
 sentences/questions
 sentences/there-is-there-are
 sentences/word-order
+sentences/imperative
 ```
