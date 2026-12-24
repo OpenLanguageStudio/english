@@ -56,8 +56,8 @@ He doesn't need sugar.
 Do they need a chair?
 : Do they need a chair?
 
-I call my nan every Sunday.
-: I call my nan every Sunday.
+I call my nan every day.
+: I call my nan every day.
 
 Do you call your mum?
 : Do you call your mum?
@@ -110,8 +110,8 @@ She doesn't study on Sundays.
 He's studying for a test now.
 : He is studying for a test now.
 
-I miss my nan.
-: I miss my nan.
+I miss the summer.
+: I miss the summer.
 
 Do you miss your friends?
 : Do you miss your friends?
