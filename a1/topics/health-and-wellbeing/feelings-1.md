@@ -24,7 +24,7 @@ myst:
 | {stack}`cold \| not warm` | In January the train is {adj}`cold`. |
 | {stack}`bored \| you have nothing to do` | On a slow train I'm {adj}`bored`. |
 | {stack}`angry \| not happy with a person or a thing` | Late trains make me {adj}`angry`. |
-| {stack}`worried \| you think something bad comes` | My brother is {adj}`worried` about his exam. |
+| {stack}`worried \| you think something bad can happen` | My brother is {adj}`worried` about his exam. |
 | {stack}`nervous \| a little afraid` | Before a big talk I'm {adj}`nervous`. |
 | {stack}`excited \| very happy about something to come` | Before a holiday I'm {adj}`excited`. |
 | {stack}`ill \| not well` | With a bad cold I'm {adj}`ill`. |
@@ -89,10 +89,10 @@ My brother Tom is nervous about his exam.
 : My brother Tom is nervous about his exam.
 He's worried.
 : He is worried.
-Are you OK, Tom?
-: Are you OK, Tom?
-I'm fine, thanks.
-: I am fine, thanks.
+Is Tom OK?
+: Is Tom OK?
+Yes, he's fine.
+: Yes, he is fine.
 Tom is OK now.
 : Tom is OK now.
 I'm worried about Tom.
