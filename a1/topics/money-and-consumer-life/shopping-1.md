@@ -53,7 +53,7 @@ myst:
 | Adjective | Example |
 |---|---|
 | {stack}`cheap \| not much money` | The bananas are {adj}`cheap` at the market. |
-| {stack}`expensive \| a lot of money` | This coat is {adj}`expensive`. |
+| {stack}`expensive \| a lot of money` | A house in London is {adj}`expensive`. |
 
 :::{audio-examples}
 :track: a1/topics/shopping-1
@@ -90,11 +90,11 @@ The queue at the checkout is long today.
 I'm waiting in the queue now.
 : I am waiting in the queue now.
 
-Do you want a bag?
-: Do you want a bag?
+I haven't got a bag with me.
+: I have not got a bag with me.
 
-Yes, please. A bag costs five pence.
-: Yes, please. A bag costs five pence.
+So I buy a bag at the checkout.
+: So I buy a bag at the checkout.
 
 I pay by card.
 : I pay by card.
@@ -105,14 +105,11 @@ My brother pays in cash.
 Do you pay in cash or by card?
 : Do you pay in cash or by card?
 
-By card, please.
-: By card, please.
+By card. It's quick.
+: By card. It is quick.
 
-Do you want a receipt?
-: Do you want a receipt?
-
-No, thanks.
-: No, thanks.
+I get a receipt at the checkout.
+: I get a receipt at the checkout.
 
 I keep my receipt in my bag.
 : I keep my receipt in my bag.
@@ -210,8 +207,8 @@ Yes, I've got some money in my bag.
 I haven't got any money in my bag.
 : I have not got any money in my bag.
 
-Money is in my purse.
-: Money is in my purse.
+My money is in my purse.
+: My money is in my purse.
 
 I keep my card in my phone case.
 : I keep my card in my phone case.
@@ -228,11 +225,11 @@ Is there a market near your home?
 Yes, there is a market on Saturday.
 : Yes, there is a market on Saturday.
 
-What do you sell?
-: What do you sell?
+What does he sell?
+: What does he sell?
 
-We sell old books and maps.
-: We sell old books and maps.
+He sells old books and maps.
+: He sells old books and maps.
 
 My mum doesn't like big supermarkets.
 : My mum does not like big supermarkets.
