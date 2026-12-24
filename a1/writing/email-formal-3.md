@@ -4,7 +4,7 @@ tags: [email, health, appointments]
 myst:
   html_meta:
     description: "A1 writing: formal emails to a GP surgery. Give your name and date of birth, say what is wrong, ask for an appointment or cancel one."
-    keywords: "email to a gp surgery, gp surgery, appointment, date of birth, my back hurts, cancel an appointment, formal email"
+    keywords: "email to a gp surgery, gp surgery, appointment, date of birth, bad back, cancel an appointment, formal email"
     "property=og:title": "Emailing the GP surgery"
     "property=og:description": "A1 writing: formal emails to a GP surgery. Give your name and date of birth, say what is wrong, ask for an appointment or cancel one."
     "property=og:type": "article"
@@ -22,7 +22,7 @@ A GP is a doctor for everyday health problems. The surgery is the GP's office. M
 | Phrase | Notes |
 |---|---|
 | {stack}`My name is … and my date of birth is … . \| My name is … and my date of birth is … .` | first line; day, month, year |
-| {stack}`I have got … . / My … hurts. \| I have got … . / My … hurts.` | what is wrong; see [have got](#a1-grammar-verbs-have-and-have-got) |
+| {stack}`I have got … . / My … hurts. \| I have got … . / My … hurts.` | what is wrong |
 | {stack}`I would like an appointment, please. \| I would like an appointment, please.` | an appointment is a time to see the doctor |
 | {stack}`I can come on … . \| I can come on … .` | a day and a time |
 | {stack}`I have got an appointment on … at … . \| I have got an appointment on … at … .` | to cancel; add *I am sorry, but I cannot come.* |
@@ -52,7 +52,7 @@ Subject: An appointment, please
 
 Dear Sir or Madam,
 
-My name is Mark Taylor and my date of birth is 08/11/1980. My back hurts. I have had it for two days. I lift heavy things at work, and I stand all day.
+My name is Mark Taylor and my date of birth is 08/11/1980. I have got a bad back. I have had it for two days. It hurts a lot. I lift heavy things at work, and I stand all day.
 
 I would like an appointment, please. I can come on Monday or Tuesday after 4 o'clock. I can also come in the morning before 8 o'clock. My phone number is 07700 900456.
 
@@ -64,7 +64,7 @@ Mark Taylor
 
 : Dear Sir or Madam,
 
-: My name is Mark Taylor and my date of birth is 08/11/1980. My back hurts. I have had it for two days. I lift heavy things at work, and I stand all day.
+: My name is Mark Taylor and my date of birth is 08/11/1980. I have got a bad back (my back hurts). I have had it for two days. It hurts a lot. I lift heavy things at work, and I stand all day.
 
 : I would like an appointment, please. I can come on Monday or Tuesday after 4 o'clock. I can also come in the morning before 8 o'clock. My phone number is 07700 900456.
 
@@ -119,7 +119,7 @@ Sam Hall
 :class: note
 
 - Give your name and date of birth first.
-- Say what is wrong in one or two short sentences.
+- Say what is wrong with [*have got*](#a1-grammar-verbs-have-and-have-got) or *My … hurts*, in one or two short sentences.
 - Say which days and times you can come.
 - To cancel, say it early and ask for a new time.
 :::
