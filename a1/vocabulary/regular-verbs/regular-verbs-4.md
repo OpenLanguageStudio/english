@@ -71,8 +71,8 @@ She enjoys cooking.
 We enjoy Sunday lunch.
 : We enjoy Sunday lunch.
 
-My mum doesn't enjoy night shifts.
-: My mum does not enjoy night shifts.
+My mum doesn't enjoy the cold.
+: My mum does not enjoy the cold.
 
 I add sugar to my tea.
 : I add sugar to my tea.
@@ -83,8 +83,8 @@ Do you add milk?
 Mum adds salt to the rice.
 : Mum adds salt to the rice.
 
-We add the numbers in maths.
-: We add the numbers in maths.
+In chemistry, we add the water slowly.
+: In chemistry, we add the water slowly.
 
 He doesn't add sugar.
 : He does not add sugar.
@@ -191,8 +191,8 @@ Do you dance?
 My mum dances in the kitchen.
 : My mum dances in the kitchen.
 
-We dance at the party.
-: We dance at the party.
+We dance at parties.
+: We dance at parties.
 
 He doesn't dance.
 : He does not dance.
