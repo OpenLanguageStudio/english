@@ -94,7 +94,7 @@ Is she a nurse?
 
 ## Replying to an introduction
 
-When someone says *This is …*, say hello and your name. A short reply is enough. *Pleased to meet you* is a little more formal than *Nice to meet you*.
+When someone says *This is …*, say hello and a name. A short reply is enough. *Pleased to meet you* is a little more formal than *Nice to meet you*.
 
 | Phrase | Notes |
 |---|---|
