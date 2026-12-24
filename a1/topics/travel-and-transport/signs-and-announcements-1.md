@@ -25,10 +25,10 @@ myst:
 | {stack}`a lift \| a small room that takes you up and down` | lifts² |
 | {stack}`stairs \| steps you walk up and down` | ³ |
 | {stack}`a gate \| a door in a fence or at a station` | gates |
-| {stack}`an announcement \| words you hear over a loudspeaker` | announcements |
+| {stack}`an announcement \| words you hear at a station or an airport` | announcements |
 | {stack}`a passenger \| a person on a bus, a train or a plane` | passengers |
 | {stack}`a delay \| a time when a train is late` | delays |
-| {stack}`a service \| a bus or a train that goes on one route` | services |
+| {stack}`a service \| one bus or train on the timetable` | services |
 
 ¹ American English: restroom.
 
@@ -50,7 +50,7 @@ myst:
 | Adjective | Example |
 |---|---|
 | {stack}`open \| you can come in` | The café is {adj}`open` on Saturday. |
-| {stack}`closed \| you can not come in` | The café is {adj}`closed` on Sunday. |
+| {stack}`closed \| you cannot come in` | The café is {adj}`closed` on Sunday. |
 | {stack}`free \| nobody is using it` | The toilet is {adj}`free` now. |
 | {stack}`late \| after the right time` | The train is {adj}`late` again. |
 | {stack}`delayed \| late, and not on time` | The bus is {adj}`delayed` today. |
@@ -111,11 +111,11 @@ The lift is old.
 The lift is slow.
 : The lift is slow.
 
-Is the lift free?
-: Is the lift free?
+Is the lift working?
+: Is the lift working?
 
-No, it isn't. It's busy.
-: No, it is not. It is busy.
+Yes, it's working today.
+: Yes, it is working today.
 
 I have a heavy bag, so I take the lift.
 : I have a heavy bag, so I take the lift.
