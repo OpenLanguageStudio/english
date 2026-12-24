@@ -55,6 +55,8 @@ My flat in Walthamstow is small, but it's nice. My workshop is near the station.
 
 I'm home in August. See you then!
 
+Write soon!
+
 Best wishes,
 Andrei
 : Subject: News from London
@@ -66,6 +68,8 @@ Andrei
 : My flat in Walthamstow is small, but it is nice. My workshop is near the station. I work on old windows and doors. Every day I walk to work. There is a big market on Saturdays. London is very loud, but I like it. At the weekend I take photos.
 
 : I am home in August. See you then!
+
+: Please write to me soon!
 
 : Best wishes,
 : Andrei
