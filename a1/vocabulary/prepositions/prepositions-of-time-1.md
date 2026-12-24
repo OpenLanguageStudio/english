@@ -19,11 +19,11 @@ myst:
 |---|---|
 | {stack}`at \| used for clock times and the weekend` | The lesson starts {prep}`at` nine o'clock. |
 | {stack}`on \| used for days and dates` | We have lunch {prep}`on` Sunday. |
-| {stack}`in \| used for months, years and parts of the day` | The children play outside {prep}`in` the morning. |
-| {stack}`before \| earlier than something` | I drink tea {prep}`before` school. |
+| {stack}`in \| used for months, years and parts of the day` | My birthday is {prep}`in` July. |
+| {stack}`before \| earlier than something` | I have breakfast {prep}`before` work. |
 | {stack}`after \| later than something` | The children go home {prep}`after` three o'clock. |
-| {stack}`from … to \| the start and the end of a time` | The shop is open {prep}`from` nine {prep}`to` six. |
-| {stack}`until \| up to a time, and then it stops` | I stay at school {prep}`until` five o'clock. |
+| {stack}`from … to \| the start and the end of a time` | The library is open {prep}`from` nine {prep}`to` five. |
+| {stack}`until \| up to a time, and then it stops` | The café is open {prep}`until` six. |
 
 :::{audio-examples}
 :track: a1/vocabulary/prepositions-of-time-1
