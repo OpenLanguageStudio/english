@@ -23,7 +23,7 @@ English has two ways to say what someone owns. It also uses them for family and 
 |---|---|---|
 | I | I've got | I have |
 | you | you've got | you have |
-| he/she/it | he's got | he has |
+| he/she/it | he's/she's/it's got | he/she/it has |
 | we | we've got | we have |
 | you | you've got | you have |
 | they | they've got | they have |
@@ -32,10 +32,10 @@ English has two ways to say what someone owns. It also uses them for family and 
 
 *Have got* is the {term}`verb` *have* with *got*. The short form is very common: *I've got*, *she's got*. For a question, *have* goes before the {term}`subject`: *Have you got a pen?* The {term}`short answer` repeats *have*: *Yes, I have. No, I haven't.* For a negative, add *not*: *haven't got* or *hasn't got*.
 
-Use it for what you own, and for family and health. To talk about your family, see [talk about family](#a1-how-to-talk-about-family). At the surgery, you can say *I've got a headache*. For more, see [see a doctor](#a1-how-to-see-a-doctor).
+Use it for things people own, and for family and health. For family, see [talk about family](#a1-how-to-talk-about-family). At the surgery, a patient says *I've got a headache*. For more, see [see a doctor](#a1-how-to-see-a-doctor).
 
 :::{note}
-American speakers mostly say *have* and *Do you have …?*. British speakers say both.
+American speakers mostly say *have* and ask *Do you have …?* British speakers say both.
 :::
 
 :::{ol-examples}
@@ -174,11 +174,11 @@ We don't have time.
 
 ## *Have you got* or *Do you have*
 
-Both questions ask the same thing. Both are correct. Answer with the same verb. *Have you got a pen? Yes, I have.* *Do you have a pen? Yes, I do.*
+Both questions ask the same thing. Both are correct. The short answer uses the verb from the question: *have* after *Have you got …?*, *do* after *Do you have …?*
 
 ## *he's*: *he is* or *he has*
 
-The short form *'s* can mean *is* or *has*. After *'s*, the word *got* means *has*. Anything else means *is*. So *He's got a cat* is *He has got a cat*. *He's tired* is *He is tired*.
+The short form *'s* can mean *is* or *has*. When *got* comes next, *'s* means *has*. Otherwise it means *is*. So *He's got a cat* is *He has got a cat*. *He's tired* is *He is tired*.
 
 :::{ol-examples}
 :presenters: emily
@@ -239,8 +239,8 @@ He's got a cold.
 She's tired.
 : She is tired.
 
-He's got a flat in Stratford.
-: He has got a flat in Stratford.
+He's got a room in Stratford.
+: He has got a room in Stratford.
 
 She's in Brixton.
 : She is in Brixton.
@@ -263,7 +263,7 @@ He's got a meeting at ten.
 - *I've got a car* and *I have a car* mean the same.
 - *Have got*: *I've got*, *she's got*. Questions: *Have you got …?* Short answers: *Yes, I have. No, I haven't.*
 - *Have* with *do*: *Do you have …?* *She has*, *she doesn't have*. See the [present simple](#a1-grammar-present-simple).
-- After *'s*, *got* means *has*. Anything else means *is*.
+- *'s* before *got* means *has*. Otherwise it means *is*.
 :::
 
 ## Related articles
