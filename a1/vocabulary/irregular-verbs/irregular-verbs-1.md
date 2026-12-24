@@ -17,16 +17,16 @@ myst:
 
 | Verb | Past simple | Past participle |
 |---|---|---|
-| {stack}`be \| to say who or what someone is` | was / were | been |
+| {stack}`be \| a verb for who, what or where someone is` | was / were | been |
 | {stack}`have \| to own something` | had | had |
 | {stack}`do \| to act or work at something` | did | done |
-| {stack}`get \| to receive or fetch something` | got | got¹ |
+| {stack}`get \| to receive, buy or go somewhere` | got | got¹ |
 | {stack}`know \| to have facts in your head` | knew | known |
 | {stack}`see \| to notice with your eyes` | saw | seen |
 | {stack}`make \| to cook, build or produce something` | made | made |
 | {stack}`think \| to have an idea in your head` | thought | thought |
 | {stack}`go \| to move from one place to another` | went | gone |
-| {stack}`take \| to pick something up and carry it` | took | taken |
+| {stack}`take \| to carry something, or to travel on a bus or train` | took | taken |
 
 ¹ American English often says *gotten*.
 

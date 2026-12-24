@@ -17,16 +17,16 @@ myst:
 
 | Verb | Example |
 |---|---|
-| {stack}`think about \| to have thoughts about something` | I often think {prep}`about` my family. |
-| {stack}`work for \| to have a job with a company` | I work {prep}`for` a small company. |
-| {stack}`look for \| to try to find` | She's looking {prep}`for` her phone. |
-| {stack}`look at \| to turn your eyes towards` | Look {prep}`at` the map. |
-| {stack}`come from \| to have a place as your home town or country` | Where do you come {prep}`from`? |
-| {stack}`talk to / about \| to speak with someone, or on a topic`¹ | I talk {prep}`to` my mum {prep}`about` work. |
-| {stack}`pay for \| to give money for something` | Can I pay {prep}`for` the coffee? |
-| {stack}`wait for \| to stay until something comes` | We wait {prep}`for` the bus here. |
-| {stack}`ask for \| to say that you want something` | Ask {prep}`for` the bill, please. |
-| {stack}`listen to \| to pay attention to a sound` | He listens {prep}`to` music on the bus. |
+| {stack}`think about \| to have thoughts about something` | He thinks {prep}`about` football all day. |
+| {stack}`work for \| to have a job with a company` | My sister works {prep}`for` the NHS. |
+| {stack}`look for \| to try to find` | We're looking {prep}`for` the station. |
+| {stack}`look at \| to turn your eyes towards` | Look {prep}`at` this photo. |
+| {stack}`come from \| to have a place as your home town or country` | Where does your teacher come {prep}`from`? |
+| {stack}`talk to / about \| to speak with someone, or on a topic`¹ | I often talk {prep}`to` Jordan {prep}`about` music. |
+| {stack}`pay for \| to give money for something` | Who pays {prep}`for` the pizza? |
+| {stack}`wait for \| to stay until something comes` | I'm waiting {prep}`for` a phone call. |
+| {stack}`ask for \| to say that you want something` | Can I ask {prep}`for` some water? |
+| {stack}`listen to \| to pay attention to a sound` | We listen {prep}`to` music in the kitchen. |
 
 ¹ *To* names the person, and *about* names the topic.
 
