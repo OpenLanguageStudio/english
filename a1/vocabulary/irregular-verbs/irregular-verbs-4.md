@@ -72,14 +72,14 @@ He doesn't eat fish.
 Eat your toast, please.
 : Eat your toast, please.
 
-I forget the names of the drinks.
-: I forget the names of the drinks.
+I sometimes forget my phone.
+: I sometimes forget my phone.
 
-Do you forget your keys?
-: Do you forget your keys?
+Do you often forget your keys?
+: Do you often forget your keys?
 
-She forgets her umbrella.
-: She forgets her umbrella.
+She always forgets her umbrella.
+: She always forgets her umbrella.
 
 We forget the time here.
 : We forget the time here.
