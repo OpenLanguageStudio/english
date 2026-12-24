@@ -14,9 +14,9 @@ myst:
 (a1-grammar-sentences-word-order)=
 # Word order
 
-English word order is fixed: the order of the words shows who does what. This page covers the order of a statement, with capital letters and full stops.
+English word order is fixed: the order of the words shows who does what.
 
-A sentence has a {term}`subject`, a {term}`verb` and often an {term}`object`. The {term}`word order` is subject, verb, object: *Tom likes tea.* Question order is on [Questions](#a1-grammar-sentences-questions). Where *always* and *never* go is on [adverbs of frequency](#a1-grammar-small-words-adverbs-of-frequency).
+A sentence has a {term}`subject`, a {term}`verb` and often an {term}`object`. The {term}`word order` is subject, verb, object. Question order is on [Questions](#a1-grammar-sentences-questions). Where *always* and *never* go is on [adverbs of frequency](#a1-grammar-small-words-adverbs-of-frequency).
 
 ## Subject, verb & object
 
@@ -24,8 +24,8 @@ The subject comes first. It is the person or thing that does the action. The ver
 
 :::{ol-examples}
 :presenters: tom
-Tom {verb}`likes` tea.
-: Tom likes tea.
+Anna {verb}`likes` tea.
+: Anna likes tea.
 
 She {verb}`reads` a book.
 : She reads a book.
@@ -62,8 +62,8 @@ You eat lunch.
 They help me.
 : They help me.
 
-Tom likes tea.
-: Tom likes tea.
+Anna likes tea.
+: Anna likes tea.
 
 I write code.
 : I write code.
@@ -139,7 +139,7 @@ It's quiet in the classroom.
 
 ## Place before time
 
-When a sentence has a place and a time, the place comes first. The time comes last.
+At the end of a sentence, the place comes before the time.
 
 :::{ol-examples}
 :presenters: mark
@@ -199,7 +199,7 @@ A capital letter is a big letter. Some words always take one.
 | Takes a capital letter | Example |
 |---|---|
 | The first word | *The shop is open.* |
-| *I* | *Today I work.* |
+| *I* | *Tom and I are friends.* |
 | Names | *Anna lives in London.* |
 | Days and months | *Monday, March* |
 | Countries and nationalities | *Poland, Polish* |
@@ -218,7 +218,7 @@ A statement ends with a full stop. A question ends with a question mark.
 :::{admonition} Key points
 :class: note
 
-- The order of a statement is subject, verb, object: *Tom likes tea.*
+- The order of a statement is subject, verb, object: *Anna likes tea.*
 - Every sentence has a subject. Use *it* when nothing else is the subject.
 - The place comes before the time: *I go to work at eight.*
 - *I*, names, days, months, countries and the first word take a capital letter.
