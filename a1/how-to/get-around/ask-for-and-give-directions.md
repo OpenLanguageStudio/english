@@ -15,9 +15,9 @@ myst:
 (a1-how-to-ask-for-and-give-directions)=
 # Ask for and give directions
 
-You can ask for directions in English with a few short questions. You can follow simple answers too. Then you can give directions in English yourself.
+You can ask for directions in English with a few short questions. You can follow simple answers and give directions in English yourself.
 
-Start with *Excuse me*. Then ask your question. At the end, [say thank you](#a1-how-to-say-thank-you-and-sorry). For buses and trains, see [Use buses and the Tube](#a1-how-to-use-buses-and-the-tube).
+Start with *Excuse me*. Then ask your question. At the end, [say thank you](#a1-how-to-say-thank-you-and-sorry). For a longer way, you can [take a bus or the Tube](#a1-how-to-use-buses-and-the-tube).
 
 ## Asking the way
 
@@ -94,10 +94,14 @@ People answer with short commands. *Go straight on.* means walk forward. *Turn l
 | Phrase | Notes |
 |---|---|
 | {stack}`Go straight on. \| Walk forward.` | do not turn |
-| {stack}`Turn left. \| Turn right.` | *turn left* and *turn right* are the two main answers |
-| {stack}`It's on the left. \| It's on the right.` | say *on the left*, not *in the left* |
-| {stack}`at the end of the street \| at the corner` | *the corner*: where two streets meet |
-| {stack}`next to the bank \| between the bank and the shop` | *next to*: at the side of |
+| {stack}`Turn left. \| Go left.` | the answer often adds a place: *at the corner* |
+| {stack}`Turn right. \| Go right.` | listen for *left* or *right* |
+| {stack}`It's on the left. \| It's on the left side.` | say *on the left*, not *in the left* |
+| {stack}`It's on the right. \| It's on the right side.` | people also say *on your right* |
+| {stack}`at the end of the street \| where the street stops` | you often hear it after *Turn left* or *Turn right* |
+| {stack}`at the corner \| where two streets meet` | people also say *on the corner* |
+| {stack}`next to the bank \| at the side of the bank` | say the place after *next to* |
+| {stack}`between … and … \| with … on one side and … on the other` | two places: *between the bank and the shop* |
 | {stack}`opposite the station \| on the other side of the street` | *opposite*: on the other side of the street |
 | {stack}`It's five minutes from here. \| It takes five minutes to walk.` | also *It's five minutes on foot.* |
 
@@ -146,7 +150,7 @@ The bank is next to the café.
 : The bank is at the side of the café.
 
 The shop is between the bank and the café.
-: The shop is in the middle of the bank and the café.
+: The shop has the bank on one side and the café on the other.
 
 The station is opposite the park.
 : The station is on the other side of the street from the park.
