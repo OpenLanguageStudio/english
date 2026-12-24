@@ -16,7 +16,7 @@ myst:
 (a1-topics-shopping-for-dinner)=
 # Shopping for dinner
 
-Anjali and Mark are shopping for dinner in a supermarket in Catford after work. They have a list, and they want rice, eggs and tomatoes. At the end, they pay at the self-checkout.
+Anjali and Mark are shopping for dinner in a supermarket in Catford, and they want rice, eggs and tomatoes. They follow a list, ask about prices and pay at the self-checkout.
 
 :::{audio-examples}
 :track: a1/topics/shopping-for-dinner
