@@ -29,4 +29,9 @@ nouns-and-determiners/possessives
 nouns-and-determiners/this-that-these-those
 nouns-and-determiners/some-any-a-lot-of
 nouns-and-determiners/adjectives
+small-words/personal-pronouns
+small-words/prepositions-of-place
+small-words/prepositions-of-time
+small-words/adverbs-of-frequency
+small-words/linking-words
 ```
