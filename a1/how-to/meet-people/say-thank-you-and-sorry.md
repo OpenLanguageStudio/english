@@ -80,7 +80,7 @@ Thank you very much for your help.
 : Thank you very much for helping me.
 
 No problem. See you tomorrow.
-: It is no trouble. We meet again tomorrow.
+: It is no trouble. Goodbye until tomorrow.
 :::
 
 ## Saying sorry & replying
