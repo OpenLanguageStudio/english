@@ -5,7 +5,7 @@ tags: ["ordering food", "politeness", "drink"]
 myst:
   html_meta:
     description: "How to order food and drink in English: say Could I have …, please? or I'd like …, please, ask about the food and answer What can I get you?"
-    keywords: "order food in english, order a coffee in english, could i have, i'd like, what can i get you, eat in or take away, i'm allergic to"
+    keywords: "order food in english, could i have, i'd like, what can i get you, eat in or take away, i'm allergic to"
     "property=og:title": "Order food and drink"
     "property=og:description": "How to order food and drink in English: say Could I have …, please? or I'd like …, please, ask about the food and answer What can I get you?"
     "property=og:type": "article"
@@ -15,28 +15,28 @@ myst:
 (a1-how-to-ordering-food-and-drink)=
 # Order food and drink
 
-To order food and drink in English, use a polite opener. Say *Could I have …?* or *I'd like …* and add *please*. These phrases help you order a coffee in English or order food in English at any counter.
+To order food in English, start with a polite question. Add *please* to every order.
 
 ## Giving the order
 
 *Could I have …?* and *Can I have …?* both work in a café. *I'd like …* is the short form of *I would like*. It uses the [modal verb *would like*](#a1-grammar-verbs-modal-verbs-would-like).
 
-A drink or a dish takes *a*, *an* or a number. See [*a*, *an* and *the*](#a1-grammar-articles).
+A drink or a dish takes [*a*, *an*](#a1-grammar-articles) or a number.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Could I have a coffee, please? \| I would like a coffee, please.` | the politest way to ask |
-| {stack}`Can I have a tea, please? \| I would like a tea, please.` | very common and friendly |
-| {stack}`I'd like a cheese sandwich, please. \| I would like a cheese sandwich, please.` | polite and clear |
-| {stack}`A coffee, please. \| I would like a coffee, please.` | short, fine at a counter |
-| {stack}`I'll have the soup, please. \| I choose the soup, please.` | use it when you decide; learn it as one phrase |
+| {stack}`Could I have …, please? \| I would like …, please.` | the politest way to ask |
+| {stack}`Can I have …, please? \| I would like …, please.` | very common and friendly |
+| {stack}`I'd like …, please. \| I would like …, please.` | polite and clear |
+| {stack}`A …, please. \| I would like a …, please.` | short, fine at a counter |
+| {stack}`I'll have …, please. \| I choose …, please.` | use it when you decide; learn it as one phrase |
 | {stack}`Could I see the menu, please? \| Please show me the menu.` | the menu is the list of food |
 
 :::{important}
 *I want a coffee* sounds rude when you order. Say *Could I have a coffee, please?*
 :::
 
-You pay at the end. See [Pay the bill](#a1-how-to-pay-the-bill).
+You [pay the bill](#a1-how-to-pay-the-bill) at the end.
 
 :::{audio-examples}
 :track: a1/how-to/ordering-food-and-drink
@@ -103,15 +103,15 @@ Thank you very much.
 
 ## Asking about the food
 
-Ask what a dish is before you order. Say *I'm allergic to …* if a food makes you ill.
+Ask what a dish is before you order. Does a food make you ill? Then say *I'm allergic to …*.
 
 | Phrase | Notes |
 |---|---|
 | {stack}`What's this? \| What is this dish?` | point at the menu |
-| {stack}`Is there milk in it? \| Does this dish have milk?` | use *Is there … in it?* with any food |
-| {stack}`Does it have nuts in it? \| Are there nuts in this dish?` | another way to ask the same |
+| {stack}`Is there … in it? \| Does this dish have …?` | use it with any food: *milk*, *cheese*, *nuts* |
+| {stack}`Does it have … in it? \| Is there … in this dish?` | another way to ask the same |
 | {stack}`Is it vegetarian? \| Is there no meat in it?` | *vegetarian* means no meat or fish |
-| {stack}`I'm allergic to nuts. \| My body reacts badly to nuts.` | *allergic*: your body reacts badly to a food |
+| {stack}`I'm allergic to … \| My body reacts badly to …` | *allergic*: your body reacts badly to a food |
 
 :::{audio-examples}
 :track: a1/how-to/ordering-food-and-drink-food
@@ -162,7 +162,7 @@ Thank you.
 
 Staff ask short questions. You can answer with a few words. *Yes, please* and *No, thanks* are enough.
 
-*Would you like …?* is a polite way to ask *Do you want …?* You do not say it. You answer it.
+*Would you like …?* is a polite way to ask *Do you want …?* Staff say it. You answer it.
 
 | Phrase | Notes |
 |---|---|
@@ -188,7 +188,7 @@ Take away, please.
 :::
 
 :::{culture-note}
-In a British pub, nobody comes to your table. You order and pay at the bar. Many cafés work the same way: you order at the counter, then sit down.
+In most British pubs, you order and pay at the bar. Many cafés work the same way: you order at the counter, then sit down.
 :::
 
 :::{audio-examples}
