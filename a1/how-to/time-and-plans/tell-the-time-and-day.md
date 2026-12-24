@@ -120,7 +120,7 @@ Ask *What day is it today?* and answer *It's Tuesday.* Use *on* with a day and *
 |---|---|
 | {stack}`What day is it today? \| Which day of the week is it?` | answer *It's Tuesday.* |
 | {stack}`It's Tuesday. \| Today is Tuesday.` | also *It's Tuesday today.* |
-| {stack}`on Monday \| on the day Monday` | *on* with a day |
+| {stack}`on Monday \| on Monday` | *on* with a day |
 | {stack}`in May \| in the month of May` | *in* with a month |
 | {stack}`today, tomorrow \| this day, the next day` | no preposition |
 | {stack}`at the weekend \| on Saturday and Sunday` | British English; American English says *on the weekend* |
@@ -173,11 +173,11 @@ Come back tomorrow.
 (a1-how-to-tell-the-time-and-day-dates)=
 ## Dates
 
-In speech, a date has two small words: *the third of May*. In writing, you see *3 May* or *3/5*. Say *What's the date today?* to ask for the date. That is how you say the date in English.
+To say the date in English, use *the* and *of*: *the third of May*. In writing, you see *3 May* or *3/5*. Ask *What's the date today?* for the date.
 
 British dates go day first, then month. So *24/12* is 24 December. American English puts the month first.
 
-Use numbers like *first*, *second* and *third* only inside a date. Say a year in two parts: *nineteen ninety*. That is how you say a year in English. Say *two thousand and five* for a year in the two thousands up to 2009. After that, say *twenty twenty-six*.
+A date uses *first*, *second*, *third* and so on: *the first of March*. To say a year in English, say it in two parts: *nineteen ninety*. Say *two thousand and five* for the years 2000 to 2009. After that, say *twenty twenty-six*.
 
 | Phrase | Notes |
 |---|---|
@@ -186,7 +186,7 @@ Use numbers like *first*, *second* and *third* only inside a date. Say a year in
 | {stack}`3 May \| the third of May` | written form; say *the third of May* |
 | {stack}`24/12 \| 24 December` | British order: day, month; American English says 12/24 |
 | {stack}`nineteen ninety \| 1990` | year in two parts |
-| {stack}`two thousand and five \| 2005` | years 2000 to 2009 |
+| {stack}`two thousand and five \| 2005` | years 2000 to 2009; American English often says *two thousand five* |
 | {stack}`twenty twenty-six \| 2026` | years from 2010 |
 
 :::{audio-examples}
@@ -218,7 +218,7 @@ Is it the first of March?
 No, it's the second of March.
 : No, it is 2 March.
 
-What's the date, please? Is it 24/12?
+What's the date, please? Is it the twenty-fourth?
 : What is the date, please? Is it 24 December?
 
 Yes, the twenty-fourth of December.
