@@ -45,8 +45,8 @@ sam: Nine is fine.
 : 9 o'clock is good.
 mark: What's the address?
 : What is the address?
-sam: Wickham Road, in Brockley.
-: Wickham Road, in Brockley.
+sam: Twenty-four Wickham Road, in Brockley.
+: 24 Wickham Road, in Brockley.
 mark: Can you spell that?
 : Can you say the letters?
 sam: W, I, C, K, H, A, M.
