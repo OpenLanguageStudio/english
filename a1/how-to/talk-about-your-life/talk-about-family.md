@@ -30,7 +30,7 @@ Use *have got* for the people in a family. Use *be* for age, job and looks. You 
 | {stack}`I haven't got any children. \| I have no children.` | *any* in a negative sentence |
 | {stack}`I'm an only child. \| I have no brothers or sisters.` | you are the only child in the family |
 | {stack}`My parents live in … \| My mother and father live in …` | *parents*: mother and father |
-| {stack}`My husband is … \| My husband's name is …` | a woman says this; a man says *My wife is …* |
+| {stack}`My husband is … \| My husband's name is …` | also *My wife is …* |
 
 :::{audio-examples}
 :track: a1/how-to/talk-about-family
@@ -40,11 +40,11 @@ Use *have got* for the people in a family. Use *be* for age, job and looks. You 
 :title-en: Family members
 :tags: family, people
 
-My husband is Sam.
-: My husband's name is Sam.
-
 I've got a husband.
 : I have a husband.
+
+My husband is Sam.
+: My husband's name is Sam.
 
 He's from Australia.
 : His home country is Australia.
@@ -85,14 +85,14 @@ My parents haven't got a car.
 
 ## Describing someone
 
-You can describe a person in English with *be* and *got*. Say age with *be*: *She's sixteen*. Say a job with *a* or *an*: *He's a teacher*. Looks use *be* with an {term}`adjective`, or *got* with hair and eyes. The *'s* in *my sister's name* is a {term}`possessive`, as in [possessives](#a1-grammar-nouns-and-determiners-possessives). More jobs are in [Talk about work and study](#a1-how-to-talk-about-work-and-study).
+You can describe a person in English with *be* and *have got*. Say age with *be*: *She's sixteen*. Say a job with *a* or *an*: *He's a teacher*. Looks use *be* with an {term}`adjective`, or *have got* with hair and eyes. The *'s* in *my sister's name* is a {term}`possessive`, as in [possessives](#a1-grammar-nouns-and-determiners-possessives). More jobs are in [Talk about work and study](#a1-how-to-talk-about-work-and-study).
 
 | Phrase | Notes |
 |---|---|
 | {stack}`He's tall. \| He is tall.` | *be* and an adjective |
-| {stack}`She's got long hair. \| She has long hair.` | *got* for hair and eyes |
+| {stack}`She's got long hair. \| She has long hair.` | *have got* for hair and eyes |
 | {stack}`She's sixteen. \| She is sixteen years old.` | age with *be*; *years old* is not needed |
-| {stack}`He's a teacher. \| His job is teacher.` | a job takes *a* or *an* |
+| {stack}`He's a teacher. \| He works as a teacher.` | a job takes *a* or *an* |
 | {stack}`My sister's name is … \| My sister is called …` | *'s* shows who has the name |
 
 :::{ol-examples}
@@ -104,7 +104,7 @@ She's got dark brown hair.
 : She has dark brown hair.
 
 He's an electrician.
-: His job is electrician.
+: He works as an electrician.
 :::
 
 :::{audio-examples}
@@ -137,7 +137,7 @@ My husband's name is Mark.
 : My husband is called Mark.
 
 He's an electrician.
-: His job is electrician.
+: He works as an electrician.
 
 He's forty-five.
 : He is forty-five years old.
@@ -152,7 +152,7 @@ He's quiet.
 : He does not talk a lot.
 
 My friend Anna is a teacher.
-: My friend Anna's job is teacher.
+: My friend Anna works as a teacher.
 
 Her daughter's name is Emily.
 : Her daughter is called Emily.
@@ -160,7 +160,7 @@ Her daughter's name is Emily.
 
 ## Asking about family
 
-Use *any* in questions: *Have you got any children?* A man is *he*, *his* and *him*. A woman is *she* and *her*. Two or more people are *they*. Ask *How old is she?* for age. Answer with a {term}`short answer`: *Yes, I have.* or *No, I haven't.*
+Use *any* in questions: *Have you got any children?* Ask *How old is she?* for age. Answer with a {term}`short answer`: *Yes, I have.* or *No, I haven't.*
 
 | Phrase | Notes |
 |---|---|
@@ -224,7 +224,8 @@ Where do they live?
 :class: note
 
 - Say who is in the family with *I've got …* and *I haven't got any …*.
-- Say age, job and looks with *be*: *She's sixteen. He's a teacher. He's tall.*
+- Say age and job with *be*: *She's sixteen. He's a teacher.*
+- Say looks with *be* or *have got*: *He's tall. She's got long hair.*
 - Ask *Have you got any …?* and answer *Yes, I have.* or *No, I haven't.*
 :::
 
