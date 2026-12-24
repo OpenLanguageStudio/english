@@ -33,8 +33,8 @@ To say how long, learn one fixed phrase: *I've had it for …* or *I've had it s
 | {stack}`My … hurts. \| I have pain in my …` | use it with any part of the body: *back*, *head*, *throat* |
 | {stack}`I feel ill. \| I do not feel well.` | *ill* is the usual British word |
 | {stack}`I feel sick. \| My stomach is bad.` | in British English, *sick* often means your stomach is bad; in American English, *sick* means *ill* |
-| {stack}`I've had it for two days. \| It started two days ago.` | say it as one phrase |
-| {stack}`I've had it since Monday. \| It started on Monday.` | do not say *I've got it since Monday* |
+| {stack}`I've had it for two days. \| For two days now.` | say it as one phrase |
+| {stack}`I've had it since Monday. \| From Monday until now.` | do not say *I've got it since Monday* |
 
 :::{ol-examples}
 :presenters: anna
@@ -84,10 +84,10 @@ I feel sick.
 : My stomach is bad.
 
 I've had it for two days.
-: It started two days ago.
+: For two days now.
 
 I've had it since Monday.
-: It started on Monday.
+: From Monday until now.
 
 Is it a cold?
 : Is this a small illness with a runny nose?
@@ -112,7 +112,7 @@ The doctor also gives simple advice with the [imperative](#a1-grammar-sentences-
 |---|---|
 | {stack}`What's the problem? \| What is wrong?` | also *How can I help?* |
 | {stack}`Where does it hurt? \| Which part of your body hurts?` | point and say *My back hurts.* |
-| {stack}`How long have you had it? \| When did it start?` | answer *I've had it for two days.* |
+| {stack}`How long have you had it? \| For how many days?` | answer *I've had it for two days.* |
 | {stack}`Have you got a temperature? \| Is your body too hot?` | answer *Yes, I have.* or *No, I haven't.* |
 | {stack}`Take this twice a day. \| Take this two times each day.` | *twice*: two times |
 | {stack}`Drink lots of water. \| Drink a lot of water.` | simple advice |
@@ -142,7 +142,7 @@ Does it hurt here?
 : Is there pain in this place?
 
 How long have you had it?
-: When did it start?
+: For how many days?
 
 Have you got a temperature?
 : Is your body too hot?

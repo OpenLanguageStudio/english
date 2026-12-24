@@ -90,8 +90,8 @@ Opening hours on a door use short forms. They are one of many [signs](#a1-how-to
 
 :::{ol-examples}
 :presenters: emeka
-We close at six today.
-: The shop finishes at 6 o'clock today.
+We close at one on Saturday.
+: On Saturday, the shop finishes at 1 o'clock.
 
 Yes, we're open on Saturday.
 : Yes, you can come on Saturday.
@@ -111,8 +111,8 @@ We open at nine.
 We close at half past five.
 : The shop finishes at 5.30.
 
-We close at six today.
-: The shop finishes at 6 o'clock today.
+We close at one on Saturday.
+: On Saturday, the shop finishes at 1 o'clock.
 
 We're closed on Sunday.
 : We are not open on Sunday.
@@ -120,14 +120,14 @@ We're closed on Sunday.
 We're open Monday to Saturday.
 : We are open on six days, from Monday to Saturday.
 
-Monday to Friday, nine to five.
-: From Monday until Friday, 9 to 5.
+Monday to Friday, nine to half past five.
+: From Monday until Friday, 9 to 5.30.
 
 On Saturday, nine to one.
 : On Saturday, we open at 9 and close at 1.
 
-We're open Monday to Friday, nine to half past five.
-: From Monday until Friday, we open at 9 and close at 5.30.
+We're open from nine to half past five.
+: We open at 9 and close at 5.30.
 
 We're open from nine in the morning.
 : We open at 9 o'clock in the morning.
