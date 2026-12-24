@@ -15,7 +15,7 @@ myst:
 (a1-topics-new-football-boots)=
 # New football boots
 
-Meera plays football on Sundays, and she wants new football boots. She is in a sports shop with her mother, Anjali. They look at the boots, and Meera tries them on.
+Meera plays football on Sundays, so she and her mother Anjali look for new football boots in a sports shop. Meera tries them on and wants to buy a pair.
 
 :::{audio-examples}
 :track: a1/topics/new-football-boots
