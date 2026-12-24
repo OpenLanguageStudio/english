@@ -14,6 +14,7 @@ Each grammar article covers one topic: its rules, forms, examples and common mis
 :maxdepth: 1
 
 nouns-and-determiners/articles
+nouns-and-determiners/nouns-and-plurals
 the-verb-be
 present-simple
 ```
