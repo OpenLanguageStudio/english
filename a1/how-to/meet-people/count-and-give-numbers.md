@@ -15,7 +15,7 @@ myst:
 (a1-how-to-count-and-give-numbers)=
 # Count and give numbers
 
-You can count to 100 in English with a small set of words. Numbers in English follow a pattern, and the stress tells you which number it is.
+To count to 100 in English, a small set of words is enough. Numbers in English follow a pattern, and the stress shows which number it is.
 
 Prices have their own page: [shop and pay](#a1-how-to-shop-and-pay). Times and dates are on [tell the time and day](#a1-how-to-tell-the-time-and-day).
 
@@ -112,9 +112,9 @@ How old are you?
 : What is your age?
 :::
 
-## Asking how many
+## Asking *how many*
 
-Use *How many …?* to ask for a number. The answer often starts with *There are …*. For more, see [how much and how many](#a1-grammar-sentences-questions-how-much-and-how-many) and [there is and there are](#a1-grammar-sentences-there-is-there-are).
+[*How many …?*](#a1-grammar-sentences-questions-how-much-and-how-many) asks for a number. The answer often starts with [*There are …*](#a1-grammar-sentences-there-is-there-are).
 
 | Phrase | Notes |
 |---|---|
@@ -178,7 +178,7 @@ Say a phone number in English digit by digit, in small groups. Say *oh* for 0. S
 | {stack}`What's your phone number? \| What is your phone number?` | Also *What's your number?* |
 | {stack}`It's oh seven seven … \| It is 077 …` | Say each digit. *Oh* is 0. |
 | {stack}`double four \| 44` | Say *double* for two numbers the same. |
-| {stack}`Can you say that again? \| Please say that one more time.` | Ask it if you miss a number. See [say you don't understand](#a1-how-to-say-you-dont-understand). |
+| {stack}`Can you say that again? \| Please say that one more time.` | Ask it when a number is hard to catch. More in [Say you don't understand](#a1-how-to-say-you-dont-understand). |
 
 :::{audio-examples}
 :track: a1/how-to/count-and-give-numbers-phone
