@@ -89,8 +89,8 @@ I start at the house at eight.
 : I start at the house at eight.
 I finish work late in the winter.
 : I finish work late in the winter.
-She starts early too.
-: She starts early too.
+My wife starts early too.
+: My wife starts early too.
 She finishes at the surgery at six.
 : She finishes at the surgery at six.
 We're starting a new job today.
