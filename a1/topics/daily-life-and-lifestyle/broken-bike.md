@@ -65,5 +65,4 @@ meera: Yes, please!
 ## Related articles
 
 :::{related-articles}
-a1-topics-free-time-1
 :::

@@ -65,5 +65,4 @@ OK. Thank you.
 ## Related articles
 
 :::{related-articles}
-a1-topics-health-1
 :::

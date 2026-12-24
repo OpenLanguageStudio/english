@@ -61,5 +61,4 @@ anna: Yes, there is. Sit down.
 ## Related articles
 
 :::{related-articles}
-a1-topics-feelings-1
 :::

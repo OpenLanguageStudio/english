@@ -66,5 +66,4 @@ andrei: Yes, of course. Let's go.
 ## Related articles
 
 :::{related-articles}
-a1-topics-home-1
 :::

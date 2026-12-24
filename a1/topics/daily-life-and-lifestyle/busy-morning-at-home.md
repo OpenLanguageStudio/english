@@ -65,5 +65,4 @@ sarah: Yes, please. See you tonight.
 ## Related articles
 
 :::{related-articles}
-a1-topics-daily-routine-1
 :::

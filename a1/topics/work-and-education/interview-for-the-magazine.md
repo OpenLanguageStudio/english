@@ -76,6 +76,5 @@ emily: Thank you, Mr Okafor.
 ## Related articles
 
 :::{related-articles}
-a1-topics-work-1
 a1-topics-personal-details-1
 :::

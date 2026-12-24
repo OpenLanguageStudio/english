@@ -67,5 +67,4 @@ jordan: You're welcome. Enjoy!
 
 :::{related-articles}
 a1-topics-meals-1
-a1-topics-food-and-drink-1
 :::

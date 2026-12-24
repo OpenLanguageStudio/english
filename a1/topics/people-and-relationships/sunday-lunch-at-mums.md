@@ -76,6 +76,4 @@ anna: Goodbye, Andrei. See you soon.
 ## Related articles
 
 :::{related-articles}
-a1-topics-family-1
-a1-topics-countries-and-nationalities-1
 :::

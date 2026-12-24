@@ -65,5 +65,4 @@ tom: Thanks, you too.
 ## Related articles
 
 :::{related-articles}
-a1-topics-work-1
 :::

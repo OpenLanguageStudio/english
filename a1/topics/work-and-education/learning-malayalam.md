@@ -68,5 +68,4 @@ meera: Yes!
 ## Related articles
 
 :::{related-articles}
-a1-topics-school-and-classes-1
 :::

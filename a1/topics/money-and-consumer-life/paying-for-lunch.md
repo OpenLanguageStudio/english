@@ -63,5 +63,4 @@ emily: Bye, Jordan!
 ## Related articles
 
 :::{related-articles}
-a1-topics-shopping-1
 :::

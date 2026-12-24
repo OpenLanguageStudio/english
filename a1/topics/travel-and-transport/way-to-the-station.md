@@ -55,5 +55,4 @@ sarah: You're welcome. Have a good day!
 ## Related articles
 
 :::{related-articles}
-a1-topics-in-town-1
 :::

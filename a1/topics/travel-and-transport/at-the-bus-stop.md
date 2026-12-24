@@ -59,6 +59,5 @@ ben: Yes, it is. Lewisham, look. Good luck!
 ## Related articles
 
 :::{related-articles}
-a1-topics-transport-1
 a1-topics-weather-and-seasons-1
 :::

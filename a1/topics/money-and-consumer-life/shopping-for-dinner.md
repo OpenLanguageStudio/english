@@ -68,6 +68,4 @@ anjali: Yes, one bag, please. Press yes.
 ## Related articles
 
 :::{related-articles}
-a1-topics-food-and-drink-1
-a1-topics-shopping-1
 :::

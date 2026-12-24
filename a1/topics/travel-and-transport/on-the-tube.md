@@ -64,6 +64,4 @@ ben: Three stops. Follow the signs.
 ## Related articles
 
 :::{related-articles}
-a1-topics-transport-1
-a1-topics-signs-and-announcements-1
 :::

@@ -65,6 +65,4 @@ anjali: They look very happy.
 ## Related articles
 
 :::{related-articles}
-a1-topics-family-1
-a1-topics-people-1
 :::

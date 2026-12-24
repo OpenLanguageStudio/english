@@ -73,5 +73,4 @@ sam: See you on Thursday. Bye!
 
 :::{related-articles}
 a1-topics-phone-and-internet-1
-a1-topics-home-1
 :::

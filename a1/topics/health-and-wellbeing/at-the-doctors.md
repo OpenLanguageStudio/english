@@ -64,6 +64,4 @@ anna: Thank you, doctor.
 ## Related articles
 
 :::{related-articles}
-a1-topics-health-1
-a1-topics-body-1
 :::

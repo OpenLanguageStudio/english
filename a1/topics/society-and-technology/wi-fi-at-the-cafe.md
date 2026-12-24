@@ -64,5 +64,4 @@ jordan: No problem.
 ## Related articles
 
 :::{related-articles}
-a1-topics-phone-and-internet-1
 :::

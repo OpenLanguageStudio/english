@@ -62,5 +62,4 @@ emeka: You're welcome. Get well soon!
 ## Related articles
 
 :::{related-articles}
-a1-topics-health-1
 :::
