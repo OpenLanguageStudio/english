@@ -125,11 +125,11 @@ A scarf goes round your neck.
 My scarves are all in my room.
 : My scarves are all in my room.
 
-Put on your jacket, Meera!
-: Put on your jacket, Meera!
+Dad is at the door.
+: Dad is at the door.
 
-OK, Dad.
-: OK, Dad.
+I put on my jacket.
+: I put on my jacket.
 
 He puts on his jacket too.
 : He puts on his jacket too.
@@ -230,11 +230,11 @@ This hat is too big.
 I can wear a hat in winter.
 : I can wear a hat in winter.
 
-Put on your clothes, Meera!
-: Put on your clothes, Meera!
+I put on my clothes after a shower.
+: I put on my clothes after a shower.
 
-I'm wearing my best clothes today.
-: I am wearing my best clothes today.
+I'm wearing nice clothes today.
+: I am wearing nice clothes today.
 
 My new shoes are in the box.
 : My new shoes are in the box.
