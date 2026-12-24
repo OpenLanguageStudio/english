@@ -107,9 +107,9 @@ Hi, Tom. How are you?
 |---|---|
 | {stack}`Goodbye. \| Goodbye.` | A little formal. Fine for anyone. |
 | {stack}`Bye. \| Goodbye.` | Everyday. The word most people use. |
-| {stack}`See you later. \| I will see you later.` | Casual. You expect to meet again today. |
-| {stack}`See you tomorrow. \| I will see you tomorrow.` | Casual. Add a day: *See you on Monday.* |
-| {stack}`See you soon. \| I will see you soon.` | Casual. You do not say when. |
+| {stack}`See you later. \| Goodbye. We meet again later.` | Casual. You expect to meet again today. |
+| {stack}`See you tomorrow. \| Goodbye. We meet again tomorrow.` | Casual. Add a day: *See you on Monday.* |
+| {stack}`See you soon. \| Goodbye. We meet again soon.` | Casual. You do not say when. |
 | {stack}`Have a nice day. \| I hope your day is nice.` | Shops and offices. Answer *Thanks, you too.* |
 | {stack}`Good night. \| Goodbye, at night.` | Only when you leave at night or go to bed. |
 
@@ -121,7 +121,7 @@ Good evening. How are you?
 : Good evening. How are you?
 
 Good night. See you tomorrow.
-: Goodbye for tonight. I will see you tomorrow.
+: Goodbye for tonight. We meet again tomorrow.
 :::
 
 :::{audio-examples}
@@ -142,16 +142,16 @@ Bye, Sam.
 : Goodbye, Sam.
 
 See you later.
-: I will see you later.
+: Goodbye. We meet again later.
 
 See you tomorrow.
-: I will see you tomorrow.
+: Goodbye. We meet again tomorrow.
 
 See you on Monday.
-: I will see you on Monday.
+: Goodbye. We meet again on Monday.
 
 See you soon.
-: I will see you soon.
+: Goodbye. We meet again soon.
 
 Have a nice day.
 : I hope your day is nice.
@@ -163,7 +163,7 @@ Good night.
 : Goodbye, at night.
 
 Good night. See you tomorrow.
-: Goodbye for tonight. I will see you tomorrow.
+: Goodbye for tonight. We meet again tomorrow.
 
 Good evening. How are you?
 : Good evening. How are you?

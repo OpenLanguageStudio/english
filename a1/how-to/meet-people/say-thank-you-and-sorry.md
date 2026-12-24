@@ -84,7 +84,7 @@ Thank you very much for your help.
 : Thank you very much for helping me.
 
 No problem. See you tomorrow.
-: It is no trouble. I will see you tomorrow.
+: It is no trouble. We meet again tomorrow.
 :::
 
 ## Saying sorry & replying

@@ -219,7 +219,7 @@ What's your number?
 : What is your phone number?
 
 Let me say it again: oh seven seven double oh.
-: I will say it one more time: 07700.
+: Let me say it again: 07700.
 
 Thanks, I've got it.
 : Thank you. I have it.
