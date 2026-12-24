@@ -25,12 +25,10 @@ Add a place or a year: *I was born in Kraków.* *I was born in Poland, in Krakó
 
 Two more fixed phrases help: *I grew up in …* means you lived there as a child. *I came to London in …* gives the year you came.
 
-You can start with [Introduce yourself](#a1-how-to-introducing-yourself).
-
 | Phrase | Notes |
 |---|---|
-| {stack}`I was born in Kraków. \| My life began in Kraków.` | a place; *in* + town or country |
-| {stack}`I was born in 1974. \| My life began in the year 1974.` | a year; say *nineteen seventy-four* |
+| {stack}`I was born in Kraków. \| I was born in Kraków.` | a place; *in* + town or country |
+| {stack}`I was born in 1972. \| I was born in the year 1972.` | a year; say *nineteen seventy-two* |
 | {stack}`I was born in Poland, in Kraków. \| I was born in the country Poland, in the city Kraków.` | country first, then town |
 | {stack}`I grew up in Kraków. \| I lived in Kraków as a child.` | fixed phrase |
 | {stack}`I came to London in 1993. \| I arrived in London in the year 1993.` | fixed phrase; say *nineteen ninety-three* |
@@ -38,7 +36,7 @@ You can start with [Introduce yourself](#a1-how-to-introducing-yourself).
 :::{ol-examples}
 :presenters: anna
 I was born in Kraków.
-: My life began in Kraków.
+: I was born in Kraków.
 
 I came to London in nineteen ninety-three.
 : I arrived in London in the year 1993.
@@ -56,7 +54,7 @@ Hello. I'm Anna.
 : Hello. I am Anna.
 
 I was born in Kraków.
-: My life began in Kraków.
+: I was born in Kraków.
 
 I was born in Poland, in Kraków.
 : I was born in the country Poland, in the city Kraków.
@@ -68,7 +66,7 @@ I came to London in nineteen ninety-three.
 : I arrived in London in the year 1993.
 
 Where were you born?
-: In which place did your life begin?
+: In which place were you born?
 
 Where did you grow up?
 : In which place did you live as a child?
@@ -83,7 +81,7 @@ Ah, in twenty fourteen. Welcome!
 : Ah, in the year 2014. Welcome!
 
 I was born in Poland. And you?
-: My life began in Poland. What about you?
+: I was born in Poland. What about you?
 
 Nice to meet you.
 : I am happy to meet you.
@@ -97,8 +95,8 @@ You may also hear *Where did you grow up?* and *When did you come to London?* Un
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Where were you born? \| In which place did your life begin?` | a place |
-| {stack}`When were you born? \| In which year did your life begin?` | a year |
+| {stack}`Where were you born? \| In which place were you born?` | a place |
+| {stack}`When were you born? \| In which year were you born?` | a year |
 | {stack}`Where did you grow up? \| In which place did you live as a child?` | you understand it; answer *I grew up in …* |
 | {stack}`When did you come to London? \| In which year did you arrive in London?` | you understand it; answer *In twenty fourteen.* |
 
@@ -111,19 +109,22 @@ You may also hear *Where did you grow up?* and *When did you come to London?* Un
 :tags: personal details, countries
 
 Where were you born?
-: In which place did your life begin?
+: In which place were you born?
 
 I was born in Cluj.
-: My life began in Cluj.
+: I was born in Cluj.
 
 And you? Where were you born?
-: What about you? In which place did your life begin?
+: What about you? In which place were you born?
 
-I grew up in Cluj, in Romania.
-: I lived in Cluj, in Romania, as a child.
+When were you born?
+: In which year were you born?
 
 Where did you grow up?
 : In which place did you live as a child?
+
+I grew up in Cluj, in Romania.
+: I lived in Cluj, in Romania, as a child.
 
 When did you come to London?
 : In which year did you arrive in London?
@@ -131,20 +132,17 @@ When did you come to London?
 I came to London in twenty fourteen.
 : I arrived in London in the year 2014.
 
-When were you born?
-: In which year did your life begin?
-
-In Poland? I was born in Cluj.
-: Was it Poland? My life began in Cluj.
-
-Nice to meet you.
-: I am happy to meet you.
+I came in twenty fourteen.
+: I came to London in 2014.
 
 Where are you from?
 : Which country do you come from?
 
 I'm from Romania.
 : I come from Romania.
+
+Nice to meet you.
+: I am happy to meet you.
 :::
 
 ## Summary
@@ -161,7 +159,7 @@ I'm from Romania.
 :::{admonition} Common mistakes
 :class: caution
 
-- *was born* is the fixed phrase. Say *I was born in Kraków*, not *I am born in Kraków*. See [*be*](#a1-grammar-the-verb-be).
+- *was born* is the fixed phrase, with *was*, a form of [*be*](#a1-grammar-the-verb-be). Say *I was born in Kraków*, not *I am born in Kraków*.
 :::
 
 ## Related articles
