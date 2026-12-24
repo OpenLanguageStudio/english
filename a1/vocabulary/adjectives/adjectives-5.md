@@ -38,8 +38,8 @@ myst:
 :title-en: Adjectives: 41 to 50
 :tags: adjective
 
-Fresh water is clean.
-: Fresh water is clean.
+Water from the tap is clean.
+: Water from the tap is clean.
 
 My kitchen is clean.
 : My kitchen is clean.
@@ -101,8 +101,8 @@ It's a lovely flat.
 A summer evening is warm.
 : A summer evening is warm.
 
-Soup is warm.
-: Soup is warm.
+The sun is warm today.
+: The sun is warm today.
 
 My coat is warm.
 : My coat is warm.

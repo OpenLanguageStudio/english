@@ -19,7 +19,7 @@ myst:
 |---|---|
 | {stack}`new \| not old; just made or bought` | The phone is still in its box. It is {adj}`new`. |
 | {stack}`old \| having lived or existed for a long time` | My great-grandmother is ninety-five. She is very {adj}`old`. |
-| {stack}`good \| nice; of a high standard` | The sun is out. The weather is {adj}`good`. |
+| {stack}`good \| nice; better than OK` | The sun is out. The weather is {adj}`good`. |
 | {stack}`bad \| not good` | Smoking is {adj}`bad` for you. |
 | {stack}`right \| correct` | London is in England. That is {adj}`right`. |
 | {stack}`wrong \| not correct` | Paris is in Spain? No, that is {adj}`wrong`. |
