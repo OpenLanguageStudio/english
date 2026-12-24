@@ -67,9 +67,6 @@ My friend's flat is on the first floor.
 My other friend's flat is on the ground floor.
 : My other friend's flat is at street level.
 
-In America, a flat is an apartment.
-: The American word for flat is apartment.
-
 Sam lives in a house in Brockley.
 : Sam's home is a house in Brockley.
 
