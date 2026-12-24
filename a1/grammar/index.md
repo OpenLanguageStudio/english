@@ -18,4 +18,5 @@ the-verb-be
 present-simple
 sentences/questions
 sentences/there-is-there-are
+sentences/word-order
 ```
