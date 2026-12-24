@@ -140,8 +140,8 @@ The oven is hot.
 Open the oven, please.
 : Open the oven, please.
 
-My housemate cooks a cake in the oven.
-: My housemate cooks a cake in the oven.
+My housemate makes a cake in the oven.
+: My housemate makes a cake in the oven.
 
 It's an old oven, but it works.
 : It is an old oven, but it works.
@@ -191,8 +191,8 @@ My mug is big.
 Is this your cup?
 : Is this your cup?
 
-No, it isn't. It's Sam's.
-: No, it is not. It is Sam's.
+No, it isn't. It's my housemate's.
+: No, it is not. It is my housemate's.
 
 I put some water in a glass.
 : I put some water in a glass.
