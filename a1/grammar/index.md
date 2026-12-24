@@ -16,4 +16,9 @@ Each grammar article covers one topic: its rules, forms, examples and common mis
 articles
 the-verb-be
 present-simple
+sentences/questions
+sentences/there-is-there-are
+sentences/word-order
+sentences/imperative
+verbs/verb-patterns
 ```
