@@ -34,7 +34,7 @@ myst:
 
 ² American English: fall.
 
-³ We almost never use the seasons in the plural.
+³ We almost never say *springs* or *winters*.
 
 ### Verbs
 
