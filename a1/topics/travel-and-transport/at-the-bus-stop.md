@@ -39,22 +39,22 @@ anna: Thank you.
 
 ben: It's very cold today.
 : It is very cold today.
-anna: Yes, and it's windy. I'm waiting for ten minutes now.
-: Yes, and there is a lot of wind. I am waiting here for ten minutes now.
+anna: Yes, and it's windy. I don't like the wind.
+: Yes, and there is a lot of wind. I do not like the wind.
 ben: Look, a bus is coming.
 : Look, a bus is coming.
-anna: Is that our bus?
-: Is that our bus?
+anna: Is that my bus?
+: Is that my bus?
 ben: Yes, it is. Lewisham, look. Good luck!
 : Yes, it is. It says Lewisham, look. Good luck!
 :::
 
 ## What to listen for
 
-- *Does this bus go to Lewisham?* asks if a bus goes to your place. Ben says *Yes, it does.*
+- *Does this bus go to Lewisham?* asks where a bus goes. Ben says *Yes, it does.*
 - *Is this the right stop for Lewisham?* checks the stop. Ben answers *Yes, it is.*
 - *It's very cold today.* starts small talk about the weather. Anna answers with *and it's windy.*
-- *Look, a bus is coming.* tells you what is happening now.
+- *Look, a bus is coming.* says what is happening now.
 
 ## Related articles
 
