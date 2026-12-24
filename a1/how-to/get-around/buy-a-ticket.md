@@ -17,7 +17,7 @@ myst:
 
 You can buy a train ticket in English with a few short phrases. You can understand the staff too.
 
-London buses and the Tube are different. You pay with a card, so read [Use buses and the Tube](#a1-how-to-use-buses-and-the-tube).
+London buses and the Tube are different. Most people tap a card there: [use buses and the Tube](#a1-how-to-use-buses-and-the-tube).
 
 ## Asking for a ticket
 
@@ -160,7 +160,7 @@ Thank you. Have a good journey.
 
 ## Times and platforms
 
-Ask *When's the next train to …?* The answer is a time: *At ten fifteen.* See [Tell the time and day](#a1-how-to-tell-the-time-and-day). Then ask *Which platform?* A *platform* is the place where you wait for the train. The answer is a number: *Platform 4.*
+Ask *When's the next train to …?* The answer is a [time](#a1-how-to-tell-the-time-and-day): *At ten fifteen.* Then ask *Which platform?* A *platform* is the place where you wait for the train. The answer is a number: *Platform 4.*
 
 | Phrase | Notes |
 |---|---|
