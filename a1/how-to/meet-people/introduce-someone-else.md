@@ -15,19 +15,19 @@ myst:
 (a1-how-to-introduce-someone-else)=
 # Introduce someone else
 
-You introduce someone in English with *This is …*. Add one short fact, and the two people can start to talk.
+To introduce someone in English, start with *This is …*. One short fact then helps the two people talk.
 
-*Pleased to meet you* and *Nice to meet you* are the usual replies. To say your own name, see [introduce yourself](#a1-how-to-introducing-yourself).
+*Pleased to meet you* and *Nice to meet you* are the usual replies. A reply often adds a name, the way people [introduce themselves](#a1-how-to-introducing-yourself).
 
 ## Introducing someone
 
-To introduce a friend, use *This is* for a person who is here. Do not say *He is* or *She is* to start. Then add a fact with *He's* or *She's*. *This* works like in [this, that, these and those](#a1-grammar-nouns-and-determiners-this-that-these-those).
+To introduce a friend, use *This is* for a person who is here. Do not say *He is* or *She is* to start. Then add a fact with *He's* or *She's*. *This* is the same word as in [this, that, these and those](#a1-grammar-nouns-and-determiners-this-that-these-those).
 
 | Phrase | Notes |
 |---|---|
 | {stack}`This is … \| This is …` | The usual way. *This is Anjali.* |
-| {stack}`This is my friend … \| This is my friend …` | Say who the person is. See [possessives](#a1-grammar-nouns-and-determiners-possessives) for *my*. |
-| {stack}`This is my daughter … \| This is my daughter …` | Also *my son*, *my mother*, *my colleague*. See [talk about family](#a1-how-to-talk-about-family). |
+| {stack}`This is my friend … \| This is my friend …` | Say who the person is. *My* is a [possessive](#a1-grammar-nouns-and-determiners-possessives). |
+| {stack}`This is my daughter … \| This is my daughter …` | Also *my son*, *my mother*, *my colleague*. More in [Talk about family](#a1-how-to-talk-about-family). |
 | {stack}`He's from … \| He comes from …` | One fact. Use *She's from …* for a woman. |
 | {stack}`She's a teacher. \| She is a teacher.` | A job is a good fact. |
 | {stack}`Have you met …? \| Do you know …?` | Other people may say it to you. A good answer: *No, not yet.* |
@@ -76,11 +76,11 @@ He's from Cluj.
 This is my colleague Sue. She's a teacher.
 : This is my colleague Sue. She is a teacher.
 
-Have you met Tom?
-: Do you know Tom?
+Have you met my son, Tom?
+: Do you know my son, Tom?
 
-No, not yet. Hello, Tom!
-: No, I do not know him yet. Hello, Tom!
+No, not yet. Hello!
+: No, I do not know him yet. Hello!
 
 This is my friend. She's from India.
 : This is my friend. She comes from India.
@@ -94,7 +94,7 @@ Is she a nurse?
 
 ## Replying to an introduction
 
-When someone says *This is …*, say hello and your name. A short reply is enough. *Pleased to meet you* is a little more formal than *Nice to meet you*. Answer with *too*, and do not repeat the same words without it.
+When someone says *This is …*, say hello and your name. A short reply is enough. *Pleased to meet you* is a little more formal than *Nice to meet you*.
 
 | Phrase | Notes |
 |---|---|
@@ -162,7 +162,6 @@ Pleased to meet you, Mrs Clarke.
 :class: caution
 
 - Starting with *He is …*, as in *He is my friend Tom*: you present a person who is here, so say **This is my friend Tom.**
-- Answering *Nice to meet you* with the same words and no *too*: it sounds like an echo, so say **Nice to meet you too.**
 :::
 
 ## Related articles
