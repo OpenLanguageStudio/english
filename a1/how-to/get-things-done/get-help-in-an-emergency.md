@@ -140,8 +140,8 @@ The postcode is SE6 1AB.
 What's your phone number?
 : What is your phone number?
 
-My number is 07700 900 123.
-: My phone number is zero seven seven zero zero, nine zero zero, one two three.
+My number is oh seven seven double oh, nine double oh, five eight two.
+: My phone number is 07700 900582.
 
 Is she breathing?
 : Is she breathing?

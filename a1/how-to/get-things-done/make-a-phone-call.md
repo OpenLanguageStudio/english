@@ -103,8 +103,8 @@ Say the number slowly, in small groups. The page on [counting and giving numbers
 
 :::{ol-examples}
 :presenters: sam
-This is Sam Hall. My number is 07700 900 123.
-: My name is Sam Hall. My phone number is zero seven seven zero zero, nine zero zero, one two three.
+This is Sam Hall. My number is oh seven seven double oh, nine double oh, seven four one.
+: My name is Sam Hall. My phone number is 07700 900741.
 :::
 
 :::{audio-examples}
@@ -136,8 +136,8 @@ Can you hear me?
 Sorry, can you say that again, please?
 : Please say it one more time.
 
-This is Sam Hall. My number is 07700 900 123.
-: My name is Sam Hall. My phone number is zero seven seven zero zero, nine zero zero, one two three.
+This is Sam Hall. My number is oh seven seven double oh, nine double oh, seven four one.
+: My name is Sam Hall. My phone number is 07700 900741.
 
 It's about the kitchen lights.
 : I am calling about the kitchen lights.
@@ -145,8 +145,8 @@ It's about the kitchen lights.
 Can you call me back, please?
 : Please phone me again.
 
-Please call me back. My number is 07700 900 123.
-: Please phone me again. My phone number is zero seven seven zero zero, nine zero zero, one two three.
+Please call me back. My number is oh seven seven double oh, nine double oh, seven four one.
+: Please phone me again. My phone number is 07700 900741.
 
 Thanks. Bye.
 : Thank you. Goodbye.
