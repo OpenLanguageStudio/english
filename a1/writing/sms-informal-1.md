@@ -4,7 +4,7 @@ tags: [text message, neighbours, requests]
 myst:
   html_meta:
     description: "A1 writing: a text message to a neighbour. Say who you are, ask with Could you take my parcel, please? and say thanks so much."
-    keywords: "english, a1, writing, text message, text message to a neighbour, take my parcel, thanks so much, no problem"
+    keywords: "text message, text message to a neighbour, take my parcel, thanks so much, no problem"
     "property=og:title": "Texting a neighbour"
     "property=og:description": "A1 writing: a text message to a neighbour. Say who you are, ask with Could you take my parcel, please? and say thanks so much."
     "property=og:type": "article"
@@ -30,7 +30,7 @@ You may not know your neighbour well. They may not have your number, so say who 
 ## Example: A parcel
 
 :::{scene}
-Andrei is at work, and a parcel comes today. He writes to Emeka, a neighbour in his building.
+Andrei is at work, and a parcel arrives today. He writes to Emeka, a neighbour in his building.
 :::
 
 Andrei says who he is, then he asks. Emeka says yes and says when he is out. Then they fix a time with a short question. A *parcel* is a box that comes in the post.
@@ -45,8 +45,8 @@ Andrei says who he is, then he asks. Emeka says yes and says when he is out. The
 :tags: text message, neighbours, informal
 
 andrei:
-Hi, it's Andrei from flat 4. A parcel comes today, between 10 and 2. I'm at work. Could you take it, please?
-: Hi, it is Andrei from flat 4. A parcel comes today, between 10 and 2. I am at work. Could you take it, please?
+Hi, it's Andrei from flat 4. A parcel arrives today, between 10 and 2. I'm at work. Could you take it, please?
+: Hi, it is Andrei from flat 4. A parcel arrives today, between 10 and 2. I am at work. Could you take it, please?
 
 emeka:
 Hello Andrei. No problem, I'm at home today. I'm out from 6 to 7 for my walk.
@@ -79,7 +79,7 @@ It's wood for my workshop. Thank you! See you at 7.30.
 :::{admonition} Common mistakes
 :class: caution
 
-- Wrong word before a clock time: *See you in 7.30.* The right word is *at*: *See you at 7.30.* ([Prepositions of time](#a1-grammar-small-words-prepositions-of-time) has more.)
+- Wrong word before a clock time: *See you in 7.30.* The right word is *at*: *See you at 7.30.* (learn more in [Prepositions of time](#a1-grammar-small-words-prepositions-of-time))
 :::
 
 ## Related articles
