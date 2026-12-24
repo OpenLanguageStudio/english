@@ -176,8 +176,8 @@ My first name is first on the form.
 : My first name is first on the form.
 Which country do you live in?
 : Which country do you live in?
-I live in a big city.
-: I live in a big city.
+I live in the UK.
+: I live in the UK.
 :::
 
 ## Related articles
