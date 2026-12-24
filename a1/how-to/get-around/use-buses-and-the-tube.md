@@ -17,11 +17,11 @@ myst:
 
 You can use the Tube in English with a few short questions. You can use London buses too.
 
-*The Tube* is the London Underground. American English says *the subway*. To find a stop, [ask for directions](#a1-how-to-ask-for-and-give-directions). For a train ticket, see [Buy a ticket](#a1-how-to-buy-a-ticket).
+*The Tube* is the London Underground. American English says *the subway*. To find a stop, [ask for directions](#a1-how-to-ask-for-and-give-directions). For a train, you [buy a ticket](#a1-how-to-buy-a-ticket) first.
 
 ## At the stop and the station
 
-Ask the driver or a person at the stop. Start with *Excuse me*. *Does this bus go to …?* asks about a place. *Is this the right stop for …?* asks if you are in the right place. On the Tube, ask *Which line is it?* The lines have names, such as *the Victoria line*. For signs and voices in a station, see [Understand signs and announcements](#a1-how-to-understand-signs-and-announcements).
+Ask the driver or a person at the stop. Start with *Excuse me*. *Does this bus go to …?* asks about a place. *Is this the right stop for …?* asks if you are in the right place. On the Tube, ask *Which line is it?* The lines have names, such as *the Victoria line*. A station also has [signs and announcements](#a1-how-to-understand-signs-and-announcements).
 
 | Phrase | Notes |
 |---|---|
@@ -97,15 +97,17 @@ Thank you very much.
 
 ## Ways to travel
 
-Use *I get the bus* or *I get the Tube* for a trip. Say *I walk* or *I cycle* when you use no vehicle. After *by*, there is no *the*: *by bus*, *by train*. *On foot* means walking. The words *by* and *on* are [prepositions](#a1-grammar-small-words-prepositions-of-place). Say *I get the bus to work* to give your daily way. To ask the question, say *How do you get to work?*
+Use *I get the bus* or *I get the Tube* for a trip. Say *I walk* or *I cycle* when you go without a bus or a train. After *by*, there is no *the*: *by bus*, *by train*. *On foot* means walking. The words *by* and *on* are [prepositions](#a1-grammar-small-words-prepositions-of-place). Say *I get the bus to work* to give your daily way. To ask, say *How do you get to work?*
 
 | Phrase | Notes |
 |---|---|
 | {stack}`I get the bus to work. \| I go to work on the bus.` | also *I get the bus to school* |
 | {stack}`I get the Tube. \| I go on the Underground.` | American English: *I take the subway* |
-| {stack}`I walk. \| I cycle.` | *cycle*: ride a bike |
-| {stack}`by bus \| by train \| on foot` | no *the* after *by*: *by bus*, not *by the bus* |
-| {stack}`How do you get to work? \| What way do you go to work?` | a friendly question |
+| {stack}`I walk. \| I go on foot.` | also *I walk to work.* |
+| {stack}`I cycle. \| I ride a bike.` | people also say *I go by bike* |
+| {stack}`by bus \| on the bus` | also *by train*; no *the* after *by*: not *by the bus* |
+| {stack}`on foot \| walking` | the usual way to say it for walking |
+| {stack}`How do you get to work? \| How do you travel to work?` | a friendly question |
 
 :::{audio-examples}
 :track: a1/how-to/use-buses-and-the-tube-travel
@@ -116,7 +118,7 @@ Use *I get the bus* or *I get the Tube* for a trip. Say *I walk* or *I cycle* wh
 :tags: transport, in town
 
 How do you get to work?
-: What way do you go to work?
+: How do you travel to work?
 
 I cycle to work.
 : I ride my bike to work.
@@ -137,7 +139,7 @@ Do you get the bus?
 : Do you go on the bus?
 
 How do you get to school?
-: What way do you go to school?
+: How do you travel to school?
 
 I go by bus.
 : I go on the bus.
@@ -154,11 +156,12 @@ It's ten minutes by bus.
 
 ## Paying
 
-London buses and the Tube use a card, not cash. You *touch in* at the start of a trip and *touch out* at the end. Tap your card on the yellow reader. An *Oyster card* is a London travel card. *Contactless* means you pay with a bank card or a phone. *Top up* means put money on the card.
+On London buses and the Tube, most people pay with a card or a phone. You *touch in* at the start of a trip. On the Tube, you *touch out* at the end too. Tap your card on the yellow reader. An *Oyster card* is a London travel card. *Contactless* means you pay with a bank card or a phone. *Top up* means put money on the card.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`touch in \| touch out` | tap your card at the start and at the end of a Tube trip |
+| {stack}`touch in \| tap your card at the start` | on the bus and at the Tube gate |
+| {stack}`touch out \| tap your card at the end` | on the Tube only; on a bus, you only touch in |
 | {stack}`Oyster card \| a London travel card` | you can buy one at a station |
 | {stack}`contactless \| pay with a bank card or phone` | you tap, you do not put the card in a machine |
 | {stack}`Can I top up my card? \| Can I put money on my card?` | *top up*: put more money on |
