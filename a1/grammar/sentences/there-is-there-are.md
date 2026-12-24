@@ -4,7 +4,7 @@ tags: ["word order", "countable noun"]
 myst:
   html_meta:
     description: "There is and there are in English: say what is in a place, ask Is there? and Are there?, give short answers and use there isn't and there aren't."
-    keywords: "there is and there are, there is there are, there is or there are, there's, is there, are there, english there is, there isn't"
+    keywords: "there is and there are, there is there are, there's, is there, are there, there isn't"
     "property=og:title": "There is & there are"
     "property=og:description": "There is and there are in English: say what is in a place, ask Is there? and Are there?, give short answers and use there isn't and there aren't."
     "property=og:type": "article"
@@ -24,7 +24,7 @@ English needs a {term}`subject` in every sentence. So *there* takes the first pl
 
 :::{ol-examples}
 :presenters: andrei
-{verb}`There is` a workshop behind my flat.
+{verb}`There's` a workshop behind my flat.
 : There is a workshop behind my flat.
 
 {verb}`There are` two windows in the kitchen.
