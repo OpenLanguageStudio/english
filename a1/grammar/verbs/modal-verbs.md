@@ -13,7 +13,7 @@ myst:
 (a1-grammar-verbs-modal-verbs)=
 # Modal verbs
 
-*Can* and *would like* help another verb. They say what you are able to do, what you ask for and what you offer.
+*Can* says what people are able to do. *Can* and *would like* also ask for things and offer them.
 
 A {term}`modal verb` is a helper before another {term}`verb`. It never changes. There is no *-s* after *he*, *she* or *it*. There is no *do* in questions and negatives. The next verb is always in its base form: *She can swim*, never *She can swims*. So there is no table of forms on this page.
 
@@ -32,15 +32,15 @@ She {verb}`can` cook.
 (a1-grammar-verbs-modal-verbs-can)=
 ## *can*
 
-*Can* has two main jobs. It says what you are able to do. It also asks for things and offers help.
+*Can* has two main jobs. It says what people are able to do. It also asks for things and offers help.
 
 :::{important}
-*Can* and *can't* sound alike in fast speech. In a sentence, *can* is short and weak, like /kən/: *I can swim*. *Can't* has a long vowel and a *t*, /kɑːnt/: *I can't swim*. In a {term}`short answer`, *can* is strong, /kæn/: *Yes, I can.* Listen to the lines in both tracks.
+*Can* and *can't* sound alike in fast speech. In a sentence, *can* is short and weak, like /kən/: *I can swim*. *Can't* is strong and ends in a *t*: *I can't swim*. In British English it also has a long vowel, /kɑːnt/. In a {term}`short answer`, *can* is strong, /kæn/: *Yes, I can.* Listen to the lines in both tracks.
 :::
 
 ### Ability
 
-Use *can* for what you are able to do: *I can swim.* Add *not* for the negative: *can't*. Put *can* first for a question: *Can you cook?* The short answer repeats *can*: *Yes, I can. No, I can't.* To talk about your skills, see [say what you can do](#a1-how-to-say-what-you-can-do).
+Use *can* for what someone is able to do: *I can swim.* Add *not* for the negative: *can't*. Put *can* first for a question: *Can you cook?* The short answer repeats *can*: *Yes, I can. No, I can't.* For more on skills, see [say what you can do](#a1-how-to-say-what-you-can-do).
 
 :::{audio-examples}
 :track: a1/grammar/modal-verbs
@@ -254,7 +254,7 @@ I'd like a ticket to Brixton, please.
 
 - A {term}`modal verb` never changes. No *-s*, no *do*, and the next verb is in its base form.
 - *Can* is for ability (*I can swim*), requests (*Can I have …?*) and offers (*Can I help you?*).
-- *Can* is weak in a sentence and strong in *Yes, I can*. *Can't* has a long vowel and a *t*.
+- *Can* is weak in a sentence and strong in *Yes, I can*. *Can't* is strong and ends in a *t*.
 - *Could I …?* is a more polite way to ask.
 - *I'd like …* is polite. *Would you like …?* is an offer: *Yes, please. No, thank you.*
 :::
