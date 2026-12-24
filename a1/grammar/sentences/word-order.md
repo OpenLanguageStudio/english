@@ -4,7 +4,7 @@ tags: ["word order"]
 myst:
   html_meta:
     description: "English word order at A1: subject, verb, object, a subject in every sentence, place before time, capital letters and full stops."
-    keywords: "english word order, sentence order in english, subject verb object, capital letters in english, full stop, place before time"
+    keywords: "english word order, subject verb object, full stop, place before time"
     "property=og:title": "Word order"
     "property=og:description": "English word order at A1: subject, verb, object, a subject in every sentence, place before time, capital letters and full stops."
     "property=og:type": "article"
@@ -62,8 +62,8 @@ You eat lunch.
 They help me.
 : They help me.
 
-My friend likes tea.
-: My friend likes tea.
+Tom likes tea.
+: Tom likes tea.
 
 I write code.
 : I write code.
