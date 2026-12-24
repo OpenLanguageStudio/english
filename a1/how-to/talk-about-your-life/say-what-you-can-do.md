@@ -19,9 +19,7 @@ To say what you can do in English, use *can* and an action word. *Can't* says a 
 
 ## Skills with can
 
-*I can swim* names a skill. *I can't drive* names a skill a person does not have. The {term}`verb` after *can* never changes, and there is no *to*. The [modal verb *can*](#a1-grammar-verbs-modal-verbs-can) page shows how to hear *can* from *can't*.
-
-A skill is not a like. *I can swim* is a skill, and liking it is a different idea. The [likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes) page has the phrases for that.
+*I can swim* names a skill. *I can't drive* names a skill a person does not have. The {term}`verb` after *can* never changes. There is no *to*. The [modal verb *can*](#a1-grammar-verbs-modal-verbs-can) page shows how to hear *can* from *can't*.
 
 | Phrase | Notes |
 |---|---|
@@ -97,14 +95,13 @@ I can't play the piano.
 
 ## Asking and short answers
 
-*Can you swim?* starts with *can*. The answer repeats *can* or *can't*. A {term}`short answer` is *Yes, I can.* or *No, I can't.* It is a polite and clear reply.
-
-*What can you do?* asks for a list of skills. *Can you speak …?* asks about a language.
+*Can you swim?* starts with *can*. The {term}`short answer` repeats *can* or *can't*.
 
 | Phrase | Notes |
 |---|---|
 | {stack}`Can you swim? \| Are you able to swim?` | *Can* comes first. The verb stays plain. |
-| {stack}`Yes, I can. \| No, I can't.` | The short answer. Do not repeat the verb. |
+| {stack}`Yes, I can. \| Yes, I am able to.` | The short answer leaves out the main verb. |
+| {stack}`No, I can't. \| No, I cannot.` | The short answer for a skill a person does not have. |
 | {stack}`Can you speak …? \| Do you speak …?` | Ask about a language. Answer *Yes, a little.* if the skill is small. |
 | {stack}`What can you do? \| What are you good at?` | An open question. Answer with *I can …*. |
 
@@ -180,5 +177,6 @@ Can you play the guitar?
 ## Related articles
 
 :::{related-articles}
+a1-how-to-talk-about-likes-and-dislikes
 a1-how-to-say-you-dont-understand
 :::
