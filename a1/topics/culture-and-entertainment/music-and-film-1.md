@@ -29,7 +29,7 @@ myst:
 | {stack}`the radio \| a machine that plays music and talk` | radios |
 | {stack}`a newspaper \| big sheets of paper with the news` | newspapers |
 | {stack}`a magazine \| a thin book with pictures, every week or month` | magazines |
-| {stack}`a theatre \| a place where people act a story` | theatres⁴ |
+| {stack}`a theatre \| a building where you watch a play` | theatres⁴ |
 | {stack}`a museum \| a building with old and interesting things` | museums |
 | {stack}`a picture \| a drawing or a photo` | pictures |
 
@@ -103,8 +103,8 @@ She sings in her room too.
 Do you sing?
 : Do you sing?
 
-No, I don't. I can't sing.
-: No, I do not. I cannot sing.
+Yes, I do, but not very well.
+: Yes, I do, but not very well.
 
 I sing in the shower.
 : I sing in the shower.
