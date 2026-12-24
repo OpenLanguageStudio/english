@@ -15,7 +15,7 @@ myst:
 
 An invitation email says what, when and where, and asks *Can you come?* The reply says yes or no.
 
-Write an invitation in the same friendly way as an [email to a friend](#a1-writing-email-informal-1). Give the day, the time and the place, and say when you want an answer. The reply to an invitation says yes or no first, then thanks. To invite someone out loud, see how to [invite someone and reply](#a1-how-to-invite-someone-and-reply). Use *on* for a day, *at* for a time: learn more about [prepositions of time](#a1-grammar-small-words-prepositions-of-time).
+Write an invitation in the same friendly way as an [email to a friend](#a1-writing-email-informal-1). Give the day, the time and the place, and say when you want an answer. Use *on* for a day, *at* for a time: learn more about [prepositions of time](#a1-grammar-small-words-prepositions-of-time). The reply to an invitation thanks first, then says yes or no. To invite someone out loud, see how to [invite someone and reply](#a1-how-to-invite-someone-and-reply).
 
 ## Building blocks
 
@@ -25,13 +25,13 @@ Write an invitation in the same friendly way as an [email to a friend](#a1-writi
 | {stack}`It's at … . \| It is at … .` | the place |
 | {stack}`Please tell me by … . \| Please tell me on … or before.` | the last day for the answer |
 | {stack}`Thanks for the invitation! \| Thank you for the invitation!` | the first line of a reply |
-| {stack}`Yes, I can come. / Sorry, I can't come. \| Yes, I can come. / Sorry, I cannot come.` | the answer, before anything else |
+| {stack}`Yes, I can come. / Sorry, I can't come. \| Yes, I can come. / Sorry, I cannot come.` | the answer, after the thanks |
 | {stack}`Can I bring …? \| Can I bring … with me?` | an offer to help |
 
 ## Example: A birthday dinner
 
 :::{scene}
-It is Anna's birthday. She writes to her best friend Anjali and asks her family to come to dinner.
+It is Anna's birthday. She invites her best friend Anjali and Anjali's family to dinner.
 :::
 
 Anna gives the day, the time and the place in the first lines. The question *Can you come?* is easy to see. She names the people, so Anjali knows who is coming. The last line gives a day for the answer.
@@ -49,7 +49,7 @@ Subject: My birthday dinner
 
 Hi Anjali,
 
-It's my birthday on Saturday 21 June! Can you come to dinner at my house in Lewisham? It's at 7 o'clock. Emily and Tom are there too. It's a small party. I cook pierogi and I bake a big cake. There's lots of food!
+It's my birthday on Saturday 21 June! Can you come to dinner at my house in Lewisham? It's at 7 o'clock. Emily and Tom are there too. It's a small party, but there's lots of food: my pierogi and a big cake!
 
 Can you come with Mark and Meera? Please tell me by Wednesday.
 
@@ -59,7 +59,7 @@ Anna
 
 : Hi Anjali,
 
-: It is my birthday on Saturday 21 June! Can you come to dinner at my house in Lewisham? It is at 7 o'clock. Emily and Tom are there too. It is a small party. I cook pierogi (Polish dumplings) and I bake a big cake. There is lots of food!
+: It is my birthday on Saturday 21 June! Can you come to dinner at my house in Lewisham? It is at 7 o'clock. Emily and Tom are there too. It is a small party, but there is lots of food: my pierogi (Polish dumplings) and a big cake!
 
 : Can you come with Mark and Meera? Please tell me on Wednesday or before.
 
@@ -73,7 +73,7 @@ Anna
 Anjali gets Anna's email and answers the same day.
 :::
 
-Anjali says yes first, then thanks. She gives one offer and one question. A reply can be short, but it answers every question in the invitation.
+Anjali thanks Anna first, then says yes. She offers to help and to bring food. A reply can be short, but it answers every question in the invitation.
 
 :::{audio-examples}
 :track: a1/writing/email-informal-2-reply
@@ -88,7 +88,7 @@ Subject: Re: My birthday dinner
 
 Hi Anna,
 
-Thanks for the invitation! What a nice idea! Yes, we can come. Mark and Meera are very happy. Meera has football on Saturday afternoon, but she's free in the evening.
+Thanks for the invitation! What a nice idea! Yes, we can come. Mark and Meera are very happy. Mark works on Saturday afternoon, but he's free in the evening.
 
 Can I come early and help? Can I bring something? I can make a curry or a dessert. Mark says thank you too.
 
@@ -100,7 +100,7 @@ Anjali
 
 : Hi Anna,
 
-: Thank you for the invitation! What a nice idea! Yes, we can come. Mark and Meera are very happy. Meera has football on Saturday afternoon, but she is free in the evening.
+: Thank you for the invitation! What a nice idea! Yes, we can come. Mark and Meera are very happy. Mark works on Saturday afternoon, but he is free in the evening.
 
 : Can I come early and help? Can I bring something? I can make a curry or a dessert. Mark says thank you too.
 
@@ -117,7 +117,7 @@ Anjali
 
 - An invitation says what, day, time and place.
 - Ask *Can you come?* and say when you want an answer.
-- A reply says yes or no first, then thanks.
+- A reply thanks first, then says yes or no.
 :::
 
 :::{admonition} Common mistakes
