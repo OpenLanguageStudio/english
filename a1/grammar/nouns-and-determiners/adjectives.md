@@ -13,13 +13,13 @@ myst:
 (a1-grammar-nouns-and-determiners-adjectives)=
 # Adjectives
 
-English adjectives say what something is like. They never change.
+English adjectives say what something is like. They never take *-s*.
 
 An {term}`adjective` describes a {term}`noun`. The word *big* is the same for one car and for two cars.
 
 ## Before a noun & after *be*
 
-An adjective comes before the noun: *a big flat*. After *be*, it comes alone: *The flat is big.* For lists of adjectives, see [Adjectives: Top 10](#a1-vocabulary-adjectives-adjectives-1) and [Colours](#a1-vocabulary-adjectives-colours-1).
+An adjective comes before the noun, or alone after *be*.
 
 :::{ol-examples}
 :presenters: andrei
@@ -32,6 +32,8 @@ The windows are very {adj}`old`.
 The sky is {adj}`blue`.
 : The sky is blue.
 :::
+
+[Adjectives: Top 10](#a1-vocabulary-adjectives-adjectives-1) and [Colours](#a1-vocabulary-adjectives-colours-1) teach the most common adjectives.
 
 :::{audio-examples}
 :track: a1/grammar/adjectives
