@@ -146,11 +146,11 @@ Meera's school is in Lewisham.
 Sarah's surgery is in Lewisham.
 : Sarah's surgery is in Lewisham.
 
-Jordan's café is near Brixton market.
-: Jordan's café is near Brixton market.
+Jordan's mum has a hair salon.
+: Jordan's mum has a hair salon.
 
-Anna's class is on Monday.
-: Anna's class is on Monday.
+Anna's book club is on Monday.
+: Anna's book club is on Monday.
 
 My friend's house is in Stratford.
 : My friend's house is in Stratford.
@@ -227,7 +227,21 @@ Her phone is red. Mine is black.
 
 ## *its* or *it's*
 
-The two words sound the same. They are different words. *Its* means belongs to it: *The cat likes its bed.* *It's* means *it is*: *It's cold today.*
+The two words sound the same. They are different words. *Its* means "belongs to it",
+
+:::{ol-examples}
+:presenters: meera
+The dog is in {adj}`its` bed.
+: The dog is in its bed.
+:::
+
+*It's* means *it is*,
+
+:::{ol-examples}
+:presenters: emily
+{pronoun}`It's` mine.
+: It is mine.
+:::
 
 :::{admonition} Common mistakes
 :class: caution
@@ -245,7 +259,7 @@ The two words sound the same. They are different words. *Its* means belongs to i
 - The owner decides *his* or *her*.
 - *'s* shows the owner of a thing: *Mark's van*.
 - *Mine*, *yours*, *his* and *hers* stand alone.
-- *Its* belongs to it. *It's* means *it is*.
+- *Its* means "belongs to it". *It's* means *it is*.
 :::
 
 ## Related articles
