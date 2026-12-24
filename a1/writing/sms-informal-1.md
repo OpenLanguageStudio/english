@@ -13,9 +13,9 @@ myst:
 (a1-writing-sms-informal-1)=
 # Texting a neighbour
 
-A text message to a neighbour is short and polite. You say who you are, you ask for one thing and you say thanks.
+A text message to a neighbour is short and polite. It says who is writing, asks for one thing and says thanks.
 
-You may not know your neighbour well. They may not have your number, so say who you are first: *Hi, it's Andrei from flat 4.* A text has no *Dear* and no goodbye. The sentences are short, but they are full sentences. *Could you …, please?* makes your question polite.
+A neighbour may not know the sender well. They may not have the number, so say who is writing first: *Hi, it's Andrei from flat 4.* A text has no *Dear* and no goodbye. The sentences are short, but they are full sentences. *Could you …, please?* makes a question polite.
 
 ## Building blocks
 

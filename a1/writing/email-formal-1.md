@@ -13,9 +13,9 @@ myst:
 (a1-writing-email-formal-1)=
 # Emailing a college
 
-A formal email to a college asks about an evening class or tells a teacher you cannot come. It always has the same frame.
+A formal email to a college asks about an evening class or tells a teacher about an absence. It always has the same frame.
 
-You write a formal email to people you do not know well: a college, an office or a teacher. Use full forms, such as *I am* and *I would like*. A {term}`contraction` like *I'm* is for friends. You can ask about a class in four short questions. End with *Kind regards* and your full name.
+A formal email is for people the writer does not know well: a college, an office or a teacher. Use full forms, such as *I am* and *I would like*. A {term}`contraction` like *I'm* is for friends. To ask about a class, four short questions are enough. End with *Kind regards* and a full name.
 
 ## Building blocks
 

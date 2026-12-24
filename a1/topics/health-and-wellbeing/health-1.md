@@ -51,7 +51,7 @@ myst:
 | {stack}`ill \| not well` | I'm {adj}`ill` today, so I'm at home. |
 | {stack}`sick \| ill`¹ | My friend is {adj}`sick`. He's in bed. |
 
-¹ *I feel sick* often means your stomach is not well.
+¹ *I feel sick* often means the stomach is not well.
 
 :::{audio-examples}
 :track: a1/topics/health-1

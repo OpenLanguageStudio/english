@@ -13,9 +13,9 @@ myst:
 (a1-writing-email-informal-3)=
 # Emailing a language partner
 
-A first email to a language partner says who you are and what you like. It ends with a question.
+A first email to a language partner gives a name and some likes. It ends with a question.
 
-A language partner speaks the language you learn. You help with their language, and they help with yours. You write first, then you meet or talk online. The email is friendly and short, like an [email to a friend](#a1-writing-email-informal-1). It tells the partner about you, so say your name, your work and two or three things you like. Use the [present simple](#a1-grammar-present-simple) for all of this.
+A language partner speaks the language a learner studies. Each helps with the other's language. The email comes first, then a meeting or an online talk. The email is friendly and short, like an [email to a friend](#a1-writing-email-informal-1). It tells the partner about the writer, so give a name, a job and two or three likes. Use the [present simple](#a1-grammar-present-simple) for all of this.
 
 ## Building blocks
 

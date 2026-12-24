@@ -13,9 +13,9 @@ myst:
 (a1-writing-email-informal-1)=
 # Email to a friend
 
-An informal email to a friend is short and friendly. You tell your news in simple sentences.
+An informal email to a friend is short and friendly. It tells the news in simple sentences.
 
-Use this kind of email for a friend or for family. Short forms such as *I'm* and *it's* are normal. The grammar word for a short form is {term}`contraction`. Start with a friendly [greeting](#a1-how-to-greetings-and-farewells) and ask *How are you?* first. Tell your news in the [present simple](#a1-grammar-present-simple). End with *Write soon!* and a goodbye. *Love* is for close friends and family. *Best wishes* fits any friend.
+Use this kind of email for a friend or for family. Short forms such as *I'm* and *it's* are normal. The grammar word for a short form is {term}`contraction`. Start with a friendly [greeting](#a1-how-to-greetings-and-farewells) and ask *How are you?* first. Tell the news in the [present simple](#a1-grammar-present-simple). End with *Write soon!* and a goodbye. *Love* is for close friends and family. *Best wishes* fits any friend.
 
 ## Building blocks
 

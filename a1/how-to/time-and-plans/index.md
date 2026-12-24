@@ -5,7 +5,7 @@ html_theme.sidebar_secondary.remove:
 (a1-how-to-time-and-plans-index)=
 # Time and plans
 
-The time and the date, appointments, invitations and where you were born.
+The time and the date, appointments, invitations and places of birth.
 
 ```{toctree}
 :maxdepth: 1

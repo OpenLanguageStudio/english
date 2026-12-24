@@ -13,9 +13,9 @@ myst:
 (a1-writing-email-formal-3)=
 # Emailing the GP surgery
 
-An email to a GP surgery asks for an appointment or cancels one. It gives your name, your date of birth and a few facts.
+An email to a GP surgery asks for an appointment or cancels one. It gives a name, a date of birth and a few facts.
 
-A GP is a doctor for everyday health problems. The surgery is the GP's office. Many surgeries answer emails for small problems. You can also cancel an appointment in writing. The receptionist needs your name and date of birth to find you. To register at a surgery, you [fill in a form](#a1-how-to-give-your-personal-details-forms) first. Start and end it with the [formal email frame](#a1-writing-email-formal-1).
+A GP is a doctor for everyday health problems. The surgery is the GP's office. Many surgeries answer emails for small problems. The email can also cancel an appointment in writing. The receptionist needs the patient's name and date of birth to find the record. To register at a surgery, [fill in a form](#a1-how-to-give-your-personal-details-forms) first. Start and end it with the [formal email frame](#a1-writing-email-formal-1).
 
 ## Building blocks
 

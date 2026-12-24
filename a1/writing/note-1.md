@@ -13,7 +13,7 @@ myst:
 (a1-writing-note-1)=
 # Leaving a note
 
-Leaving a note at home is simple. You say where you are and when you're back, and you may ask for one thing.
+Leaving a note at home is simple. It says where the writer is and when the writer is back. It may ask for one thing.
 
 A note is for people at home: family or flatmates. Very short forms are fine: *Back at 6.* The name goes at the bottom. The [imperative](#a1-grammar-sentences-imperative) asks for one thing: *Please buy milk.* Learn how to say times in [Telling the time](#a1-how-to-tell-the-time-and-day).
 

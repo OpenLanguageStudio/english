@@ -71,7 +71,7 @@ anna: Goodbye, Andrei. See you soon.
 - *Mum, this is my friend Andrei.* gives a name and says who the person is.
 - *Nice to meet you too.* answers *Pleased to meet you.* and keeps it polite.
 - *And you, Anna? Where are you from?* turns the question back to the other person.
-- *Me too!* says you think the same.
+- *Me too!* agrees.
 
 ## Related articles
 

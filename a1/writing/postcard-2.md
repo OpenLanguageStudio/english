@@ -13,9 +13,9 @@ myst:
 (a1-writing-postcard-2)=
 # Birthday card
 
-A birthday card is very short. You write the wishes, a line or two for your friend, and your name.
+A birthday card is very short. It has the wishes, a line or two for a friend, and a name.
 
-Write a card for a friend with *Happy birthday!* Then add one or two lines about your friend or your plans. A card is shorter than an email, like a [postcard](#a1-writing-postcard-1). End with a goodbye and your name. *Lots of love* is for family and close friends. *From …* or *Best wishes* fits anyone.
+Write a card for a friend with *Happy birthday!* Then add one or two lines about the friend or the plans. A card is shorter than an email, like a [postcard](#a1-writing-postcard-1). End with a goodbye and a name. *Lots of love* is for family and close friends. *From …* or *Best wishes* fits anyone.
 
 ## Building blocks
 

@@ -15,7 +15,7 @@ myst:
 
 Making plans by text message is quick. Friends send short texts to fix a day, a time and a place, and to say when they are late.
 
-Plans by text need three things: the day, the time and the place. A clear yes ends the plan. Friends use short forms like *I'm* and *it's*. The {term}`present continuous` says where you are now: *I'm on the bus.*
+Plans by text need three things: the day, the time and the place. A clear yes ends the plan. Friends use short forms like *I'm* and *it's*. The {term}`present continuous` says where someone is now: *I'm on the bus.*
 
 ## Building blocks
 

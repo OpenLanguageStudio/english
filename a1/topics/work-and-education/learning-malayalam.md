@@ -60,7 +60,7 @@ meera: Yes!
 
 ## What to listen for
 
-- *It's difficult for me. I can say a little.* says it is hard, and what you can do.
+- *It's difficult for me. I can say a little.* says it is hard, and what the speaker can do.
 - *Sorry? Can you say that again, please?* asks for a repeat in a polite way.
 - *Can you speak slowly, please?* asks for the word more slowly.
 - *So, nanni is thank you?* says the meaning back to check it.

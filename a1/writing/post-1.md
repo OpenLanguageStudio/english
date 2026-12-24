@@ -13,9 +13,9 @@ myst:
 (a1-writing-post-1)=
 # Social media post
 
-A social media post is a short message with a photo. You say where you are and what you love, and friends answer in the comments.
+A social media post is a short message with a photo. It says where the writer is and what the writer loves, and friends answer in the comments.
 
-A post with a photo says where you are and what you are doing now. Friends write comments, and you answer them. Everything is short. Use the [present continuous](#a1-grammar-verbs-present-continuous) for now: *We're skating.* You can say what you like with *I love …!* The page on [likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes) gives more ways.
+A post with a photo says where the writer is and what the writer is doing now. Friends write comments, and the writer answers them. Everything is short. Use the [present continuous](#a1-grammar-verbs-present-continuous) for now: *We're skating.* *I love …!* says what the writer likes. The page on [likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes) gives more ways.
 
 ## Building blocks
 

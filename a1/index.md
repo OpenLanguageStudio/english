@@ -109,6 +109,6 @@ Word packs on one field of life, and Situations: short scenes in London.
 External resources that complement this level.
 
 - [Council of Europe: CEFR level descriptions](https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions), what A1 means in the European framework
-- [Council of Europe: CEFR self-assessment grid](https://www.coe.int/en/web/common-european-framework-reference-languages/table-2-cefr-3.3-common-reference-levels-self-assessment-grid), check your own level by skill
+- [Council of Europe: CEFR self-assessment grid](https://www.coe.int/en/web/common-european-framework-reference-languages/table-2-cefr-3.3-common-reference-levels-self-assessment-grid), a self-check of each skill
 - [British Council: LearnEnglish](https://learnenglish.britishcouncil.org/), free lessons and exercises for every level
 - [Cambridge English: A2 Key word list](https://www.cambridgeenglish.org/images/506886-a2-key-2020-vocabulary-list.pdf), the vocabulary of the first Cambridge exam, a useful target after A1

@@ -317,7 +317,7 @@ We don't have a TV in the house.
 
 ## Habits, facts & likes
 
-Use the present simple for habits, the things people do again and again. Use it for facts and likes too. Words like *usually* often go with it. For these words, see [adverbs of frequency](#a1-grammar-small-words-adverbs-of-frequency). For something happening now, use the [present continuous](#a1-grammar-verbs-present-continuous). To talk about your day, see [describe a daily routine](#a1-how-to-describe-a-daily-routine).
+Use the present simple for habits, the things people do again and again. Use it for facts and likes too. Words like *usually* often go with it. For these words, see [adverbs of frequency](#a1-grammar-small-words-adverbs-of-frequency). For something happening now, use the [present continuous](#a1-grammar-verbs-present-continuous). A whole day in the present simple is on [Describe a daily routine](#a1-how-to-describe-a-daily-routine).
 
 :::{ol-examples}
 :presenters: mark

@@ -15,7 +15,7 @@ myst:
 
 An invitation email says what, when and where, and asks *Can you come?* The reply says yes or no.
 
-Write an invitation in the same friendly way as an [email to a friend](#a1-writing-email-informal-1). Give the day, the time and the place, and say when you want an answer. Use *on* for a day, *at* for a time: learn more about [prepositions of time](#a1-grammar-small-words-prepositions-of-time). The reply to an invitation thanks first, then says yes or no. To invite someone out loud, see how to [invite someone and reply](#a1-how-to-invite-someone-and-reply).
+Write an invitation in the same friendly way as an [email to a friend](#a1-writing-email-informal-1). Give the day, the time and the place, and say when an answer is needed. Use *on* for a day, *at* for a time: learn more about [prepositions of time](#a1-grammar-small-words-prepositions-of-time). The reply to an invitation thanks first, then says yes or no. To invite someone out loud, see how to [invite someone and reply](#a1-how-to-invite-someone-and-reply).
 
 ## Building blocks
 

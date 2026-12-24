@@ -13,9 +13,9 @@ myst:
 (a1-writing-email-formal-4)=
 # Emailing your manager
 
-An email to your manager says you are ill today, or asks for a day off. It is short and polite.
+An email to your manager says the writer is ill today, or asks for a day off. It is short and polite.
 
-A manager is the person who says what you do at work. To your manager, an email is formal but short. Say what is wrong and when you are back. Start with *Dear Ms …* or *Dear Mr …*. Start and end it with the [formal email frame](#a1-writing-email-formal-1). For more words about being ill, read [how to say how you feel](#a1-how-to-say-how-you-feel). To talk about your job, read [work and study](#a1-how-to-talk-about-work-and-study).
+A manager is the person who gives the work. To a manager, an email is formal but short. Say what is wrong and when the writer is back. Start with *Dear Ms …* or *Dear Mr …*. Start and end it with the [formal email frame](#a1-writing-email-formal-1). For more words about being ill, read [how to say how you feel](#a1-how-to-say-how-you-feel). To talk about jobs, read [work and study](#a1-how-to-talk-about-work-and-study).
 
 ## Building blocks
 

@@ -13,9 +13,9 @@ myst:
 (a1-writing-email-formal-2)=
 # Emailing your landlord
 
-An email to a landlord tells him or her about a problem in your flat. You say where you live, what is wrong and what you need.
+An email to a landlord tells the landlord about a problem in the flat. It says where the writer lives, what is wrong and what is needed.
 
-Your landlord is the person who owns your flat. You write to report a problem, such as a broken heater or a lost key. Many landlords have several flats, so the address comes first. Then say the problem with the {term}`present simple`. Then ask for one thing. Start and end it with the [formal email frame](#a1-writing-email-formal-1).
+A landlord is the person who owns a flat. The email is to report a problem, such as a broken heater or a lost key. Many landlords have several flats, so the address comes first. Then say the problem with the {term}`present simple`. Then ask for one thing. Start and end it with the [formal email frame](#a1-writing-email-formal-1).
 
 ## Building blocks
 

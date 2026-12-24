@@ -70,7 +70,7 @@ emily: Thank you, Mr Okafor.
 
 - *How do you spell that?* asks for the letters of a name, one by one.
 - *O-K-A-F-O-R. Is that right?* says the letters back to check them.
-- *I grew up in Enugu.* says where you lived as a child.
+- *I grew up in Enugu.* says where someone lived as a child.
 - *I'm a pharmacist. This is my pharmacy.* gives the job, then a little more.
 
 ## Related articles

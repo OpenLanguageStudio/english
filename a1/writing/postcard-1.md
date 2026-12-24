@@ -13,9 +13,9 @@ myst:
 (a1-writing-postcard-1)=
 # Postcard from a trip
 
-A postcard from a trip is very short. It says where you are and what you are doing now.
+A postcard from a trip is very short. It says where the writer is and what is happening now.
 
-A postcard has only a few lines. Say where you are, the [weather](#a1-how-to-talk-about-the-weather) and what you are doing now. The {term}`present continuous` says what is happening now. Learn more on the [present continuous](#a1-grammar-verbs-present-continuous) page. *Wish you were here!* is a fixed line, so learn it as it is. The greeting and the goodbye are the same as in an [email to a friend](#a1-writing-email-informal-1). For more words about trips, see [holidays](#a1-topics-holidays-1).
+A postcard has only a few lines. Say the place, the [weather](#a1-how-to-talk-about-the-weather) and what the writer is doing now. The {term}`present continuous` says what is happening now. Learn more on the [present continuous](#a1-grammar-verbs-present-continuous) page. *Wish you were here!* is a fixed line, so learn it as it is. The greeting and the goodbye are the same as in an [email to a friend](#a1-writing-email-informal-1). For more words about trips, see [holidays](#a1-topics-holidays-1).
 
 ## Building blocks
 
