@@ -17,16 +17,16 @@ myst:
 
 | Adjective | Example |
 |---|---|
-| {stack}`new \| not old; just made or bought` | It is January. The year is {adj}`new`. |
-| {stack}`old \| having lived or existed for a long time` | The Tower of London is very {adj}`old`. |
-| {stack}`good \| nice; of a high standard` | Chocolate cake is {adj}`good`. |
-| {stack}`bad \| not good` | It is raining all day. The weather is {adj}`bad`. |
-| {stack}`right \| correct` | Two and two is four. That is the {adj}`right` answer. |
-| {stack}`wrong \| not correct` | Two and two is five. That is the {adj}`wrong` answer. |
-| {stack}`great \| very good` | The view from the London Eye is {adj}`great`. |
-| {stack}`long \| big from one end to the other` | The River Thames is very {adj}`long`. |
-| {stack}`short \| not long` | February is a {adj}`short` month. |
-| {stack}`little \| small` | A mouse is a {adj}`little` animal. |
+| {stack}`new \| not old; just made or bought` | The phone is still in its box. It is {adj}`new`. |
+| {stack}`old \| having lived or existed for a long time` | My great-grandmother is ninety-five. She is very {adj}`old`. |
+| {stack}`good \| nice; of a high standard` | The sun is out. The weather is {adj}`good`. |
+| {stack}`bad \| not good` | Smoking is {adj}`bad` for you. |
+| {stack}`right \| correct` | London is in England. That is {adj}`right`. |
+| {stack}`wrong \| not correct` | Paris is in Spain? No, that is {adj}`wrong`. |
+| {stack}`great \| very good` | A holiday by the sea is {adj}`great`. |
+| {stack}`long \| big from one end to the other` | A snake is very {adj}`long`. |
+| {stack}`short \| not long` | A mouse has {adj}`short` legs. |
+| {stack}`little \| small` | A baby has {adj}`little` hands. |
 
 :::{audio-examples}
 :track: a1/vocabulary/adjectives-1
@@ -36,14 +36,14 @@ myst:
 :title-en: Adjectives: Top 10
 :tags: adjective
 
-It is 1 January. The year is new.
-: It is 1 January. The year is new.
+It's 1 January. It's a new year.
+: It is 1 January. It is a new year.
 
-I have got a new camera.
+I've got a new camera.
 : I have got a new camera.
 
-We have a new teacher in art.
-: We have a new teacher in art.
+We've got a new art teacher.
+: We have got a new art teacher.
 
 Is that a new phone?
 : Is that a new phone?
@@ -57,7 +57,7 @@ London has some very old buildings.
 How old are you?
 : How old are you?
 
-I am sixteen years old.
+I'm sixteen years old.
 : I am sixteen years old.
 
 Chocolate cake is good.
@@ -72,46 +72,46 @@ Is this a good photo?
 Fresh bread is very good.
 : Fresh bread is very good.
 
-It is raining all day. The weather is bad.
+It's raining all day. The weather is bad.
 : It is raining all day. The weather is bad.
 
 Sweets are bad for your teeth.
 : Sweets are bad for your teeth.
 
-That is a bad idea.
+That's a bad idea.
 : That is a bad idea.
 
 My phone has a bad camera.
 : My phone has a bad camera.
 
-Two and two is four. That is the right answer.
+Two and two is four. That's the right answer.
 : Two and two is four. That is the right answer.
 
 Is this the right bus for Lewisham?
 : Is this the right bus for Lewisham?
 
-Yes, you are right.
+Yes, you're right.
 : Yes, you are right.
 
 Is this the right room?
 : Is this the right room?
 
-Two and two is five. That is the wrong answer.
+Two and two is five. That's the wrong answer.
 : Two and two is five. That is the wrong answer.
 
 Sorry, this is the wrong bus.
 : Sorry, this is the wrong bus.
 
-No, you are wrong.
+No, you're wrong.
 : No, you are wrong.
 
-I have the wrong bag.
-: I have the wrong bag.
+I've got the wrong bag.
+: I have got the wrong bag.
 
 The view from the London Eye is great.
 : The view from the London Eye is great.
 
-That is a great photo!
+That's a great photo!
 : That is a great photo!
 
 We have a great football team.
@@ -138,10 +138,10 @@ February is a short month.
 In winter the days are short.
 : In winter the days are short.
 
-Dachshunds have short legs.
-: Dachshunds have short legs.
+Some dogs have short legs.
+: Some dogs have short legs.
 
-My break is short. It is only ten minutes.
+My break is short. It's only ten minutes.
 : My break is short. It is only ten minutes.
 
 A mouse is a little animal.
@@ -153,8 +153,8 @@ A kitten is a little cat.
 There is a little shop near my college.
 : There is a little shop near my college.
 
-Ants are very little.
-: Ants are very little.
+Look at the little dog!
+: Look at the little dog!
 :::
 
 ## Related articles
