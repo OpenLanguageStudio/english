@@ -6,6 +6,12 @@
 # Matching is literal, so a word with an everyday meaning stays off the list.
 
 terms:
+  # Parts of speech (basic words, not everyday words for an A1 learner of English)
+  - noun
+  - verb
+  - adjective
+  - question word
+
   # Articles
   - definite article
   - indefinite article
@@ -13,8 +19,17 @@ terms:
   # Nouns
   - countable noun
   - uncountable noun
+  - singular
+  - plural
+  - possessive
 
   # Verbs
   - auxiliary verb
   - term: contraction
     forms: [contracted]
+  - present simple
+  - present continuous
+  - modal verb
+
+  # Sentences
+  - short answer

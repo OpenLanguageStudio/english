@@ -14,6 +14,25 @@ grammar:
   - indefinite article
   - present tense
   - auxiliary verb
+  - present simple
+  - present continuous
+  - modal verb
+  - imperative
+  - plural
+  - possessive
+  - countable noun
+  - uncountable noun
+  - adjective
+  - pronoun
+  - personal pronoun
+  - preposition
+  - adverb
+  - conjunction
+  - question word
+  - short answer
+  - contraction
+  - word order
+  - negation
 
 themes:
   - greetings

@@ -65,6 +65,9 @@ Countable noun
 
 Uncountable noun
   A noun for something that is not counted, such as a liquid or a material, with no plural form. *Example: milk, water, bread.*
+
+Possessive
+  A word or ending that says who something belongs to, such as my, your or 's. *Example: my bag, Anna's phone.*
 ```
 
 ## Verbs
@@ -87,6 +90,15 @@ Tense
 
 Present tense
   The tense for what is true now, or happens regularly. *Example: She lives in York.*
+
+Present simple
+  The tense for habits, facts and things that are always true. *Example: She works in a shop.*
+
+Present continuous
+  The tense for what is happening now, made with am, is or are and a verb with -ing. *Example: I'm reading.*
+
+Modal verb
+  A helping verb such as can or would that adds an idea like ability or politeness to the main verb. *Example: I can swim.*
 
 Past tense
   The tense for what happened before now. *Example: We lived in York.*
@@ -140,4 +152,7 @@ Word order
 
 Negation
   Making a sentence say "no" or "not", in English usually with not or don't. *Example: I don't like fish.*
+
+Short answer
+  A reply to a yes or no question with yes or no, the subject and a helping verb. *Example: Yes, I am. No, she doesn't.*
 ```
