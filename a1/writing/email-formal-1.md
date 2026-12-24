@@ -1,67 +1,117 @@
 ---
+skills: [a1-get-things-done]
+tags: [email, formal, education]
 myst:
   html_meta:
-    description: "A1 writing: a formal email asking for information. A short English email to a language school about a course, with the formal frame to reuse."
-    keywords: "english, a1, writing, formal email, dear sir or madam, asking for information, kind regards, email to a school"
-    "property=og:title": "Asking for information"
-    "property=og:description": "A1 writing: a formal email asking for information. A short English email to a language school about a course, with the formal frame to reuse."
+    description: "A1 writing: formal emails to a college. Learn the formal email frame, ask about an evening class, and tell a teacher you cannot come."
+    keywords: "formal email, email to a college, dear sir or madam, kind regards, evening class, ask about a class, full forms"
+    "property=og:title": "Emailing a college"
+    "property=og:description": "A1 writing: formal emails to a college. Learn the formal email frame, ask about an evening class, and tell a teacher you cannot come."
     "property=og:type": "article"
     author: "Open Language - English"
 ---
 (a1-writing-email-formal-1)=
-# Asking for information
+# Emailing a college
 
-A formal email asking for information goes to a school, an office or a company, and in English it follows a fixed frame. It opens with *Dear*, asks a few clear questions and closes with *Kind regards*.
+A formal email to a college asks about an evening class or tells a teacher you cannot come. It always has the same frame.
 
-The register here is formal, because the writer does not know the reader. A name is not always known, so *Dear Sir or Madam* stands in for it. The full forms *I am* and *I would* replace the short forms of a casual email. Each question is short and polite, and the phrase *I would like* makes a request softer than *I want*.
+You write a formal email to people you do not know well: a college, an office or a teacher. Use full forms, such as *I am* and *I would like*. A {term}`contraction` like *I'm* is for friends. You can ask about a class in four short questions. End with *Kind regards* and your full name.
 
 ## Building blocks
 
-The formal frame, ready to reuse for any request:
-
 | Phrase | Notes |
 |---|---|
-| {stack}`Dear Sir or Madam, \| Dear Sir or Madam,` | when the name is not known |
-| {stack}`Dear Ms Smith, \| Dear Ms Smith,` | when the name is known |
-| {stack}`My name is … \| My name is …` | first line: who is writing |
-| {stack}`I would like to … \| I want to … (polite)` | polite way to say what is wanted |
-| {stack}`Could you please …? \| Please can you …? (polite)` | polite request |
-| {stack}`How much does … cost? \| What is the price of …?` | asking about a price |
-| {stack}`Thank you very much. \| Thank you very much.` | before the goodbye |
-| {stack}`Kind regards, \| A polite formal goodbye` | the usual formal goodbye |
-| {stack}`Yours faithfully, \| A very formal goodbye, when the name is not known` | very formal, after *Dear Sir or Madam* |
+| {stack}`Subject: … \| Subject: …` | the first line; say what the email is about |
+| {stack}`Dear Mr … , / Dear Ms … , \| Dear Mr … , / Dear Ms … ,` | the surname, never the first name |
+| {stack}`Dear Sir or Madam, \| Dear Sir or Madam,` | when you do not know the name |
+| {stack}`I would like to … . \| I would like to … .` | the polite way to say what you want |
+| {stack}`Could you please send me …? \| Could you please send me …?` | a polite request; see [requests](#a1-how-to-make-and-answer-requests) |
+| {stack}`Kind regards, \| Kind regards,` | then your full name |
 
-## Example: Writing to a language school
+## Example: Asking about a class
 
 :::{scene}
-Paul Wagner lives in Hamburg. He wants to learn English in Brighton in the summer, so he writes to a language school.
+Andrei is a carpenter in Walthamstow. He likes photography, so he writes to a college about an evening class.
 :::
 
-The first paragraph says who is writing and why. The second asks three direct questions, one per line of thought. *Could you please* is the polite way to ask for something. The full name goes under *Kind regards*.
+Andrei does not know a name, so he writes *Dear Sir or Madam*. His four questions are short, with one idea each. He also says why the evening is good for him.
 
 :::{audio-examples}
 :track: a1/writing/email-formal-1
-:presenters: amelia
-:title: Asking for information
-:title-en: Asking for information
+:presenters: andrei
+:title: Asking about a class
+:title-en: Asking about a class
 :mode: passage
 :display: inline
-:tags: email
+:tags: email, formal, education
 
-Subject: English course in July.
+Subject: The evening photography class
+
 Dear Sir or Madam,
-My name is Paul Wagner and I am from Hamburg in Germany. I would like to take an English course at your school in July. I am a beginner.
-Could you please send me some information? How many hours are the lessons every day? How much does the course cost? Is there a room with a family near the school?
-Thank you very much.
+
+My name is Andrei Popescu. I would like to do the evening photography class at your college. I work in the day, so the evening is good for me.
+
+Which days is the class? What time does it start? How much does it cost? How can I register? Could you please send me the information?
+
+Thank you.
+
 Kind regards,
-Paul Wagner
-: Subject: An English course in July.
-: Dear Sir or Madam (a formal greeting when the name is not known),
-: My name is Paul Wagner and I am from Hamburg in Germany. I want to do an English course at your school in July. I am a beginner.
-: Please can you send me some information? How many hours of lessons are there every day? What is the price of the course? Can I stay with a family near the school?
+Andrei Popescu
+: Subject: The evening photography class
+
+: Dear Sir or Madam,
+
+: My name is Andrei Popescu. I would like to do the evening photography class at your college. I work in the day, so the evening is good for me.
+
+: Which days is the class? What time does it start? How much does it cost? How can I register? Could you please send me the information?
+
+: Thank you.
+
+: Kind regards (a polite goodbye),
+: Andrei Popescu
+:::
+
+## Example: Missing a class
+
+:::{scene}
+Meera is sixteen and studies at a college in Lewisham. She is ill today, so she writes to her biology teacher, Ms Patel.
+:::
+
+Meera knows Ms Patel, but the email is still formal. She writes *Dear Ms Patel* and uses full forms. She says when she is back.
+
+:::{audio-examples}
+:track: a1/writing/email-formal-1-teacher
+:presenters: meera
+:title: Missing a class
+:title-en: Missing a class
+:mode: passage
+:display: inline
+:tags: email, formal, education
+
+Subject: Biology homework
+
+Dear Ms Patel,
+
+I am sorry, but I cannot come to class today. I am ill. I have got a temperature and a headache.
+
+Can you please send me the homework? My friend can bring me her notes. I can read the pages at home. I am back on Thursday.
+
+Thank you very much.
+
+Kind regards,
+Meera Menon
+: Subject: Biology homework
+
+: Dear Ms Patel,
+
+: I am sorry, but I cannot come to class today. I am ill. I have got a temperature and a headache.
+
+: Can you please send me the homework? My friend can bring me her notes. I can read the pages at home. I am back on Thursday.
+
 : Thank you very much.
-: Kind regards (a polite formal goodbye),
-: Paul Wagner
+
+: Kind regards (a polite goodbye),
+: Meera Menon
 :::
 
 ## Summary
@@ -69,25 +119,24 @@ Paul Wagner
 :::{admonition} Key points
 :class: note
 
-- Open with *Dear Sir or Madam* or *Dear Ms/Mr* and the surname.
-- Say who is writing and why in the first paragraph.
-- Ask short, polite questions with *Could you please* and *I would like*.
-- Use full forms: *I am*, *I would*.
-- Close with *Kind regards* and the full name.
+- Name the email in the first line, then write *Dear Mr …*, *Dear Ms …* or *Dear Sir or Madam*.
+- Use full forms: *I am*, *I would like*, *I cannot*.
+- Ask with the [present simple](#a1-grammar-present-simple): *What time does it start?*
+- Say what you cannot do with [*can*](#a1-grammar-verbs-modal-verbs-can).
+- End with *Kind regards* and your full name.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *Hi* in a formal email: too casual; use **Dear Sir or Madam**.
-- *\*Dear Mrs Paul,* → **Dear Mr Wagner,** (the title goes with the surname)
-- *\*I want information.* → **Could you please send me some information?** (*I want* sounds rude here)
-- *\*How much costs the course?* → **How much does the course cost?** (questions with *how much* need *does*)
+- A question without *does*: *How much the class costs?* → *How much does the class cost?* Read about [questions](#a1-grammar-sentences-questions).
+- The first name after *Ms* or *Mr*: *Dear Ms Meera* → *Dear Ms Patel*.
 :::
 
 ## Related articles
 
 :::{related-articles}
-a1-grammar-present-simple
-a1-how-to-introducing-yourself
+a1-how-to-tell-the-time-and-day
+a1-how-to-make-and-answer-requests
+a1-grammar-sentences-questions
 :::
