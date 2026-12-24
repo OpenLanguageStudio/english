@@ -33,7 +33,7 @@ myst:
 | {stack}`cooking \| making food`¹ | |
 | {stack}`drawing \| making pictures with a pen`¹ | |
 
-¹ Only one form: some free time, some chess.
+¹ Only one form: some free time.
 
 ### Verbs
 
@@ -74,14 +74,14 @@ I relax in the evening.
 I have a few hobbies.
 : I have a few hobbies.
 
-My first hobby is music.
-: My first hobby is music.
+Music is my big hobby.
+: Music is my big hobby.
 
 I make music at night.
 : I make music at night.
 
-My second hobby is cooking.
-: My second hobby is cooking.
+Cooking is a hobby too.
+: Cooking is a hobby too.
 
 I like cooking.
 : I like cooking.
@@ -98,8 +98,8 @@ He draws the menu boards at his café.
 Do you like drawing?
 : Do you like drawing?
 
-Yes, I do, but I'm not good.
-: Yes, I do, but I am not good.
+Yes, I do, but I'm not good at it.
+: Yes, I do, but I am not good at it.
 
 I like games.
 : I like games.
@@ -131,8 +131,8 @@ He plays chess very well.
 Do you play chess?
 : Do you play chess?
 
-No, I don't.
-: No, I do not.
+Yes, I do. Jordan is my teacher.
+: Yes, I do. Jordan is my teacher.
 
 Do you like board games?
 : Do you like board games?
@@ -143,8 +143,8 @@ Yes, I do. I like them a lot.
 There's a board game on the table.
 : There is a board game on the table.
 
-Come to my house. We play a game.
-: Come to my house. We play a game.
+Come to my house. We can play a game.
+: Come to my house. We can play a game.
 
 I meet my friends on Saturday.
 : I meet my friends on Saturday.
@@ -161,8 +161,8 @@ She meets her friends at the weekend.
 He's meeting a friend now.
 : He is meeting a friend now.
 
-I'm meeting my sister Emily this evening.
-: I am meeting my sister Emily this evening.
+I'm meeting my sister Emily at a café now.
+: I am meeting my sister Emily at a café now.
 
 We go out on Saturday night.
 : We go out on Saturday night.
@@ -182,8 +182,8 @@ She goes out a lot.
 He's going out now.
 : He is going out now.
 
-I like a party at a friend's house.
-: I like a party at a friend's house.
+I like parties at a friend's house.
+: I like parties at a friend's house.
 
 There's a party on Saturday.
 : There is a party on Saturday.
@@ -215,14 +215,14 @@ Take a photo of us!
 I go for a walk in the park.
 : I go for a walk in the park.
 
-A walk is good for the head.
-: A walk is good for the head.
+A walk is good for you.
+: A walk is good for you.
 
 In summer we have a picnic in the park.
 : In summer we have a picnic in the park.
 
-We take food and drink on the picnic.
-: We take food and drink on the picnic.
+We take food and drink for the picnic.
+: We take food and drink for the picnic.
 
 A picnic is fun with friends.
 : A picnic is fun with friends.
