@@ -15,7 +15,7 @@ myst:
 
 Linking words join words and short sentences. The A1 ones are *and*, *or*, *but*, *because* and *then*.
 
-They are called {term}`conjunction`s. They make short sentences into one longer sentence. *I like tea. I like coffee.* becomes *I like tea and coffee.*
+*And*, *or*, *but* and *because* are {term}`conjunction`s. *Then* is an {term}`adverb`, but it links sentences too. Linking words make short sentences into one longer sentence. *I like tea. I like coffee.* becomes *I like tea and coffee.*
 
 ## *and* & *or*
 
@@ -151,7 +151,7 @@ I like my job, but it's hard.
 
 ## *because*
 
-*Because* gives a reason. It stands after the main sentence. It answers a question with *why*. See [questions](#a1-grammar-sentences-questions).
+*Because* gives a reason. It usually stands after the main sentence. It answers a [question](#a1-grammar-sentences-questions) with *why*.
 
 :::{ol-examples}
 :presenters: meera
@@ -217,17 +217,17 @@ Why are you late? I'm late because the bus is slow.
 
 ## *then*
 
-*Then* gives the next step. It stands after a comma at the start of the second part. Learn more about a [daily routine](#a1-how-to-describe-a-daily-routine).
+*Then* gives the next step. It stands after a comma at the start of the second part. It helps to [describe a daily routine](#a1-how-to-describe-a-daily-routine).
 
 :::{ol-examples}
 :presenters: mark
-I have breakfast, {conj}`then` I go to work.
+I have breakfast, {adv}`then` I go to work.
 : I have breakfast, then I go to work.
 
-I park the van, {conj}`then` I open the box.
+I park the van, {adv}`then` I open the box.
 : I park the van, then I open the box.
 
-We have tea, {conj}`then` we watch TV.
+We have tea, {adv}`then` we watch TV.
 : We have tea, then we watch TV.
 :::
 
@@ -288,7 +288,7 @@ We have tea, then we watch TV.
 
 - A {term}`conjunction` joins words and short sentences.
 - *And* adds, *or* gives a choice, and *but* shows a contrast.
-- *Because* gives a reason and stands after the main sentence.
+- *Because* gives a reason and usually stands after the main sentence.
 - *Then* gives the next step.
 :::
 
