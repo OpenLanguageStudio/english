@@ -15,7 +15,7 @@ myst:
 
 An informal email to a friend is short and friendly. You tell your news in simple sentences.
 
-Use this kind of email for a friend or for family. Start with a friendly [greeting](#a1-how-to-greetings-and-farewells) and ask *How are you?* first. Short forms such as *I'm* and *it's* are normal. A short form is called a {term}`contraction`. Tell your news in the [present simple](#a1-grammar-present-simple). End with *Write soon!* and a goodbye. *Love* is for close friends and family. *Best wishes* fits any friend.
+Use this kind of email for a friend or for family. Short forms such as *I'm* and *it's* are normal. The grammar word for a short form is {term}`contraction`. Start with a friendly [greeting](#a1-how-to-greetings-and-farewells) and ask *How are you?* first. Tell your news in the [present simple](#a1-grammar-present-simple). End with *Write soon!* and a goodbye. *Love* is for close friends and family. *Best wishes* fits any friend.
 
 ## Building blocks
 
@@ -63,7 +63,7 @@ Andrei
 
 : How are you? How is the family?
 
-: My flat in Walthamstow is small, but it is nice. My workshop is near the station. I work on old windows and doors. Every day I walk to work. There is a big market on Saturdays. London is very noisy, but I like it. At the weekend I take photos.
+: My flat in Walthamstow is small, but it is nice. My workshop is near the station. I work on old windows and doors. Every day I walk to work. There is a big market on Saturdays. London is very loud, but I like it. At the weekend I take photos.
 
 : I am home in August. See you then!
 
