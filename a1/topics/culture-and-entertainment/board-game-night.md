@@ -17,7 +17,7 @@ myst:
 (a1-topics-board-game-night)=
 # Board game night
 
-Ben is at Jordan's café counter in the morning. He has a board game night at his flat every month. He wants to invite his friend Jordan.
+It is morning at the café near Brixton market where Jordan works. Ben has a board game night at his flat every month, and he wants to invite his friend Jordan.
 
 :::{audio-examples}
 :track: a1/topics/board-game-night

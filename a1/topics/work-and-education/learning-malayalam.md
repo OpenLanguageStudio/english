@@ -18,7 +18,7 @@ myst:
 (a1-topics-learning-malayalam)=
 # Learning Malayalam
 
-Mark is learning Malayalam, the family language of his stepdaughter Meera. At home in Catford, Meera asks about his class. Mark wants to try a new word.
+Mark is learning Malayalam, the family language of his stepdaughter Meera. At home in Catford, she asks about his class, and he tries a new word.
 
 :::{audio-examples}
 :track: a1/topics/learning-malayalam

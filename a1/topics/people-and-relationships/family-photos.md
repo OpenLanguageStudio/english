@@ -16,7 +16,7 @@ myst:
 (a1-topics-family-photos)=
 # Family photos
 
-Anjali and Sarah have a coffee break at the surgery in Lewisham. They look at family photos on their phones. Sarah wants to know about Anjali's family.
+Sarah and Anjali have a coffee break at the surgery in Lewisham and look at family photos on their phones. Sarah wants to know about Anjali's family.
 
 :::{audio-examples}
 :track: a1/topics/family-photos

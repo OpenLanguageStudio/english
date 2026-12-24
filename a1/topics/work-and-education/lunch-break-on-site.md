@@ -16,14 +16,14 @@ myst:
 (a1-topics-lunch-break-on-site)=
 # Lunch break on site
 
-Mark and Andrei have a lunch break on site in an old Victorian house. They sit and eat. Mark wants to know what Andrei does at the weekend.
+Mark and Andrei have a lunch break on site in an old Victorian house. Mark wants to know what Andrei does at the weekend.
 
 :::{audio-examples}
 :track: a1/topics/lunch-break-on-site
 :title: Lunch break on site
 :title-en: Lunch break on site
 :mode: dialogue
-:presenters: andrei, mark
+:presenters: mark, andrei
 :tags: likes, free time, work
 
 mark: What do you do at the weekend, Andrei?

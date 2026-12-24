@@ -16,7 +16,7 @@ myst:
 (a1-topics-flat-in-walthamstow)=
 # Flat in Walthamstow
 
-Ben visits Andrei's flat in Walthamstow for the first time. He wants to see the flat and know which rooms there are. Andrei also talks about his workshop.
+Ben visits Andrei's flat in Walthamstow for the first time. He wants to see the rooms, and Andrei also talks about his workshop.
 
 :::{audio-examples}
 :track: a1/topics/flat-in-walthamstow

@@ -16,7 +16,7 @@ myst:
 (a1-topics-tired-before-an-exam)=
 # Tired before an exam
 
-It is Sunday lunch at Anna's house in Lewisham. Her son Tom is tired before an exam. Tom wants to say how he feels, and Anna wants to help.
+It is Sunday lunch at Anna's house in Lewisham, and her son Tom is tired before an exam. Tom says how he feels, and Anna wants to help.
 
 :::{audio-examples}
 :track: a1/topics/tired-before-an-exam

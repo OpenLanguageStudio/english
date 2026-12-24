@@ -18,7 +18,7 @@ myst:
 (a1-topics-interview-for-the-magazine)=
 # Interview for the magazine
 
-Emily does an interview for the magazine she writes for. She talks to Emeka in his pharmacy on Lewisham High Street about small shops. She wants his name, his job and his story.
+Emily is doing an interview for the magazine she writes for, about small shops. She talks to Emeka in his pharmacy on Lewisham High Street and wants his name, his job and his story.
 
 :::{audio-examples}
 :track: a1/topics/interview-for-the-magazine

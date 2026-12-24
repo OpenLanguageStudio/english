@@ -17,7 +17,7 @@ myst:
 (a1-topics-busy-morning-at-home)=
 # Busy morning at home
 
-It is a busy morning at home for Sarah and Sam in Brockley. They have breakfast. Sarah wants to know the time and what Sam does today.
+It is a busy morning at home in Brockley, and Sarah and Sam have breakfast. Sarah wants to know the time and what Sam does today.
 
 :::{audio-examples}
 :track: a1/topics/busy-morning-at-home

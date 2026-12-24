@@ -8,7 +8,7 @@ tags: [introductions, family]
 myst:
   html_meta:
     description: "Emily introduces her friend Andrei at her mum's door in Lewisham. Andrei says where he is from and what he thinks of the pierogi."
-    keywords: "a1, sunday lunch at mum's, this is my friend, pleased to meet you, where are you from, what do you think"
+    keywords: "a1, sunday lunch at mum's, sunday lunch, this is my friend, pleased to meet you, where are you from, what do you think"
     "property=og:title": "Sunday lunch at Mum's"
     "property=og:description": "Emily introduces her friend Andrei at her mum's door in Lewisham. Andrei says where he is from and what he thinks of the pierogi."
     "property=og:type": "article"
@@ -18,7 +18,7 @@ myst:
 (a1-topics-sunday-lunch-at-mums)=
 # Sunday lunch at Mum's
 
-Emily brings her friend Andrei to Sunday lunch at Mum's in Lewisham. Andrei meets Anna for the first time. He wants to say hello well, and to say what he thinks of the food.
+Emily brings her friend Andrei to Sunday lunch at her mum's house in Lewisham. She introduces him to her mum Anna, and Andrei says what he thinks of the food.
 
 :::{audio-examples}
 :track: a1/topics/sunday-lunch-at-mums

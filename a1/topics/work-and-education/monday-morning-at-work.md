@@ -16,7 +16,7 @@ myst:
 (a1-topics-monday-morning-at-work)=
 # Monday morning at work
 
-Sam and Tom work at Kickabout, a small company in Shoreditch. It is Monday morning. Sam says good morning and asks how Tom is. In the evening they say goodbye.
+It is Monday morning at Kickabout, a small company in Shoreditch, and Tom arrives at work. His colleague Sam says good morning, and in the evening they say goodbye.
 
 :::{audio-examples}
 :track: a1/topics/monday-morning-at-work
