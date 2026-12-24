@@ -13,7 +13,7 @@ myst:
 (a1-grammar-nouns-and-determiners-some-any-a-lot-of)=
 # *Some*, *any* & *a lot of*
 
-*Some* and *any* say how much or how many, without a number. *A lot of* does the same job.
+*Some* and *any* say how much or how many, without a number. *A lot of* says the amount is big.
 
 They go with plural nouns, like *eggs*, and with [uncountable nouns](#a1-grammar-nouns-and-determiners-nouns-and-plurals), like *milk*. A {term}`countable noun` has a plural: *one egg*, *two eggs*.
 
@@ -85,11 +85,7 @@ Can I have some sugar, please?
 
 ## *any*
 
-Use *any* in questions and negatives: *Have you got any bread? We haven't got any milk.*
-
-:::{note}
-An offer or a request uses *some*, even in a question: *Would you like some tea?*
-:::
+Use *any* in questions and negatives.
 
 :::{ol-examples}
 :presenters: mark
@@ -98,6 +94,10 @@ Have you got {adj}`any` bread?
 
 We haven't got {adj}`any` milk.
 : We have not got any milk.
+:::
+
+:::{note}
+An offer or a request uses *some*, even in a question. *Would you like …?* and *Can I have …?* take *some*.
 :::
 
 :::{audio-examples}
