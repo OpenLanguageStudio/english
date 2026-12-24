@@ -18,6 +18,7 @@ nouns-and-determiners/nouns-and-plurals
 nouns-and-determiners/possessives
 nouns-and-determiners/this-that-these-those
 nouns-and-determiners/some-any-a-lot-of
+nouns-and-determiners/adjectives
 the-verb-be
 present-simple
 ```
