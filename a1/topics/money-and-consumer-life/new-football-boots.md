@@ -57,8 +57,8 @@ anjali: Great. Let's go and pay.
 
 ## What to listen for
 
-- *I'm looking for football boots.* tells the shop what you want.
-- *What size are you?* asks for your size. Meera says only *Five.*
+- *I'm looking for football boots.* says what Meera wants.
+- *What size are you?* asks for Meera's size. Meera says only *Five.*
 - *They're small.* says the boots do not fit. Anjali then says *Try a size six.*
 - *I'll take them.* means Meera wants to buy the boots.
 
