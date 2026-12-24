@@ -42,7 +42,7 @@ myst:
 | Adjective | Example |
 |---|---|
 | {stack}`tall \| a long way from head to foot` | A giraffe is very {adj}`tall`. |
-| {stack}`short \| not tall` | A baby is {adj}`short`. |
+| {stack}`short \| not tall` | Small children are {adj}`short`. |
 | {stack}`young \| not old` | A baby is {adj}`young`. |
 | {stack}`old \| with a lot of years` | The Tower of London is very {adj}`old`. |
 | {stack}`beautiful \| very nice to see` | The river at night is {adj}`beautiful`. |
@@ -135,8 +135,8 @@ The market is beautiful in the morning.
 : The market is beautiful in the morning.
 A giraffe is very tall.
 : A giraffe is very tall.
-A baby is very short.
-: A baby is very short.
+Small children are short.
+: Small children are short.
 A baby is young.
 : A baby is young.
 Tom isn't old. He's young.

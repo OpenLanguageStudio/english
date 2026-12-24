@@ -29,7 +29,7 @@ myst:
 | {stack}`a headache \| pain in your head` | headaches |
 | {stack}`a stomach ache \| pain in your stomach` | stomach aches |
 | {stack}`a cold \| an illness with a bad nose` | colds |
-| {stack}`a cough \| a loud noise from your mouth` | coughs |
+| {stack}`a cough \| a loud noise from your mouth when you have a cold` | coughs |
 | {stack}`a temperature \| how hot your body is` | temperatures |
 | {stack}`pain \| a bad feeling in your body`¹ | |
 | {stack}`a hospital \| a big place for very ill people` | hospitals |
@@ -49,7 +49,9 @@ myst:
 | Adjective | Example |
 |---|---|
 | {stack}`ill \| not well` | I'm {adj}`ill` today, so I'm at home. |
-| {stack}`sick \| ill` | My friend is {adj}`sick`. He's in bed. |
+| {stack}`sick \| ill`¹ | My friend is {adj}`sick`. He's in bed. |
+
+¹ *I feel sick* often means your stomach is not well.
 
 :::{audio-examples}
 :track: a1/topics/health-1
