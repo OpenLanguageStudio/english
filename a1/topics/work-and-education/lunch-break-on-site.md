@@ -58,7 +58,7 @@ mark: Yes, please.
 
 - *Do you like fishing?* gets *No, not very much.* That is a polite *no*.
 - *I hate rain.* is a strong *no*. *I love it.* is a strong *yes*.
-- *I like taking photos.* says what you like doing: *like* and then *-ing*.
+- *I like taking photos.* says what Andrei likes doing in his free time.
 - *My favourite place is the River Lea.* names the one place he likes best.
 
 ## Related articles
