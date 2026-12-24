@@ -15,7 +15,7 @@ myst:
 (a1-how-to-describe-a-daily-routine)=
 # Describe a daily routine
 
-You can describe a daily routine in English with a few short verbs. Say what you do and at what time. Then say how often.
+You can describe a daily routine in English with a few short verbs. Say what you do, at what time and how often.
 
 A routine uses the [present simple](#a1-grammar-present-simple). Say the time with [Tell the time and day](#a1-how-to-tell-the-time-and-day).
 
@@ -104,7 +104,7 @@ A frequency word says how often you do a thing. It comes before the main verb: *
 |---|---|
 | {stack}`I always … \| I do it every time.` | 100 percent |
 | {stack}`I usually … \| I do it most days.` | nearly always |
-| {stack}`I sometimes … \| I do it a few times.` | not every time |
+| {stack}`I sometimes … \| I do it on some days.` | not every time |
 | {stack}`I never … \| I do not do it.` | 0 percent |
 | {stack}`How often do you …? \| Do you do it every day or not?` | answer with *always*, *usually*, *sometimes* or *never* |
 | {stack}`every day \| each day` | also *every Sunday*, *every week* |
@@ -124,13 +124,13 @@ I usually get to the lido at seven.
 : I get to the lido at seven on most days.
 
 I sometimes cook with Sam.
-: I cook with Sam a few times.
+: I cook with Sam on some days.
 
 I never work on Sunday.
 : I do not work on Sunday.
 
 I sometimes go to the cinema.
-: I go to the cinema a few times.
+: I go to the cinema on some days.
 
 How often do you swim?
 : Do you swim every day or not?
