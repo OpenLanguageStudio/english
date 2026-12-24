@@ -15,9 +15,9 @@ myst:
 (a1-how-to-greetings-and-farewells)=
 # Say hello and goodbye
 
-You can say hello in English with one short word. Goodbye is short too.
+To say hello in English, one short word is enough. Goodbye is short too.
 
-Use *Hello* or *Hi* to say hello. Use *Bye* or *See you later* to say goodbye in English. One short question sits between them: *How are you?* It needs a {term}`short answer`. When you meet someone for the first time, go on to [introduce yourself](#a1-how-to-introducing-yourself).
+Use *Hello* or *Hi* to say hello. Use *Bye* or *See you later* to say goodbye in English. One short question sits between them: *How are you?* It needs a {term}`short answer`. At a first meeting, the next step is to [introduce yourself](#a1-how-to-introducing-yourself).
 
 ## Saying hello
 
@@ -113,7 +113,7 @@ Hi, Tom. How are you?
 | {stack}`Have a nice day. \| I hope your day is nice.` | Shops and offices. Answer *Thanks, you too.* |
 | {stack}`Good night. \| Goodbye, at night.` | Only when you leave at night or go to bed. |
 
-*Good evening* says hello. *Good night* says goodbye. You can see the difference in these lines.
+*Good evening* says hello. *Good night* says goodbye.
 
 :::{ol-examples}
 :presenters: tom
@@ -168,8 +168,8 @@ Good night. See you tomorrow.
 Good evening. How are you?
 : Good evening. How are you?
 
-Bye, Anna. Have a nice evening.
-: Goodbye, Anna. I hope your evening is nice.
+Bye, Mum. Have a nice evening.
+: Goodbye, Mum. I hope your evening is nice.
 
 Thanks, you too. Bye!
 : Thank you. I hope your evening is nice too. Goodbye!
@@ -184,7 +184,7 @@ Thanks, you too. Bye!
 - *How are you?* is a greeting. Answer *Fine, thanks. And you?*
 - *Good evening* says hello. *Good night* says goodbye.
 - *Bye* is the everyday word. *Goodbye* is a little formal.
-- To thank someone back, see [say thank you and sorry](#a1-how-to-say-thank-you-and-sorry).
+- Answer *Have a nice day* with *Thanks, you too.* More in [Say thank you and sorry](#a1-how-to-say-thank-you-and-sorry).
 :::
 
 :::{admonition} Common mistakes
