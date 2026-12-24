@@ -25,10 +25,10 @@ After *like*, *love* and *hate*, the second {term}`verb` ends in *-ing*. *I like
 :::{ol-examples}
 :presenters: jordan
 I {verb}`love` drawing.
-: I love drawing.
+: I {verb}`love` drawing.
 
 I {verb}`love` skating.
-: I love skating.
+: I {verb}`love` skating.
 :::
 
 :::{audio-examples}
@@ -69,7 +69,7 @@ I like making coffee.
 : I like making coffee.
 
 I don't like waiting for buses.
-: I do not like waiting for buses.
+: I don't like waiting for buses.
 
 My friends love skating in the park.
 : My friends love skating in the park.
@@ -94,7 +94,7 @@ I like cooking.
 :::{ol-examples}
 :presenters: sarah
 I {verb}`want to` swim every day.
-: I want to swim every day.
+: I {verb}`want to` swim every day.
 :::
 
 :::{audio-examples}
@@ -129,7 +129,7 @@ My patients want to feel better.
 : My patients want to feel better.
 
 I don't want to be late.
-: I do not want to be late.
+: I don't want to be late.
 
 We want to go to the cinema.
 : We want to go to the cinema.
@@ -154,7 +154,7 @@ Some verbs take a small word before a {term}`noun` or a {term}`pronoun`. *Listen
 :::{ol-examples}
 :presenters: meera
 I {verb}`listen to` music.
-: I listen to music.
+: I {verb}`listen to` music.
 :::
 
 :::{admonition} Common mistakes

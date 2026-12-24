@@ -25,20 +25,20 @@ To say what you think in English, start with *I think it's …* and add one word
 
 | Phrase | Notes |
 |---|---|
-| {stack}`I think it's good. \| I think it is good.` | The basic opinion. *I think it's great / boring / interesting* works the same way. |
-| {stack}`It's really good. \| It is very good.` | *Really* is strong and friendly. |
-| {stack}`I think it's boring. \| I think it is not interesting.` | A direct opinion. A smile makes it softer. |
-| {stack}`I don't think so. \| I think the answer is no.` | A polite *no*. It is softer than *No.* |
-| {stack}`I don't think it's good. \| I think it is not good.` | The usual way to say *I think it is not good*. |
-| {stack}`I don't like it. \| I do not like it.` | A clear answer. *Sorry* first makes it kinder. |
+| {stack}`I think it's good. \| I think it's good.` | The basic opinion. *I think it's great / boring / interesting* works the same way. |
+| {stack}`It's really good. \| It's really good.` | *Really* is strong and friendly. |
+| {stack}`I think it's boring. \| I think it's boring.` | A direct opinion. A smile makes it softer. |
+| {stack}`I don't think so. \| I don't think so.` | A polite *no*. It is softer than *No.* |
+| {stack}`I don't think it's good. \| I don't think it's good.` | The usual way to say *I think it is not good*. |
+| {stack}`I don't like it. \| I don't like it.` | A clear answer. *Sorry* first makes it kinder. |
 
 :::{ol-examples}
 :presenters: ben
 I think it's great.
-: I think it is great.
+: I think it's great.
 
 I don't think so.
-: I think the answer is no.
+: I don't think so.
 :::
 
 :::{audio-examples}
@@ -50,22 +50,22 @@ I don't think so.
 :tags: opinions, likes
 
 I think it's good.
-: I think it is good.
+: I think it's good.
 
 I think it's great.
-: I think it is great.
+: I think it's great.
 
 I think it's interesting.
-: I think it is interesting.
+: I think it's interesting.
 
 I think it's boring.
-: I think it is not interesting.
+: I think it's boring.
 
 It's really good.
-: It is very good.
+: It's really good.
 
 It's really boring.
-: It is very boring.
+: It's really boring.
 
 I think the story is interesting.
 : I think the story is interesting.
@@ -74,35 +74,35 @@ I think the headline is too long.
 : I think the headline is too long.
 
 I don't think so.
-: I think the answer is no.
+: I don't think so.
 
 I don't think it's good.
-: I think it is not good.
+: I don't think it's good.
 
 I don't think the film is great.
-: I think the film is not great.
+: I don't think the film is great.
 
 I don't like it.
-: I do not like it.
+: I don't like it.
 
 It's great. I like it a lot.
-: It is great. I like it very much.
+: It's great. I like it a lot.
 
 I think it's a good idea.
-: I think it is a good idea.
+: I think it's a good idea.
 :::
 
 ## Asking and agreeing
 
 | Phrase | Notes |
 |---|---|
-| {stack}`What do you think? \| What is your opinion?` | An open question. Answer with *I think it's …*. |
+| {stack}`What do you think? \| What do you think?` | An open question. Answer with *I think it's …*. |
 | {stack}`Do you like it? \| Do you like it?` | A simple question. Answer *Yes, I do.* or *No, I don't.* |
-| {stack}`I agree. \| I think the same.` | Use it when the opinion is the same. |
-| {stack}`I don't agree. \| I think something different.` | A polite no. Say it with a smile. |
-| {stack}`Me too. \| I think the same.` | Short and friendly. It answers *I like it.* or *I'm tired.* |
-| {stack}`Yes, you're right. \| Yes, that is correct.` | Use it when the other person has a good point. |
-| {stack}`Really? I don't think so. \| Is that true? I think the answer is no.` | A friendly way to disagree. *Really?* shows surprise. |
+| {stack}`I agree. \| I agree.` | Use it when the opinion is the same. |
+| {stack}`I don't agree. \| I don't agree.` | A polite no. Say it with a smile. |
+| {stack}`Me too. \| Me too.` | Short and friendly. It answers *I like it.* or *I'm tired.* |
+| {stack}`Yes, you're right. \| Yes, you're right.` | Use it when the other person has a good point. |
+| {stack}`Really? I don't think so. \| Really? I don't think so.` | A friendly way to disagree. *Really?* shows surprise. |
 
 :::{audio-examples}
 :track: a1/how-to/say-what-you-think-agreeing
@@ -113,43 +113,43 @@ I think it's a good idea.
 :tags: opinions
 
 What do you think?
-: What is your opinion?
+: What do you think?
 
 Do you like it?
 : Do you like it?
 
 I think it's interesting.
-: I think it is interesting.
+: I think it's interesting.
 
 I agree.
-: I think the same.
+: I agree.
 
 I don't agree.
-: I think something different.
+: I don't agree.
 
 I like it. Do you?
-: I like it. Do you like it too?
+: I like it. Do you?
 
 Me too.
-: I like it too.
+: Me too.
 
 Yes, you're right.
-: Yes, that is correct.
+: Yes, you're right.
 
 Really? I don't think so.
-: Is that true? I think the answer is no.
+: Really? I don't think so.
 
 What do you think of the headline?
-: What is your opinion of the headline?
+: What do you think of the headline?
 
 I think it's too long.
-: I think it is too long.
+: I think it's too long.
 
 Yes, you're right. It's too long.
-: Yes, that is correct. It is too long.
+: Yes, you're right. It's too long.
 
 I don't agree. I think it's great.
-: I think something different. I think it is great.
+: I don't agree. I think it's great.
 :::
 
 ## Summary

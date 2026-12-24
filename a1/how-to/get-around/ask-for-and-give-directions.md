@@ -25,10 +25,10 @@ Ask *Excuse me, where's the station?* for one place. Ask *Is there a bank near h
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Excuse me, where's the …? \| Excuse me, where is the …?` | use a place: *the station*, *the bank*, *the bus stop* |
-| {stack}`Is there a … near here? \| Is there a … close to this place?` | *near here*: not far from you |
-| {stack}`How do I get to …? \| How can I go to …?` | a fixed phrase: *How do I get to the park?* |
-| {stack}`Is it far? \| Is it a long way?` | you can also ask *How far is it?* |
+| {stack}`Excuse me, where's the …? \| Excuse me, where's the …?` | use a place: *the station*, *the bank*, *the bus stop* |
+| {stack}`Is there a … near here? \| Is there a … near here?` | *near here*: not far from you |
+| {stack}`How do I get to …? \| How do I get to …?` | a fixed phrase: *How do I get to the park?* |
+| {stack}`Is it far? \| Is it far?` | you can also ask *How far is it?* |
 
 :::{audio-examples}
 :track: a1/how-to/ask-for-and-give-directions
@@ -39,52 +39,52 @@ Ask *Excuse me, where's the station?* for one place. Ask *Is there a bank near h
 :tags: directions, in town
 
 Excuse me, where's the station?
-: Excuse me, where is the station?
+: Excuse me, where's the station?
 
 Excuse me, where's the bus stop?
-: Excuse me, where is the bus stop?
+: Excuse me, where's the bus stop?
 
 Excuse me, where's the bank?
-: Excuse me, where is the bank?
+: Excuse me, where's the bank?
 
 Excuse me, where's the post office?
-: Excuse me, where is the post office?
+: Excuse me, where's the post office?
 
 Is there a bank near here?
-: Is there a bank close to this place?
+: Is there a bank near here?
 
 Is there a café near here?
-: Is there a café close to this place?
+: Is there a café near here?
 
 Is there a supermarket near here?
-: Is there a supermarket close to this place?
+: Is there a supermarket near here?
 
 Is there a pharmacy near here?
-: Is there a pharmacy close to this place?
+: Is there a pharmacy near here?
 
 How do I get to the station?
-: How can I go to the station?
+: How do I get to the station?
 
 How do I get to Lewisham High Street?
-: How can I go to Lewisham High Street?
+: How do I get to Lewisham High Street?
 
 How do I get to the park?
-: How can I go to the park?
+: How do I get to the park?
 
 Is it far?
-: Is it a long way?
+: Is it far?
 
 How far is it?
-: How long is the way?
+: How far is it?
 
 Thank you very much.
 : Thank you very much.
 
 Thanks a lot.
-: Thank you very much.
+: Thanks a lot.
 
 Sorry, where's the toilet?
-: Sorry, where is the toilet?
+: Sorry, where's the toilet?
 :::
 
 ## Understanding the answer
@@ -93,25 +93,25 @@ People answer with short commands. *Go straight on.* means walk forward. *Turn l
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Go straight on. \| Walk forward.` | do not turn |
-| {stack}`Turn left. \| Go left.` | the answer often adds a place: *at the corner* |
-| {stack}`Turn right. \| Go right.` | listen for *left* or *right* |
-| {stack}`It's on the left. \| It's on the left side.` | *on the right* works the same way |
-| {stack}`It's on the right. \| It's on the right side.` | people also say *on your right* |
-| {stack}`at the end of the street \| where the street stops` | you often hear it after *Turn left* or *Turn right* |
-| {stack}`at the corner \| where two streets meet` | people also say *on the corner* |
-| {stack}`next to the bank \| at the side of the bank` | say the place after *next to* |
-| {stack}`between … and … \| with … on one side and … on the other` | two places: *between the bank and the shop* |
-| {stack}`opposite the station \| on the other side of the street` | *opposite*: on the other side of the street |
-| {stack}`It's five minutes from here. \| It takes five minutes to walk.` | also *It's five minutes on foot.* |
+| {stack}`Go straight on. \| Go straight on.` | do not turn |
+| {stack}`Turn left. \| Turn left.` | the answer often adds a place: *at the corner* |
+| {stack}`Turn right. \| Turn right.` | listen for *left* or *right* |
+| {stack}`It's on the left. \| It's on the left.` | *on the right* works the same way |
+| {stack}`It's on the right. \| It's on the right.` | people also say *on your right* |
+| {stack}`at the end of the street \| at the end of the street` | you often hear it after *Turn left* or *Turn right* |
+| {stack}`at the corner \| at the corner` | people also say *on the corner* |
+| {stack}`next to the bank \| next to the bank` | say the place after *next to* |
+| {stack}`between … and … \| between … and …` | two places: *between the bank and the shop* |
+| {stack}`opposite the station \| opposite the station` | *opposite*: on the other side of the street |
+| {stack}`It's five minutes from here. \| It's five minutes from here.` | also *It's five minutes on foot.* |
 
 :::{ol-examples}
 :presenters: jordan
 Go straight on, then turn left.
-: Walk forward, then go left.
+: Go straight on, then turn left.
 
 The station is opposite the park.
-: The station is on the other side of the street from the park.
+: The station is opposite the park.
 :::
 
 :::{audio-examples}
@@ -123,61 +123,61 @@ The station is opposite the park.
 :tags: directions, in town
 
 The station? Go straight on.
-: The station? Walk forward.
+: The station? Go straight on.
 
 Go straight on, then turn left.
-: Walk forward, then go left.
+: Go straight on, then turn left.
 
 Turn left at the end of the street.
-: Go left where the street stops.
+: Turn left at the end of the street.
 
 Turn right at the corner.
-: Go right where two streets meet.
+: Turn right at the corner.
 
 Turn left here.
-: Go left at this place.
+: Turn left here.
 
 Turn right here.
-: Go right at this place.
+: Turn right here.
 
 It's on the left.
-: It's on the left side.
+: It's on the left.
 
 It's on the right.
-: It's on the right side.
+: It's on the right.
 
 The bank is next to the café.
-: The bank is at the side of the café.
+: The bank is next to the café.
 
 The shop is between the bank and the café.
-: The shop has the bank on one side and the café on the other.
+: The shop is between the bank and the café.
 
 The station is opposite the park.
-: The station is on the other side of the street from the park.
+: The station is opposite the park.
 
 It's opposite the station.
-: It's on the other side of the street from the station.
+: It's opposite the station.
 
 It's on the left, next to the bank.
-: It's on the left side, at the side of the bank.
+: It's on the left, next to the bank.
 
 It's five minutes from here.
-: It takes five minutes to get there.
+: It's five minutes from here.
 
 It's five minutes on foot.
-: It takes five minutes to walk.
+: It's five minutes on foot.
 
 It's not far.
-: It's close.
+: It's not far.
 
 Is it far? No, it's close.
-: Is it a long way? No, it is near.
+: Is it far? No, it's close.
 
 So, left, then right?
-: Do I go left, and then right?
+: So, left, then right?
 
 Yes, that's right.
-: Yes, that is correct.
+: Yes, that's right.
 :::
 
 ## Summary

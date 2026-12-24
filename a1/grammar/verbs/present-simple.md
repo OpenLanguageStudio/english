@@ -20,13 +20,13 @@ The {term}`verb` stays in its basic form. Only *he*, *she* and *it* add *-s*. Fo
 :::{ol-examples}
 :presenters: jordan
 I {verb}`work` in a café.
-: I work in a café.
+: I {verb}`work` in a café.
 
 She {verb}`studies` art.
-: She studies art.
+: She {verb}`studies` art.
 
 It {verb}`opens` at seven.
-: It opens at seven.
+: It {verb}`opens` at seven.
 :::
 
 ## How to conjugate
@@ -115,13 +115,13 @@ The *-s* has three sounds. It is /s/ in *works*, /z/ in *lives* and /ɪz/ in *wa
 :::{ol-examples}
 :presenters: anna
 She {verb}`works` at a school.
-: She works at a school.
+: She {verb}`works` at a school.
 
 He {verb}`lives` in Stratford.
-: He lives in Stratford.
+: He {verb}`lives` in Stratford.
 
 She {verb}`teaches` English.
-: She teaches English.
+: She {verb}`teaches` English.
 :::
 
 :::{audio-examples}
@@ -187,13 +187,13 @@ Put *do* or *does* before the {term}`subject`. The main verb goes back to its ba
 :::{ol-examples}
 :presenters: emily
 {verb}`Do` you work in London? Yes, I {verb}`do`.
-: Do you work in London? Yes, I do (work in London).
+: {verb}`Do` you work in London? Yes, I {verb}`do`.
 
 {verb}`Does` it open on Sundays? Yes, it {verb}`does`.
-: Does it open on Sundays? Yes, it does (open on Sundays).
+: {verb}`Does` it open on Sundays? Yes, it {verb}`does`.
 
 Where {verb}`do` you work? I work near Brixton market.
-: Where do you work? I work near Brixton market.
+: Where {verb}`do` you work? I work near Brixton market.
 :::
 
 :::{audio-examples}
@@ -204,40 +204,40 @@ Where {verb}`do` you work? I work near Brixton market.
 :tags: present simple, short answer
 
 Do I know you? No, you don't.
-: Do I know you? No, you do not (know me).
+: Do I know you? No, you don't.
 
 Do you work in London? Yes, I do.
-: Do you work in London? Yes, I do (work in London).
+: Do you work in London? Yes, I do.
 
 Does he live near here? Yes, he does.
-: Does he live near here? Yes, he does (live near here).
+: Does he live near here? Yes, he does.
 
 Does she work in a café? No, she doesn't.
-: Does she work in a café? No, she does not (work in a café).
+: Does she work in a café? No, she doesn't.
 
 Does it open on Sundays? Yes, it does.
-: Does it open on Sundays? Yes, it does (open on Sundays).
+: Does it open on Sundays? Yes, it does.
 
 Do we need a taxi? No, we don't.
-: Do we need a taxi? No, we do not (need a taxi).
+: Do we need a taxi? No, we don't.
 
 Do you want tea? Yes, we do.
-: Do you want tea? Yes, we do (want tea).
+: Do you want tea? Yes, we do.
 
 Do they live in London? Yes, they do.
-: Do they live in London? Yes, they do (live in London).
+: Do they live in London? Yes, they do.
 
 Do you speak Polish? Yes, I do.
-: Do you speak Polish? Yes, I do (speak Polish).
+: Do you speak Polish? Yes, I do.
 
 Does your brother live in Stratford? Yes, he does.
-: Does your brother live in Stratford? Yes, he does (live in Stratford).
+: Does your brother live in Stratford? Yes, he does.
 
 Does your mother teach? Yes, she does.
-: Does your mother teach? Yes, she does (teach).
+: Does your mother teach? Yes, she does.
 
 Do you drink coffee? Yes, I do.
-: Do you drink coffee? Yes, I do (drink coffee).
+: Do you drink coffee? Yes, I do.
 
 Where do you work? I work near Brixton market.
 : Where do you work? I work near Brixton market.
@@ -256,13 +256,13 @@ For a {term}`negative <negation>`, put *don't* or *doesn't* before the main verb
 :::{ol-examples}
 :presenters: tom
 I {verb}`don't` have a car.
-: I do not have a car.
+: I {verb}`don't` have a car.
 
 He {verb}`doesn't` drive.
-: He does not drive.
+: He {verb}`doesn't` drive.
 
 We {verb}`don't` have a garden.
-: We do not have a garden.
+: We {verb}`don't` have a garden.
 :::
 
 :::{audio-examples}
@@ -273,46 +273,46 @@ We {verb}`don't` have a garden.
 :tags: present simple, negation
 
 I don't have a car.
-: I do not have a car.
+: I don't have a car.
 
 You don't work on Sundays.
-: You do not work on Sundays.
+: You don't work on Sundays.
 
 He doesn't drive.
-: He does not drive.
+: He doesn't drive.
 
 She doesn't eat meat.
-: She does not eat meat.
+: She doesn't eat meat.
 
 It doesn't work.
-: It does not work.
+: It doesn't work.
 
 We don't have a garden.
-: We do not have a garden.
+: We don't have a garden.
 
 You don't need a ticket.
-: You do not need a ticket.
+: You don't need a ticket.
 
 They don't live here.
-: They do not live here.
+: They don't live here.
 
 I don't play tennis.
-: I do not play tennis.
+: I don't play tennis.
 
 My sister doesn't play football.
-: My sister does not play football.
+: My sister doesn't play football.
 
 Mum doesn't like computer games.
-: Mum does not like computer games.
+: Mum doesn't like computer games.
 
 The shop doesn't open on Sundays.
-: The shop does not open on Sundays.
+: The shop doesn't open on Sundays.
 
 I don't work on Sundays. I play football.
-: I do not work on Sundays. I play football.
+: I don't work on Sundays. I play football.
 
 We don't have a TV in the house.
-: We do not have a TV in the house.
+: We don't have a TV in the house.
 :::
 
 ## Habits, facts & likes
@@ -322,13 +322,13 @@ Use the present simple for habits, the things people do again and again. Use it 
 :::{ol-examples}
 :presenters: mark
 I {verb}`start` work at seven.
-: I start work at seven.
+: I {verb}`start` work at seven.
 
 Anjali {verb}`cooks` on Sundays.
-: Anjali cooks on Sundays.
+: Anjali {verb}`cooks` on Sundays.
 
 Water {verb}`freezes` at zero.
-: Water freezes at zero degrees.
+: Water {verb}`freezes` at zero.
 :::
 
 :::{admonition} Common mistakes
@@ -381,7 +381,7 @@ Meera plays football on Sundays.
 : Meera plays football on Sundays.
 
 Water freezes at zero.
-: Water freezes at zero degrees.
+: Water freezes at zero.
 
 The sun rises in the east.
 : The sun rises in the east.

@@ -64,13 +64,13 @@ Mark Taylor
 
 : Dear Sir or Madam,
 
-: My name is Mark Taylor and my date of birth is 08/11/1981. I have got a bad back (my back hurts). I have had it for two days. It hurts a lot. I lift heavy things at work, and I stand all day.
+: My name is Mark Taylor and my date of birth is 08/11/1981. I have got a bad back. I have had it for two days. It hurts a lot. I lift heavy things at work, and I stand all day.
 
 : I would like an appointment, please. I can come on Monday or Tuesday after 4 o'clock. I can also come in the morning before 8 o'clock. My phone number is 07700 900456.
 
 : Thank you.
 
-: Kind regards (a polite goodbye),
+: Kind regards,
 : Mark Taylor
 :::
 
@@ -109,7 +109,7 @@ Sam Hall
 
 : Can I have a new appointment next week, in the afternoon? Thank you.
 
-: Kind regards (a polite goodbye),
+: Kind regards,
 : Sam Hall
 :::
 

@@ -17,16 +17,16 @@ myst:
 
 | Adjective | Example |
 |---|---|
-| {stack}`fine \| well; OK` | My mum is {adj}`fine` now, thanks. |
-| {stack}`beautiful \| very nice to look at` | Flowers in spring are {adj}`beautiful`. |
-| {stack}`hot \| very warm` | The sun is very {adj}`hot`. |
-| {stack}`cold \| not warm` | A drink from the fridge is {adj}`cold`. |
-| {stack}`fast \| moving quickly` | A plane is very {adj}`fast`. |
-| {stack}`slow \| not fast` | A tortoise is very {adj}`slow`. |
-| {stack}`strong \| with a lot of power or taste` | An espresso is very {adj}`strong`. |
-| {stack}`funny \| making you laugh` | A good joke is {adj}`funny`. |
-| {stack}`interesting \| making you want to know more` | A museum with dinosaurs is {adj}`interesting`. |
-| {stack}`boring \| not interesting` | Waiting for a late bus is {adj}`boring`. |
+| {stack}`fine \| fine` | My mum is {adj}`fine` now, thanks. |
+| {stack}`beautiful \| beautiful` | Flowers in spring are {adj}`beautiful`. |
+| {stack}`hot \| hot` | The sun is very {adj}`hot`. |
+| {stack}`cold \| cold` | A drink from the fridge is {adj}`cold`. |
+| {stack}`fast \| fast` | A plane is very {adj}`fast`. |
+| {stack}`slow \| slow` | A tortoise is very {adj}`slow`. |
+| {stack}`strong \| strong` | An espresso is very {adj}`strong`. |
+| {stack}`funny \| funny` | A good joke is {adj}`funny`. |
+| {stack}`interesting \| interesting` | A museum with dinosaurs is {adj}`interesting`. |
+| {stack}`boring \| boring` | Waiting for a late bus is {adj}`boring`. |
 
 :::{audio-examples}
 :track: a1/vocabulary/adjectives-4
@@ -40,7 +40,7 @@ How are you?
 : How are you?
 
 I'm fine, thanks.
-: I am fine, thanks.
+: I'm fine, thanks.
 
 Is everything fine?
 : Is everything fine?
@@ -82,7 +82,7 @@ An iced coffee is cold.
 : An iced coffee is cold.
 
 It's cold outside today.
-: It is cold outside today.
+: It's cold outside today.
 
 A racing car is fast.
 : A racing car is fast.
@@ -130,7 +130,7 @@ The film is really funny.
 : The film is really funny.
 
 That's a funny story.
-: That is a funny story.
+: That's a funny story.
 
 A film about space is interesting.
 : A film about space is interesting.

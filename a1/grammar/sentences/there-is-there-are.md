@@ -25,10 +25,10 @@ English needs a {term}`subject` in every sentence. So *there* takes the subject'
 :::{ol-examples}
 :presenters: andrei
 {verb}`There's` a workshop behind my flat.
-: There is a workshop behind my flat.
+: {verb}`There's` a workshop behind my flat.
 
 {verb}`There are` two windows in the kitchen.
-: There are two windows in the kitchen.
+: {verb}`There are` two windows in the kitchen.
 :::
 
 :::{audio-examples}
@@ -42,7 +42,7 @@ There is a table in the kitchen.
 : There is a table in the kitchen.
 
 There's a workshop behind my flat.
-: There is a workshop behind my flat.
+: There's a workshop behind my flat.
 
 There are two windows in the kitchen.
 : There are two windows in the kitchen.
@@ -51,31 +51,31 @@ There are three rooms in my flat.
 : There are three rooms in my flat.
 
 There's a bed in the bedroom.
-: There is a bed in the bedroom.
+: There's a bed in the bedroom.
 
 There are old doors in the workshop.
 : There are old doors in the workshop.
 
 There's a park near my flat.
-: There is a park near my flat.
+: There's a park near my flat.
 
 There are four chairs in the living room.
 : There are four chairs in the living room.
 
 There's a shop on the corner.
-: There is a shop on the corner.
+: There's a shop on the corner.
 
 There are many tools on the wall.
 : There are many tools on the wall.
 
 There's a small garden behind the house.
-: There is a small garden behind the house.
+: There's a small garden behind the house.
 
 There are two beds in the room.
 : There are two beds in the room.
 
 There's a bus stop in my street.
-: There is a bus stop in my street.
+: There's a bus stop in my street.
 
 There are old floors in this building.
 : There are old floors in this building.
@@ -90,10 +90,10 @@ Questions like these are the way to [ask for places](#a1-how-to-ask-for-and-give
 :::{ol-examples}
 :presenters: emily
 {verb}`Is there` a bank near here?
-: Is there a bank near here?
+: {verb}`Is there` a bank near here?
 
 Yes, {verb}`there is`.
-: Yes, there is.
+: Yes, {verb}`there is`.
 :::
 
 :::{audio-examples}
@@ -113,7 +113,7 @@ Is there a lift in your building?
 : Is there a lift in your building?
 
 No, there isn't.
-: No, there is not.
+: No, there isn't.
 
 Are there any shops in your street?
 : Are there any shops in your street?
@@ -125,7 +125,7 @@ Are there any parks in your town?
 : Are there any parks in your town?
 
 No, there aren't.
-: No, there are not.
+: No, there aren't.
 
 Is there a cafe near the office?
 : Is there a cafe near the office?
@@ -153,10 +153,10 @@ For a negative, put *not* after *is* or *are*. Speech uses the short forms *ther
 :::{ol-examples}
 :presenters: mark
 {verb}`There isn't` a lift.
-: There is not a lift.
+: {verb}`There isn't` a lift.
 
 {verb}`There aren't` any shops.
-: There are not any shops.
+: {verb}`There aren't` any shops.
 :::
 
 :::{admonition} Common mistakes
@@ -174,40 +174,40 @@ For a negative, put *not* after *is* or *are*. Speech uses the short forms *ther
 :tags: word order, negation
 
 There isn't a lift.
-: There is not a lift.
+: There isn't a lift.
 
 There aren't any shops.
-: There are not any shops.
+: There aren't any shops.
 
 There isn't a garden.
-: There is not a garden.
+: There isn't a garden.
 
 There aren't any chairs.
-: There are not any chairs.
+: There aren't any chairs.
 
 There isn't a bus stop here.
-: There is not a bus stop here.
+: There isn't a bus stop here.
 
 There aren't any parks near here.
-: There are not any parks near here.
+: There aren't any parks near here.
 
 There isn't a toilet upstairs.
-: There is not a toilet upstairs.
+: There isn't a toilet upstairs.
 
 There aren't any tools in the van.
-: There are not any tools in the van.
+: There aren't any tools in the van.
 
 There isn't a cafe in my street.
-: There is not a cafe in my street.
+: There isn't a cafe in my street.
 
 There aren't any bikes in the garage.
-: There are not any bikes in the garage.
+: There aren't any bikes in the garage.
 
 There isn't a bank near here.
-: There is not a bank near here.
+: There isn't a bank near here.
 
 There aren't any trains on Sunday.
-: There are not any trains on Sunday.
+: There aren't any trains on Sunday.
 :::
 
 ## Summary

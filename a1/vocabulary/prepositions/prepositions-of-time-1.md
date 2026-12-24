@@ -17,13 +17,13 @@ myst:
 
 | Preposition | Example |
 |---|---|
-| {stack}`at \| used for clock times and the weekend` | The lesson starts {prep}`at` nine o'clock. |
-| {stack}`on \| used for days and dates` | We have lunch {prep}`on` Sunday. |
-| {stack}`in \| used for months, years and parts of the day` | My birthday is {prep}`in` July. |
-| {stack}`before \| earlier than something` | I have breakfast {prep}`before` work. |
-| {stack}`after \| later than something` | The children go home {prep}`after` three o'clock. |
-| {stack}`from … to \| the start and the end of a time` | The library is open {prep}`from` nine {prep}`to` five. |
-| {stack}`until \| up to a time, and then it stops` | The café is open {prep}`until` six. |
+| {stack}`at \| at` | The lesson starts {prep}`at` nine o'clock. |
+| {stack}`on \| on` | We have lunch {prep}`on` Sunday. |
+| {stack}`in \| in` | My birthday is {prep}`in` July. |
+| {stack}`before \| before` | I have breakfast {prep}`before` work. |
+| {stack}`after \| after` | The children go home {prep}`after` three o'clock. |
+| {stack}`from … to \| from … to` | The library is open {prep}`from` nine {prep}`to` five. |
+| {stack}`until \| until` | The café is open {prep}`until` six. |
 
 :::{audio-examples}
 :track: a1/vocabulary/prepositions-of-time-1
@@ -70,7 +70,7 @@ The class trip is on 12 June.
 : The class trip is on 12 June.
 
 It's cold in December.
-: It is cold in December.
+: It's cold in December.
 
 I plant beans in April.
 : I plant beans in April.
@@ -139,7 +139,7 @@ My book club is from seven to nine.
 : My book club is from seven to nine.
 
 We're on holiday from 20 December to 3 January.
-: We are on holiday from 20 December to 3 January.
+: We're on holiday from 20 December to 3 January.
 
 I stay at school until five.
 : I stay at school until five.
@@ -154,7 +154,7 @@ Wait here until nine, please.
 : Wait here until nine, please.
 
 The soup isn't ready until twelve.
-: The soup is not ready until twelve.
+: The soup isn't ready until twelve.
 
 The doctor's is open until half past six.
 : The doctor's is open until half past six.

@@ -21,11 +21,11 @@ A neighbour may not know the sender well. They may not have the number, so say w
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Hi, it's … from number … . \| Hi, it is … from number … .` | first line, for a neighbour you don't know well |
+| {stack}`Hi, it's … from number … . \| Hi, it's … from number … .` | first line, for a neighbour you don't know well |
 | {stack}`Could you …, please? \| Could you …, please?` | a polite question; *take* my parcel, *water* my plant |
 | {stack}`Is … OK? \| Is … OK?` | a time: *Is 7.30 OK?* |
-| {stack}`Thanks so much! \| Thank you very much!` | after a favour |
-| {stack}`No problem. \| It is not a problem.` | the answer to a favour |
+| {stack}`Thanks so much! \| Thanks so much!` | after a favour |
+| {stack}`No problem. \| No problem.` | the answer to a favour |
 
 ## Example: A parcel
 

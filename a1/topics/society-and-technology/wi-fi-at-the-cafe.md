@@ -27,29 +27,29 @@ Emeka is at a café in Brixton, and he wants the Wi-Fi password to look at somet
 :tags: internet, spelling
 
 emeka: Excuse me, what's the Wi-Fi password?
-: Excuse me, what is the password for the Wi-Fi?
+: Excuse me, what's the Wi-Fi password?
 jordan: Brixton twenty-two, all one word, small letters.
-: Brixton 22, all one word, small letters.
+: Brixton twenty-two, all one word, small letters.
 emeka: Sorry? Can you say that again, please?
-: I am sorry. Can you say it one more time, please?
+: Sorry? Can you say that again, please?
 jordan: Oh, sorry. Brixton twenty-two.
-: Oh, I am sorry. Brixton 22.
+: Oh, sorry. Brixton twenty-two.
 
 emeka: Can you speak slowly, please?
 : Can you speak slowly, please?
 jordan: Sure. Brixton. Twenty-two.
-: Yes. Brixton. 22.
+: Sure. Brixton. Twenty-two.
 emeka: Can you spell it?
-: Can you say the letters?
+: Can you spell it?
 jordan: B, R, I, X, T, O, N, then two, two.
-: B, R, I, X, T, O, N, then 2, 2.
+: B, R, I, X, T, O, N, then two, two.
 
 emeka: So, B, R, I, X, T, O, N, two, two?
-: So, B, R, I, X, T, O, N, 2, 2?
+: So, B, R, I, X, T, O, N, two, two?
 jordan: Yes, that's right.
-: Yes, that is correct.
+: Yes, that's right.
 emeka: Thank you. That's great.
-: Thank you. That is great.
+: Thank you. That's great.
 jordan: No problem.
 : No problem.
 :::

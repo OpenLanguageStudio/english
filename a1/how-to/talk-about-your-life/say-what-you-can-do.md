@@ -23,20 +23,20 @@ To say what you can do in English, use *can* and an action word. *Can't* says a 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`I can swim. \| I am able to swim.` | *Can* and the plain verb. The verb never changes. |
-| {stack}`I can't drive. \| I cannot drive.` | *Can't* is the short form of *cannot*. People nearly always say *can't*. |
-| {stack}`I can cook a little. \| I can cook, but not very well.` | *A little* is a small skill. |
-| {stack}`I can speak … quite well. \| I can speak … well enough.` | *Quite well* is in the middle. Say *I can speak a little English* if the skill is small. |
-| {stack}`I can speak … very well. \| I speak … well.` | *Very well* is a strong skill. It comes at the end. |
-| {stack}`I can fix bikes. \| I know how to fix bikes.` | *Can* works with any verb: *draw*, *cook*, *play*, *ride*. |
+| {stack}`I can swim. \| I can swim.` | *Can* and the plain verb. The verb never changes. |
+| {stack}`I can't drive. \| I can't drive.` | *Can't* is the short form of *cannot*. People nearly always say *can't*. |
+| {stack}`I can cook a little. \| I can cook a little.` | *A little* is a small skill. |
+| {stack}`I can speak … quite well. \| I can speak … quite well.` | *Quite well* is in the middle. Say *I can speak a little English* if the skill is small. |
+| {stack}`I can speak … very well. \| I can speak … very well.` | *Very well* is a strong skill. It comes at the end. |
+| {stack}`I can fix bikes. \| I can fix bikes.` | *Can* works with any verb: *draw*, *cook*, *play*, *ride*. |
 
 :::{ol-examples}
 :presenters: meera
 I can speak Malayalam quite well.
-: I can speak Malayalam well enough.
+: I can speak Malayalam quite well.
 
 I can't drive.
-: I cannot drive.
+: I can't drive.
 :::
 
 :::{audio-examples}
@@ -48,49 +48,49 @@ I can't drive.
 :tags: free time, modal verb
 
 I can swim.
-: I am able to swim.
+: I can swim.
 
 I can't drive.
-: I cannot drive.
+: I can't drive.
 
 I'm sixteen. I can't drive yet.
-: I am sixteen. I cannot drive yet.
+: I'm sixteen. I can't drive yet.
 
 I can ride a bike.
-: I am able to ride a bike.
+: I can ride a bike.
 
 I can play football.
-: I am able to play football.
+: I can play football.
 
 I can cook a little.
-: I can cook, but not very well.
+: I can cook a little.
 
 I can draw quite well.
-: I can draw well enough.
+: I can draw quite well.
 
 I can take good photos.
-: I am able to take good photos.
+: I can take good photos.
 
 I can speak English very well.
-: I speak English well.
+: I can speak English very well.
 
 I can speak Malayalam quite well.
-: I can speak Malayalam well enough.
+: I can speak Malayalam quite well.
 
 I can sing a little.
-: I can sing, but not very well.
+: I can sing a little.
 
 I can't fix bikes.
-: I cannot fix bikes.
+: I can't fix bikes.
 
 My dad can fix bikes.
-: My father is able to fix bikes.
+: My dad can fix bikes.
 
 I can change a plug.
-: I know how to change a plug.
+: I can change a plug.
 
 I can't play the piano.
-: I cannot play the piano.
+: I can't play the piano.
 :::
 
 ## Asking and short answers
@@ -99,11 +99,11 @@ I can't play the piano.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Can you swim? \| Are you able to swim?` | *Can* comes first. The verb stays plain. |
-| {stack}`Yes, I can. \| Yes, I am able to.` | The short answer leaves out the main verb. |
-| {stack}`No, I can't. \| No, I cannot.` | The short answer for a skill a person does not have. |
-| {stack}`Can you speak …? \| Do you speak …?` | Ask about a language. Answer *Yes, a little.* if the skill is small. |
-| {stack}`What can you do? \| What are you good at?` | An open question. Answer with *I can …*. |
+| {stack}`Can you swim? \| Can you swim?` | *Can* comes first. The verb stays plain. |
+| {stack}`Yes, I can. \| Yes, I can.` | The short answer leaves out the main verb. |
+| {stack}`No, I can't. \| No, I can't.` | The short answer for a skill a person does not have. |
+| {stack}`Can you speak …? \| Can you speak …?` | Ask about a language. Answer *Yes, a little.* if the skill is small. |
+| {stack}`What can you do? \| What can you do?` | An open question. Answer with *I can …*. |
 
 :::{audio-examples}
 :track: a1/how-to/say-what-you-can-do-asking
@@ -114,46 +114,46 @@ I can't play the piano.
 :tags: free time, short answer
 
 Can you swim?
-: Are you able to swim?
+: Can you swim?
 
 Yes, I can.
-: Yes, I am able to swim.
+: Yes, I can.
 
 No, I can't.
-: No, I cannot.
+: No, I can't.
 
 Can you skate?
-: Are you able to skate?
+: Can you skate?
 
 Yes, I can. I skate after work.
-: Yes, I am able to skate. I skate after work.
+: Yes, I can. I skate after work.
 
 Can you draw?
-: Are you able to draw?
+: Can you draw?
 
 Yes, I can. I draw the menu boards.
-: Yes, I am able to draw. I draw the menu boards.
+: Yes, I can. I draw the menu boards.
 
 Can you cook?
-: Are you able to cook?
+: Can you cook?
 
 No, I can't. I can make coffee.
-: No, I cannot. I know how to make coffee.
+: No, I can't. I can make coffee.
 
 Can you speak Spanish?
-: Do you speak Spanish?
+: Can you speak Spanish?
 
 No, I can't. I can speak a little French.
-: No, I cannot. I can speak some French.
+: No, I can't. I can speak a little French.
 
 What can you do?
-: What are you good at?
+: What can you do?
 
 I can skate and I can draw.
-: I am able to skate and I am able to draw.
+: I can skate and I can draw.
 
 Can you play the guitar?
-: Are you able to play the guitar?
+: Can you play the guitar?
 :::
 
 ## Summary

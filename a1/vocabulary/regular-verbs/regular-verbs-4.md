@@ -17,16 +17,16 @@ myst:
 
 | Verb | Past simple |
 |---|---|
-| {stack}`hate \| to not like something at all` | hated |
-| {stack}`enjoy \| to like doing something` | enjoyed |
-| {stack}`add \| to put something with something else` | added |
-| {stack}`walk \| to go on foot` | walked |
-| {stack}`listen \| to hear with attention` | listened |
-| {stack}`visit \| to go to see a person or a place` | visited |
-| {stack}`travel \| to go from one place to another` | travelled¹ |
-| {stack}`clean \| to take the dirt off something` | cleaned |
-| {stack}`dance \| to move to music` | danced |
-| {stack}`finish \| to come to the end of something` | finished |
+| {stack}`hate \| hate` | hated |
+| {stack}`enjoy \| enjoy` | enjoyed |
+| {stack}`add \| add` | added |
+| {stack}`walk \| walk` | walked |
+| {stack}`listen \| listen` | listened |
+| {stack}`visit \| visit` | visited |
+| {stack}`travel \| travel` | travelled¹ |
+| {stack}`clean \| clean` | cleaned |
+| {stack}`dance \| dance` | danced |
+| {stack}`finish \| finish` | finished |
 
 ¹ American English: *traveled*.
 
@@ -51,7 +51,7 @@ We hate wet Sundays.
 : We hate wet Sundays.
 
 She doesn't hate chemistry.
-: She does not hate chemistry.
+: She doesn't hate chemistry.
 
 They hate the school bus.
 : They hate the school bus.
@@ -72,7 +72,7 @@ We enjoy Sunday lunch.
 : We enjoy Sunday lunch.
 
 My mum doesn't enjoy the cold.
-: My mum does not enjoy the cold.
+: My mum doesn't enjoy the cold.
 
 I add sugar to my tea.
 : I add sugar to my tea.
@@ -87,7 +87,7 @@ In chemistry, we add the water slowly.
 : In chemistry, we add the water slowly.
 
 He doesn't add sugar.
-: He does not add sugar.
+: He doesn't add sugar.
 
 Add your name here, please.
 : Add your name here, please.
@@ -105,10 +105,10 @@ We walk to the park on Sunday.
 : We walk to the park on Sunday.
 
 She doesn't walk to school.
-: She does not walk to school.
+: She doesn't walk to school.
 
 I'm walking home now.
-: I am walking home now.
+: I'm walking home now.
 
 I listen to music on the bus.
 : I listen to music on the bus.
@@ -123,7 +123,7 @@ We listen to the teacher.
 : We listen to the teacher.
 
 He doesn't listen.
-: He does not listen.
+: He doesn't listen.
 
 Listen to this song, please.
 : Listen to this song, please.
@@ -141,7 +141,7 @@ We visit the museum on Friday.
 : We visit the museum on Friday.
 
 He doesn't visit often.
-: He does not visit often.
+: He doesn't visit often.
 
 Visit the website, please.
 : Visit the website, please.
@@ -159,10 +159,10 @@ We travel to the match by bus.
 : We travel to the match by bus.
 
 She doesn't travel far.
-: She does not travel far.
+: She doesn't travel far.
 
 They're travelling to Manchester today.
-: They are travelling to Manchester today.
+: They're travelling to Manchester today.
 
 I clean my room on Saturday.
 : I clean my room on Saturday.
@@ -177,7 +177,7 @@ We clean the kitchen after dinner.
 : We clean the kitchen after dinner.
 
 I don't clean the bathroom.
-: I do not clean the bathroom.
+: I don't clean the bathroom.
 
 Clean your boots, please.
 : Clean your boots, please.
@@ -195,7 +195,7 @@ We dance at parties.
 : We dance at parties.
 
 He doesn't dance.
-: He does not dance.
+: He doesn't dance.
 
 Come and dance with me.
 : Come and dance with me.
@@ -213,7 +213,7 @@ We finish the lesson at one.
 : We finish the lesson at one.
 
 My dad doesn't finish before six.
-: My dad does not finish before six.
+: My dad doesn't finish before six.
 
 Finish your tea, please.
 : Finish your tea, please.

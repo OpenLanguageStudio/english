@@ -27,39 +27,39 @@ The lights in Sam's kitchen don't work, so he is calling the electrician, Mark, 
 :tags: phone, appointments
 
 mark: Hello, Mark speaking.
-: Hello, this is Mark.
+: Hello, Mark speaking.
 sam: Hello, it's Sam Hall. Are you an electrician?
-: Hello, this is Sam Hall. Are you an electrician?
+: Hello, it's Sam Hall. Are you an electrician?
 mark: Yes, I am. How can I help?
-: Yes, I am. How can I help you?
+: Yes, I am. How can I help?
 sam: The lights in my kitchen don't work.
-: The lights in my kitchen do not work.
+: The lights in my kitchen don't work.
 
 mark: OK. When is good for you?
-: OK. What day is good for you?
+: OK. When is good for you?
 sam: Can you come on Thursday?
 : Can you come on Thursday?
 mark: Thursday is fine. Is nine OK?
-: Thursday is good. Is 9 o'clock OK?
+: Thursday is fine. Is nine OK?
 sam: Nine is fine.
-: 9 o'clock is good.
+: Nine is fine.
 mark: What's the address?
-: What is the address?
+: What's the address?
 sam: Twenty-four Wickham Road, in Brockley.
-: 24 Wickham Road, in Brockley.
+: Twenty-four Wickham Road, in Brockley.
 mark: Can you spell that?
-: Can you say the letters?
+: Can you spell that?
 sam: W, I, C, K, H, A, M.
 : W, I, C, K, H, A, M.
 
 mark: Thanks. And your number?
-: Thanks. And what is your phone number?
+: Thanks. And your number?
 sam: Zero seven seven zero zero, nine zero zero, four five six.
-: 07700 900456.
+: Zero seven seven zero zero, nine zero zero, four five six.
 mark: Great. See you on Thursday, then.
 : Great. See you on Thursday, then.
 sam: See you on Thursday. Bye!
-: See you on Thursday. Goodbye!
+: See you on Thursday. Bye!
 :::
 
 ## What to listen for

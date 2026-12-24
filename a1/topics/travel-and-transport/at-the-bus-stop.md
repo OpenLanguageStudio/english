@@ -31,22 +31,22 @@ anna: Excuse me, does this bus go to Lewisham?
 ben: Let me look at the map. Yes, it does. Look, here.
 : Let me look at the map. Yes, it does. Look, here.
 anna: Oh good. Is this the right stop for Lewisham?
-: Oh good. Is this the correct stop for Lewisham?
+: Oh good. Is this the right stop for Lewisham?
 ben: Yes, it is.
 : Yes, it is.
 anna: Thank you.
 : Thank you.
 
 ben: It's very cold today.
-: It is very cold today.
+: It's very cold today.
 anna: Yes, and it's windy. I don't like the wind.
-: Yes, and there is a lot of wind. I do not like the wind.
+: Yes, and it's windy. I don't like the wind.
 ben: Look, a bus is coming.
 : Look, a bus is coming.
 anna: Is that my bus?
 : Is that my bus?
 ben: Yes, it is. Lewisham, look. Good luck!
-: Yes, it is. It says Lewisham, look. Good luck!
+: Yes, it is. Lewisham, look. Good luck!
 :::
 
 ## What to listen for

@@ -17,19 +17,19 @@ myst:
 
 | Adjective | Example |
 |---|---|
-| {stack}`red \| the colour of a tomato` | Strawberries are {adj}`red`. |
-| {stack}`blue \| the colour of a clear sky` | On a sunny day the sky is {adj}`blue`. |
-| {stack}`green \| the colour of grass` | Leaves in summer are {adj}`green`. |
-| {stack}`yellow \| the colour of a banana` | A lemon is {adj}`yellow`. |
-| {stack}`black \| the colour of the night sky` | Coffee with no milk is {adj}`black`. |
-| {stack}`white \| the colour of snow` | Milk is {adj}`white`. |
-| {stack}`grey \| the colour of a rain cloud`¹ | An elephant is {adj}`grey`. |
-| {stack}`brown \| the colour of chocolate` | A potato is {adj}`brown`. |
-| {stack}`orange \| the colour of an orange` | A carrot is {adj}`orange`. |
-| {stack}`pink \| the colour of strawberry ice cream` | A pig is {adj}`pink`. |
-| {stack}`purple \| the colour of some grapes` | Blue and red make {adj}`purple`. |
-| {stack}`light \| not strong in colour; near white` | A clear summer sky is {adj}`light` blue. |
-| {stack}`dark \| strong and near black` | Police uniforms in London are {adj}`dark` blue. |
+| {stack}`red \| red` | Strawberries are {adj}`red`. |
+| {stack}`blue \| blue` | On a sunny day the sky is {adj}`blue`. |
+| {stack}`green \| green` | Leaves in summer are {adj}`green`. |
+| {stack}`yellow \| yellow` | A lemon is {adj}`yellow`. |
+| {stack}`black \| black` | Coffee with no milk is {adj}`black`. |
+| {stack}`white \| white` | Milk is {adj}`white`. |
+| {stack}`grey \| grey`¹ | An elephant is {adj}`grey`. |
+| {stack}`brown \| brown` | A potato is {adj}`brown`. |
+| {stack}`orange \| orange` | A carrot is {adj}`orange`. |
+| {stack}`pink \| pink` | A pig is {adj}`pink`. |
+| {stack}`purple \| purple` | Blue and red make {adj}`purple`. |
+| {stack}`light \| light` | A clear summer sky is {adj}`light` blue. |
+| {stack}`dark \| dark` | Police uniforms in London are {adj}`dark` blue. |
 
 ¹ American English: *gray*.
 
@@ -78,7 +78,7 @@ Rain clouds are grey.
 : Rain clouds are grey.
 
 I've got a grey jumper.
-: I have got a grey jumper.
+: I've got a grey jumper.
 
 Chocolate is brown.
 : Chocolate is brown.
@@ -96,7 +96,7 @@ Strawberry ice cream is pink.
 : Strawberry ice cream is pink.
 
 I've got a pink pencil.
-: I have got a pink pencil.
+: I've got a pink pencil.
 
 Some grapes are purple.
 : Some grapes are purple.
@@ -126,7 +126,7 @@ My favourite colour is green.
 : My favourite colour is green.
 
 What's your favourite colour?
-: What is your favourite colour?
+: What's your favourite colour?
 
 In art, red and yellow make orange.
 : In art, red and yellow make orange.

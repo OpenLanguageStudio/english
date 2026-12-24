@@ -25,20 +25,20 @@ Ask the driver or a person at the stop. Start with *Excuse me*. *Does this bus g
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Does this bus go to …? \| Does this bus stop at …?` | say a place: *Does this bus go to Lewisham?* |
-| {stack}`Is this the right stop for …? \| Do I wait here for …?` | *the right stop*: the correct stop |
-| {stack}`Which line is it? \| What is the name of the line?` | *the Victoria line*, *the Central line* |
-| {stack}`Where's the bus stop? \| Where is the place for the bus?` | for a train, ask *Where's the station?* |
-| {stack}`How many stops? \| How many stops until I get off?` | *get off*: leave the bus or the train |
-| {stack}`Where do I change? \| Where do I get off and take another train?` | *change*: get off one train, get on another |
+| {stack}`Does this bus go to …? \| Does this bus go to …?` | say a place: *Does this bus go to Lewisham?* |
+| {stack}`Is this the right stop for …? \| Is this the right stop for …?` | *the right stop*: the correct stop |
+| {stack}`Which line is it? \| Which line is it?` | *the Victoria line*, *the Central line* |
+| {stack}`Where's the bus stop? \| Where's the bus stop?` | for a train, ask *Where's the station?* |
+| {stack}`How many stops? \| How many stops?` | *get off*: leave the bus or the train |
+| {stack}`Where do I change? \| Where do I change?` | *change*: get off one train, get on another |
 
 :::{ol-examples}
 :presenters: emily
 Excuse me, does this bus go to Lewisham?
-: Excuse me, does this bus stop at Lewisham?
+: Excuse me, does this bus go to Lewisham?
 
 Where do I change?
-: Where do I get off and take another train?
+: Where do I change?
 :::
 
 :::{audio-examples}
@@ -50,46 +50,46 @@ Where do I change?
 :tags: transport, in town
 
 Excuse me, does this bus go to Lewisham?
-: Excuse me, does this bus stop at Lewisham?
+: Excuse me, does this bus go to Lewisham?
 
 Does this bus go to the station?
-: Does this bus stop at the station?
+: Does this bus go to the station?
 
 Is this the right stop for Lewisham?
-: Do I wait here for Lewisham?
+: Is this the right stop for Lewisham?
 
 Is this the right stop for the park?
-: Do I wait here for the park?
+: Is this the right stop for the park?
 
 Where's the bus stop?
-: Where is the place for the bus?
+: Where's the bus stop?
 
 Where's the station?
-: Where is the station?
+: Where's the station?
 
 Which line is it?
-: What is the name of the line?
+: Which line is it?
 
 Is this the Victoria line?
-: Is this the line with the name Victoria?
+: Is this the Victoria line?
 
 Which platform is it?
-: Which place for the train is it?
+: Which platform is it?
 
 How many stops?
-: How many stops until I get off?
+: How many stops?
 
 How many stops to Oxford Circus?
-: How many stops until I get off at Oxford Circus?
+: How many stops to Oxford Circus?
 
 Where do I change?
-: Where do I get off and take another train?
+: Where do I change?
 
 Change at Oxford Circus.
-: Get off at Oxford Circus and take another train.
+: Change at Oxford Circus.
 
 This is your stop.
-: This is the place to get off.
+: This is your stop.
 
 Thank you very much.
 : Thank you very much.
@@ -101,13 +101,13 @@ Use *I get the bus* or *I get the Tube* for a trip. Say *I walk* or *I cycle* fo
 
 | Phrase | Notes |
 |---|---|
-| {stack}`I get the bus to work. \| I go to work on the bus.` | also *I get the bus to school* |
-| {stack}`I get the Tube. \| I go on the Underground.` | American English: *I take the subway* |
-| {stack}`I walk. \| I go on foot.` | also *I walk to work.* |
-| {stack}`I cycle. \| I ride a bike.` | people also say *I go by bike* |
-| {stack}`by bus \| on the bus` | also *by train*; no *the* after *by*: not *by the bus* |
-| {stack}`on foot \| walking` | the usual way to say it for walking |
-| {stack}`How do you get to work? \| How do you travel to work?` | a friendly question |
+| {stack}`I get the bus to work. \| I get the bus to work.` | also *I get the bus to school* |
+| {stack}`I get the Tube. \| I get the Tube.` | American English: *I take the subway* |
+| {stack}`I walk. \| I walk.` | also *I walk to work.* |
+| {stack}`I cycle. \| I cycle.` | people also say *I go by bike* |
+| {stack}`by bus \| by bus` | also *by train*; no *the* after *by*: not *by the bus* |
+| {stack}`on foot \| on foot` | the usual way to say it for walking |
+| {stack}`How do you get to work? \| How do you get to work?` | a friendly question |
 
 :::{audio-examples}
 :track: a1/how-to/use-buses-and-the-tube-travel
@@ -118,40 +118,40 @@ Use *I get the bus* or *I get the Tube* for a trip. Say *I walk* or *I cycle* fo
 :tags: transport, in town
 
 How do you get to work?
-: How do you travel to work?
+: How do you get to work?
 
 I cycle to work.
-: I ride my bike to work.
+: I cycle to work.
 
 I get the bus to work.
-: I go to work on the bus.
+: I get the bus to work.
 
 I get the Tube to work.
-: I go to work on the Underground.
+: I get the Tube to work.
 
 I walk to the shop.
-: I go to the shop on foot.
+: I walk to the shop.
 
 Do you walk to work?
-: Do you go to work on foot?
+: Do you walk to work?
 
 Do you get the bus?
-: Do you go on the bus?
+: Do you get the bus?
 
 How do you get to school?
-: How do you travel to school?
+: How do you get to school?
 
 I go by bus.
-: I go on the bus.
+: I go by bus.
 
 I go by train.
-: I go on the train.
+: I go by train.
 
 I go on foot.
-: I walk.
+: I go on foot.
 
 It's ten minutes by bus.
-: It takes ten minutes on the bus.
+: It's ten minutes by bus.
 :::
 
 ## Paying
@@ -160,11 +160,11 @@ On London buses and the Tube, most people pay with a card or a phone. Passengers
 
 | Phrase | Notes |
 |---|---|
-| {stack}`touch in \| tap your card at the start` | on the bus and at the Tube gate |
-| {stack}`touch out \| tap your card at the end` | on the Tube only; on a bus, you only touch in |
-| {stack}`Oyster card \| a London travel card` | you can buy one at a station |
-| {stack}`contactless \| pay with a bank card or phone` | you tap, you do not put the card in a machine |
-| {stack}`Can I top up my card? \| Can I put money on my card?` | *top up*: put more money on |
+| {stack}`touch in \| touch in` | on the bus and at the Tube gate |
+| {stack}`touch out \| touch out` | on the Tube only; on a bus, you only touch in |
+| {stack}`Oyster card \| Oyster card` | you can buy one at a station |
+| {stack}`contactless \| contactless` | you tap, you do not put the card in a machine |
+| {stack}`Can I top up my card? \| Can I top up my card?` | *top up*: put more money on |
 
 :::{culture-note}
 At the time of writing, London buses do not take cash. You pay with an Oyster card, a contactless card or a phone. Check the sign at the stop.
@@ -179,37 +179,37 @@ At the time of writing, London buses do not take cash. You pay with an Oyster ca
 :tags: transport, in town
 
 Do I touch in here?
-: Do I tap my card here at the start?
+: Do I touch in here?
 
 Touch in at the yellow reader.
-: Tap your card at the yellow machine.
+: Touch in at the yellow reader.
 
 Do I touch out?
-: Do I tap my card at the end?
+: Do I touch out?
 
 Yes, touch out at the end.
-: Yes, tap your card when you finish.
+: Yes, touch out at the end.
 
 Is this an Oyster card?
-: Is this a London travel card?
+: Is this an Oyster card?
 
 Can I pay contactless?
-: Can I pay with my bank card?
+: Can I pay contactless?
 
 Yes, you can pay contactless.
-: Yes, you can pay with a bank card or phone.
+: Yes, you can pay contactless.
 
 Can I top up my card?
-: Can I put money on my card?
+: Can I top up my card?
 
 Where can I top up?
-: Where can I put money on my card?
+: Where can I top up?
 
 Can I pay in cash on the bus?
-: Can I pay with notes and coins on the bus?
+: Can I pay in cash on the bus?
 
 No, you can't pay in cash.
-: No, you cannot pay with notes and coins.
+: No, you can't pay in cash.
 
 Thank you.
 : Thank you.

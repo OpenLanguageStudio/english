@@ -27,17 +27,17 @@ It is Sunday lunch at Anna's house in Lewisham, and her son Tom is tired before 
 :tags: feelings, family
 
 anna: Are you OK, Tom? What's wrong?
-: Are you OK, Tom? What is wrong?
+: Are you OK, Tom? What's wrong?
 tom: I'm tired, Mum.
-: I am tired, Mum.
+: I'm tired, Mum.
 anna: Is it the exam?
 : Is it the exam?
 tom: Yes. I'm a bit worried. I've got an exam on Tuesday.
-: Yes. I am a bit worried. I have an exam on Tuesday.
+: Yes. I'm a bit worried. I've got an exam on Tuesday.
 anna: Don't worry. You work very hard.
-: Do not worry. You work very hard.
+: Don't worry. You work very hard.
 tom: Thanks, Mum. I'm OK now.
-: Thanks, Mum. I am OK now.
+: Thanks, Mum. I'm OK now.
 
 anna: Are you hungry?
 : Are you hungry?

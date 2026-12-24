@@ -17,21 +17,21 @@ myst:
 
 | Singular | Plural |
 |---|---|
-| {stack}`sport \| a game or an exercise you do for fun` | sports |
-| {stack}`football \| a game with two teams and one ball` | ¹ |
-| {stack}`tennis \| a game with a ball, a net and two or four players` | ² |
-| {stack}`basketball \| a game where you throw a ball in a high net` | ² |
-| {stack}`cricket \| a game with a bat and a ball` | ² |
-| {stack}`swimming \| moving in water for exercise` | ² |
-| {stack}`running \| moving fast on your feet for exercise` | ² |
-| {stack}`cycling \| riding a bike for exercise` | ² |
-| {stack}`a team \| a group of people who play together` | teams |
-| {stack}`a match \| one game between two teams` | matches |
-| {stack}`a player \| a person who plays a game` | players |
-| {stack}`a ball \| a round thing you kick, throw or hit` | balls |
-| {stack}`a goal \| the place where you put the ball to win a point` | goals |
-| {stack}`a gym \| a place with machines for exercise` | gyms |
-| {stack}`a swimming pool \| a place with water to swim in` | swimming pools |
+| {stack}`sport \| sport` | sports |
+| {stack}`football \| football` | ¹ |
+| {stack}`tennis \| tennis` | ² |
+| {stack}`basketball \| basketball` | ² |
+| {stack}`cricket \| cricket` | ² |
+| {stack}`swimming \| swimming` | ² |
+| {stack}`running \| running` | ² |
+| {stack}`cycling \| cycling` | ² |
+| {stack}`a team \| a team` | teams |
+| {stack}`a match \| a match` | matches |
+| {stack}`a player \| a player` | players |
+| {stack}`a ball \| a ball` | balls |
+| {stack}`a goal \| a goal` | goals |
+| {stack}`a gym \| a gym` | gyms |
+| {stack}`a swimming pool \| a swimming pool` | swimming pools |
 
 ¹ Only one form. American English: soccer.
 
@@ -41,10 +41,10 @@ myst:
 
 | Verb | He, she, it | -ing form |
 |---|---|---|
-| {stack}`play \| do a sport or a game` | plays | playing |
-| {stack}`win \| get the most points in a game` | wins | winning |
-| {stack}`swim \| move in water` | swims | swimming |
-| {stack}`run \| move fast on your feet` | runs | running |
+| {stack}`play \| play` | plays | playing |
+| {stack}`win \| win` | wins | winning |
+| {stack}`swim \| swim` | swims | swimming |
+| {stack}`run \| run` | runs | running |
 
 :::{audio-examples}
 :track: a1/topics/sport-1
@@ -67,7 +67,7 @@ There are five players in a team.
 : There are five players in a team.
 
 I'm a good player, but not a great player.
-: I am a good player, but not a great player.
+: I'm a good player, but not a great player.
 
 Our team is called the Wanderers.
 : Our team is called the Wanderers.
@@ -85,7 +85,7 @@ Sam is in my team.
 : Sam is in my team.
 
 He's a friendly player.
-: He is a friendly player.
+: He's a friendly player.
 
 Sam is Australian.
 : Sam is Australian.
@@ -103,7 +103,7 @@ Do you play cricket?
 : Do you play cricket?
 
 No, I don't.
-: No, I do not.
+: No, I don't.
 
 I watch a match on TV with Sam.
 : I watch a match on TV with Sam.
@@ -112,10 +112,10 @@ A match is a game between two teams.
 : A match is a game between two teams.
 
 There's a football match on TV now.
-: There is a football match on TV now.
+: There's a football match on TV now.
 
 We're watching the match.
-: We are watching the match.
+: We're watching the match.
 
 The players are running.
 : The players are running.
@@ -124,10 +124,10 @@ A player is running with the ball.
 : A player is running with the ball.
 
 He's running very fast.
-: He is running very fast.
+: He's running very fast.
 
 Who's winning?
-: Who is winning?
+: Who's winning?
 
 Our team is winning!
 : Our team is winning!
@@ -136,7 +136,7 @@ We often win on Sunday.
 : We often win on Sunday.
 
 We don't always win.
-: We do not always win.
+: We don't always win.
 
 Good game yesterday!
 : Good game yesterday!
@@ -175,13 +175,13 @@ Sam runs every morning.
 : Sam runs every morning.
 
 I'm running now.
-: I am running now.
+: I'm running now.
 
 I go swimming on Tuesday.
 : I go swimming on Tuesday.
 
 There's a swimming pool near my house.
-: There is a swimming pool near my house.
+: There's a swimming pool near my house.
 
 The swimming pool is open on Tuesday.
 : The swimming pool is open on Tuesday.
@@ -193,7 +193,7 @@ My housemate swims every day.
 : My housemate swims every day.
 
 She's swimming now.
-: She is swimming now.
+: She's swimming now.
 
 Swimming is a good sport.
 : Swimming is a good sport.

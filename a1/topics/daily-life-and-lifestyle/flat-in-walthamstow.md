@@ -31,29 +31,29 @@ ben: Hi, Andrei. Is this your apartment?
 andrei: Yes. We say flat here. Come in.
 : Yes. We say flat here. Come in.
 ben: Thanks. Oh, it's nice!
-: Thanks. Oh, it is nice!
+: Thanks. Oh, it's nice!
 andrei: It's small but nice. It's on the second floor.
-: It is small but nice. It is on the second floor.
+: It's small but nice. It's on the second floor.
 ben: I live in a flat too, in Hackney.
 : I live in a flat too, in Hackney.
 
 ben: How many rooms are there?
 : How many rooms are there?
 andrei: There's a bedroom, a small kitchen and a bathroom.
-: There is a bedroom, a small kitchen and a bathroom.
+: There's a bedroom, a small kitchen and a bathroom.
 ben: Is there a garden?
 : Is there a garden?
 andrei: No, but there's a park near here.
-: No, but there is a park near here.
+: No, but there's a park near here.
 
 ben: Where is your workshop?
 : Where is your workshop?
 andrei: It's in the railway arches, five minutes from here.
-: It is in the railway arches, five minutes from here.
+: It's in the railway arches, five minutes from here.
 ben: Can I see it?
 : Can I see it?
 andrei: Yes, of course. Let's go.
-: Yes, of course. Let us go.
+: Yes, of course. Let's go.
 :::
 
 ## What to listen for

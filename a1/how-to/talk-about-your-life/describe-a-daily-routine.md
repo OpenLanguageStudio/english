@@ -25,24 +25,24 @@ Say the time with *at*: *I get up at seven.* *Get up* means leave the bed. Join 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`I get up at … \| I leave my bed at …` | *get up*: leave your bed |
-| {stack}`I have breakfast at … \| I eat breakfast at …` | also *have lunch* and *have dinner* |
-| {stack}`I go to work at … \| I leave for work at …` | *go to work*, not *go to the work* |
-| {stack}`I get home at … \| I arrive at my home at …` | *get home*: arrive at home |
-| {stack}`I go to bed at … \| I go to my bed at …` | *go to bed*: no *the* |
-| {stack}`Then I … \| After that, I …` | *then* joins the next step |
-| {stack}`I run in the morning. \| I run before lunch.` | also *in the afternoon* and *in the evening*, but *at night* |
+| {stack}`I get up at … \| I get up at …` | *get up*: leave your bed |
+| {stack}`I have breakfast at … \| I have breakfast at …` | also *have lunch* and *have dinner* |
+| {stack}`I go to work at … \| I go to work at …` | *go to work*, not *go to the work* |
+| {stack}`I get home at … \| I get home at …` | *get home*: arrive at home |
+| {stack}`I go to bed at … \| I go to bed at …` | *go to bed*: no *the* |
+| {stack}`Then I … \| Then I …` | *then* joins the next step |
+| {stack}`I run in the morning. \| I run in the morning.` | also *in the afternoon* and *in the evening*, but *at night* |
 
 :::{ol-examples}
 :presenters: sam
 I get up at seven.
-: I leave my bed at seven.
+: I get up at seven.
 
 Then I have a shower.
-: After that, I wash in the shower.
+: Then I have a shower.
 
 At night, I talk to my family in Sydney.
-: In the dark hours, I talk to my family in Sydney.
+: At night, I talk to my family in Sydney.
 :::
 
 :::{audio-examples}
@@ -54,46 +54,46 @@ At night, I talk to my family in Sydney.
 :tags: daily routine, time
 
 I get up at seven.
-: I leave my bed at seven.
+: I get up at seven.
 
 In the morning, I drink coffee.
-: Before lunch, I drink coffee.
+: In the morning, I drink coffee.
 
 I have breakfast at half past seven.
-: I eat breakfast at seven thirty.
+: I have breakfast at half past seven.
 
 Then I have a shower.
-: After that, I wash in the shower.
+: Then I have a shower.
 
 I go to work at eight.
-: I leave for work at eight.
+: I go to work at eight.
 
 I cycle to work.
-: I go to work by bike.
+: I cycle to work.
 
 I work in Shoreditch.
-: My workplace is in Shoreditch.
+: I work in Shoreditch.
 
 I have lunch at one.
-: I eat lunch at one.
+: I have lunch at one.
 
 Then I go home.
-: After that, I go to my home.
+: Then I go home.
 
 I get home at half past six.
-: I arrive at my home at six thirty.
+: I get home at half past six.
 
 I have dinner with Sarah.
-: I eat dinner with Sarah.
+: I have dinner with Sarah.
 
 Sarah gets up at six.
-: Sarah leaves her bed at six.
+: Sarah gets up at six.
 
 I go to bed at eleven.
-: I go to my bed at eleven.
+: I go to bed at eleven.
 
 At night, I talk to my family in Sydney.
-: In the dark hours, I talk to my family in Sydney.
+: At night, I talk to my family in Sydney.
 :::
 
 ## How often
@@ -102,12 +102,12 @@ A frequency word says how often a thing happens. It comes before the main verb: 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`I always … \| I do it every time.` | 100 percent |
-| {stack}`I usually … \| I do it most days.` | nearly always |
-| {stack}`I sometimes … \| I do it on some days.` | not every time |
-| {stack}`I never … \| I do not do it.` | 0 percent |
-| {stack}`How often do you …? \| Do you do it every day or not?` | answer with *always*, *usually*, *sometimes* or *never* |
-| {stack}`every day \| each day` | also *every Sunday*, *every week* |
+| {stack}`I always … \| I always …` | 100 percent |
+| {stack}`I usually … \| I usually …` | nearly always |
+| {stack}`I sometimes … \| I sometimes …` | not every time |
+| {stack}`I never … \| I never …` | 0 percent |
+| {stack}`How often do you …? \| How often do you …?` | answer with *always*, *usually*, *sometimes* or *never* |
+| {stack}`every day \| every day` | also *every Sunday*, *every week* |
 
 :::{audio-examples}
 :track: a1/how-to/describe-a-daily-routine-how-often
@@ -118,43 +118,43 @@ A frequency word says how often a thing happens. It comes before the main verb: 
 :tags: daily routine
 
 I always swim before work.
-: I swim every time before work.
+: I always swim before work.
 
 I usually get to the lido at seven.
-: I get to the lido at seven on most days.
+: I usually get to the lido at seven.
 
 I sometimes cook with Sam.
-: I cook with Sam on some days.
+: I sometimes cook with Sam.
 
 I never work on Sunday.
-: I do not work on Sunday.
+: I never work on Sunday.
 
 I sometimes go to the cinema.
-: I go to the cinema on some days.
+: I sometimes go to the cinema.
 
 How often do you swim?
-: Do you swim every day or not?
+: How often do you swim?
 
 How often do you go to the cinema?
-: Do you go to the cinema every week or not?
+: How often do you go to the cinema?
 
 I always listen to my patients.
-: I listen to my patients every time.
+: I always listen to my patients.
 
 I usually have tea at work.
-: I have tea at work on most days.
+: I usually have tea at work.
 
 I cook every Saturday.
-: I cook each Saturday.
+: I cook every Saturday.
 
 I call my parents every Sunday.
-: I call my mother and father each Sunday.
+: I call my parents every Sunday.
 
 I go to Berlin twice a year.
-: I go to Berlin two times each year.
+: I go to Berlin twice a year.
 
 How often do you cook?
-: Do you cook every day or not?
+: How often do you cook?
 :::
 
 ## Asking about a day
@@ -163,10 +163,10 @@ Ask for a time with *What time …?* or *When …?* Answer with *at* and the tim
 
 | Phrase | Notes |
 |---|---|
-| {stack}`What time do you get up? \| At what time do you leave your bed?` | answer *I get up at …* |
-| {stack}`When do you go to work? \| At what time do you go to work?` | *when* asks for a time or a day |
-| {stack}`What do you do in the evening? \| What do you do after work?` | answer with a short list |
-| {stack}`How do you get to work? \| How do you travel to work?` | answer *by bus*, *by bike*, *on foot* |
+| {stack}`What time do you get up? \| What time do you get up?` | answer *I get up at …* |
+| {stack}`When do you go to work? \| When do you go to work?` | *when* asks for a time or a day |
+| {stack}`What do you do in the evening? \| What do you do in the evening?` | answer with a short list |
+| {stack}`How do you get to work? \| How do you get to work?` | answer *by bus*, *by bike*, *on foot* |
 
 :::{audio-examples}
 :track: a1/how-to/describe-a-daily-routine-asking
@@ -177,40 +177,40 @@ Ask for a time with *What time …?* or *When …?* Answer with *at* and the tim
 :tags: daily routine, time
 
 What time do you get up?
-: At what time do you leave your bed?
+: What time do you get up?
 
 I get up at six.
-: I leave my bed at six.
+: I get up at six.
 
 When do you go to work?
-: At what time do you go to work?
+: When do you go to work?
 
 I go to work at seven.
-: I leave for work at seven.
+: I go to work at seven.
 
 How do you get to work?
-: How do you travel to work?
+: How do you get to work?
 
 I get to work by bus.
-: I travel to work on the bus.
+: I get to work by bus.
 
 What time do you have lunch?
-: At what time do you eat lunch?
+: What time do you have lunch?
 
 I have lunch at two.
-: I eat lunch at two.
+: I have lunch at two.
 
 What do you do in the evening?
-: What do you do after work?
+: What do you do in the evening?
 
 I skate on the South Bank after work.
-: I ride my skateboard on the South Bank when work ends.
+: I skate on the South Bank after work.
 
 I always have a coffee.
-: I have a coffee every time.
+: I always have a coffee.
 
 I usually go to bed at eleven.
-: I go to bed at eleven on most days.
+: I usually go to bed at eleven.
 :::
 
 ## Summary

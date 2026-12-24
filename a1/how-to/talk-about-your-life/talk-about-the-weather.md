@@ -25,20 +25,20 @@ Weather sentences start with *it*. For rain and snow, the [present continuous](#
 
 | Phrase | Notes |
 |---|---|
-| {stack}`It's sunny / cloudy / windy. \| It is sunny / cloudy / windy.` | One word for the sky or the air. |
-| {stack}`It's cold / hot / warm. \| It is cold / hot / warm.` | *Warm* is between *cold* and *hot*. |
-| {stack}`It's raining. \| It is raining.` | The *-ing* form is about now. |
-| {stack}`It's snowing. \| It is snowing.` | Snow is not common in London, so people talk about it a lot. |
-| {stack}`It's a lovely day. \| It is a very nice day.` | *Lovely* is very common in British English. Use it for good weather. |
-| {stack}`It's warm in summer. \| In summer the weather is warm.` | *In summer* and *in winter* are for the seasons. |
+| {stack}`It's sunny / cloudy / windy. \| It's sunny / cloudy / windy.` | One word for the sky or the air. |
+| {stack}`It's cold / hot / warm. \| It's cold / hot / warm.` | *Warm* is between *cold* and *hot*. |
+| {stack}`It's raining. \| It's raining.` | The *-ing* form is about now. |
+| {stack}`It's snowing. \| It's snowing.` | Snow is not common in London, so people talk about it a lot. |
+| {stack}`It's a lovely day. \| It's a lovely day.` | *Lovely* is very common in British English. Use it for good weather. |
+| {stack}`It's warm in summer. \| It's warm in summer.` | *In summer* and *in winter* are for the seasons. |
 
 :::{ol-examples}
 :presenters: anna
 It's raining.
-: It is raining.
+: It's raining.
 
 It's cold in winter.
-: In winter the weather is cold.
+: It's cold in winter.
 :::
 
 :::{audio-examples}
@@ -50,46 +50,46 @@ It's cold in winter.
 :tags: weather, present continuous
 
 It's sunny.
-: It is sunny.
+: It's sunny.
 
 It's cloudy.
-: It is cloudy.
+: It's cloudy.
 
 It's windy.
-: It is windy.
+: It's windy.
 
 It's cold.
-: It is cold.
+: It's cold.
 
 It's hot.
-: It is hot.
+: It's hot.
 
 It's warm.
-: It is warm.
+: It's warm.
 
 It's raining.
-: It is raining.
+: It's raining.
 
 It's raining again.
-: It is raining once more.
+: It's raining again.
 
 It's snowing.
-: It is snowing.
+: It's snowing.
 
 It's a lovely day.
-: It is a very nice day.
+: It's a lovely day.
 
 It's warm in summer.
-: In summer the weather is warm.
+: It's warm in summer.
 
 It's cold in winter.
-: In winter the weather is cold.
+: It's cold in winter.
 
 It's sunny today, but it's windy.
-: It is sunny today, but it is windy.
+: It's sunny today, but it's windy.
 
 Look, it's snowing!
-: Look, it is snowing!
+: Look, it's snowing!
 :::
 
 ## Weather small talk
@@ -98,10 +98,10 @@ Weather talk often comes just after a [greeting](#a1-how-to-greetings-and-farewe
 
 | Phrase | Notes |
 |---|---|
-| {stack}`What's the weather like? \| How is the weather?` | The usual question. Answer with *It's …*. |
-| {stack}`Lovely day, isn't it? \| It is a lovely day, is it not?` | Small talk. The speaker wants a short, friendly answer: *Yes, lovely!* |
-| {stack}`Cold today, isn't it? \| It is cold today, is it not?` | The same idea. Answer *Yes, very cold.* |
-| {stack}`It's always raining! \| It rains too much!` | A joke about London. Answer with a smile. |
+| {stack}`What's the weather like? \| What's the weather like?` | The usual question. Answer with *It's …*. |
+| {stack}`Lovely day, isn't it? \| Lovely day, isn't it?` | Small talk. The speaker wants a short, friendly answer: *Yes, lovely!* |
+| {stack}`Cold today, isn't it? \| Cold today, isn't it?` | The same idea. Answer *Yes, very cold.* |
+| {stack}`It's always raining! \| It's always raining!` | A joke about London. Answer with a smile. |
 
 :::{culture-note}
 In Britain, weather talk often opens a chat with a stranger, for example at a bus stop or in a queue. People do not ask a real question. They want a friendly sound. An answer such as *Yes, lovely!* is usually enough.
@@ -116,40 +116,40 @@ In Britain, weather talk often opens a chat with a stranger, for example at a bu
 :tags: weather, greetings
 
 What's the weather like?
-: How is the weather?
+: What's the weather like?
 
 It's cold and cloudy.
-: It is cold and cloudy.
+: It's cold and cloudy.
 
 Lovely day, isn't it?
-: It is a lovely day, is it not?
+: Lovely day, isn't it?
 
 Yes, lovely!
-: Yes, it is a lovely day.
+: Yes, lovely!
 
 Cold today, isn't it?
-: It is cold today, is it not?
+: Cold today, isn't it?
 
 Yes, very cold.
-: Yes, it is very cold.
+: Yes, very cold.
 
 It's always raining!
-: It rains too much!
+: It's always raining!
 
 Is it raining now?
-: Is there rain now?
+: Is it raining now?
 
 No, it isn't. It's sunny.
-: No, there is no rain. It is sunny.
+: No, it isn't. It's sunny.
 
 I'm from Chicago. It's very cold there in winter.
-: I come from Chicago. In winter the weather is very cold there.
+: I'm from Chicago. It's very cold there in winter.
 
 It's a lovely day.
-: It is a very nice day.
+: It's a lovely day.
 
 Is it windy today?
-: Is there a lot of wind today?
+: Is it windy today?
 :::
 
 ## Summary

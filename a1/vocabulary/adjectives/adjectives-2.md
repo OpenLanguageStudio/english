@@ -17,16 +17,16 @@ myst:
 
 | Adjective | Example |
 |---|---|
-| {stack}`same \| not different` | Two one-pound coins are the {adj}`same`. |
-| {stack}`different \| not the same` | Summer and winter are very {adj}`different`. |
-| {stack}`high \| a long way up from the ground` | The top of the Shard is very {adj}`high`. |
-| {stack}`big \| large in size` | A whale is very {adj}`big`. |
-| {stack}`small \| not big` | Baby shoes are very {adj}`small`. |
-| {stack}`sure \| certain, with no doubt` | The sun comes up every morning. I am {adj}`sure`. |
-| {stack}`free \| costs no money; not busy` | On Saturday I have no work. I am {adj}`free`. |
-| {stack}`full \| with no room for more` | A new box of chocolates is {adj}`full`. |
-| {stack}`hard \| not soft; difficult` | Ice is {adj}`hard`. |
-| {stack}`important \| it matters a lot` | Sleep is {adj}`important` for children. |
+| {stack}`same \| same` | Two one-pound coins are the {adj}`same`. |
+| {stack}`different \| different` | Summer and winter are very {adj}`different`. |
+| {stack}`high \| high` | The top of the Shard is very {adj}`high`. |
+| {stack}`big \| big` | A whale is very {adj}`big`. |
+| {stack}`small \| small` | Baby shoes are very {adj}`small`. |
+| {stack}`sure \| sure` | The sun comes up every morning. I am {adj}`sure`. |
+| {stack}`free \| free` | On Saturday I have no work. I am {adj}`free`. |
+| {stack}`full \| full` | A new box of chocolates is {adj}`full`. |
+| {stack}`hard \| hard` | Ice is {adj}`hard`. |
+| {stack}`important \| important` | Sleep is {adj}`important` for children. |
 
 :::{audio-examples}
 :track: a1/vocabulary/adjectives-2
@@ -97,13 +97,13 @@ Ants are very small.
 : Ants are very small.
 
 Two and two is four. I'm sure.
-: Two and two is four. I am sure.
+: Two and two is four. I'm sure.
 
 Are you sure?
 : Are you sure?
 
 I'm not sure.
-: I am not sure.
+: I'm not sure.
 
 Are you sure this is your coat?
 : Are you sure this is your coat?
@@ -118,7 +118,7 @@ Are you free on Friday?
 : Are you free on Friday?
 
 I'm free after school.
-: I am free after school.
+: I'm free after school.
 
 The Tube at eight in the morning is full.
 : The Tube at eight in the morning is full.
@@ -151,7 +151,7 @@ School is important.
 : School is important.
 
 It's important to drink water.
-: It is important to drink water.
+: It's important to drink water.
 
 This is an important letter.
 : This is an important letter.

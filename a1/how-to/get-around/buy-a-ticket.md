@@ -25,19 +25,19 @@ Say the ticket and the place: *A return to Oxford, please.* A *single* is one wa
 
 | Phrase | Notes |
 |---|---|
-| {stack}`A single to …, please. \| One way to …, please.` | *single*: one way only |
-| {stack}`A return to …, please. \| There and back to …, please.` | *return*: there and back (American: *round trip*) |
-| {stack}`A day return to …, please. \| A return for one day to …, please.` | you come back on the same day |
-| {stack}`How much is a return to …? \| What is the price of a return to …?` | say *single* for a one-way ticket |
-| {stack}`An adult and a child, please. \| One grown-up and one child, please.` | change the numbers: *two adults* |
+| {stack}`A single to …, please. \| A single to …, please.` | *single*: one way only |
+| {stack}`A return to …, please. \| A return to …, please.` | *return*: there and back (American: *round trip*) |
+| {stack}`A day return to …, please. \| A day return to …, please.` | you come back on the same day |
+| {stack}`How much is a return to …? \| How much is a return to …?` | say *single* for a one-way ticket |
+| {stack}`An adult and a child, please. \| An adult and a child, please.` | change the numbers: *two adults* |
 
 :::{ol-examples}
 :presenters: andrei
 A day return to Amersham, please.
-: A return for one day to Amersham, please.
+: A day return to Amersham, please.
 
 How much is a return to Amersham?
-: What is the price of a return to Amersham?
+: How much is a return to Amersham?
 :::
 
 :::{audio-examples}
@@ -49,46 +49,46 @@ How much is a return to Amersham?
 :tags: tickets, transport
 
 A single to Oxford, please.
-: One way to Oxford, please.
+: A single to Oxford, please.
 
 A return to Oxford, please.
-: There and back to Oxford, please.
+: A return to Oxford, please.
 
 A day return to Amersham, please.
-: A return for one day to Amersham, please.
+: A day return to Amersham, please.
 
 Two day returns to Amersham, please.
-: Two returns for one day to Amersham, please.
+: Two day returns to Amersham, please.
 
 An adult and a child, please.
-: One grown-up and one child, please.
+: An adult and a child, please.
 
 Two adults, please.
-: Two grown-ups, please.
+: Two adults, please.
 
 How much is a return to Amersham?
-: What is the price of a return to Amersham?
+: How much is a return to Amersham?
 
 How much is a single to Oxford?
-: What is the price of a one-way ticket to Oxford?
+: How much is a single to Oxford?
 
 Is that a return?
-: Is that a ticket for there and back?
+: Is that a return?
 
 Is it a day return?
-: Is it a ticket for one day?
+: Is it a day return?
 
 How much is it for a child?
-: What is the price for a child?
+: How much is it for a child?
 
 Can I pay by card?
-: Can I pay with my card?
+: Can I pay by card?
 
 Thank you very much.
 : Thank you very much.
 
 Thanks. Have a good day.
-: Thank you. I hope your day is good.
+: Thanks. Have a good day.
 :::
 
 ## Counter staff
@@ -97,12 +97,12 @@ Staff ask short questions. *Where to?* means *Where do you want to go?* *Single 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Where to? \| Where do you want to go?` | answer with a place: *Oxford, please.* |
-| {stack}`Single or return? \| One way or there and back?` | answer *A return, please.* |
-| {stack}`Day return or open return? \| One day, or any day?` | *open return*: you can come back on any day |
-| {stack}`That's … , please. \| The price is … , please.` | the staff say the price in pounds |
-| {stack}`Do you have a railcard? \| Do you have a card for a cheaper ticket?` | answer *Yes, I do.* or *No, I don't.* |
-| {stack}`Card or cash? \| Do you pay with a card or with notes and coins?` | answer *Card, please.* |
+| {stack}`Where to? \| Where to?` | answer with a place: *Oxford, please.* |
+| {stack}`Single or return? \| Single or return?` | answer *A return, please.* |
+| {stack}`Day return or open return? \| Day return or open return?` | *open return*: you can come back on any day |
+| {stack}`That's … , please. \| That's … , please.` | the staff say the price in pounds |
+| {stack}`Do you have a railcard? \| Do you have a railcard?` | answer *Yes, I do.* or *No, I don't.* |
+| {stack}`Card or cash? \| Card or cash?` | answer *Card, please.* |
 
 :::{audio-examples}
 :track: a1/how-to/buy-a-ticket-staff
@@ -113,49 +113,49 @@ Staff ask short questions. *Where to?* means *Where do you want to go?* *Single 
 :tags: tickets, transport
 
 Hello. Where to?
-: Hello. Where do you want to go?
+: Hello. Where to?
 
 Single or return?
-: One way or there and back?
+: Single or return?
 
 Day return or open return?
-: One day, or any day?
+: Day return or open return?
 
 Is it just for you?
-: Is the ticket only for you?
+: Is it just for you?
 
 An adult and a child?
-: One grown-up and one child?
+: An adult and a child?
 
 That's thirty-two pounds, please.
-: The price is thirty-two pounds, please.
+: That's thirty-two pounds, please.
 
 That's eighteen pounds fifty, please.
-: The price is eighteen pounds and fifty pence, please.
+: That's eighteen pounds fifty, please.
 
 Do you have a railcard?
-: Do you have a card for a cheaper ticket?
+: Do you have a railcard?
 
 Card or cash?
-: Do you pay with a card or with notes and coins?
+: Card or cash?
 
 Card, please.
-: I want to pay with a card, please.
+: Card, please.
 
 Tap your card here.
-: Touch your card on the machine.
+: Tap your card here.
 
 Would you like a receipt?
-: Do you want a paper with the price?
+: Would you like a receipt?
 
 Here's your ticket.
-: This is your ticket.
+: Here's your ticket.
 
 Here you are.
-: Take this, please.
+: Here you are.
 
 Thank you. Have a good journey.
-: Thank you. I hope your trip is good.
+: Thank you. Have a good journey.
 :::
 
 ## Times and platforms
@@ -164,10 +164,10 @@ Ask *When's the next train to …?* The answer is a [time](#a1-how-to-tell-the-t
 
 | Phrase | Notes |
 |---|---|
-| {stack}`When's the next train to …? \| What time is the next train to …?` | the answer is a time: *At ten fifteen.* |
-| {stack}`Which platform? \| Where do I wait for the train?` | *platform*: the place where you wait for the train |
-| {stack}`Platform four. \| The train goes from number four.` | on a sign: *Platform 4* |
-| {stack}`Is this the right platform for …? \| Does the train to … go from here?` | ask when you are not sure |
+| {stack}`When's the next train to …? \| When's the next train to …?` | the answer is a time: *At ten fifteen.* |
+| {stack}`Which platform? \| Which platform?` | *platform*: the place where you wait for the train |
+| {stack}`Platform four. \| Platform four.` | on a sign: *Platform 4* |
+| {stack}`Is this the right platform for …? \| Is this the right platform for …?` | ask when you are not sure |
 
 :::{audio-examples}
 :track: a1/how-to/buy-a-ticket-times
@@ -178,46 +178,46 @@ Ask *When's the next train to …?* The answer is a [time](#a1-how-to-tell-the-t
 :tags: tickets, transport, time
 
 When's the next train to Oxford?
-: What time is the next train to Oxford?
+: When's the next train to Oxford?
 
 At ten fifteen.
-: The train is at ten fifteen.
+: At ten fifteen.
 
 When's the next train to Amersham?
-: What time is the next train to Amersham?
+: When's the next train to Amersham?
 
 At half past eleven.
-: The train is at eleven thirty.
+: At half past eleven.
 
 Which platform?
-: Where do I wait for the train?
+: Which platform?
 
 Platform four.
-: The train goes from number four.
+: Platform four.
 
 Platform nine.
-: The train goes from number nine.
+: Platform nine.
 
 Is this the right platform for Oxford?
-: Does the train to Oxford go from here?
+: Is this the right platform for Oxford?
 
 Is this platform two?
-: Is this the place with number two?
+: Is this platform two?
 
 Is the train on time?
-: Is the train at the right time?
+: Is the train on time?
 
 Excuse me, which platform for Amersham?
-: Excuse me, where do I wait for the train to Amersham?
+: Excuse me, which platform for Amersham?
 
 It's platform six.
-: The train goes from number six.
+: It's platform six.
 
 Thank you very much.
 : Thank you very much.
 
 Thanks a lot.
-: Thank you very much.
+: Thanks a lot.
 :::
 
 ## Summary

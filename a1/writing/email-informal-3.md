@@ -21,12 +21,12 @@ A language partner speaks the language a learner studies. Each helps with the ot
 
 | Phrase | Notes |
 |---|---|
-| {stack}`My name is … and I'm from … . \| My name is … and I am from … .` | name and country |
-| {stack}`I'm a … . / I work in … . \| I am a … . / I work in … .` | your job |
-| {stack}`I speak … and I'm learning … . \| I speak … and I am learning … .` | your languages |
-| {stack}`I'd like to practise my … . \| I would like to practise my … .` | *practise* means do it again and again |
-| {stack}`I like … and … , but I don't like … . \| I like … and … , but I do not like … .` | see [likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes) |
-| {stack}`What about you? \| And you?` | the question back |
+| {stack}`My name is … and I'm from … . \| My name is … and I'm from … .` | name and country |
+| {stack}`I'm a … . / I work in … . \| I'm a … . / I work in … .` | your job |
+| {stack}`I speak … and I'm learning … . \| I speak … and I'm learning … .` | your languages |
+| {stack}`I'd like to practise my … . \| I'd like to practise my … .` | *practise* means do it again and again |
+| {stack}`I like … and … , but I don't like … . \| I like … and … , but I don't like … .` | see [likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes) |
+| {stack}`What about you? \| What about you?` | the question back |
 
 ## Example: A first email
 
@@ -61,9 +61,9 @@ Ben
 
 : Hi Camille,
 
-: My name is Ben and I am from Chicago. I live in Hackney now. I am a designer (a person who plans how pages look) at a magazine.
+: My name is Ben and I'm from Chicago. I live in Hackney now. I'm a designer at a magazine.
 
-: I speak English and I am learning French. I would like to practise my French with you. I like drawing and board games, but I do not like football or early mornings. I often go to Paris by train.
+: I speak English and I'm learning French. I'd like to practise my French with you. I like drawing and board games, but I don't like football or early mornings. I often go to Paris by train.
 
 : Can we meet for a coffee on Saturday? What about you? What do you like?
 

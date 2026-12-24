@@ -20,13 +20,13 @@ A {term}`modal verb` is a helper before another {term}`verb`. It never changes. 
 :::{ol-examples}
 :presenters: meera
 I {verb}`can` draw.
-: I can draw.
+: I {verb}`can` draw.
 
 She {verb}`can` cook.
-: She can cook.
+: She {verb}`can` cook.
 
 {verb}`Can` you cook? Yes, I {verb}`can`.
-: Can you cook? Yes, I can (cook).
+: {verb}`Can` you cook? Yes, I {verb}`can`.
 :::
 
 (a1-grammar-verbs-modal-verbs-can)=
@@ -74,31 +74,31 @@ They can ride a bike.
 : They can ride a bike.
 
 I can't drive.
-: I cannot drive.
+: I can't drive.
 
 I can swim. I can't swim fast.
-: I can swim. I cannot swim fast.
+: I can swim. I can't swim fast.
 
 Can you cook? Yes, I can.
-: Can you cook? Yes, I can (cook).
+: Can you cook? Yes, I can.
 
 Can she swim? No, she can't.
-: Can she swim? No, she cannot (swim).
+: Can she swim? No, she can't.
 
 Can he drive a van? Yes, he can.
-: Can he drive a van? Yes, he can (drive a van).
+: Can he drive a van? Yes, he can.
 
 Can you speak Malayalam? Yes, I can.
-: Can you speak Malayalam? Yes, I can (speak Malayalam).
+: Can you speak Malayalam? Yes, I can.
 
 I can speak Malayalam and English.
 : I can speak Malayalam and English.
 
 We can't play today.
-: We cannot play today.
+: We can't play today.
 
 Can you take a photo? Yes, I can.
-: Can you take a photo? Yes, I can (take a photo).
+: Can you take a photo? Yes, I can.
 :::
 
 ### Requests & offers
@@ -112,13 +112,13 @@ Can you take a photo? Yes, I can.
 :::{ol-examples}
 :presenters: jordan
 {verb}`Can` I help you?
-: Can I help you?
+: {verb}`Can` I help you?
 
 {verb}`Can` I have a tea, please?
-: Can I have a tea, please?
+: {verb}`Can` I have a tea, please?
 
 {verb}`Could` I have the bill, please?
-: Could I have the bill, please?
+: {verb}`Could` I have the bill, please?
 :::
 
 :::{audio-examples}
@@ -162,7 +162,7 @@ Can I see the menu, please?
 : Can I see the menu, please?
 
 Can you help me? Sorry, I can't.
-: Can you help me? Sorry, I cannot.
+: Can you help me? Sorry, I can't.
 
 Can I take your cup?
 : Can I take your cup?
@@ -185,13 +185,13 @@ Could I have a glass of water, please?
 :::{ol-examples}
 :presenters: emily
 I{verb}`'d` like a coffee, please.
-: I would like a coffee, please.
+: I{verb}`'d` like a coffee, please.
 
 {verb}`Would` you like tea? Yes, please.
-: Would you like tea? Yes, please.
+: {verb}`Would` you like tea? Yes, please.
 
 I{verb}`'d` like to pay, please.
-: I would like to pay, please.
+: I{verb}`'d` like to pay, please.
 :::
 
 :::{admonition} Common mistakes
@@ -208,16 +208,16 @@ I{verb}`'d` like to pay, please.
 :tags: modal verb, politeness
 
 I'd like a coffee, please.
-: I would like a coffee, please.
+: I'd like a coffee, please.
 
 I'd like a table for two.
-: I would like a table for two.
+: I'd like a table for two.
 
 I'd like to order, please.
-: I would like to order, please.
+: I'd like to order, please.
 
 I'd like to see the menu.
-: I would like to see the menu.
+: I'd like to see the menu.
 
 Would you like tea? Yes, please.
 : Would you like tea? Yes, please.
@@ -226,25 +226,25 @@ Would you like some milk? No, thank you.
 : Would you like some milk? No, thank you.
 
 What would you like? I'd like a tea, please.
-: What would you like? I would like a tea, please.
+: What would you like? I'd like a tea, please.
 
 Would you like to sit here? Yes, please.
 : Would you like to sit here? Yes, please.
 
 I'd like to pay, please.
-: I would like to pay, please.
+: I'd like to pay, please.
 
 Would you like a biscuit? No, thank you.
 : Would you like a biscuit? No, thank you.
 
 I'd like the soup, please.
-: I would like the soup, please.
+: I'd like the soup, please.
 
 Would you like to come for lunch? Yes, I'd like that.
-: Would you like to come for lunch? Yes, I would like that.
+: Would you like to come for lunch? Yes, I'd like that.
 
 I'd like a ticket to Brixton, please.
-: I would like a ticket to Brixton, please.
+: I'd like a ticket to Brixton, please.
 :::
 
 ## Summary

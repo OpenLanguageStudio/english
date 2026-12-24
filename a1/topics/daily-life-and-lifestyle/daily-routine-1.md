@@ -18,15 +18,15 @@ myst:
 
 | Singular | Plural |
 |---|---|
-| {stack}`the morning \| the first part of the day` | mornings |
-| {stack}`the afternoon \| the part of the day after lunch` | afternoons |
-| {stack}`the evening \| the part of the day before bed` | evenings |
-| {stack}`the night \| the time when it is dark` | nights |
-| {stack}`a shower \| you wash under water from above` | showers |
-| {stack}`a bed \| you sleep on it` | beds |
-| {stack}`work \| your job, or the place of your job`¹ | |
-| {stack}`an alarm \| a sound that wakes you up` | alarms |
-| {stack}`a bus \| a big red car for many people` | buses |
+| {stack}`the morning \| the morning` | mornings |
+| {stack}`the afternoon \| the afternoon` | afternoons |
+| {stack}`the evening \| the evening` | evenings |
+| {stack}`the night \| the night` | nights |
+| {stack}`a shower \| a shower` | showers |
+| {stack}`a bed \| a bed` | beds |
+| {stack}`work \| work`¹ | |
+| {stack}`an alarm \| an alarm` | alarms |
+| {stack}`a bus \| a bus` | buses |
 
 ¹ Only one form: some work, a lot of work.
 
@@ -34,16 +34,16 @@ myst:
 
 | Verb | He, she, it | -ing form |
 |---|---|---|
-| {stack}`get up \| leave your bed` | gets up | getting up |
-| {stack}`wake up \| stop sleeping` | wakes up | waking up |
-| {stack}`have \| take, as in have a shower` | has | having |
-| {stack}`go \| move to a place` | goes | going |
-| {stack}`come \| move to this place` | comes | coming |
-| {stack}`start \| begin` | starts | starting |
-| {stack}`finish \| stop at the end` | finishes | finishing |
-| {stack}`sleep \| rest with your eyes shut` | sleeps | sleeping |
-| {stack}`wash \| make clean with water` | washes | washing |
-| {stack}`watch \| look at a screen` | watches | watching |
+| {stack}`get up \| get up` | gets up | getting up |
+| {stack}`wake up \| wake up` | wakes up | waking up |
+| {stack}`have \| have` | has | having |
+| {stack}`go \| go` | goes | going |
+| {stack}`come \| come` | comes | coming |
+| {stack}`start \| start` | starts | starting |
+| {stack}`finish \| finish` | finishes | finishing |
+| {stack}`sleep \| sleep` | sleeps | sleeping |
+| {stack}`wash \| wash` | washes | washing |
+| {stack}`watch \| watch` | watches | watching |
 
 :::{audio-examples}
 :track: a1/topics/daily-routine-1
@@ -105,13 +105,13 @@ I come home at eight.
 : I come home at eight.
 
 I'm at my yoga class now.
-: I am at my yoga class now.
+: I'm at my yoga class now.
 
 I'm having a shower now.
-: I am having a shower now.
+: I'm having a shower now.
 
 I'm having breakfast now.
-: I am having breakfast now.
+: I'm having breakfast now.
 
 Then I go to work.
 : Then I go to work.
@@ -162,7 +162,7 @@ The office is quiet in the afternoon.
 : The office is quiet in the afternoon.
 
 I'm finishing my story now.
-: I am finishing my story now.
+: I'm finishing my story now.
 
 I go home in the evening.
 : I go home in the evening.
@@ -189,7 +189,7 @@ Josh watches football.
 : Josh watches football.
 
 He's watching a game now.
-: He is watching a game now.
+: He's watching a game now.
 
 She watches a film in the evening.
 : She watches a film in the evening.
@@ -204,7 +204,7 @@ Do you watch TV in bed?
 : Do you watch TV in bed?
 
 No, I don't.
-: No, I do not.
+: No, I don't.
 
 I go to bed at eleven.
 : I go to bed at eleven.

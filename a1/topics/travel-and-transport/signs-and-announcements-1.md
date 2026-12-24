@@ -17,18 +17,18 @@ myst:
 
 | Singular | Plural |
 |---|---|
-| {stack}`a sign \| words or a picture on a wall` | signs |
-| {stack}`an entrance \| the way in` | entrances |
-| {stack}`an exit \| the way out of a building` | exits |
-| {stack}`a way out \| the door you use to leave` | ways out |
-| {stack}`a toilet \| a small room with a toilet seat and a sink` | toilets¹ |
-| {stack}`a lift \| a small room that takes you up and down` | lifts² |
-| {stack}`stairs \| steps you walk up and down` | ³ |
-| {stack}`a gate \| a door in a fence or at a station` | gates |
-| {stack}`an announcement \| words you hear at a station or an airport` | announcements |
-| {stack}`a passenger \| a person on a bus, a train or a plane` | passengers |
-| {stack}`a delay \| a time when a train is late` | delays |
-| {stack}`a service \| one bus or train on the timetable` | services |
+| {stack}`a sign \| a sign` | signs |
+| {stack}`an entrance \| an entrance` | entrances |
+| {stack}`an exit \| an exit` | exits |
+| {stack}`a way out \| a way out` | ways out |
+| {stack}`a toilet \| a toilet` | toilets¹ |
+| {stack}`a lift \| a lift` | lifts² |
+| {stack}`stairs \| stairs` | ³ |
+| {stack}`a gate \| a gate` | gates |
+| {stack}`an announcement \| an announcement` | announcements |
+| {stack}`a passenger \| a passenger` | passengers |
+| {stack}`a delay \| a delay` | delays |
+| {stack}`a service \| a service` | services |
 
 ¹ American English: restroom.
 
@@ -40,20 +40,20 @@ myst:
 
 | Verb | He, she, it | -ing form |
 |---|---|---|
-| {stack}`push \| move a door away from you` | pushes | pushing |
-| {stack}`pull \| move a door towards you` | pulls | pulling |
-| {stack}`wait \| stay in a place for a train or a person` | waits | waiting |
-| {stack}`stand \| be on your feet` | stands | standing |
+| {stack}`push \| push` | pushes | pushing |
+| {stack}`pull \| pull` | pulls | pulling |
+| {stack}`wait \| wait` | waits | waiting |
+| {stack}`stand \| stand` | stands | standing |
 
 ### Adjectives
 
 | Adjective | Example |
 |---|---|
-| {stack}`open \| you can come in` | The café is {adj}`open` on Saturday. |
-| {stack}`closed \| you cannot come in` | The café is {adj}`closed` on Sunday. |
-| {stack}`free \| nobody is using it` | The toilet is {adj}`free` now. |
-| {stack}`late \| after the right time` | The train is {adj}`late` again. |
-| {stack}`delayed \| late, and not on time` | The bus is {adj}`delayed` today. |
+| {stack}`open \| open` | The café is {adj}`open` on Saturday. |
+| {stack}`closed \| closed` | The café is {adj}`closed` on Sunday. |
+| {stack}`free \| free` | The toilet is {adj}`free` now. |
+| {stack}`late \| late` | The train is {adj}`late` again. |
+| {stack}`delayed \| delayed` | The bus is {adj}`delayed` today. |
 
 :::{audio-examples}
 :track: a1/topics/signs-and-announcements-1
@@ -64,7 +64,7 @@ myst:
 :tags: signs, transport
 
 I'm an electrician.
-: I am an electrician.
+: I'm an electrician.
 
 I work in old houses and flats all over London.
 : I work in old houses and flats all over London.
@@ -76,7 +76,7 @@ I use a lot of stations.
 : I use a lot of stations.
 
 There's a sign at every station.
-: There is a sign at every station.
+: There's a sign at every station.
 
 The signs are big and clear.
 : The signs are big and clear.
@@ -101,7 +101,7 @@ In Manchester we say toilet too.
 
 
 There's a lift at this station.
-: There is a lift at this station.
+: There's a lift at this station.
 
 The lift is old.
 : The lift is old.
@@ -113,7 +113,7 @@ Is the lift working?
 : Is the lift working?
 
 Yes, it's working today.
-: Yes, it is working today.
+: Yes, it's working today.
 
 I have a heavy bag, so I take the lift.
 : I have a heavy bag, so I take the lift.
@@ -126,7 +126,7 @@ I take the stairs with my bag.
 : I take the stairs with my bag.
 
 I'm taking the stairs now.
-: I am taking the stairs now.
+: I'm taking the stairs now.
 
 The entrance is on a busy street.
 : The entrance is on a busy street.
@@ -150,7 +150,7 @@ A man is standing at the gate.
 : A man is standing at the gate.
 
 He's waiting for his wife.
-: He is waiting for his wife.
+: He's waiting for his wife.
 
 He stands there every day.
 : He stands there every day.
@@ -171,7 +171,7 @@ She pushes the door and goes in.
 : She pushes the door and goes in.
 
 She's pulling a big suitcase.
-: She is pulling a big suitcase.
+: She's pulling a big suitcase.
 
 The café is open on Saturday.
 : The café is open on Saturday.
@@ -183,7 +183,7 @@ Is the shop open now?
 : Is the shop open now?
 
 No, it's closed.
-: No, it is closed.
+: No, it's closed.
 
 The train is late again.
 : The train is late again.
@@ -192,10 +192,10 @@ I wait for the train.
 : I wait for the train.
 
 I'm waiting for my train now.
-: I am waiting for my train now.
+: I'm waiting for my train now.
 
 There's a delay on the Victoria line.
-: There is a delay on the Victoria line.
+: There's a delay on the Victoria line.
 
 Delays are boring.
 : Delays are boring.
@@ -210,13 +210,13 @@ My bus is delayed today.
 : My bus is delayed today.
 
 There's an announcement.
-: There is an announcement.
+: There's an announcement.
 
 Listen to the announcement.
 : Listen to the announcement.
 
 I hear the announcement, but I don't understand it.
-: I hear the announcement, but I do not understand it.
+: I hear the announcement, but I don't understand it.
 
 The announcement is not clear.
 : The announcement is not clear.
@@ -234,7 +234,7 @@ The next service is in ten minutes.
 : The next service is in ten minutes.
 
 My train is late today, so I'm late too.
-: My train is late today, so I am late too.
+: My train is late today, so I'm late too.
 
 :::
 

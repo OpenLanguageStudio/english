@@ -17,24 +17,24 @@ myst:
 
 | Singular | Plural |
 |---|---|
-| {stack}`a job \| the work you do for money` | jobs |
-| {stack}`work \| what you do in your job`¹ | |
-| {stack}`an office \| a room with desks and computers` | offices |
-| {stack}`a factory \| a big place that makes things` | factories |
-| {stack}`a company \| a business with people who work in it` | companies |
-| {stack}`a colleague \| a person you work with` | colleagues |
-| {stack}`a manager \| the person who runs a company or an office` | managers |
-| {stack}`a teacher \| a person who helps students learn` | teachers |
-| {stack}`a doctor \| a person who helps ill people` | doctors |
-| {stack}`a nurse \| a person who helps a doctor` | nurses |
-| {stack}`a pharmacist \| a person who gives you medicine` | pharmacists |
-| {stack}`a student \| a person who goes to school or college` | students |
-| {stack}`a driver \| a person who drives a bus or a van` | drivers |
-| {stack}`a waiter \| a man who brings food to your table` | waiters |
-| {stack}`a cook \| a person who makes food` | cooks |
-| {stack}`a cleaner \| a person who makes rooms clean` | cleaners |
-| {stack}`a builder \| a person who makes houses` | builders |
-| {stack}`an electrician \| a person who fits lights and wires` | electricians |
+| {stack}`a job \| a job` | jobs |
+| {stack}`work \| work`¹ | |
+| {stack}`an office \| an office` | offices |
+| {stack}`a factory \| a factory` | factories |
+| {stack}`a company \| a company` | companies |
+| {stack}`a colleague \| a colleague` | colleagues |
+| {stack}`a manager \| a manager` | managers |
+| {stack}`a teacher \| a teacher` | teachers |
+| {stack}`a doctor \| a doctor` | doctors |
+| {stack}`a nurse \| a nurse` | nurses |
+| {stack}`a pharmacist \| a pharmacist` | pharmacists |
+| {stack}`a student \| a student` | students |
+| {stack}`a driver \| a driver` | drivers |
+| {stack}`a waiter \| a waiter` | waiters |
+| {stack}`a cook \| a cook` | cooks |
+| {stack}`a cleaner \| a cleaner` | cleaners |
+| {stack}`a builder \| a builder` | builders |
+| {stack}`an electrician \| an electrician` | electricians |
 
 ¹ Only one form: I have a lot of work.
 
@@ -42,10 +42,10 @@ myst:
 
 | Verb | He, she, it | -ing form |
 |---|---|---|
-| {stack}`work \| have a job and do it` | works | working |
-| {stack}`start \| begin` | starts | starting |
-| {stack}`finish \| stop at the end` | finishes | finishing |
-| {stack}`help \| do something for a person` | helps | helping |
+| {stack}`work \| work` | works | working |
+| {stack}`start \| start` | starts | starting |
+| {stack}`finish \| finish` | finishes | finishing |
+| {stack}`help \| help` | helps | helping |
 
 :::{audio-examples}
 :track: a1/topics/work-1
@@ -56,11 +56,11 @@ myst:
 :tags: work
 
 I'm an electrician.
-: I am an electrician.
+: I'm an electrician.
 It's a good job.
-: It is a good job.
+: It's a good job.
 I've got my own small company.
-: I have my own small company.
+: I've got my own small company.
 My company is small.
 : My company is small.
 Big companies have a lot of offices.
@@ -74,11 +74,11 @@ I work with Andrei.
 Andrei is a carpenter.
 : Andrei is a carpenter.
 He's a colleague and a friend.
-: He is a colleague and a friend.
+: He's a colleague and a friend.
 Andrei's working on the windows today.
-: Andrei is working on the windows today.
+: Andrei's working on the windows today.
 I'm working in Lewisham today.
-: I am working in Lewisham today.
+: I'm working in Lewisham today.
 I have a lot of work this week.
 : I have a lot of work this week.
 Work is hard, but I like it.
@@ -94,9 +94,9 @@ My wife starts early too.
 She finishes at the surgery at six.
 : She finishes at the surgery at six.
 We're starting a new job today.
-: We are starting a new job today.
+: We're starting a new job today.
 She's finishing work now.
-: She is finishing work now.
+: She's finishing work now.
 My wife is a nurse.
 : My wife is a nurse.
 She works at a GP surgery.
@@ -110,7 +110,7 @@ I help Andrei with the lights.
 He helps me with the wood.
 : He helps me with the wood.
 I'm helping Andrei today.
-: I am helping Andrei today.
+: I'm helping Andrei today.
 Emeka is a pharmacist.
 : Emeka is a pharmacist.
 He has his own shop.
@@ -134,7 +134,7 @@ The manager of the office is a friendly woman.
 A manager runs a company.
 : A manager runs a company.
 I'm my own manager.
-: I am my own manager.
+: I'm my own manager.
 A friend from Manchester works in a factory.
 : A friend from Manchester works in a factory.
 Factories make things.
@@ -166,11 +166,11 @@ Electricians work with wires.
 Is Andrei a builder?
 : Is Andrei a builder?
 No, he's a carpenter.
-: No, he is a carpenter.
+: No, he's a carpenter.
 Do you work in an office?
 : Do you work in an office?
 No, I don't.
-: No, I do not.
+: No, I don't.
 Does Anjali work at a hospital?
 : Does Anjali work at a hospital?
 No, she works at a surgery.

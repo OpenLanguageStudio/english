@@ -23,11 +23,11 @@ Use *What time …?* for a time. Use *Are you open …?* for a day. Ask *Are you
 
 | Phrase | Notes |
 |---|---|
-| {stack}`What time do you open? \| When do you start?` | the question for the opening time |
-| {stack}`What time do you close? \| When do you finish?` | the question for the closing time |
-| {stack}`Are you open on Sunday? \| Can I come on Sunday?` | use any day of the week |
-| {stack}`When are you open? \| What days and times are you open?` | a general question |
-| {stack}`Is the surgery open today? \| Can I go to the surgery today?` | use *the shop*, *the bank* or *the pharmacy* in the same way |
+| {stack}`What time do you open? \| What time do you open?` | the question for the opening time |
+| {stack}`What time do you close? \| What time do you close?` | the question for the closing time |
+| {stack}`Are you open on Sunday? \| Are you open on Sunday?` | use any day of the week |
+| {stack}`When are you open? \| When are you open?` | a general question |
+| {stack}`Is the surgery open today? \| Is the surgery open today?` | use *the shop*, *the bank* or *the pharmacy* in the same way |
 
 :::{audio-examples}
 :track: a1/how-to/ask-about-opening-times
@@ -38,37 +38,37 @@ Use *What time …?* for a time. Use *Are you open …?* for a day. Ask *Are you
 :tags: time, shopping, days
 
 Excuse me, what time do you open?
-: Excuse me, when do you start?
+: Excuse me, what time do you open?
 
 What time do you close?
-: When do you finish?
+: What time do you close?
 
 What time do you open on Saturday?
-: When do you start on Saturday?
+: What time do you open on Saturday?
 
 When are you open?
-: What days and times are you open?
+: When are you open?
 
 Are you open on Sunday?
-: Can I come on Sunday?
+: Are you open on Sunday?
 
 Are you open on Saturday?
-: Can I come on Saturday?
+: Are you open on Saturday?
 
 Are you open on Monday?
-: Can I come on Monday?
+: Are you open on Monday?
 
 Are you open today?
-: Can I come today?
+: Are you open today?
 
 Is the shop open now?
-: Can I go in the shop now?
+: Is the shop open now?
 
 Is the surgery open today?
-: Can I go to the surgery today?
+: Is the surgery open today?
 
 What time do you close today?
-: When do you finish today?
+: What time do you close today?
 
 Thank you very much.
 : Thank you very much.
@@ -82,19 +82,19 @@ Opening hours on a door use short forms. They are one of many [signs](#a1-how-to
 
 | Phrase | Notes |
 |---|---|
-| {stack}`We open at nine. \| The shop starts at 9 o'clock.` | *at* with a time |
-| {stack}`We close at half past five. \| The shop finishes at 5.30.` | *half past five*: 5.30 |
-| {stack}`We're closed on Sunday. \| We are not open on Sunday.` | *on* with a day |
-| {stack}`Monday to Friday, nine to five. \| From Monday until Friday, 9 to 5.` | often said for the working week |
-| {stack}`Mon–Fri 9am–5.30pm \| Monday to Friday, nine in the morning to half past five` | on a door; the dash means *to* |
+| {stack}`We open at nine. \| We open at nine.` | *at* with a time |
+| {stack}`We close at half past five. \| We close at half past five.` | *half past five*: 5.30 |
+| {stack}`We're closed on Sunday. \| We're closed on Sunday.` | *on* with a day |
+| {stack}`Monday to Friday, nine to five. \| Monday to Friday, nine to five.` | often said for the working week |
+| {stack}`Mon–Fri 9am–5.30pm \| Mon–Fri 9am–5.30pm` | on a door; the dash means *to* |
 
 :::{ol-examples}
 :presenters: emeka
 We close at one on Saturday.
-: On Saturday, the shop finishes at 1 o'clock.
+: We close at one on Saturday.
 
 Yes, we're open on Saturday.
-: Yes, you can come on Saturday.
+: Yes, we're open on Saturday.
 :::
 
 :::{audio-examples}
@@ -106,46 +106,46 @@ Yes, we're open on Saturday.
 :tags: time, shopping, days
 
 We open at nine.
-: The shop starts at 9 o'clock.
+: We open at nine.
 
 We close at half past five.
-: The shop finishes at 5.30.
+: We close at half past five.
 
 We close at one on Saturday.
-: On Saturday, the shop finishes at 1 o'clock.
+: We close at one on Saturday.
 
 We're closed on Sunday.
-: We are not open on Sunday.
+: We're closed on Sunday.
 
 We're open Monday to Saturday.
-: We are open on six days, from Monday to Saturday.
+: We're open Monday to Saturday.
 
 Monday to Friday, nine to half past five.
-: From Monday until Friday, 9 to 5.30.
+: Monday to Friday, nine to half past five.
 
 On Saturday, nine to one.
-: On Saturday, we open at 9 and close at 1.
+: On Saturday, nine to one.
 
 We're open from nine to half past five.
-: We open at 9 and close at 5.30.
+: We're open from nine to half past five.
 
 We're open from nine in the morning.
-: We open at 9 o'clock in the morning.
+: We're open from nine in the morning.
 
 Sorry, we're closed on Sundays.
-: Sorry, we are not open on any Sunday.
+: Sorry, we're closed on Sundays.
 
 Yes, we're open today.
-: Yes, you can come today.
+: Yes, we're open today.
 
 No, we're closed today.
-: No, you cannot come today.
+: No, we're closed today.
 
 Yes, we're open on Saturday.
-: Yes, you can come on Saturday.
+: Yes, we're open on Saturday.
 
 Come back on Monday.
-: Please come again on Monday.
+: Come back on Monday.
 :::
 
 ## Summary

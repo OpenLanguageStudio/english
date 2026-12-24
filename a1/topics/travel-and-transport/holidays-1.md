@@ -17,19 +17,19 @@ myst:
 
 | Singular | Plural |
 |---|---|
-| {stack}`a holiday \| a time away from work or school` | holidays¹ |
-| {stack}`a trip \| a short journey to a place` | trips |
-| {stack}`a hotel \| a place with rooms where you sleep` | hotels |
-| {stack}`a beach \| sand next to the sea` | beaches |
-| {stack}`the sea \| the big water with salt` | seas |
-| {stack}`a mountain \| a very high hill` | mountains |
-| {stack}`a passport \| a small book that shows who you are` | passports |
-| {stack}`a suitcase \| a big bag for your clothes` | suitcases |
-| {stack}`an airport \| a place where planes start and stop` | airports |
-| {stack}`a postcard \| a card with a picture that you send` | postcards |
-| {stack}`a tourist \| a person who visits a place on holiday` | tourists |
-| {stack}`a map \| a picture of a place, with roads and rivers` | maps |
-| {stack}`a view \| what you see from a place` | views |
+| {stack}`a holiday \| a holiday` | holidays¹ |
+| {stack}`a trip \| a trip` | trips |
+| {stack}`a hotel \| a hotel` | hotels |
+| {stack}`a beach \| a beach` | beaches |
+| {stack}`the sea \| the sea` | seas |
+| {stack}`a mountain \| a mountain` | mountains |
+| {stack}`a passport \| a passport` | passports |
+| {stack}`a suitcase \| a suitcase` | suitcases |
+| {stack}`an airport \| an airport` | airports |
+| {stack}`a postcard \| a postcard` | postcards |
+| {stack}`a tourist \| a tourist` | tourists |
+| {stack}`a map \| a map` | maps |
+| {stack}`a view \| a view` | views |
 
 ¹ American English: vacation.
 
@@ -37,11 +37,11 @@ myst:
 
 | Verb | He, she, it | -ing form |
 |---|---|---|
-| {stack}`travel \| go to places far away` | travels | travelling² |
-| {stack}`visit \| go to see a person or a place` | visits | visiting |
-| {stack}`stay \| sleep in a place for some days` | stays | staying |
-| {stack}`fly \| go in a plane` | flies | flying |
-| {stack}`swim \| move in water` | swims | swimming |
+| {stack}`travel \| travel` | travels | travelling² |
+| {stack}`visit \| visit` | visits | visiting |
+| {stack}`stay \| stay` | stays | staying |
+| {stack}`fly \| fly` | flies | flying |
+| {stack}`swim \| swim` | swims | swimming |
 
 ² American English: traveling.
 
@@ -87,7 +87,7 @@ London is a good place for a holiday.
 : London is a good place for a holiday.
 
 On holiday I don't go to work.
-: On holiday I do not go to work.
+: On holiday I don't go to work.
 
 I have a holiday in August.
 : I have a holiday in August.
@@ -103,7 +103,7 @@ My mum travels with a big suitcase.
 : My mum travels with a big suitcase.
 
 She's looking for her suitcase now.
-: She is looking for her suitcase now.
+: She's looking for her suitcase now.
 
 My suitcase is small.
 : My suitcase is small.
@@ -124,19 +124,19 @@ My cousin swims very well.
 : My cousin swims very well.
 
 She's swimming now.
-: She is swimming now.
+: She's swimming now.
 
 Is the sea warm?
 : Is the sea warm?
 
 No, it isn't.
-: No, it is not.
+: No, it isn't.
 
 The view from the house is lovely.
 : The view from the house is lovely.
 
 There's a view of the sea from my window.
-: There is a view of the sea from my window.
+: There's a view of the sea from my window.
 
 I like a quiet beach.
 : I like a quiet beach.
@@ -190,7 +190,7 @@ A plane is flying over my house now.
 : A plane is flying over my house now.
 
 My uncle doesn't fly. He likes the train.
-: My uncle does not fly. He likes the train.
+: My uncle doesn't fly. He likes the train.
 
 I visit my uncle every summer.
 : I visit my uncle every summer.
@@ -202,7 +202,7 @@ He visits us in London at Christmas.
 : He visits us in London at Christmas.
 
 I'm travelling with my sister now.
-: I am travelling with my sister now.
+: I'm travelling with my sister now.
 
 We stay for a week.
 : We stay for a week.
@@ -211,19 +211,19 @@ She stays in my room.
 : She stays in my room.
 
 We're staying with my uncle.
-: We are staying with my uncle.
+: We're staying with my uncle.
 
 A trip to the sea is fun.
 : A trip to the sea is fun.
 
 It's a long trip.
-: It is a long trip.
+: It's a long trip.
 
 A mountain is high.
 : A mountain is high.
 
 I don't visit the mountains in winter.
-: I do not visit the mountains in winter.
+: I don't visit the mountains in winter.
 
 I love my holiday.
 : I love my holiday.

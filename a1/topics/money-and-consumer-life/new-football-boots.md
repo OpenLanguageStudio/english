@@ -26,33 +26,33 @@ Meera plays football on Sundays, so she and her mother Anjali look for new footb
 :tags: clothes, shopping
 
 meera: Mum, I'm looking for football boots. Where are they?
-: Mum, I want football boots. Where are they?
+: Mum, I'm looking for football boots. Where are they?
 anjali: Look, here. There are a lot.
-: Look, here. There are many.
+: Look, here. There are a lot.
 meera: Oh, I like the black ones.
-: Oh, I like the black boots.
+: Oh, I like the black ones.
 anjali: What size are you?
-: What is your size?
+: What size are you?
 meera: Five.
 : Five.
 
 anjali: Try them on.
-: Put them on your feet.
+: Try them on.
 meera: Hmm. They're small.
-: Hmm. They are small for my feet.
+: Hmm. They're small.
 anjali: Try a size six. Here you are.
-: Try size six. Here you are.
+: Try a size six. Here you are.
 meera: Oh yes, these are good!
 : Oh yes, these are good!
 
 meera: How much are they?
-: What is the price?
+: How much are they?
 anjali: Look at the label. Forty pounds.
-: Look at the label. It is £40.
+: Look at the label. Forty pounds.
 meera: OK. I'll take them.
-: OK. I want to buy them.
+: OK. I'll take them.
 anjali: Great. Let's go and pay.
-: Great. Let us go and pay.
+: Great. Let's go and pay.
 :::
 
 ## What to listen for

@@ -21,11 +21,11 @@ A postcard has only a few lines. Say the place, the [weather](#a1-how-to-talk-ab
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Greetings from …! \| Hello from …!` | the first line, with the place |
-| {stack}`We're in a … near … . \| We are in a … near … .` | where you stay |
+| {stack}`Greetings from …! \| Greetings from …!` | the first line, with the place |
+| {stack}`We're in a … near … . \| We're in a … near … .` | where you stay |
 | {stack}`The weather is … . \| The weather is … .` | add a word like *cold* or *sunny* |
-| {stack}`Right now we're … . \| Right now we are … .` | an *-ing* word: *sitting*, *eating* |
-| {stack}`Wish you were here! \| I would like you here with me.` | a fixed line, said at the end |
+| {stack}`Right now we're … . \| Right now we're … .` | an *-ing* word: *sitting*, *eating* |
+| {stack}`Wish you were here! \| Wish you were here!` | a fixed line, said at the end |
 
 ## Example: A weekend in Edinburgh
 
@@ -56,14 +56,14 @@ Love,
 Emily x
 : Hi Mum,
 
-: Hello from Edinburgh! We are in a small hotel near the castle. My friend Priya is with me.
+: Greetings from Edinburgh! We're in a small hotel near the castle. My friend Priya is with me.
 
-: The weather is cold and windy, but it is sunny. Right now we are sitting in a café, and Priya is reading. There is a market with old books, and I have got two books for you.
+: The weather is cold and windy, but it's sunny. Right now we're sitting in a café, and Priya is reading. There's a market with old books, and I've got two books for you.
 
-: I am back on Saturday night. See you on Sunday for lunch! I would like you here with me!
+: I'm back on Saturday night. See you on Sunday for lunch! Wish you were here!
 
 : Love,
-: Emily (x means a kiss)
+: Emily x
 :::
 
 ## Summary

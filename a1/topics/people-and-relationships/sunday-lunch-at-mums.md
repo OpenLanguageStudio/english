@@ -31,23 +31,23 @@ Emily brings her friend Andrei to Sunday lunch at her mum's house in Lewisham. S
 emily: Mum, this is my friend Andrei.
 : Mum, this is my friend Andrei.
 anna: Hello, Andrei. Pleased to meet you.
-: Hello, Andrei. I am happy to meet you.
+: Hello, Andrei. Pleased to meet you.
 andrei: Nice to meet you too.
-: I am happy to meet you too.
+: Nice to meet you too.
 
 anna: Come in. Where are you from, Andrei?
 : Come in. Where are you from, Andrei?
 andrei: I'm from Romania. I was born in Cluj.
-: I am from Romania. I was born in Cluj.
+: I'm from Romania. I was born in Cluj.
 andrei: And you, Anna? Where are you from?
 : And you, Anna? Where are you from?
 anna: I'm from Kraków, in Poland.
-: I am from Kraków, in Poland.
+: I'm from Kraków, in Poland.
 
 anna: What do you do, Andrei?
 : What do you do, Andrei?
 andrei: I'm a carpenter. I live in Walthamstow.
-: I am a carpenter. I live in Walthamstow.
+: I'm a carpenter. I live in Walthamstow.
 emily: Andrei does windows and floors.
 : Andrei does windows and floors.
 
@@ -56,9 +56,9 @@ anna: Sit down, please. The pierogi are on the table.
 anna: What do you think, Andrei?
 : What do you think, Andrei?
 andrei: I think they're great.
-: I think they are great.
+: I think they're great.
 emily: Me too!
-: I think they are great too!
+: Me too!
 
 andrei: Thank you, Anna. Goodbye.
 : Thank you, Anna. Goodbye.

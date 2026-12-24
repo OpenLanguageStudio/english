@@ -20,13 +20,13 @@ It has two parts: *am*, *is* or *are*, and the {term}`verb` with *-ing*. For the
 :::{ol-examples}
 :presenters: andrei
 I{verb}`'m` {verb}`working` in a house in Camden.
-: I am working in a house in Camden.
+: I{verb}`'m` {verb}`working` in a house in Camden.
 
 He{verb}`'s` {verb}`fixing` a window.
-: He is fixing a window.
+: He{verb}`'s` {verb}`fixing` a window.
 
 It{verb}`'s` {verb}`raining`.
-: It is raining.
+: It{verb}`'s` {verb}`raining`.
 :::
 
 ## How to conjugate
@@ -50,49 +50,49 @@ For most verbs, add *-ing*: *work*, *working*. If the verb ends in *-e*, drop th
 :tags: present continuous
 
 I'm working in a house in Camden.
-: I am working in a house in Camden.
+: I'm working in a house in Camden.
 
 You're working late.
-: You are working late.
+: You're working late.
 
 He's fixing a window.
-: He is fixing a window.
+: He's fixing a window.
 
 She's cleaning the floor.
-: She is cleaning the floor.
+: She's cleaning the floor.
 
 It's raining.
-: It is raining.
+: It's raining.
 
 We're working on an old house.
-: We are working on an old house.
+: We're working on an old house.
 
 You're making tea.
-: You are making tea.
+: You're making tea.
 
 They're fitting a new door.
-: They are fitting a new door.
+: They're fitting a new door.
 
 I'm not working today.
-: I am not working today.
+: I'm not working today.
 
 We aren't working on Sunday.
-: We are not working on Sunday.
+: We aren't working on Sunday.
 
 Mark is fixing the lights.
 : Mark is fixing the lights.
 
 I'm making tea.
-: I am making tea.
+: I'm making tea.
 
 I'm sitting in the van.
-: I am sitting in the van.
+: I'm sitting in the van.
 
 I'm waiting for Mark.
-: I am waiting for Mark.
+: I'm waiting for Mark.
 
 I'm having lunch.
-: I am having lunch.
+: I'm having lunch.
 
 The sun is shining.
 : The sun is shining.
@@ -105,13 +105,13 @@ For a question, put *am*, *is* or *are* before the {term}`subject`. The {term}`s
 :::{ol-examples}
 :presenters: emeka
 What {verb}`are` you doing? I{verb}`'m` checking the stock.
-: What are you doing? I am checking the stock.
+: What {verb}`are` you doing? I{verb}`'m` checking the stock.
 
 {verb}`Are` you working? Yes, I {verb}`am`.
-: Are you working? Yes, I am (working).
+: {verb}`Are` you working? Yes, I {verb}`am`.
 
 {verb}`Is` it raining? Yes, it {verb}`is`.
-: Is it raining? Yes, it is (raining).
+: {verb}`Is` it raining? Yes, it {verb}`is`.
 :::
 
 :::{admonition} Common mistakes
@@ -128,46 +128,46 @@ What {verb}`are` you doing? I{verb}`'m` checking the stock.
 :tags: present continuous, short answer
 
 What are you doing? I'm checking the stock.
-: What are you doing? I am checking the stock.
+: What are you doing? I'm checking the stock.
 
 Are you working? Yes, I am.
-: Are you working? Yes, I am (working).
+: Are you working? Yes, I am.
 
 Is he waiting? Yes, he is.
-: Is he waiting? Yes, he is (waiting).
+: Is he waiting? Yes, he is.
 
 Is she helping a customer? No, she isn't.
-: Is she helping a customer? No, she is not (helping a customer).
+: Is she helping a customer? No, she isn't.
 
 What is Ngozi doing? She's working at the hospital.
-: What is Ngozi doing? She is working at the hospital.
+: What is Ngozi doing? She's working at the hospital.
 
 Are you cooking? No, I'm not. I'm reading.
-: Are you cooking? No, I am not (cooking). I am reading.
+: Are you cooking? No, I'm not. I'm reading.
 
 Are they playing chess? Yes, they are.
-: Are they playing chess? Yes, they are (playing chess).
+: Are they playing chess? Yes, they are.
 
 What are they doing? They're waiting outside.
-: What are they doing? They are waiting outside.
+: What are they doing? They're waiting outside.
 
 Is it raining? Yes, it is.
-: Is it raining? Yes, it is (raining).
+: Is it raining? Yes, it is.
 
 What is he doing? He's making tea.
-: What is he doing? He is making tea.
+: What is he doing? He's making tea.
 
 Are we waiting? Yes, we are.
-: Are we waiting? Yes, we are (waiting).
+: Are we waiting? Yes, we are.
 
 Am I talking too fast? No, you aren't.
-: Am I talking too fast? No, you are not (talking too fast).
+: Am I talking too fast? No, you aren't.
 
 Are you walking home? Yes, I am.
-: Are you walking home? Yes, I am (walking home).
+: Are you walking home? Yes, I am.
 
 Where are you going? I'm going to the shop.
-: Where are you going? I am going to the shop.
+: Where are you going? I'm going to the shop.
 :::
 
 ## Summary

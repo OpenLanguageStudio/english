@@ -25,13 +25,13 @@ Numbers from 13 to 19 end in *-teen*. Tens such as 30 and 40 end in *-ty*. Say t
 
 | Phrase | Notes |
 |---|---|
-| {stack}`one, two, three … ten \| 1 to 10` | Learn these first. |
-| {stack}`eleven, twelve \| 11, 12` | No pattern. Learn them one by one. |
-| {stack}`thirteen … nineteen \| 13 to 19` | Ends in *-teen*. Stress on *-teen*: thir-TEEN. |
-| {stack}`twenty, thirty … ninety \| 20, 30 to 90` | Ends in *-ty*. Stress at the start: THIR-ty. |
-| {stack}`twenty-one, thirty-five \| 21, 35` | Say the tens, then the ones. |
-| {stack}`a hundred \| 100` | Also *one hundred*. |
-| {stack}`a hundred and five \| 105` | Add *and* after *hundred*. British English. |
+| {stack}`one, two, three … ten \| one, two, three … ten` | Learn these first. |
+| {stack}`eleven, twelve \| eleven, twelve` | No pattern. Learn them one by one. |
+| {stack}`thirteen … nineteen \| thirteen … nineteen` | Ends in *-teen*. Stress on *-teen*: thir-TEEN. |
+| {stack}`twenty, thirty … ninety \| twenty, thirty … ninety` | Ends in *-ty*. Stress at the start: THIR-ty. |
+| {stack}`twenty-one, thirty-five \| twenty-one, thirty-five` | Say the tens, then the ones. |
+| {stack}`a hundred \| a hundred` | Also *one hundred*. |
+| {stack}`a hundred and five \| a hundred and five` | Add *and* after *hundred*. British English. |
 
 :::{important}
 *Thirteen* and *thirty* sound close. Listen for the stress and the final *n* in *-teen*.
@@ -40,10 +40,10 @@ Numbers from 13 to 19 end in *-teen*. Tens such as 30 and 40 end in *-ty*. Say t
 :::{ol-examples}
 :presenters: tom
 Thirteen, thirty.
-: 13 and 30.
+: Thirteen, thirty.
 
 Fourteen, forty.
-: 14 and 40.
+: Fourteen, forty.
 :::
 
 :::{audio-examples}
@@ -55,61 +55,61 @@ Fourteen, forty.
 :tags: numbers
 
 One, two, three, four, five.
-: The numbers 1 to 5.
+: One, two, three, four, five.
 
 Six, seven, eight, nine, ten.
-: The numbers 6 to 10.
+: Six, seven, eight, nine, ten.
 
 Eleven, twelve.
-: The numbers 11 and 12.
+: Eleven, twelve.
 
 Thirteen, fourteen, fifteen.
-: The numbers 13 to 15.
+: Thirteen, fourteen, fifteen.
 
 Sixteen, seventeen, eighteen, nineteen.
-: The numbers 16 to 19.
+: Sixteen, seventeen, eighteen, nineteen.
 
 Twenty, thirty, forty, fifty.
-: The numbers 20, 30, 40 and 50.
+: Twenty, thirty, forty, fifty.
 
 Sixty, seventy, eighty, ninety.
-: The numbers 60, 70, 80 and 90.
+: Sixty, seventy, eighty, ninety.
 
 Thirteen, thirty.
-: 13 and 30.
+: Thirteen, thirty.
 
 Fourteen, forty.
-: 14 and 40.
+: Fourteen, forty.
 
 Fifteen, fifty.
-: 15 and 50.
+: Fifteen, fifty.
 
 Is that thirteen or thirty?
-: Is the number 13 or 30?
+: Is that thirteen or thirty?
 
 Twenty-one, twenty-two, twenty-three.
-: The numbers 21, 22 and 23.
+: Twenty-one, twenty-two, twenty-three.
 
 Thirty-five.
-: 35.
+: Thirty-five.
 
 Sixty-eight.
-: 68.
+: Sixty-eight.
 
 Ninety-nine.
-: 99.
+: Ninety-nine.
 
 A hundred.
-: 100.
+: A hundred.
 
 A hundred and five.
-: 105.
+: A hundred and five.
 
 I'm twenty-five.
-: I am 25 years old.
+: I'm twenty-five.
 
 How old are you?
-: What is your age?
+: How old are you?
 :::
 
 ## Asking *how many*
@@ -118,10 +118,10 @@ How old are you?
 
 | Phrase | Notes |
 |---|---|
-| {stack}`How many … are there? \| What is the number of …?` | For things you can count. Use a plural noun. |
-| {stack}`There are … \| The number is …` | The usual answer. *There are ten players.* |
-| {stack}`How many brothers have you got? \| What number of brothers do you have?` | Answer with a number: *Two.* |
-| {stack}`How many stops? \| What is the number of stops?` | A short question is fine. |
+| {stack}`How many … are there? \| How many … are there?` | For things you can count. Use a plural noun. |
+| {stack}`There are … \| There are …` | The usual answer. *There are ten players.* |
+| {stack}`How many brothers have you got? \| How many brothers have you got?` | Answer with a number: *Two.* |
+| {stack}`How many stops? \| How many stops?` | A short question is fine. |
 
 :::{audio-examples}
 :track: a1/how-to/count-and-give-numbers-how-many
@@ -132,40 +132,40 @@ How old are you?
 :tags: numbers
 
 How many players are there?
-: What is the number of players?
+: How many players are there?
 
 There are ten players.
-: The number of players is ten.
+: There are ten players.
 
 How many people are there in your team?
-: What is the number of people in your team?
+: How many people are there in your team?
 
 There are twelve.
-: The number is twelve.
+: There are twelve.
 
 How many brothers have you got?
-: What number of brothers do you have?
+: How many brothers have you got?
 
 None. I've got one sister.
-: I have no brothers. I have one sister.
+: None. I've got one sister.
 
 How many stops are there?
-: What is the number of stops?
+: How many stops are there?
 
 There are four.
-: The number is four.
+: There are four.
 
 How many days are there in a week?
-: What is the number of days in a week?
+: How many days are there in a week?
 
 There are seven.
-: The number is seven.
+: There are seven.
 
 How many minutes are there in an hour?
-: What is the number of minutes in an hour?
+: How many minutes are there in an hour?
 
 There are sixty.
-: The number is sixty.
+: There are sixty.
 :::
 
 (a1-how-to-count-and-give-numbers-phone)=
@@ -175,10 +175,10 @@ Say a phone number in English digit by digit, in small groups. Say *oh* for 0. S
 
 | Phrase | Notes |
 |---|---|
-| {stack}`What's your phone number? \| What is your phone number?` | Also *What's your number?* |
-| {stack}`It's oh seven seven … \| It is 077 …` | Say each digit. *Oh* is 0. |
-| {stack}`double four \| 44` | Say *double* for two numbers the same. |
-| {stack}`Can you say that again? \| Please say that one more time.` | Ask it when a number is hard to catch. More in [Say you don't understand](#a1-how-to-say-you-dont-understand). |
+| {stack}`What's your phone number? \| What's your phone number?` | Also *What's your number?* |
+| {stack}`It's oh seven seven … \| It's oh seven seven …` | Say each digit. *Oh* is 0. |
+| {stack}`double four \| double four` | Say *double* for two numbers the same. |
+| {stack}`Can you say that again? \| Can you say that again?` | Ask it when a number is hard to catch. More in [Say you don't understand](#a1-how-to-say-you-dont-understand). |
 
 :::{audio-examples}
 :track: a1/how-to/count-and-give-numbers-phone
@@ -189,40 +189,40 @@ Say a phone number in English digit by digit, in small groups. Say *oh* for 0. S
 :tags: numbers, phone
 
 What's your phone number?
-: What is your phone number?
+: What's your phone number?
 
 It's oh seven seven double oh, nine double oh, one two three.
-: It is 07700 900123.
+: It's oh seven seven double oh, nine double oh, one two three.
 
 Is that double oh?
-: Is it two zeros?
+: Is that double oh?
 
 Yes, double oh.
-: Yes, two zeros.
+: Yes, double oh.
 
 Can you say that again, please?
-: Please say that one more time.
+: Can you say that again, please?
 
 Mine is oh seven seven double oh, nine double oh, double four two.
-: My number is 07700 900442.
+: Mine is oh seven seven double oh, nine double oh, double four two.
 
 Nine double oh, double four two.
-: 900 442.
+: Nine double oh, double four two.
 
 Is it double four or four five?
-: Is it 44 or 45?
+: Is it double four or four five?
 
 Double four.
-: 44.
+: Double four.
 
 What's your number?
-: What is your phone number?
+: What's your number?
 
 Let me say it again: oh seven seven double oh.
-: Let me say it again: 07700.
+: Let me say it again: oh seven seven double oh.
 
 Thanks, I've got it.
-: Thank you. I have it.
+: Thanks, I've got it.
 :::
 
 ## Summary

@@ -22,12 +22,12 @@ Shout *Help!* first. Then say what is needed. *Call an ambulance!* is an [impera
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Help! \| Please help me!` | shout it; people come to you |
-| {stack}`Call an ambulance! \| Phone for an ambulance!` | for a person who is ill or hurt |
-| {stack}`Call the police! \| Phone the police!` | for crime or danger |
-| {stack}`Someone is hurt. \| A person is hurt.` | say it to people near you, or to the operator |
-| {stack}`There's a fire. \| There is a fire.` | *fire* is the word for burning; say it loudly |
-| {stack}`Are you OK? \| Are you all right?` | ask the person who needs help |
+| {stack}`Help! \| Help!` | shout it; people come to you |
+| {stack}`Call an ambulance! \| Call an ambulance!` | for a person who is ill or hurt |
+| {stack}`Call the police! \| Call the police!` | for crime or danger |
+| {stack}`Someone is hurt. \| Someone is hurt.` | say it to people near you, or to the operator |
+| {stack}`There's a fire. \| There's a fire.` | *fire* is the word for burning; say it loudly |
+| {stack}`Are you OK? \| Are you OK?` | ask the person who needs help |
 
 :::{audio-examples}
 :track: a1/how-to/get-help-in-an-emergency
@@ -38,43 +38,43 @@ Shout *Help!* first. Then say what is needed. *Call an ambulance!* is an [impera
 :tags: emergencies, health
 
 Help!
-: Please help me!
+: Help!
 
 Please help me!
 : Please help me!
 
 Someone is hurt.
-: A person is hurt.
+: Someone is hurt.
 
 Call an ambulance!
-: Phone for an ambulance!
+: Call an ambulance!
 
 Call the police!
-: Phone the police!
+: Call the police!
 
 There's a fire!
-: There is a fire!
+: There's a fire!
 
 Call 999!
-: Phone 999, the emergency number.
+: Call 999!
 
 Are you OK?
-: Are you all right?
+: Are you OK?
 
 Don't move.
-: Stay where you are.
+: Don't move.
 
 She's on the ground.
-: She is on the floor outside.
+: She's on the ground.
 
 She can't get up.
-: She cannot stand up.
+: She can't get up.
 
 Her leg hurts.
-: Her leg is in pain.
+: Her leg hurts.
 
 Stay here, please.
-: Please do not go away.
+: Stay here, please.
 :::
 
 ## Emergency calls
@@ -83,22 +83,22 @@ Call 999 in the UK for an ambulance, the police or the fire brigade. The operato
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Which service? \| Do you need an ambulance, the police or the fire brigade?` | the operator's first question |
-| {stack}`Ambulance, please. \| I need an ambulance, please.` | you can also say *Police, please.* or *Fire, please.* |
-| {stack}`What's the address? \| Where are you?` | answer with *The address is …* or *My address is …* |
-| {stack}`What's the postcode? \| What are the letters and numbers of the postcode?` | say it letter by letter and number by number |
-| {stack}`What's your phone number? \| What is your phone number?` | answer with *My number is …* |
+| {stack}`Which service? \| Which service?` | the operator's first question |
+| {stack}`Ambulance, please. \| Ambulance, please.` | you can also say *Police, please.* or *Fire, please.* |
+| {stack}`What's the address? \| What's the address?` | answer with *The address is …* or *My address is …* |
+| {stack}`What's the postcode? \| What's the postcode?` | say it letter by letter and number by number |
+| {stack}`What's your phone number? \| What's your phone number?` | answer with *My number is …* |
 | {stack}`Is she breathing? \| Is she breathing?` | you only need to understand it, then say *Yes* or *No* |
-| {stack}`She can't get up. \| She cannot stand up.` | say what you see now, in the present |
-| {stack}`Her leg hurts. \| Her leg is in pain.` | name the body part that hurts |
+| {stack}`She can't get up. \| She can't get up.` | say what you see now, in the present |
+| {stack}`Her leg hurts. \| Her leg hurts.` | name the body part that hurts |
 
 :::{ol-examples}
 :presenters: anjali
 The address is 14 Elm Road, Catford.
-: I am at 14 Elm Road, Catford.
+: The address is 14 Elm Road, Catford.
 
 The postcode is SE6 1AB.
-: The postcode is S, E, six, one, A, B.
+: The postcode is SE6 1AB.
 :::
 
 :::{culture-note}
@@ -114,52 +114,52 @@ In the UK, 999 is for emergencies. For urgent help that is not an emergency, peo
 :tags: emergencies, health
 
 Which service?
-: Do you need an ambulance, the police or the fire brigade?
+: Which service?
 
 Ambulance, please.
-: I need an ambulance, please.
+: Ambulance, please.
 
 Police, please.
-: I need the police, please.
+: Police, please.
 
 Fire, please.
-: I need the fire brigade, please.
+: Fire, please.
 
 What's the address?
-: Where are you?
+: What's the address?
 
 The address is 14 Elm Road, Catford.
-: I am at 14 Elm Road, Catford.
+: The address is 14 Elm Road, Catford.
 
 What's the postcode?
-: What are the letters and numbers of the postcode?
+: What's the postcode?
 
 The postcode is SE6 1AB.
-: The postcode is S, E, six, one, A, B.
+: The postcode is SE6 1AB.
 
 What's your phone number?
-: What is your phone number?
+: What's your phone number?
 
 My number is oh seven seven double oh, nine double oh, five eight two.
-: My phone number is 07700 900582.
+: My number is oh seven seven double oh, nine double oh, five eight two.
 
 Is she breathing?
 : Is she breathing?
 
 Yes, she's breathing.
-: Yes, she is breathing.
+: Yes, she's breathing.
 
 She's on the ground.
-: She is on the floor outside.
+: She's on the ground.
 
 She can't get up.
-: She cannot stand up.
+: She can't get up.
 
 Her leg hurts.
-: Her leg is in pain.
+: Her leg hurts.
 
 I'm with her now.
-: I am next to her now.
+: I'm with her now.
 :::
 
 ## Summary

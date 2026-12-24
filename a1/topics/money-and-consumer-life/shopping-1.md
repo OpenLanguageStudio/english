@@ -18,20 +18,20 @@ myst:
 
 | Singular | Plural |
 |---|---|
-| {stack}`a shop \| a place where you buy things` | shops |
-| {stack}`a supermarket \| a big shop for food` | supermarkets |
-| {stack}`a market \| a place with many small shops outside` | markets |
-| {stack}`a price \| the money you pay for a thing` | prices |
-| {stack}`money \| coins and notes, for buying things`¹ | |
-| {stack}`a pound \| one hundred pence, £1` | pounds |
-| {stack}`a penny \| the smallest coin, 1p`² | pence |
-| {stack}`cash \| coins and notes in your hand`¹ | |
-| {stack}`a card \| a small plastic card for paying` | cards |
-| {stack}`a receipt \| the paper with the things you buy` | receipts |
-| {stack}`a bag \| you put your shopping in it` | bags |
-| {stack}`a basket \| you carry it in a shop` | baskets |
-| {stack}`a checkout \| the place where you pay` | checkouts |
-| {stack}`a queue \| people waiting one behind the other`³ | queues |
+| {stack}`a shop \| a shop` | shops |
+| {stack}`a supermarket \| a supermarket` | supermarkets |
+| {stack}`a market \| a market` | markets |
+| {stack}`a price \| a price` | prices |
+| {stack}`money \| money`¹ | |
+| {stack}`a pound \| a pound` | pounds |
+| {stack}`a penny \| a penny`² | pence |
+| {stack}`cash \| cash`¹ | |
+| {stack}`a card \| a card` | cards |
+| {stack}`a receipt \| a receipt` | receipts |
+| {stack}`a bag \| a bag` | bags |
+| {stack}`a basket \| a basket` | baskets |
+| {stack}`a checkout \| a checkout` | checkouts |
+| {stack}`a queue \| a queue`³ | queues |
 
 ¹ Only one form: some money, some cash.
 
@@ -43,17 +43,17 @@ myst:
 
 | Verb | He, she, it | -ing form |
 |---|---|---|
-| {stack}`buy \| give money and get a thing` | buys | buying |
-| {stack}`pay \| give money for a thing` | pays | paying |
-| {stack}`cost \| have a price` | costs | costing |
-| {stack}`sell \| give a thing and get money` | sells | selling |
+| {stack}`buy \| buy` | buys | buying |
+| {stack}`pay \| pay` | pays | paying |
+| {stack}`cost \| cost` | costs | costing |
+| {stack}`sell \| sell` | sells | selling |
 
 ### Adjectives
 
 | Adjective | Example |
 |---|---|
-| {stack}`cheap \| not much money` | The bananas are {adj}`cheap` at the market. |
-| {stack}`expensive \| a lot of money` | A house in London is {adj}`expensive`. |
+| {stack}`cheap \| cheap` | The bananas are {adj}`cheap` at the market. |
+| {stack}`expensive \| expensive` | A house in London is {adj}`expensive`. |
 
 :::{audio-examples}
 :track: a1/topics/shopping-1
@@ -88,10 +88,10 @@ The queue at the checkout is long today.
 : The queue at the checkout is long today.
 
 I'm waiting in the queue now.
-: I am waiting in the queue now.
+: I'm waiting in the queue now.
 
 I haven't got a bag with me.
-: I have not got a bag with me.
+: I haven't got a bag with me.
 
 So I buy a bag at the checkout.
 : So I buy a bag at the checkout.
@@ -106,7 +106,7 @@ Do you pay in cash or by card?
 : Do you pay in cash or by card?
 
 By card. It's quick.
-: By card. It is quick.
+: By card. It's quick.
 
 I get a receipt at the checkout.
 : I get a receipt at the checkout.
@@ -127,7 +127,7 @@ He sells old books and new books.
 : He sells old books and new books.
 
 He doesn't sell clothes.
-: He does not sell clothes.
+: He doesn't sell clothes.
 
 She sells flowers at the next shop.
 : She sells flowers at the next shop.
@@ -136,7 +136,7 @@ The books are cheap.
 : The books are cheap.
 
 A good old book isn't expensive.
-: A good old book is not expensive.
+: A good old book isn't expensive.
 
 This book costs three pounds.
 : This book costs three pounds.
@@ -169,13 +169,13 @@ She buys fruit at the supermarket.
 : She buys fruit at the supermarket.
 
 I'm buying a book now.
-: I am buying a book now.
+: I'm buying a book now.
 
 He's paying with cash.
-: He is paying with cash.
+: He's paying with cash.
 
 She's paying by card.
-: She is paying by card.
+: She's paying by card.
 
 The shop is selling postcards.
 : The shop is selling postcards.
@@ -190,22 +190,22 @@ Is it cheap?
 : Is it cheap?
 
 No, it's expensive.
-: No, it is expensive.
+: No, it's expensive.
 
 This shop is expensive. I don't buy things here.
-: This shop is expensive. I do not buy things here.
+: This shop is expensive. I don't buy things here.
 
 I haven't got any cash today.
-: I have not got any cash today.
+: I haven't got any cash today.
 
 Have you got any money?
 : Have you got any money?
 
 Yes, I've got some money in my bag.
-: Yes, I have got some money in my bag.
+: Yes, I've got some money in my bag.
 
 I haven't got any money in my bag.
-: I have not got any money in my bag.
+: I haven't got any money in my bag.
 
 My money is in my purse.
 : My money is in my purse.
@@ -214,7 +214,7 @@ I keep my card in my phone case.
 : I keep my card in my phone case.
 
 Don't forget your card.
-: Do not forget your card.
+: Don't forget your card.
 
 There are a lot of shops on my street.
 : There are a lot of shops on my street.
@@ -232,7 +232,7 @@ He sells old books and maps.
 : He sells old books and maps.
 
 My mum doesn't like big supermarkets.
-: My mum does not like big supermarkets.
+: My mum doesn't like big supermarkets.
 
 She goes to the market on Sunday.
 : She goes to the market on Sunday.

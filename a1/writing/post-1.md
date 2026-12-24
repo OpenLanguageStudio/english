@@ -21,11 +21,11 @@ A post with a photo says where the writer is and what the writer is doing now. F
 
 | Phrase | Notes |
 |---|---|
-| {stack}`I'm at … with … . \| I am at … with … .` | the place and the people |
-| {stack}`We're …ing. \| We are …ing.` | what you do now: *We're skating.* |
-| {stack}`I love … ! \| I like … very much!` | one thing you like |
-| {stack}`Come with us next time! \| Please come with us next time.` | the reply to a friend |
-| {stack}`Thanks! \| Thank you!` | the reply to a nice comment |
+| {stack}`I'm at … with … . \| I'm at … with … .` | the place and the people |
+| {stack}`We're …ing. \| We're …ing.` | what you do now: *We're skating.* |
+| {stack}`I love … ! \| I love … !` | one thing you like |
+| {stack}`Come with us next time! \| Come with us next time!` | the reply to a friend |
+| {stack}`Thanks! \| Thanks!` | the reply to a nice comment |
 
 ## Example: Saturday on the South Bank
 

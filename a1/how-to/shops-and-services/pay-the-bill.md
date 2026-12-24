@@ -27,20 +27,20 @@ With *Can we pay separately?*, each person pays alone. With *Can we pay together
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Could we have the bill, please? \| Can we have the bill, please?` | the politest way to ask |
-| {stack}`Can I have the bill, please? \| I would like the bill, please.` | American English: *the check* |
-| {stack}`Can we pay separately? \| Can each person pay alone?` | each person pays their own food |
-| {stack}`Can we pay together? \| Can one person pay for all of us?` | one bill for the table |
-| {stack}`Can I pay by card? \| Can I pay with my card?` | you can also say *Can I pay in cash?* |
-| {stack}`Can I pay at the bar? \| Can I pay at the bar, please?` | in many pubs you pay at the bar |
+| {stack}`Could we have the bill, please? \| Could we have the bill, please?` | the politest way to ask |
+| {stack}`Can I have the bill, please? \| Can I have the bill, please?` | American English: *the check* |
+| {stack}`Can we pay separately? \| Can we pay separately?` | each person pays their own food |
+| {stack}`Can we pay together? \| Can we pay together?` | one bill for the table |
+| {stack}`Can I pay by card? \| Can I pay by card?` | you can also say *Can I pay in cash?* |
+| {stack}`Can I pay at the bar? \| Can I pay at the bar?` | in many pubs you pay at the bar |
 
 :::{ol-examples}
 :presenters: ben
 Can we have the check, please?
-: Can we have the bill, please? (American English)
+: Can we have the check, please?
 
 Could we have the bill, please?
-: Can we have the bill, please?
+: Could we have the bill, please?
 :::
 
 :::{audio-examples}
@@ -52,43 +52,43 @@ Could we have the bill, please?
 :tags: money, ordering food, politeness
 
 Could we have the bill, please?
-: Can we have the bill, please?
+: Could we have the bill, please?
 
 Can I have the bill, please?
-: I would like the bill, please.
+: Can I have the bill, please?
 
 Can we have the check, please?
-: Can we have the bill, please? (American English)
+: Can we have the check, please?
 
 Sorry, the bill, please.
-: Sorry, can we have the bill, please?
+: Sorry, the bill, please.
 
 Can we pay separately?
-: Can each person pay alone?
+: Can we pay separately?
 
 Can we pay together?
-: Can one person pay for all of us?
+: Can we pay together?
 
 We'd like to pay separately, please.
-: We would like to pay separately, please.
+: We'd like to pay separately, please.
 
 Can we pay together, please?
-: Can one person pay for all of us, please?
+: Can we pay together, please?
 
 Can I pay by card?
-: Can I pay with my card?
+: Can I pay by card?
 
 Can I pay in cash?
-: Can I pay with notes and coins?
+: Can I pay in cash?
 
 Can I pay by card here?
-: Can I pay with my card in this place?
+: Can I pay by card here?
 
 Can I pay at the bar?
-: Can I pay at the bar, please?
+: Can I pay at the bar?
 
 How much is it?
-: What is the price?
+: How much is it?
 
 Thank you very much.
 : Thank you very much.
@@ -100,9 +100,9 @@ Here *service* means a tip on the bill. Ask *Is service included?* before paying
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Is service included? \| Is the tip already on the bill?` | *service*: a tip on the bill |
-| {stack}`Keep the change. \| You can keep the small money I get back.` | say it when you give more money than the price |
-| {stack}`That's for you. \| This money is a present for you.` | a kind way to give a tip |
+| {stack}`Is service included? \| Is service included?` | *service*: a tip on the bill |
+| {stack}`Keep the change. \| Keep the change.` | say it when you give more money than the price |
+| {stack}`That's for you. \| That's for you.` | a kind way to give a tip |
 
 :::{culture-note}
 In restaurants, a tip of about 10 to 12.5 percent is often usual. Check the bill first: service is sometimes already on it. In pubs and at counters, people usually do not tip.
@@ -117,40 +117,40 @@ In restaurants, a tip of about 10 to 12.5 percent is often usual. Check the bill
 :tags: money, politeness
 
 Is service included?
-: Is the tip already on the bill?
+: Is service included?
 
 Is service included in the bill?
-: Is the tip already on the bill?
+: Is service included in the bill?
 
 Is there a service charge?
-: Is there an extra payment for the staff?
+: Is there a service charge?
 
 Could I have a receipt, please?
-: Please give me a paper with the price.
+: Could I have a receipt, please?
 
 Here you are.
-: Take this, please.
+: Here you are.
 
 Keep the change.
-: You can keep the small money I get back.
+: Keep the change.
 
 No, keep the change, thanks.
-: You can keep the small money, thank you.
+: No, keep the change, thanks.
 
 That's for you.
-: This money is a present for you.
+: That's for you.
 
 That's for you, thank you.
-: This money is a present for you. Thank you.
+: That's for you, thank you.
 
 Thank you very much.
 : Thank you very much.
 
 Cheers.
-: Thank you. (British, casual)
+: Cheers.
 
 Have a nice day.
-: I hope your day is good.
+: Have a nice day.
 :::
 
 ## Staff questions
@@ -159,10 +159,10 @@ Staff ask about the way to pay. Answer with *Card, please.* or *Cash, please.* T
 
 | Phrase | Notes |
 |---|---|
-| {stack}`How would you like to pay? \| How do you want to pay?` | answer *Card, please.* |
-| {stack}`Card or cash? \| Do you pay with a card or with notes and coins?` | *cash*: notes and coins |
-| {stack}`Tap your card here. \| Touch your card on the machine.` | this is contactless payment |
-| {stack}`Would you like a receipt? \| Do you want a paper with the price?` | a *receipt* shows what you paid |
+| {stack}`How would you like to pay? \| How would you like to pay?` | answer *Card, please.* |
+| {stack}`Card or cash? \| Card or cash?` | *cash*: notes and coins |
+| {stack}`Tap your card here. \| Tap your card here.` | this is contactless payment |
+| {stack}`Would you like a receipt? \| Would you like a receipt?` | a *receipt* shows what you paid |
 
 :::{audio-examples}
 :track: a1/how-to/pay-the-bill-staff
@@ -173,40 +173,40 @@ Staff ask about the way to pay. Answer with *Card, please.* or *Cash, please.* T
 :tags: money, ordering food
 
 Here's your bill.
-: This is the paper with the price.
+: Here's your bill.
 
 That's twelve pounds fifty.
-: The price is twelve pounds and fifty pence.
+: That's twelve pounds fifty.
 
 How would you like to pay?
-: How do you want to pay?
+: How would you like to pay?
 
 Card or cash?
-: Do you pay with a card or with notes and coins?
+: Card or cash?
 
 Card, please.
-: I want to pay with a card, please.
+: Card, please.
 
 Cash, please.
-: I want to pay with cash, please.
+: Cash, please.
 
 Tap your card here.
-: Touch your card on the machine.
+: Tap your card here.
 
 Together or separately?
-: One bill or one for each person?
+: Together or separately?
 
 Would you like a receipt?
-: Do you want a paper with the price?
+: Would you like a receipt?
 
 Yes, please.
-: Yes, I would like that.
+: Yes, please.
 
 No, thanks.
-: No, I do not want that.
+: No, thanks.
 
 Thanks, see you soon.
-: Thank you, goodbye for now.
+: Thanks, see you soon.
 :::
 
 ## Summary

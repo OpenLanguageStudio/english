@@ -25,10 +25,10 @@ The subject comes first. It is the person or thing that does the action. The ver
 :::{ol-examples}
 :presenters: tom
 Anna {verb}`likes` tea.
-: Anna likes tea.
+: Anna {verb}`likes` tea.
 
 She {verb}`reads` a book.
-: She reads a book.
+: She {verb}`reads` a book.
 :::
 
 :::{audio-examples}
@@ -90,7 +90,7 @@ Read more about [*it*](#a1-grammar-small-words-personal-pronouns).
 :::{ol-examples}
 :presenters: anna
 {pronoun}`It's` very nice.
-: It is very nice.
+: {pronoun}`It's` very nice.
 :::
 
 :::{audio-examples}
@@ -101,40 +101,40 @@ Read more about [*it*](#a1-grammar-small-words-personal-pronouns).
 :tags: word order, pronoun
 
 It's very nice.
-: It is very nice.
+: It's very nice.
 
 It's cold today.
-: It is cold today.
+: It's cold today.
 
 It's nine o'clock.
-: It is nine o'clock.
+: It's nine o'clock.
 
 It's late.
-: It is late.
+: It's late.
 
 It's Monday.
-: It is Monday.
+: It's Monday.
 
 It's a big school.
-: It is a big school.
+: It's a big school.
 
 It's raining.
-: It is raining.
+: It's raining.
 
 It's time for lunch.
-: It is time for lunch.
+: It's time for lunch.
 
 It's my birthday.
-: It is my birthday.
+: It's my birthday.
 
 It's far from here.
-: It is far from here.
+: It's far from here.
 
 It's a lovely day.
-: It is a lovely day.
+: It's a lovely day.
 
 It's quiet in the classroom.
-: It is quiet in the classroom.
+: It's quiet in the classroom.
 :::
 
 ## Place before time
@@ -144,7 +144,7 @@ At the end of a sentence, the place comes before the time.
 :::{ol-examples}
 :presenters: mark
 I go to work {adv}`at eight`.
-: I go to work at eight.
+: I go to work {adv}`at eight`.
 :::
 
 :::{audio-examples}

@@ -23,11 +23,11 @@ Name a thing with *I'm looking for …*. Staff often ask *Can I help you?* Only 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`I'm looking for … \| I want to find …` | polite and common |
-| {stack}`Have you got …? \| Is there … in this shop?` | also *Do you sell …?* |
-| {stack}`Where can I find …? \| Where is …?` | ask this in a big shop |
-| {stack}`Can I help you? \| Do you need help?` | staff say this; answer *I'm just looking, thanks.* |
-| {stack}`It's over there. \| It is in that place.` | staff also say *It's in aisle 4.* (*aisle*: a path between shelves) |
+| {stack}`I'm looking for … \| I'm looking for …` | polite and common |
+| {stack}`Have you got …? \| Have you got …?` | also *Do you sell …?* |
+| {stack}`Where can I find …? \| Where can I find …?` | ask this in a big shop |
+| {stack}`Can I help you? \| Can I help you?` | staff say this; answer *I'm just looking, thanks.* |
+| {stack}`It's over there. \| It's over there.` | staff also say *It's in aisle 4.* (*aisle*: a path between shelves) |
 
 British English says *shop*. American English says *store*. A British *queue* is an American *line*.
 
@@ -40,43 +40,43 @@ British English says *shop*. American English says *store*. A British *queue* is
 :tags: shopping, politeness
 
 Excuse me, I'm looking for a phone case.
-: Excuse me, I want to find a phone case.
+: Excuse me, I'm looking for a phone case.
 
 I'm looking for a pair of socks.
-: I want to find a pair of socks.
+: I'm looking for a pair of socks.
 
 Have you got any milk?
-: Is there milk in this shop?
+: Have you got any milk?
 
 Have you got this in black?
-: Do you have this in black?
+: Have you got this in black?
 
 Do you sell batteries?
-: Can I buy batteries here?
+: Do you sell batteries?
 
 Do you sell stamps?
-: Can I buy stamps here?
+: Do you sell stamps?
 
 Where can I find the bread?
-: Where is the bread?
+: Where can I find the bread?
 
 Where can I find the toilets?
-: Where are the toilets?
+: Where can I find the toilets?
 
 Excuse me, where can I find the cough sweets?
-: Excuse me, where are the cough sweets?
+: Excuse me, where can I find the cough sweets?
 
 Can I help you?
-: Do you need help?
+: Can I help you?
 
 I'm just looking, thanks.
-: I only want to look, thank you.
+: I'm just looking, thanks.
 
 It's over there.
-: It is in that place.
+: It's over there.
 
 It's in aisle 4.
-: It is on the fourth path between shelves.
+: It's in aisle 4.
 
 Thank you.
 : Thank you.
@@ -90,21 +90,21 @@ Prices use the same [numbers](#a1-how-to-count-and-give-numbers) as counting.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`How much is it? \| What is the price?` | for one thing |
-| {stack}`How much are they? \| What is the price of these?` | for two or more things |
-| {stack}`£5.50 \| five pounds fifty` | people also say *five fifty* |
-| {stack}`99p \| ninety-nine pence` | say *ninety-nine p*; *p* is short for *pence* |
-| {stack}`£1 \| one pound` | also *a pound* |
-| {stack}`£20 \| twenty pounds` | notes are £5, £10, £20 and £50 |
-| {stack}`That's £3.20, please. \| The price is three pounds twenty.` | staff say this at the till |
+| {stack}`How much is it? \| How much is it?` | for one thing |
+| {stack}`How much are they? \| How much are they?` | for two or more things |
+| {stack}`£5.50 \| £5.50` | people also say *five fifty* |
+| {stack}`99p \| 99p` | say *ninety-nine p*; *p* is short for *pence* |
+| {stack}`£1 \| £1` | also *a pound* |
+| {stack}`£20 \| £20` | notes are £5, £10, £20 and £50 |
+| {stack}`That's £3.20, please. \| That's £3.20, please.` | staff say this at the till |
 
 :::{ol-examples}
 :presenters: emeka
 That's five pounds fifty.
-: The price is £5.50.
+: That's five pounds fifty.
 
 That's ninety-nine p.
-: The price is 99 pence.
+: That's ninety-nine p.
 :::
 
 :::{audio-examples}
@@ -116,49 +116,49 @@ That's ninety-nine p.
 :tags: shopping, money, numbers
 
 How much is it?
-: What is the price?
+: How much is it?
 
 How much are they?
-: What is the price of these?
+: How much are they?
 
 It's one pound.
-: The price is £1.
+: It's one pound.
 
 It's a pound.
-: The price is £1.
+: It's a pound.
 
 That's ninety-nine p.
-: The price is 99 pence.
+: That's ninety-nine p.
 
 That's five pounds fifty.
-: The price is £5.50.
+: That's five pounds fifty.
 
 It's three pounds twenty.
-: The price is £3.20.
+: It's three pounds twenty.
 
 That's £3.20, please.
-: The price is three pounds twenty.
+: That's £3.20, please.
 
 It's eight pounds.
-: The price is £8.
+: It's eight pounds.
 
 It's twelve pounds ninety-nine.
-: The price is £12.99.
+: It's twelve pounds ninety-nine.
 
 They're two pounds fifty.
-: The price is £2.50 for them.
+: They're two pounds fifty.
 
 That's twenty pounds, please.
-: The price is £20.
+: That's twenty pounds, please.
 
 How much is this?
-: What is the price of this?
+: How much is this?
 
 How much are these?
-: What is the price of these things?
+: How much are these?
 
 That's fifteen pounds in total.
-: The full price is £15.
+: That's fifteen pounds in total.
 
 Thank you.
 : Thank you.
@@ -172,11 +172,11 @@ The *till* is the place to pay. Pay by card or cash. Say *I'll take it* to decid
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Can I pay by card? \| Can I pay with my card?` | you can also say *Can I pay in cash?* |
-| {stack}`Can I pay contactless? \| Can I tap my card?` | *contactless*: you tap the card |
-| {stack}`Do you need a bag? \| Do you want a bag?` | bags often cost a little money |
-| {stack}`Would you like a receipt? \| Do you want a paper with the price?` | answer *Yes, please.* or *No, thanks.* |
-| {stack}`I'll take it. \| I want to buy it.` | learn it as one phrase |
+| {stack}`Can I pay by card? \| Can I pay by card?` | you can also say *Can I pay in cash?* |
+| {stack}`Can I pay contactless? \| Can I pay contactless?` | *contactless*: you tap the card |
+| {stack}`Do you need a bag? \| Do you need a bag?` | bags often cost a little money |
+| {stack}`Would you like a receipt? \| Would you like a receipt?` | answer *Yes, please.* or *No, thanks.* |
+| {stack}`I'll take it. \| I'll take it.` | learn it as one phrase |
 
 :::{audio-examples}
 :track: a1/how-to/shop-and-pay-till
@@ -187,40 +187,40 @@ The *till* is the place to pay. Pay by card or cash. Say *I'll take it* to decid
 :tags: shopping, money
 
 I'll take it.
-: I want to buy it.
+: I'll take it.
 
 I'll take these, please.
-: I want to buy these, please.
+: I'll take these, please.
 
 Can I pay by card?
-: Can I pay with my card?
+: Can I pay by card?
 
 Can I pay in cash?
-: Can I pay with notes and coins?
+: Can I pay in cash?
 
 Can I pay contactless?
-: Can I tap my card?
+: Can I pay contactless?
 
 Do you need a bag?
-: Do you want a bag?
+: Do you need a bag?
 
 No, thanks. I've got a bag.
-: No, thank you. I have a bag.
+: No, thanks. I've got a bag.
 
 Yes, please. How much is a bag?
-: Yes, please. What is the price of a bag?
+: Yes, please. How much is a bag?
 
 Would you like a receipt?
-: Do you want a paper with the price?
+: Would you like a receipt?
 
 Yes, please.
-: Yes, I would like that.
+: Yes, please.
 
 No, thanks.
-: No, I do not want that.
+: No, thanks.
 
 Here you are.
-: Take this, please.
+: Here you are.
 
 Thank you very much.
 : Thank you very much.

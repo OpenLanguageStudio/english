@@ -33,7 +33,7 @@ emily: Good morning. Can I ask you some questions?
 emeka: Yes, of course. Would you like some tea?
 : Yes, of course. Would you like some tea?
 emily: No, thank you. What's your name?
-: No, thank you. What is your name?
+: No, thank you. What's your name?
 emeka: Emeka Okafor.
 : Emeka Okafor.
 emily: How do you spell that?
@@ -43,7 +43,7 @@ emeka: E-M-E-K-A. O-K-A-F-O-R.
 emily: O-K-A-F-O-R. Is that right?
 : O-K-A-F-O-R. Is that right?
 emeka: Yes, that's right.
-: Yes, that is right.
+: Yes, that's right.
 
 emily: Where are you from?
 : Where are you from?
@@ -57,7 +57,7 @@ emeka: I came to London in 1994.
 emily: What do you do?
 : What do you do?
 emeka: I'm a pharmacist. This is my pharmacy.
-: I am a pharmacist. This is my pharmacy.
+: I'm a pharmacist. This is my pharmacy.
 emily: Do you work here every day?
 : Do you work here every day?
 emeka: Not every day. I work here six days a week.

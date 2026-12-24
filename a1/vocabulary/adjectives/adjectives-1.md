@@ -17,16 +17,16 @@ myst:
 
 | Adjective | Example |
 |---|---|
-| {stack}`new \| not old; just made or bought` | The phone is still in its box. It is {adj}`new`. |
-| {stack}`old \| having lived or existed for a long time` | My great-grandmother is ninety-five. She is very {adj}`old`. |
-| {stack}`good \| nice; better than OK` | The sun is out. The weather is {adj}`good`. |
-| {stack}`bad \| not good` | Smoking is {adj}`bad` for you. |
-| {stack}`right \| correct` | London is in England. That is {adj}`right`. |
-| {stack}`wrong \| not correct` | Paris is in Spain? No, that is {adj}`wrong`. |
-| {stack}`great \| very good` | A holiday by the sea is {adj}`great`. |
-| {stack}`long \| big from one end to the other` | A snake is very {adj}`long`. |
-| {stack}`short \| not long` | A mouse has {adj}`short` legs. |
-| {stack}`little \| small` | A baby has {adj}`little` hands. |
+| {stack}`new \| new` | The phone is still in its box. It is {adj}`new`. |
+| {stack}`old \| old` | My great-grandmother is ninety-five. She is very {adj}`old`. |
+| {stack}`good \| good` | The sun is out. The weather is {adj}`good`. |
+| {stack}`bad \| bad` | Smoking is {adj}`bad` for you. |
+| {stack}`right \| right` | London is in England. That is {adj}`right`. |
+| {stack}`wrong \| wrong` | Paris is in Spain? No, that is {adj}`wrong`. |
+| {stack}`great \| great` | A holiday by the sea is {adj}`great`. |
+| {stack}`long \| long` | A snake is very {adj}`long`. |
+| {stack}`short \| short` | A mouse has {adj}`short` legs. |
+| {stack}`little \| little` | A baby has {adj}`little` hands. |
 
 :::{audio-examples}
 :track: a1/vocabulary/adjectives-1
@@ -37,13 +37,13 @@ myst:
 :tags: adjective
 
 It's 1 January. It's a new year.
-: It is 1 January. It is a new year.
+: It's 1 January. It's a new year.
 
 I've got a new camera.
-: I have got a new camera.
+: I've got a new camera.
 
 We've got a new art teacher.
-: We have got a new art teacher.
+: We've got a new art teacher.
 
 Is that a new phone?
 : Is that a new phone?
@@ -58,7 +58,7 @@ How old are you?
 : How old are you?
 
 I'm sixteen years old.
-: I am sixteen years old.
+: I'm sixteen years old.
 
 Chocolate cake is good.
 : Chocolate cake is good.
@@ -73,46 +73,46 @@ Fresh bread is very good.
 : Fresh bread is very good.
 
 It's raining all day. The weather is bad.
-: It is raining all day. The weather is bad.
+: It's raining all day. The weather is bad.
 
 Sweets are bad for your teeth.
 : Sweets are bad for your teeth.
 
 That's a bad idea.
-: That is a bad idea.
+: That's a bad idea.
 
 My phone has a bad camera.
 : My phone has a bad camera.
 
 Two and two is four. That's the right answer.
-: Two and two is four. That is the right answer.
+: Two and two is four. That's the right answer.
 
 Is this the right bus for Lewisham?
 : Is this the right bus for Lewisham?
 
 Yes, you're right.
-: Yes, you are right.
+: Yes, you're right.
 
 Is this the right room?
 : Is this the right room?
 
 Two and two is five. That's the wrong answer.
-: Two and two is five. That is the wrong answer.
+: Two and two is five. That's the wrong answer.
 
 Sorry, this is the wrong bus.
 : Sorry, this is the wrong bus.
 
 No, you're wrong.
-: No, you are wrong.
+: No, you're wrong.
 
 I've got the wrong bag.
-: I have got the wrong bag.
+: I've got the wrong bag.
 
 The view from the London Eye is great.
 : The view from the London Eye is great.
 
 That's a great photo!
-: That is a great photo!
+: That's a great photo!
 
 We have a great football team.
 : We have a great football team.
@@ -142,7 +142,7 @@ Some dogs have short legs.
 : Some dogs have short legs.
 
 My break is short. It's only ten minutes.
-: My break is short. It is only ten minutes.
+: My break is short. It's only ten minutes.
 
 A mouse is a little animal.
 : A mouse is a little animal.

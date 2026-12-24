@@ -18,27 +18,27 @@ myst:
 
 | Singular | Plural |
 |---|---|
-| {stack}`bread \| food from flour, in slices or rolls`¹ | |
-| {stack}`milk \| a white drink from a cow`¹ | |
-| {stack}`cheese \| yellow or white food from milk`¹ | |
-| {stack}`butter \| soft yellow food for bread`¹ | |
-| {stack}`an egg \| a small white or brown food from a hen` | eggs |
-| {stack}`rice \| small white grains, cooked in water`¹ | |
-| {stack}`meat \| food from animals, like beef or lamb`¹ | |
-| {stack}`chicken \| meat from a hen, or the bird itself` | chickens |
-| {stack}`fish \| food from the sea or a river` | fish |
-| {stack}`a vegetable \| a plant you eat, like a carrot` | vegetables |
-| {stack}`fruit \| sweet food from plants and trees`¹ | |
-| {stack}`an apple \| a round fruit, green or red` | apples |
-| {stack}`a banana \| a long yellow fruit` | bananas |
-| {stack}`an orange \| a round fruit with a thick skin` | oranges |
-| {stack}`a tomato \| a soft red fruit for salads` | tomatoes |
-| {stack}`a potato \| a hard vegetable from the ground` | potatoes |
-| {stack}`water \| the clear drink from the tap`¹ | |
-| {stack}`juice \| a drink from fruit`¹ | |
-| {stack}`tea \| a hot drink from leaves` | teas |
-| {stack}`coffee \| a hot brown drink` | coffees |
-| {stack}`sugar \| white grains that make food sweet`¹ | |
+| {stack}`bread \| bread`¹ | |
+| {stack}`milk \| milk`¹ | |
+| {stack}`cheese \| cheese`¹ | |
+| {stack}`butter \| butter`¹ | |
+| {stack}`an egg \| an egg` | eggs |
+| {stack}`rice \| rice`¹ | |
+| {stack}`meat \| meat`¹ | |
+| {stack}`chicken \| chicken` | chickens |
+| {stack}`fish \| fish` | fish |
+| {stack}`a vegetable \| a vegetable` | vegetables |
+| {stack}`fruit \| fruit`¹ | |
+| {stack}`an apple \| an apple` | apples |
+| {stack}`a banana \| a banana` | bananas |
+| {stack}`an orange \| an orange` | oranges |
+| {stack}`a tomato \| a tomato` | tomatoes |
+| {stack}`a potato \| a potato` | potatoes |
+| {stack}`water \| water`¹ | |
+| {stack}`juice \| juice`¹ | |
+| {stack}`tea \| tea` | teas |
+| {stack}`coffee \| coffee` | coffees |
+| {stack}`sugar \| sugar`¹ | |
 
 ¹ Only one form: some bread, some milk, some water.
 
@@ -46,8 +46,8 @@ myst:
 
 | Verb | He, she, it | -ing form |
 |---|---|---|
-| {stack}`eat \| put food in your mouth` | eats | eating |
-| {stack}`drink \| take a drink into your mouth` | drinks | drinking |
+| {stack}`eat \| eat` | eats | eating |
+| {stack}`drink \| drink` | drinks | drinking |
 
 :::{audio-examples}
 :track: a1/topics/food-and-drink-1
@@ -76,7 +76,7 @@ Do you want sugar in your tea?
 : Do you want sugar in your tea?
 
 No, thanks. I don't take sugar.
-: No, thanks. I do not take sugar.
+: No, thanks. I don't take sugar.
 
 Our regulars drink coffee all day.
 : Our regulars drink coffee all day.
@@ -151,7 +151,7 @@ The potatoes are hot.
 : The potatoes are hot.
 
 I'm eating a potato now.
-: I am eating a potato now.
+: I'm eating a potato now.
 
 My mum has some tomatoes in the kitchen.
 : My mum has some tomatoes in the kitchen.
@@ -175,13 +175,13 @@ Is there any bread?
 : Is there any bread?
 
 No, there isn't any bread.
-: No, there is not any bread.
+: No, there isn't any bread.
 
 Have we got any eggs?
 : Have we got any eggs?
 
 Yes, we've got six eggs.
-: Yes, we have got six eggs.
+: Yes, we've got six eggs.
 
 An egg takes four minutes in hot water.
 : An egg takes four minutes in hot water.
@@ -193,13 +193,13 @@ My friend Tom eats pasta every day.
 : My friend Tom eats pasta every day.
 
 He doesn't eat meat.
-: He does not eat meat.
+: He doesn't eat meat.
 
 He drinks a lot of tea.
 : He drinks a lot of tea.
 
 Tom's not eating now. He's making music.
-: Tom is not eating now. He is making music.
+: Tom's not eating now. He's making music.
 
 My mum is drinking a coffee in her salon.
 : My mum is drinking a coffee in her salon.
@@ -211,13 +211,13 @@ What are you eating?
 : What are you eating?
 
 I'm eating an apple.
-: I am eating an apple.
+: I'm eating an apple.
 
 What are you drinking?
 : What are you drinking?
 
 I'm drinking some water.
-: I am drinking some water.
+: I'm drinking some water.
 
 Do you want some milk in your coffee?
 : Do you want some milk in your coffee?

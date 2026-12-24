@@ -17,16 +17,16 @@ myst:
 
 | Verb | Past simple | Past participle |
 |---|---|---|
-| {stack}`hear \| to take in a sound with your ears` | heard | heard |
-| {stack}`eat \| to put food in your mouth and swallow it` | ate | eaten |
-| {stack}`forget \| to not remember something` | forgot | forgotten |
-| {stack}`sleep \| to rest with your eyes closed at night` | slept | slept |
-| {stack}`write \| to put words on paper or a screen` | wrote | written |
-| {stack}`speak \| to say words, or to use a language` | spoke | spoken |
-| {stack}`wear \| to have clothes on your body` | wore | worn |
-| {stack}`sit \| to rest on a chair with your legs bent` | sat | sat |
-| {stack}`drink \| to take liquid into your mouth and swallow it` | drank | drunk |
-| {stack}`swim \| to move through water` | swam | swum |
+| {stack}`hear \| hear` | heard | heard |
+| {stack}`eat \| eat` | ate | eaten |
+| {stack}`forget \| forget` | forgot | forgotten |
+| {stack}`sleep \| sleep` | slept | slept |
+| {stack}`write \| write` | wrote | written |
+| {stack}`speak \| speak` | spoke | spoken |
+| {stack}`wear \| wear` | wore | worn |
+| {stack}`sit \| sit` | sat | sat |
+| {stack}`drink \| drink` | drank | drunk |
+| {stack}`swim \| swim` | swam | swum |
 
 :::{audio-examples}
 :track: a1/vocabulary/irregular-verbs-4
@@ -49,7 +49,7 @@ We hear the trains all day.
 : We hear the trains all day.
 
 He doesn't hear well.
-: He does not hear well.
+: He doesn't hear well.
 
 Can you hear me?
 : Can you hear me?
@@ -67,7 +67,7 @@ We eat noodles on Fridays.
 : We eat noodles on Fridays.
 
 He doesn't eat fish.
-: He does not eat fish.
+: He doesn't eat fish.
 
 Eat your toast, please.
 : Eat your toast, please.
@@ -85,10 +85,10 @@ We forget the time here.
 : We forget the time here.
 
 He doesn't forget an order.
-: He does not forget an order.
+: He doesn't forget an order.
 
 Don't forget your bag.
-: Do not forget your bag.
+: Don't forget your bag.
 
 I sleep for seven hours.
 : I sleep for seven hours.
@@ -103,7 +103,7 @@ We sleep with the window open.
 : We sleep with the window open.
 
 He doesn't sleep on the train.
-: He does not sleep on the train.
+: He doesn't sleep on the train.
 
 The baby is sleeping.
 : The baby is sleeping.
@@ -121,7 +121,7 @@ We write our names here.
 : We write our names here.
 
 He doesn't write much.
-: He does not write much.
+: He doesn't write much.
 
 Write your number here, please.
 : Write your number here, please.
@@ -139,7 +139,7 @@ We speak to every customer.
 : We speak to every customer.
 
 He doesn't speak fast.
-: He does not speak fast.
+: He doesn't speak fast.
 
 Speak slowly, please.
 : Speak slowly, please.
@@ -151,16 +151,16 @@ Do you wear a hat?
 : Do you wear a hat?
 
 She's wearing a red coat.
-: She is wearing a red coat.
+: She's wearing a red coat.
 
 We wear trainers every day.
 : We wear trainers every day.
 
 He doesn't wear a tie.
-: He does not wear a tie.
+: He doesn't wear a tie.
 
 I'm wearing my blue jacket.
-: I am wearing my blue jacket.
+: I'm wearing my blue jacket.
 
 I sit near the window.
 : I sit near the window.
@@ -175,7 +175,7 @@ We sit on the steps.
 : We sit on the steps.
 
 He doesn't sit still.
-: He does not sit still.
+: He doesn't sit still.
 
 Sit down, please.
 : Sit down, please.
@@ -193,10 +193,10 @@ We drink juice at lunch.
 : We drink juice at lunch.
 
 He doesn't drink milk.
-: He does not drink milk.
+: He doesn't drink milk.
 
 I'm drinking a hot chocolate.
-: I am drinking a hot chocolate.
+: I'm drinking a hot chocolate.
 
 I swim on Sundays.
 : I swim on Sundays.
@@ -211,7 +211,7 @@ We swim at the pool.
 : We swim at the pool.
 
 He doesn't swim well.
-: He does not swim well.
+: He doesn't swim well.
 
 Can you swim?
 : Can you swim?

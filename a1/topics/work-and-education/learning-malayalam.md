@@ -31,11 +31,11 @@ Mark is learning Malayalam, the family language of his stepdaughter Meera. At ho
 meera: Dad, when is your class?
 : Dad, when is your class?
 mark: On Tuesday evening. I'm learning Malayalam.
-: On Tuesday evening. I am learning Malayalam.
+: On Tuesday evening. I'm learning Malayalam.
 meera: How is it going?
 : How is it going?
 mark: It's difficult for me. I can say a little.
-: It is difficult for me. I can say a little.
+: It's difficult for me. I can say a little.
 
 meera: Nanni.
 : Nanni.

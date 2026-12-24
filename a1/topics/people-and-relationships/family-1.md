@@ -17,26 +17,26 @@ myst:
 
 | Singular | Plural |
 |---|---|
-| {stack}`a family \| parents and children together` | families |
-| {stack}`a parent \| a mum or a dad` | parents |
-| {stack}`a mother \| a woman with a child` | mothers |
-| {stack}`a mum \| your mother, in a family` | mums¹ |
-| {stack}`a father \| a man with a child` | fathers |
-| {stack}`a dad \| your father, in a family` | dads |
-| {stack}`a brother \| a boy with the same parents as you` | brothers |
-| {stack}`a sister \| a girl with the same parents as you` | sisters |
-| {stack}`a son \| a boy in a family` | sons |
-| {stack}`a daughter \| a girl in a family` | daughters |
-| {stack}`a child \| a young boy or girl` | children |
-| {stack}`a husband \| a man with a wife` | husbands |
-| {stack}`a wife \| a woman with a husband` | wives |
-| {stack}`a grandmother \| the mum of your mum or dad` | grandmothers |
-| {stack}`a grandfather \| the dad of your mum or dad` | grandfathers |
-| {stack}`a grandparent \| a grandmother or a grandfather` | grandparents |
-| {stack}`a baby \| a very young child` | babies |
-| {stack}`an aunt \| the sister of your mum or dad` | aunts |
-| {stack}`an uncle \| the brother of your mum or dad` | uncles |
-| {stack}`a cousin \| the child of your aunt or uncle` | cousins |
+| {stack}`a family \| a family` | families |
+| {stack}`a parent \| a parent` | parents |
+| {stack}`a mother \| a mother` | mothers |
+| {stack}`a mum \| a mum` | mums¹ |
+| {stack}`a father \| a father` | fathers |
+| {stack}`a dad \| a dad` | dads |
+| {stack}`a brother \| a brother` | brothers |
+| {stack}`a sister \| a sister` | sisters |
+| {stack}`a son \| a son` | sons |
+| {stack}`a daughter \| a daughter` | daughters |
+| {stack}`a child \| a child` | children |
+| {stack}`a husband \| a husband` | husbands |
+| {stack}`a wife \| a wife` | wives |
+| {stack}`a grandmother \| a grandmother` | grandmothers |
+| {stack}`a grandfather \| a grandfather` | grandfathers |
+| {stack}`a grandparent \| a grandparent` | grandparents |
+| {stack}`a baby \| a baby` | babies |
+| {stack}`an aunt \| an aunt` | aunts |
+| {stack}`an uncle \| an uncle` | uncles |
+| {stack}`a cousin \| a cousin` | cousins |
 
 ¹ American English: *mom*.
 
@@ -44,9 +44,9 @@ myst:
 
 | Verb | He, she, it | -ing form |
 |---|---|---|
-| {stack}`love \| like very much` | loves | loving |
-| {stack}`visit \| go to see a person` | visits | visiting |
-| {stack}`live with \| have the same home as` | lives with | living with |
+| {stack}`love \| love` | loves | loving |
+| {stack}`visit \| visit` | visits | visiting |
+| {stack}`live with \| live with` | lives with | living with |
 
 :::{audio-examples}
 :track: a1/topics/family-1
@@ -73,9 +73,9 @@ My parents are Mum and Dad.
 A parent is a mum or a dad.
 : A parent is a mum or a dad.
 I haven't got a brother.
-: I have not got a brother.
+: I haven't got a brother.
 I haven't got a sister.
-: I have not got a sister.
+: I haven't got a sister.
 My friend Priya has two brothers.
 : My friend Priya has two brothers.
 Priya's brothers play football on Sunday.
@@ -87,7 +87,7 @@ A son is a boy in a family.
 A daughter is a girl in a family.
 : A daughter is a girl in a family.
 I'm my mum's daughter.
-: I am my mum's daughter.
+: I'm my mum's daughter.
 Mum has one daughter.
 : Mum has one daughter.
 Mark is my mum's husband.
@@ -147,7 +147,7 @@ We visit Kochi in the summer.
 Dad visits his friend Emeka every week.
 : Dad visits his friend Emeka every week.
 I'm visiting Priya today.
-: I am visiting Priya today.
+: I'm visiting Priya today.
 Priya's family lives in Lewisham.
 : Priya's family lives in Lewisham.
 A child is a young boy or girl.
@@ -155,7 +155,7 @@ A child is a young boy or girl.
 Children play in the park near my house.
 : Children play in the park near my house.
 I'm not a child now.
-: I am not a child now.
+: I'm not a child now.
 My cousin has a baby.
 : My cousin has a baby.
 Babies sleep a lot.
@@ -167,9 +167,9 @@ Mum sees a lot of children at work.
 Is your family big?
 : Is your family big?
 No, it isn't.
-: No, it is not.
+: No, it isn't.
 It's a small family.
-: It is a small family.
+: It's a small family.
 Mum, Dad and I live with our cat.
 : Mum, Dad and I live with our cat.
 :::

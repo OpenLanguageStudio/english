@@ -24,13 +24,13 @@ The adverb goes before the main {term}`verb`. *Sometimes* can also go first in t
 :::{ol-examples}
 :presenters: emeka
 I {adv}`always` walk to work.
-: I always walk to work.
+: I {adv}`always` walk to work.
 
 {adv}`Sometimes` I walk home.
-: Sometimes I walk home.
+: {adv}`Sometimes` I walk home.
 
 I {adv}`never` drink coffee.
-: I never drink coffee.
+: I {adv}`never` drink coffee.
 :::
 
 :::{note}
@@ -63,7 +63,7 @@ We usually eat at seven.
 : We usually eat at seven.
 
 You always help us.
-: You always help us (more than one person).
+: You always help us.
 
 They sometimes visit us.
 : They sometimes visit us.
@@ -100,10 +100,10 @@ The adverb goes after *be*: *am*, *is* and *are*.
 :::{ol-examples}
 :presenters: sarah
 She's {adv}`never` late.
-: She is never late.
+: She's {adv}`never` late.
 
 The waiting room is {adv}`often` full.
-: The waiting room is often full.
+: The waiting room is {adv}`often` full.
 :::
 
 :::{admonition} Common mistakes
@@ -121,28 +121,28 @@ The waiting room is {adv}`often` full.
 :tags: adverb
 
 I'm always busy.
-: I am always busy.
+: I'm always busy.
 
 You're usually early.
-: You are usually early.
+: You're usually early.
 
 He's often tired.
-: He is often tired.
+: He's often tired.
 
 She's never late.
-: She is never late.
+: She's never late.
 
 It's always busy.
-: It is always busy.
+: It's always busy.
 
 We're usually at home at six.
-: We are usually at home at six.
+: We're usually at home at six.
 
 You're always kind.
-: You are always kind.
+: You're always kind.
 
 They're sometimes late.
-: They are sometimes late.
+: They're sometimes late.
 
 The waiting room is often full.
 : The waiting room is often full.
@@ -160,7 +160,7 @@ My patients are always kind.
 : My patients are always kind.
 
 I'm sometimes tired at night.
-: I am sometimes tired at night.
+: I'm sometimes tired at night.
 
 The bus is never late.
 : The bus is never late.

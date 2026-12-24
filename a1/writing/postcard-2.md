@@ -21,11 +21,11 @@ Write a card for a friend with *Happy birthday!* Then add one or two lines about
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Happy birthday! \| I wish you a good birthday!` | the first line; add the name |
-| {stack}`Have a great day! \| Have a very good day!` | a fixed wish |
-| {stack}`Thanks for … . \| Thank you for … .` | one personal line |
-| {stack}`See you on … . \| We can meet on … .` | a plan to meet |
-| {stack}`Lots of love, … \| With a lot of love, …` | then your name; or *Best wishes,* |
+| {stack}`Happy birthday! \| Happy birthday!` | the first line; add the name |
+| {stack}`Have a great day! \| Have a great day!` | a fixed wish |
+| {stack}`Thanks for … . \| Thanks for … .` | one personal line |
+| {stack}`See you on … . \| See you on … .` | a plan to meet |
+| {stack}`Lots of love, … \| Lots of love, …` | then your name; or *Best wishes,* |
 
 :::{culture-note}
 Many people in Britain send cards. There are cards for birthdays, for saying thank you and for saying *Get well soon*. Most cards are short, and people often write one or two lines by hand.
@@ -58,11 +58,11 @@ See you on Thursday.
 
 Best wishes,
 Sam
-: Happy sixtieth birthday, Emeka!
+: Happy 60th birthday, Emeka!
 
 : Have a great day with Ngozi and the family. Have a wonderful year!
 
-: Thank you for every Thursday. You are a great chess player, and I always lose, but it is fun. Chess on Thursday is a good part of my week. This Thursday is my turn to win! I pay for the coffee.
+: Thanks for every Thursday. You're a great chess player, and I always lose, but it's fun. Chess on Thursday is a good part of my week. This Thursday is my turn to win! The coffee is on me.
 
 : See you on Thursday.
 

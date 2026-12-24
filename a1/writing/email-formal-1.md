@@ -63,11 +63,11 @@ Andrei Popescu
 
 : My name is Andrei Popescu. I would like to do the evening photography class at your college. I work in the day, so the evening is good for me.
 
-: Which days is the class? What time does it start? How much does it cost? How can I register (put my name on the list)? Could you please send me the information?
+: Which days is the class? What time does it start? How much does it cost? How can I register? Could you please send me the information?
 
 : Thank you.
 
-: Kind regards (a polite goodbye),
+: Kind regards,
 : Andrei Popescu
 :::
 
@@ -110,7 +110,7 @@ Meera Menon
 
 : Thank you very much.
 
-: Kind regards (a polite goodbye),
+: Kind regards,
 : Meera Menon
 :::
 

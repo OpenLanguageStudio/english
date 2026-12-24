@@ -30,13 +30,13 @@ The ending depends on the last letters of the noun.
 :::{ol-examples}
 :presenters: mark
 I have two {noun}`vans`.
-: I have two vans.
+: I have two {noun}`vans`.
 
 There are six {noun}`boxes` in the van.
-: There are six boxes in the van.
+: There are six {noun}`boxes` in the van.
 
 I fix lights for {noun}`families`.
-: I fix lights for families.
+: I fix lights for {noun}`families`.
 :::
 
 :::{audio-examples}
@@ -110,13 +110,13 @@ In the [present simple](#a1-grammar-present-simple), {term}`verbs <verb>` after 
 :::{ol-examples}
 :presenters: anna
 The {noun}`cats` are asleep.
-: The cats are asleep.
+: The {noun}`cats` are asleep.
 
 The {noun}`dogs` are in the park.
-: The dogs are in the park.
+: The {noun}`dogs` are in the park.
 
 The {noun}`buses` are late.
-: The buses are late.
+: The {noun}`buses` are late.
 :::
 
 :::{audio-examples}
@@ -182,10 +182,10 @@ Some nouns change in a different way. Learn them as pairs.
 :::{ol-examples}
 :presenters: emeka
 My two {noun}`children` live in Manchester and Leeds.
-: My two children live in Manchester and Leeds.
+: My two {noun}`children` live in Manchester and Leeds.
 
 Many {noun}`people` visit my pharmacy.
-: Many people visit my pharmacy.
+: Many {noun}`people` visit my pharmacy.
 :::
 
 :::{audio-examples}
@@ -239,10 +239,10 @@ Some nouns have no plural. These are {term}`uncountable nouns <uncountable noun>
 :::{ol-examples}
 :presenters: jordan
 The {noun}`milk` is cold.
-: The milk is cold.
+: The {noun}`milk` is cold.
 
 I need some {noun}`water`.
-: I need some water.
+: I need some {noun}`water`.
 :::
 
 :::{audio-examples}
@@ -296,10 +296,10 @@ The first noun works like an {term}`adjective`. It has no *-s*, even when the se
 :::{ol-examples}
 :presenters: tom
 The {noun}`bus stop` is near my house.
-: The bus stop is near my house.
+: The {noun}`bus stop` is near my house.
 
 There are two {noun}`bus stops` on this road.
-: There are two bus stops on this road.
+: There are two {noun}`bus stops` on this road.
 :::
 
 :::{audio-examples}

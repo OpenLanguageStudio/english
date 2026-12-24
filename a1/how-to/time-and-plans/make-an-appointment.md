@@ -27,20 +27,20 @@ Use *at* with a time and *on* with a day. These are [prepositions of time](#a1-g
 
 | Phrase | Notes |
 |---|---|
-| {stack}`I'd like to make an appointment, please. \| I want to book a time to see you.` | polite; *appointment* is a time to see someone |
-| {stack}`Can I come on Tuesday at ten? \| Is Tuesday at 10.00 possible?` | day and time in one question |
-| {stack}`Is Tuesday OK? \| Is Tuesday a good day?` | *OK* is common in speech |
-| {stack}`Have you got anything on Friday? \| Is there a free time on Friday?` | when your first day is full |
-| {stack}`What time is good for you? \| When can you see me?` | also *What day is good for you?* |
-| {stack}`Ten thirty is fine. \| Ten thirty is OK for me.` | say yes to a time |
+| {stack}`I'd like to make an appointment, please. \| I'd like to make an appointment, please.` | polite; *appointment* is a time to see someone |
+| {stack}`Can I come on Tuesday at ten? \| Can I come on Tuesday at ten?` | day and time in one question |
+| {stack}`Is Tuesday OK? \| Is Tuesday OK?` | *OK* is common in speech |
+| {stack}`Have you got anything on Friday? \| Have you got anything on Friday?` | when your first day is full |
+| {stack}`What time is good for you? \| What time is good for you?` | also *What day is good for you?* |
+| {stack}`Ten thirty is fine. \| Ten thirty is fine.` | say yes to a time |
 
 :::{ol-examples}
 :presenters: sam
 Can I come on Tuesday at ten?
-: Is Tuesday at 10.00 possible?
+: Can I come on Tuesday at ten?
 
 Ten thirty is fine.
-: Ten thirty is OK for me.
+: Ten thirty is fine.
 :::
 
 :::{audio-examples}
@@ -52,46 +52,46 @@ Ten thirty is fine.
 :tags: appointments, time
 
 Hello, Mark. It's Sam.
-: Hello, Mark. This is Sam.
+: Hello, Mark. It's Sam.
 
 The kitchen lights don't work.
-: The lights in my kitchen do not work.
+: The kitchen lights don't work.
 
 What day is good for you?
-: Which day can you come?
+: What day is good for you?
 
 What time is good for you?
-: When can you come?
+: What time is good for you?
 
 Friday is fine.
-: Friday is OK for me.
+: Friday is fine.
 
 I'd like to make an appointment, please.
-: I want to book a time to see you.
+: I'd like to make an appointment, please.
 
 My name is Sam Hall.
 : My name is Sam Hall.
 
 Can I come on Tuesday at ten?
-: Is Tuesday at 10.00 possible?
+: Can I come on Tuesday at ten?
 
 Sorry, I'm busy on Monday.
-: Sorry, I cannot come on Monday.
+: Sorry, I'm busy on Monday.
 
 Is Tuesday OK?
-: Is Tuesday a good day?
+: Is Tuesday OK?
 
 Have you got anything on Friday?
-: Is there a free time on Friday?
+: Have you got anything on Friday?
 
 Is ten thirty OK?
-: Is 10.30 a good time?
+: Is ten thirty OK?
 
 Ten thirty is fine.
-: Ten thirty is OK for me.
+: Ten thirty is fine.
 
 Thank you. See you on Tuesday then.
-: Thank you. So, we meet again on Tuesday.
+: Thank you. See you on Tuesday then.
 :::
 
 ## Receptionist questions
@@ -102,11 +102,11 @@ At the doctor's, also [give personal details](#a1-how-to-give-your-personal-deta
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Can you come at ten thirty? \| Is 10.30 possible for you?` | answer *Yes, that's fine.* |
-| {stack}`Is ten thirty OK? \| Is 10.30 a good time?` | the same question, shorter |
-| {stack}`What's your name and date of birth? \| Please tell me your name and the day you were born.` | often asked at a surgery |
-| {stack}`Thursday is fine. \| Thursday is OK.` | you agree to a day |
-| {stack}`See you on Tuesday then. \| So, we meet again on Tuesday.` | the end of the call |
+| {stack}`Can you come at ten thirty? \| Can you come at ten thirty?` | answer *Yes, that's fine.* |
+| {stack}`Is ten thirty OK? \| Is ten thirty OK?` | the same question, shorter |
+| {stack}`What's your name and date of birth? \| What's your name and date of birth?` | often asked at a surgery |
+| {stack}`Thursday is fine. \| Thursday is fine.` | you agree to a day |
+| {stack}`See you on Tuesday then. \| See you on Tuesday then.` | the end of the call |
 
 :::{audio-examples}
 :track: a1/how-to/make-an-appointment-reception
@@ -117,43 +117,43 @@ At the doctor's, also [give personal details](#a1-how-to-give-your-personal-deta
 :tags: appointments, time
 
 Good morning, Lewisham surgery.
-: Good morning, this is the Lewisham surgery.
+: Good morning, Lewisham surgery.
 
 Can I help you?
-: What do you need?
+: Can I help you?
 
 What's your name and date of birth?
-: Please tell me your name and the day you were born.
+: What's your name and date of birth?
 
 Can you come at ten thirty?
-: Is 10.30 possible for you?
+: Can you come at ten thirty?
 
 Is ten thirty OK?
-: Is 10.30 a good time?
+: Is ten thirty OK?
 
 What day is good for you?
-: Which day can you come?
+: What day is good for you?
 
 What time is good for you?
-: When can you come?
+: What time is good for you?
 
 Can you come on Thursday?
-: Is Thursday possible for you?
+: Can you come on Thursday?
 
 Thursday at ten is fine.
-: Thursday at 10.00 is OK.
+: Thursday at ten is fine.
 
 Sorry, we haven't got anything on Friday.
-: Sorry, we have no free time on Friday.
+: Sorry, we haven't got anything on Friday.
 
 Is Monday OK?
-: Is Monday a good day?
+: Is Monday OK?
 
 Monday is fine.
-: Monday is OK.
+: Monday is fine.
 
 See you on Tuesday then.
-: So, we meet again on Tuesday.
+: See you on Tuesday then.
 
 Goodbye.
 : Goodbye.

@@ -24,13 +24,13 @@ The first sound decides, not the spelling. *A* comes before a consonant sound. *
 :::{ol-examples}
 :presenters: emily
 She eats {article}`an` apple.
-: She eats an apple.
+: She eats {article}`an` apple.
 
 I have {article}`an` hour for lunch.
-: I have an hour for lunch.
+: I have {article}`an` hour for lunch.
 
 It's {article}`a` useful book.
-: It is a useful book.
+: It's {article}`a` useful book.
 :::
 
 *An hour* starts with a vowel sound, because *h* is silent. *A useful book* starts with a *y* sound. In a sentence, *a* is short and weak, like /ə/.
@@ -43,7 +43,7 @@ It's {article}`a` useful book.
 :tags: indefinite article
 
 I'd like a coffee, please.
-: I would like a coffee, please.
+: I'd like a coffee, please.
 
 I work in an office in Brixton.
 : I work in an office in Brixton.
@@ -61,13 +61,13 @@ I have an hour for lunch.
 : I have an hour for lunch.
 
 It's a useful book.
-: It is a useful book.
+: It's a useful book.
 
 It's a nice day.
-: It is a nice day.
+: It's a nice day.
 
 It's an old building.
-: It is an old building.
+: It's an old building.
 
 We need an umbrella.
 : We need an umbrella.
@@ -79,13 +79,13 @@ I need a pen and an envelope.
 : I need a pen and an envelope.
 
 There's an orange on the table.
-: There is an orange on the table.
+: There's an orange on the table.
 
 I need a taxi.
 : I need a taxi.
 
 It's a university.
-: It is a university.
+: It's a university.
 
 My brother is a student at a university in London.
 : My brother is a student at a university in London.
@@ -98,10 +98,10 @@ My brother is a student at a university in London.
 :::{ol-examples}
 :presenters: jordan
 I work in {article}`a` café. {article}`The` café is near the market.
-: I work in a café. The café is near the market.
+: I work in {article}`a` café. {article}`The` café is near the market.
 
 I have {article}`a` skateboard. {article}`The` skateboard is blue.
-: I have a skateboard. The skateboard is blue.
+: I have {article}`a` skateboard. {article}`The` skateboard is blue.
 :::
 
 *The* sounds like /ðə/. Before a vowel sound, it sounds like /ði/.
@@ -109,7 +109,7 @@ I have {article}`a` skateboard. {article}`The` skateboard is blue.
 :::{ol-examples}
 :presenters: jordan
 {article}`The` apple is on the table.
-: The apple is on the table.
+: {article}`The` apple is on the table.
 :::
 
 :::{audio-examples}
@@ -181,13 +181,13 @@ A job takes *a* or *an* after *be*. Use these sentences to [talk about work](#a1
 :::{ol-examples}
 :presenters: anjali
 I'm {article}`a` nurse.
-: I am a nurse.
+: I'm {article}`a` nurse.
 
 Mark is {article}`an` electrician.
-: Mark is an electrician.
+: Mark is {article}`an` electrician.
 
 Emeka is {article}`a` pharmacist.
-: Emeka is a pharmacist.
+: Emeka is {article}`a` pharmacist.
 :::
 
 :::{audio-examples}
@@ -198,7 +198,7 @@ Emeka is {article}`a` pharmacist.
 :tags: indefinite article, work
 
 I'm a nurse.
-: I am a nurse.
+: I'm a nurse.
 
 Mark is an electrician.
 : Mark is an electrician.
@@ -231,19 +231,19 @@ Ngozi is a midwife.
 : Ngozi is a midwife.
 
 She's a nurse.
-: She is a nurse.
+: She's a nurse.
 
 He's an electrician.
-: He is an electrician.
+: He's an electrician.
 
 Is he an engineer?
 : Is he an engineer?
 
 He isn't a teacher. He's a pharmacist.
-: He is not a teacher. He is a pharmacist.
+: He isn't a teacher. He's a pharmacist.
 
 She isn't a doctor. She's a nurse.
-: She is not a doctor. She is a nurse.
+: She isn't a doctor. She's a nurse.
 :::
 
 ## No article for things in general
@@ -311,7 +311,7 @@ She likes cats.
 : She likes cats.
 
 I don't like coffee.
-: I do not like coffee.
+: I don't like coffee.
 
 Apples are good for you.
 : Apples are good for you.

@@ -18,23 +18,23 @@ myst:
 
 | Singular | Plural |
 |---|---|
-| {stack}`a table \| a flat top on legs, for food` | tables |
-| {stack}`a chair \| you sit on it` | chairs |
-| {stack}`a plate \| a flat dish for food` | plates |
-| {stack}`a bowl \| a round dish for soup or cereal` | bowls |
-| {stack}`a cup \| a small dish for tea or coffee` | cups |
-| {stack}`a mug \| a big cup with a handle` | mugs |
-| {stack}`a glass \| a cup of glass for water` | glasses |
-| {stack}`a knife \| you cut food with it` | knives |
-| {stack}`a fork \| you take food to your mouth with it` | forks |
-| {stack}`a spoon \| you eat soup with it` | spoons |
-| {stack}`a pan \| a round metal dish for cooking` | pans |
-| {stack}`a kettle \| you boil water in it` | kettles |
-| {stack}`a fridge \| a big box that keeps food cold` | fridges |
-| {stack}`a cooker \| you cook food on it`¹ | cookers |
-| {stack}`an oven \| a hot box for cooking` | ovens |
-| {stack}`a sink \| you wash plates in it` | sinks |
-| {stack}`a tap \| you turn it for water`² | taps |
+| {stack}`a table \| a table` | tables |
+| {stack}`a chair \| a chair` | chairs |
+| {stack}`a plate \| a plate` | plates |
+| {stack}`a bowl \| a bowl` | bowls |
+| {stack}`a cup \| a cup` | cups |
+| {stack}`a mug \| a mug` | mugs |
+| {stack}`a glass \| a glass` | glasses |
+| {stack}`a knife \| a knife` | knives |
+| {stack}`a fork \| a fork` | forks |
+| {stack}`a spoon \| a spoon` | spoons |
+| {stack}`a pan \| a pan` | pans |
+| {stack}`a kettle \| a kettle` | kettles |
+| {stack}`a fridge \| a fridge` | fridges |
+| {stack}`a cooker \| a cooker`¹ | cookers |
+| {stack}`an oven \| an oven` | ovens |
+| {stack}`a sink \| a sink` | sinks |
+| {stack}`a tap \| a tap`² | taps |
 
 ¹ American English: stove.
 
@@ -44,9 +44,9 @@ myst:
 
 | Verb | He, she, it | -ing form |
 |---|---|---|
-| {stack}`cook \| make food hot to eat` | cooks | cooking |
-| {stack}`wash up \| wash the plates and cups` | washes up | washing up |
-| {stack}`boil \| heat water until it bubbles` | boils | boiling |
+| {stack}`cook \| cook` | cooks | cooking |
+| {stack}`wash up \| wash up` | washes up | washing up |
+| {stack}`boil \| boil` | boils | boiling |
 
 :::{audio-examples}
 :track: a1/topics/kitchen-1
@@ -66,7 +66,7 @@ The kitchen is my favourite room.
 : The kitchen is my favourite room.
 
 There's a big table in the kitchen.
-: There is a big table in the kitchen.
+: There's a big table in the kitchen.
 
 There are six chairs round the table.
 : There are six chairs round the table.
@@ -105,7 +105,7 @@ Is the kettle on?
 : Is the kettle on?
 
 Yes, it is. It's boiling now.
-: Yes, it is. It is boiling now.
+: Yes, it is. It's boiling now.
 
 I put the pasta in the pan.
 : I put the pasta in the pan.
@@ -114,7 +114,7 @@ It cooks for ten minutes.
 : It cooks for ten minutes.
 
 She's cooking rice in a small pan.
-: She is cooking rice in a small pan.
+: She's cooking rice in a small pan.
 
 He cooks eggs in the morning.
 : He cooks eggs in the morning.
@@ -123,10 +123,10 @@ Is there any food in the fridge?
 : Is there any food in the fridge?
 
 There's some cheese in the fridge.
-: There is some cheese in the fridge.
+: There's some cheese in the fridge.
 
 There isn't any milk.
-: There is not any milk.
+: There isn't any milk.
 
 The fridge is full of food.
 : The fridge is full of food.
@@ -144,7 +144,7 @@ My housemate makes a cake in the oven.
 : My housemate makes a cake in the oven.
 
 It's an old oven, but it works.
-: It is an old oven, but it works.
+: It's an old oven, but it works.
 
 The cooker is next to the sink.
 : The cooker is next to the sink.
@@ -180,7 +180,7 @@ Be careful with the knife.
 : Be careful with the knife.
 
 I've got a cup and a mug.
-: I have got a cup and a mug.
+: I've got a cup and a mug.
 
 I drink tea from a mug.
 : I drink tea from a mug.
@@ -192,7 +192,7 @@ Is this your cup?
 : Is this your cup?
 
 No, it isn't. It's my housemate's.
-: No, it is not. It is my housemate's.
+: No, it isn't. It's my housemate's.
 
 I put some water in a glass.
 : I put some water in a glass.
@@ -204,7 +204,7 @@ Where are the glasses?
 : Where are the glasses?
 
 They're next to the sink.
-: They are next to the sink.
+: They're next to the sink.
 
 Who washes up in our house?
 : Who washes up in our house?
@@ -222,7 +222,7 @@ She washes up on Wednesday.
 : She washes up on Wednesday.
 
 I'm washing up now.
-: I am washing up now.
+: I'm washing up now.
 
 The sink is full of plates.
 : The sink is full of plates.

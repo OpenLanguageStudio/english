@@ -23,10 +23,10 @@ Plans by text need three things: the day, the time and the place. A clear yes en
 |---|---|
 | {stack}`Are you free on …? \| Are you free on …?` | *free* means you have time; a day: *on Saturday* |
 | {stack}`Can we meet at … at …? \| Can we meet at … at …?` | a place, then a time |
-| {stack}`See you there! \| See you at that place!` | a clear yes, the last line |
-| {stack}`Sorry, I'm late. \| Sorry, I am late.` | the first line when you are late |
-| {stack}`I'm on the … . / I'm at … . \| I am on the … . / I am at … .` | where you are now: *I'm on the bus.* |
-| {stack}`I'm there in … minutes. \| I am there in … minutes.` | when you arrive |
+| {stack}`See you there! \| See you there!` | a clear yes, the last line |
+| {stack}`Sorry, I'm late. \| Sorry, I'm late.` | the first line when you are late |
+| {stack}`I'm on the … . / I'm at … . \| I'm on the … . / I'm at … .` | where you are now: *I'm on the bus.* |
+| {stack}`I'm there in … minutes. \| I'm there in … minutes.` | when you arrive |
 
 :::{culture-note}
 Many people end a text to friends or family with *x*. It means a kiss. Most people do not use it with a neighbour, a teacher or a manager.

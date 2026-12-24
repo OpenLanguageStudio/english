@@ -31,10 +31,10 @@ Near or far, one or more: the four words fit in one table.
 :::{ol-examples}
 :presenters: jordan
 {adj}`This` cake is fresh.
-: This cake is fresh.
+: {adj}`This` cake is fresh.
 
 {adj}`These` cups are clean.
-: These cups are clean.
+: {adj}`These` cups are clean.
 :::
 
 :::{audio-examples}
@@ -94,10 +94,10 @@ These are my menu boards.
 :::{ol-examples}
 :presenters: emeka
 {adj}`That` shop is a bakery.
-: That shop is a bakery.
+: {adj}`That` shop is a bakery.
 
 {adj}`Those` shops are closed today.
-: Those shops are closed today.
+: {adj}`Those` shops are closed today.
 :::
 
 :::{audio-examples}
@@ -157,10 +157,10 @@ That chessboard is old.
 :::{ol-examples}
 :presenters: anna
 {pronoun}`This` is my daughter, Emily.
-: This is my daughter, Emily.
+: {pronoun}`This` is my daughter, Emily.
 
 What's {pronoun}`that`?
-: What is that?
+: What's {pronoun}`that`?
 :::
 
 :::{admonition} Common mistakes
@@ -192,31 +192,31 @@ This is my class.
 : This is my class.
 
 What's this?
-: What is this?
+: What's this?
 
 This is a map.
 : This is a map.
 
 What's that?
-: What is that?
+: What's that?
 
 Who's that?
-: Who is that?
+: Who's that?
 
 That's the school.
-: That is the school.
+: That's the school.
 
 That's my house.
-: That is my house.
+: That's my house.
 
 Is that your car?
 : Is that your car?
 
 That's a good idea.
-: That is a good idea.
+: That's a good idea.
 
 That's right.
-: That is right.
+: That's right.
 
 Is this your bag?
 : Is this your bag?

@@ -28,15 +28,15 @@ Use *Hello* or *Hi* to say hello. Use *Bye* or *See you later* to say goodbye in
 | Phrase | Notes |
 |---|---|
 | {stack}`Hello. \| Hello.` | For anyone. Use it when you are not sure. |
-| {stack}`Hi. \| Hello.` | Casual. Friends, colleagues, shops. |
+| {stack}`Hi. \| Hi.` | Casual. Friends, colleagues, shops. |
 | {stack}`Good morning. \| Good morning.` | Until about noon. |
 | {stack}`Good afternoon. \| Good afternoon.` | From noon to about six. A little formal. |
 | {stack}`Good evening. \| Good evening.` | Only when you arrive in the evening. |
 | {stack}`Hello, Mr Taylor. \| Hello, Mr Taylor.` | Formal. *Mr*, *Mrs* or *Ms* and a surname. Use a first name with friends and colleagues. |
 | {stack}`How are you? \| How are you?` | The usual question after hello. |
-| {stack}`Fine, thanks. And you? \| I am fine, thank you. How are you?` | The usual answer. Always ask back. |
-| {stack}`How's it going? \| How are you?` | Casual. Friends and colleagues. |
-| {stack}`You all right? \| Hello, how are you?` | British and casual. It means hello. Answer *Yes, fine, thanks.* |
+| {stack}`Fine, thanks. And you? \| Fine, thanks. And you?` | The usual answer. Always ask back. |
+| {stack}`How's it going? \| How's it going?` | Casual. Friends and colleagues. |
+| {stack}`You all right? \| You all right?` | British and casual. It means hello. Answer *Yes, fine, thanks.* |
 
 :::{culture-note}
 In a British shop, people often say *How are you?* as a hello. They do not want a long answer. *Fine, thanks* is right, even on a bad day. *You all right?* is the same: it is a greeting, so people usually answer *Yes, fine, thanks* or ask it back.
@@ -54,7 +54,7 @@ Hello.
 : Hello.
 
 Hi!
-: Hello!
+: Hi!
 
 Good morning.
 : Good morning.
@@ -75,28 +75,28 @@ How are you?
 : How are you?
 
 Fine, thanks. And you?
-: I am fine, thank you. How are you?
+: Fine, thanks. And you?
 
 Very well, thanks. And you?
-: I am very well, thank you. How are you?
+: Very well, thanks. And you?
 
 Not bad, thanks.
-: I am fine, thank you.
+: Not bad, thanks.
 
 How's it going?
-: How are you?
+: How's it going?
 
 Good, thanks. How's it going?
-: I am fine, thank you. How are you?
+: Good, thanks. How's it going?
 
 You all right?
-: Hello, how are you?
+: You all right?
 
 Yes, fine, thanks. You all right?
-: Yes, I am fine, thank you. How are you?
+: Yes, fine, thanks. You all right?
 
 Hi, Tom. How are you?
-: Hello, Tom. How are you?
+: Hi, Tom. How are you?
 :::
 
 ## Saying goodbye
@@ -106,12 +106,12 @@ Hi, Tom. How are you?
 | Phrase | Notes |
 |---|---|
 | {stack}`Goodbye. \| Goodbye.` | A little formal. Fine for anyone. |
-| {stack}`Bye. \| Goodbye.` | Everyday. The word most people use. |
-| {stack}`See you later. \| Goodbye for now.` | Casual. You expect to meet again today. |
-| {stack}`See you tomorrow. \| Goodbye until tomorrow.` | Casual. Add a day: *See you on Monday.* |
-| {stack}`See you soon. \| Goodbye, and I hope to meet again soon.` | Casual. You do not say when. |
-| {stack}`Have a nice day. \| I hope your day is nice.` | Shops and offices. Answer *Thanks, you too.* |
-| {stack}`Good night. \| Goodbye, at night.` | Only when you leave at night or go to bed. |
+| {stack}`Bye. \| Bye.` | Everyday. The word most people use. |
+| {stack}`See you later. \| See you later.` | Casual. You expect to meet again today. |
+| {stack}`See you tomorrow. \| See you tomorrow.` | Casual. Add a day: *See you on Monday.* |
+| {stack}`See you soon. \| See you soon.` | Casual. You do not say when. |
+| {stack}`Have a nice day. \| Have a nice day.` | Shops and offices. Answer *Thanks, you too.* |
+| {stack}`Good night. \| Good night.` | Only when you leave at night or go to bed. |
 
 *Good evening* says hello. *Good night* says goodbye.
 
@@ -121,7 +121,7 @@ Good evening. How are you?
 : Good evening. How are you?
 
 Good night. See you tomorrow.
-: Goodbye for tonight, until tomorrow.
+: Good night. See you tomorrow.
 :::
 
 :::{audio-examples}
@@ -136,43 +136,43 @@ Goodbye.
 : Goodbye.
 
 Bye!
-: Goodbye!
+: Bye!
 
 Bye, Sam.
-: Goodbye, Sam.
+: Bye, Sam.
 
 See you later.
-: Goodbye for now.
+: See you later.
 
 See you tomorrow.
-: Goodbye until tomorrow.
+: See you tomorrow.
 
 See you on Monday.
-: Goodbye until Monday.
+: See you on Monday.
 
 See you soon.
-: Goodbye, and I hope to meet again soon.
+: See you soon.
 
 Have a nice day.
-: I hope your day is nice.
+: Have a nice day.
 
 Thanks, you too.
-: Thank you. I hope your day is nice too.
+: Thanks, you too.
 
 Good night.
-: Goodbye, at night.
+: Good night.
 
 Good night. See you tomorrow.
-: Goodbye for tonight, until tomorrow.
+: Good night. See you tomorrow.
 
 Good evening. How are you?
 : Good evening. How are you?
 
 Bye, Mum. Have a nice evening.
-: Goodbye, Mum. I hope your evening is nice.
+: Bye, Mum. Have a nice evening.
 
 Thanks, you too. Bye!
-: Thank you. I hope your evening is nice too. Goodbye!
+: Thanks, you too. Bye!
 :::
 
 ## Summary

@@ -25,25 +25,25 @@ Signs are short. Many are one word: *Push*, *Pull*, *Open*, *Closed*. Others use
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Push \| Push the door away from you.` | on a door |
-| {stack}`Pull \| Pull the door to you.` | on a door: the opposite of *Push* |
-| {stack}`Open \| The shop is open.` | on a shop door |
-| {stack}`Closed \| The shop is shut.` | *shut* means the same as *closed* |
-| {stack}`Way out \| This is the door to leave.` | British; *Exit* means the same and is common too |
-| {stack}`Toilets \| the place with a toilet` | American English: *restroom* |
-| {stack}`No smoking \| Do not smoke here.` | you cannot smoke in this place |
-| {stack}`No entry \| Do not go in.` | a door or a road you cannot use |
-| {stack}`Keep left \| Walk on the left.` | stay on the left side; in Britain, cars drive on the left |
-| {stack}`Stand on the right \| Stay on the right side.` | on Tube escalators: people walk on the left |
-| {stack}`Please do not … \| Please, you must not …` | a polite *no*: *Please do not touch.* |
+| {stack}`Push \| Push` | on a door |
+| {stack}`Pull \| Pull` | on a door: the opposite of *Push* |
+| {stack}`Open \| Open` | on a shop door |
+| {stack}`Closed \| Closed` | *shut* means the same as *closed* |
+| {stack}`Way out \| Way out` | British; *Exit* means the same and is common too |
+| {stack}`Toilets \| Toilets` | American English: *restroom* |
+| {stack}`No smoking \| No smoking` | you cannot smoke in this place |
+| {stack}`No entry \| No entry` | a door or a road you cannot use |
+| {stack}`Keep left \| Keep left` | stay on the left side; in Britain, cars drive on the left |
+| {stack}`Stand on the right \| Stand on the right` | on Tube escalators: people walk on the left |
+| {stack}`Please do not … \| Please do not …` | a polite *no*: *Please do not touch.* |
 
 :::{ol-examples}
 :presenters: tom
 No entry.
-: Do not go in.
+: No entry.
 
 Please do not touch.
-: Please, you must not touch.
+: Please do not touch.
 :::
 
 :::{audio-examples}
@@ -55,52 +55,52 @@ Please do not touch.
 :tags: signs, transport
 
 What does that sign say?
-: What are the words on that sign?
+: What does that sign say?
 
 Push.
-: Push the door away from you.
+: Push.
 
 Pull.
-: Pull the door to you.
+: Pull.
 
 Open.
-: The shop is open.
+: Open.
 
 Closed.
-: The shop is shut.
+: Closed.
 
 Is this the way out?
-: Is this the door to leave?
+: Is this the way out?
 
 Way out.
-: This is the door to leave.
+: Way out.
 
 Exit.
-: This is the door to leave.
+: Exit.
 
 Where are the toilets?
-: Where is the toilet?
+: Where are the toilets?
 
 Toilets.
-: This is the place for the toilets.
+: Toilets.
 
 No smoking.
-: Do not smoke here.
+: No smoking.
 
 No entry.
-: Do not go in.
+: No entry.
 
 Keep left.
-: Walk on the left.
+: Keep left.
 
 Stand on the right.
-: Stay on the right side.
+: Stand on the right.
 
 Please do not touch.
-: Please, you must not touch.
+: Please do not touch.
 
 Please do not park here.
-: Please, you must not leave your car here.
+: Please do not park here.
 :::
 
 ## Station announcements
@@ -109,12 +109,12 @@ Announcements say the same few things. Listen for a name, a number or a time. Th
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Mind the gap. \| Be careful of the space between the train and the platform.` | a Tube announcement; *gap*: an empty space |
-| {stack}`The next station is … \| The train stops next at …` | listen for the name of the station |
-| {stack}`This train is for … \| This train goes to …` | listen for the last stop |
-| {stack}`Change here for … \| Get off here for another line to …` | *change*: get off one train, get on another |
-| {stack}`The train to … is ten minutes late. \| The train to … is not on time.` | *late*: not on time; listen for the number |
-| {stack}`Please stand clear of the doors. \| Please do not stand near the doors.` | you hear it before the doors close |
+| {stack}`Mind the gap. \| Mind the gap.` | a Tube announcement; *gap*: an empty space |
+| {stack}`The next station is … \| The next station is …` | listen for the name of the station |
+| {stack}`This train is for … \| This train is for …` | listen for the last stop |
+| {stack}`Change here for … \| Change here for …` | *change*: get off one train, get on another |
+| {stack}`The train to … is ten minutes late. \| The train to … is ten minutes late.` | *late*: not on time; listen for the number |
+| {stack}`Please stand clear of the doors. \| Please stand clear of the doors.` | you hear it before the doors close |
 
 :::{audio-examples}
 :track: a1/how-to/understand-signs-and-announcements-announcements
@@ -125,46 +125,46 @@ Announcements say the same few things. Listen for a name, a number or a time. Th
 :tags: signs, transport
 
 Mind the gap.
-: Be careful of the space between the train and the platform.
+: Mind the gap.
 
 The next station is Oxford Circus.
-: The train stops next at Oxford Circus.
+: The next station is Oxford Circus.
 
 The next station is Victoria.
-: The train stops next at Victoria.
+: The next station is Victoria.
 
 This train is for Walthamstow Central.
-: This train goes to Walthamstow Central.
+: This train is for Walthamstow Central.
 
 This train is for Brixton.
-: This train goes to Brixton.
+: This train is for Brixton.
 
 Change here for the Central line.
-: Get off here for the Central line.
+: Change here for the Central line.
 
 Change here for the Northern line.
-: Get off here for the Northern line.
+: Change here for the Northern line.
 
 The train to Oxford is ten minutes late.
-: The train to Oxford is ten minutes after the right time.
+: The train to Oxford is ten minutes late.
 
 The train to Amersham is five minutes late.
-: The train to Amersham is five minutes after the right time.
+: The train to Amersham is five minutes late.
 
 Please stand clear of the doors.
-: Please do not stand near the doors.
+: Please stand clear of the doors.
 
 Is this the train for Brixton?
-: Does this train go to Brixton?
+: Is this the train for Brixton?
 
 Where does this train go?
-: What is the last stop of this train?
+: Where does this train go?
 
 Which station is next?
-: What is the next station?
+: Which station is next?
 
 Excuse me, is the next station Victoria?
-: Excuse me, does the train stop next at Victoria?
+: Excuse me, is the next station Victoria?
 
 Thank you.
 : Thank you.
@@ -176,10 +176,10 @@ Shops use announcements too. They start with *Attention, please.* or *Attention 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Attention, please. \| Listen, please.` | the start of an announcement |
-| {stack}`Attention shoppers. \| Listen, everybody in the shop.` | a shop announcement |
-| {stack}`The shop closes in ten minutes. \| The shop shuts in ten minutes.` | listen for the number |
-| {stack}`Please go to the checkout. \| Please go to the place to pay.` | *checkout*: the place to pay |
+| {stack}`Attention, please. \| Attention, please.` | the start of an announcement |
+| {stack}`Attention shoppers. \| Attention shoppers.` | a shop announcement |
+| {stack}`The shop closes in ten minutes. \| The shop closes in ten minutes.` | listen for the number |
+| {stack}`Please go to the checkout. \| Please go to the checkout.` | *checkout*: the place to pay |
 
 :::{audio-examples}
 :track: a1/how-to/understand-signs-and-announcements-shop
@@ -190,37 +190,37 @@ Shops use announcements too. They start with *Attention, please.* or *Attention 
 :tags: signs, shopping
 
 Attention, please.
-: Listen, please.
+: Attention, please.
 
 Attention shoppers.
-: Listen, everybody in the shop.
+: Attention shoppers.
 
 The shop closes in ten minutes.
-: The shop shuts in ten minutes.
+: The shop closes in ten minutes.
 
 The shop closes at six o'clock.
-: The shop shuts at six.
+: The shop closes at six o'clock.
 
 Please go to the checkout.
-: Please go to the place to pay.
+: Please go to the checkout.
 
 Please pay at the checkout.
-: Please pay at the place to pay.
+: Please pay at the checkout.
 
 The café is on the first floor.
-: The café is one floor up.
+: The café is on the first floor.
 
 The toilets are on the ground floor.
-: The toilets are on the floor at street level.
+: The toilets are on the ground floor.
 
 Please do not leave your bags.
-: Please, you must not leave your bags alone.
+: Please do not leave your bags.
 
 What time does the shop close?
-: When does the shop shut?
+: What time does the shop close?
 
 Excuse me, where's the checkout?
-: Excuse me, where is the place to pay?
+: Excuse me, where's the checkout?
 
 Thank you very much.
 : Thank you very much.

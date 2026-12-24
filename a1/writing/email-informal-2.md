@@ -22,11 +22,11 @@ Write an invitation in the same friendly way as an [email to a friend](#a1-writi
 | Phrase | Notes |
 |---|---|
 | {stack}`Can you come to … on … at …? \| Can you come to … on … at …?` | what, day and time |
-| {stack}`It's at … . \| It is at … .` | the place |
-| {stack}`Please tell me by … . \| Please tell me on … or before.` | the last day for the answer |
-| {stack}`Thanks for the invitation! \| Thank you for the invitation!` | the first line of a reply |
-| {stack}`Yes, I can come. / Sorry, I can't come. \| Yes, I can come. / Sorry, I cannot come.` | the answer, after the thanks |
-| {stack}`Can I bring …? \| Can I bring … with me?` | an offer to help |
+| {stack}`It's at … . \| It's at … .` | the place |
+| {stack}`Please tell me by … . \| Please tell me by … .` | the last day for the answer |
+| {stack}`Thanks for the invitation! \| Thanks for the invitation!` | the first line of a reply |
+| {stack}`Yes, I can come. / Sorry, I can't come. \| Yes, I can come. / Sorry, I can't come.` | the answer, after the thanks |
+| {stack}`Can I bring …? \| Can I bring …?` | an offer to help |
 
 ## Example: A birthday dinner
 
@@ -59,9 +59,9 @@ Anna
 
 : Hi Anjali,
 
-: It is my birthday on Saturday 19 June! Can you come to dinner at my house in Lewisham? It is at 7 o'clock. Emily and Tom are there too. It is a small party, but there is lots of food: my pierogi (Polish dumplings) and a big cake!
+: It's my birthday on Saturday 19 June! Can you come to dinner at my house in Lewisham? It's at 7 o'clock. Emily and Tom are there too. It's a small party, but there's lots of food: my pierogi and a big cake!
 
-: Can you come with Mark and Meera? Please tell me on Wednesday or before.
+: Can you come with Mark and Meera? Please tell me by Wednesday.
 
 : Love,
 : Anna
@@ -100,7 +100,7 @@ Anjali
 
 : Hi Anna,
 
-: Thank you for the invitation! What a nice idea! Yes, we can come. Mark and Meera are very happy. Mark works on Saturday afternoon, but he is free in the evening.
+: Thanks for the invitation! What a nice idea! Yes, we can come. Mark and Meera are very happy. Mark works on Saturday afternoon, but he's free in the evening.
 
 : Can I come early and help? Can I bring something? I can make a curry or a dessert. Mark says thank you too.
 

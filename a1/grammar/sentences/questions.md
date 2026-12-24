@@ -32,13 +32,13 @@ The voice goes up at the end of a yes/no question.
 :::{ol-examples}
 :presenters: anna
 {verb}`Are` you a teacher?
-: Are you a teacher?
+: {verb}`Are` you a teacher?
 
 {verb}`Do` they live in London?
-: Do they live in London?
+: {verb}`Do` they live in London?
 
 {verb}`Can` he swim?
-: Can he swim?
+: {verb}`Can` he swim?
 :::
 
 :::{audio-examples}
@@ -116,7 +116,7 @@ The question word comes first. Then comes the helper, then the subject. The voic
 :::{ol-examples}
 :presenters: tom
 {adv}`Where` do you live?
-: Where do you live?
+: {adv}`Where` do you live?
 :::
 
 :::{note}
@@ -192,7 +192,7 @@ Where does she work?
 :::{ol-examples}
 :presenters: meera
 {adv}`How old` are you?
-: How old are you?
+: {adv}`How old` are you?
 :::
 
 :::{audio-examples}
@@ -249,7 +249,7 @@ How is your day?
 :::{ol-examples}
 :presenters: emeka
 {adv}`How many` tablets do I take?
-: How many tablets do I take?
+: {adv}`How many` tablets do I take?
 :::
 
 :::{audio-examples}

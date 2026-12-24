@@ -30,16 +30,16 @@ It is morning at the café near Brixton market where Jordan works. Ben has a boa
 ben: Morning, Jordan. Are you free on Friday?
 : Morning, Jordan. Are you free on Friday?
 jordan: Sorry, I can't. I'm busy on Friday.
-: Sorry, I cannot. I am busy on Friday.
+: Sorry, I can't. I'm busy on Friday.
 ben: What about Saturday?
 : What about Saturday?
 jordan: Saturday is great. Why?
 : Saturday is great. Why?
 
 ben: I've got a board game night. Do you want to come?
-: I have a board game night. Do you want to come?
+: I've got a board game night. Do you want to come?
 jordan: Yes, I'd love to! What time?
-: Yes, I would love to! What time is your game night?
+: Yes, I'd love to! What time?
 ben: At half past seven.
 : At half past seven.
 jordan: And where?

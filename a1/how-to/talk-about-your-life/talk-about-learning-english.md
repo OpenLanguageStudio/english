@@ -25,18 +25,18 @@ To talk about learning English, say *I'm learning English* and name the class. T
 
 | Phrase | Notes |
 |---|---|
-| {stack}`I'm learning English. \| I am studying English now.` | The *-ing* form is about this time of life, not one day. |
-| {stack}`My English class is on … at … \| My English lesson is on … at …` | A day, then a time: *on Tuesday at seven*. |
-| {stack}`I go to a class on Tuesday evenings. \| I have a lesson every Tuesday evening.` | *Evenings* with *-s* means every week. |
-| {stack}`My English is OK. \| My English is good enough.` | A friendly answer. It does not say too much. |
-| {stack}`My English is not very good. \| My English is a little weak.` | *Not very good* is polite, not rude. |
-| {stack}`English is difficult / easy for me. \| English is hard / not hard for me.` | Say what is hard: *Speaking is difficult for me.* |
-| {stack}`I can speak a little English. \| I speak some English.` | *A little* shows a small skill. |
+| {stack}`I'm learning English. \| I'm learning English.` | The *-ing* form is about this time of life, not one day. |
+| {stack}`My English class is on … at … \| My English class is on … at …` | A day, then a time: *on Tuesday at seven*. |
+| {stack}`I go to a class on Tuesday evenings. \| I go to a class on Tuesday evenings.` | *Evenings* with *-s* means every week. |
+| {stack}`My English is OK. \| My English is OK.` | A friendly answer. It does not say too much. |
+| {stack}`My English is not very good. \| My English is not very good.` | *Not very good* is polite, not rude. |
+| {stack}`English is difficult / easy for me. \| English is difficult / easy for me.` | Say what is hard: *Speaking is difficult for me.* |
+| {stack}`I can speak a little English. \| I can speak a little English.` | *A little* shows a small skill. |
 
 :::{ol-examples}
 :presenters: andrei
 Hello, I'm Andrei. I'm learning English.
-: Hello, my name is Andrei. I am learning English.
+: Hello, I'm Andrei. I'm learning English.
 
 My English class is on Tuesday at seven.
 : My English class is on Tuesday at seven.
@@ -51,10 +51,10 @@ My English class is on Tuesday at seven.
 :tags: education, present continuous
 
 Hello, I'm Andrei. I'm learning English.
-: Hello, my name is Andrei. I am learning English.
+: Hello, I'm Andrei. I'm learning English.
 
 I'm learning English in an evening class.
-: I am learning English in a class in the evening.
+: I'm learning English in an evening class.
 
 My English class is on Tuesday at seven.
 : My English class is on Tuesday at seven.
@@ -63,34 +63,34 @@ My English class is on Thursday at six.
 : My English class is on Thursday at six.
 
 I go to a class on Tuesday evenings.
-: I have a lesson every Tuesday evening.
+: I go to a class on Tuesday evenings.
 
 I go to a class on Thursday evenings too.
-: I have a lesson every Thursday evening too.
+: I go to a class on Thursday evenings too.
 
 I speak Romanian and English.
 : I speak Romanian and English.
 
 My English is good now.
-: I speak English well now.
+: My English is good now.
 
 My English is OK.
-: My English is good enough.
+: My English is OK.
 
 I practise English every day.
-: I use English every day to learn more.
+: I practise English every day.
 
 English is difficult for me.
-: English is hard for me.
+: English is difficult for me.
 
 Speaking is difficult for me. Reading is easy.
-: Speaking is hard for me. Reading is not hard.
+: Speaking is difficult for me. Reading is easy.
 
 English is easy for me today.
-: English is not hard for me today.
+: English is easy for me today.
 
 My teacher is nice.
-: My teacher is kind.
+: My teacher is nice.
 :::
 
 ## Asking a learner
@@ -99,11 +99,11 @@ My teacher is nice.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Are you learning English? \| Do you study English now?` | Answer *Yes, I am.* or *No, I'm not.* |
-| {stack}`When is your class? \| What day is your class?` | Answer with *on* and a day: *It's on Tuesday.* |
-| {stack}`Where is your class? \| Where do you go to class?` | Answer with *at* and a place: *It's at the college.* |
-| {stack}`Is it difficult? \| Is it hard?` | Answer *Yes, it is.* or *No, it isn't.* |
-| {stack}`Your English is very good! \| You speak English very well!` | Kind words. Answer *Thank you.* or *Thanks, it's OK.* |
+| {stack}`Are you learning English? \| Are you learning English?` | Answer *Yes, I am.* or *No, I'm not.* |
+| {stack}`When is your class? \| When is your class?` | Answer with *on* and a day: *It's on Tuesday.* |
+| {stack}`Where is your class? \| Where is your class?` | Answer with *at* and a place: *It's at the college.* |
+| {stack}`Is it difficult? \| Is it difficult?` | Answer *Yes, it is.* or *No, it isn't.* |
+| {stack}`Your English is very good! \| Your English is very good!` | Kind words. Answer *Thank you.* or *Thanks, it's OK.* |
 
 :::{audio-examples}
 :track: a1/how-to/talk-about-learning-english-asking
@@ -114,40 +114,40 @@ My teacher is nice.
 :tags: education, question word
 
 Are you learning English?
-: Do you study English now?
+: Are you learning English?
 
 Yes, I am.
-: Yes, I am learning English.
+: Yes, I am.
 
 When is your class?
-: What day is your class?
+: When is your class?
 
 It's on Tuesday at seven.
-: It is on Tuesday at seven.
+: It's on Tuesday at seven.
 
 Where is your class?
-: Where do you go to class?
+: Where is your class?
 
 It's at the college.
-: It is at the college.
+: It's at the college.
 
 Is it difficult?
-: Is it hard?
+: Is it difficult?
 
 Is your teacher nice?
-: Is your teacher kind?
+: Is your teacher nice?
 
 Your English is very good!
-: You speak English very well!
+: Your English is very good!
 
 Thank you. It's OK.
-: Thank you. It is good enough.
+: Thank you. It's OK.
 
 Do you speak English at home?
-: Do you use English at home?
+: Do you speak English at home?
 
 No, I don't. I speak Polish.
-: No, I do not. I speak Polish.
+: No, I don't. I speak Polish.
 :::
 
 ## Summary

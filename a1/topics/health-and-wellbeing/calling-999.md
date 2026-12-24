@@ -28,28 +28,28 @@ An old woman falls in the street in Catford, and Meera is calling 999. This is a
 :tags: emergencies, health
 
 Hello? Ambulance, please.
-: Hello? An ambulance, please.
+: Hello? Ambulance, please.
 
 There's an old woman in the street. She's on the ground.
-: There is an old woman in the street. She is on the ground.
+: There's an old woman in the street. She's on the ground.
 
 She can't get up. Her leg hurts.
-: She cannot get up. Her leg hurts.
+: She can't get up. Her leg hurts.
 
 The address is Rushey Green, in Catford.
 : The address is Rushey Green, in Catford.
 
 The postcode is S E six.
-: The postcode starts with S E 6.
+: The postcode is S E six.
 
 Yes, she can talk. I'm with her now.
-: Yes, she can talk. I am with her now.
+: Yes, she can talk. I'm with her now.
 
 My name is Meera Menon. M, E, E, R, A.
 : My name is Meera Menon. M, E, E, R, A.
 
 My number is zero seven seven zero zero, nine zero zero, one two three.
-: My number is 07700 900123.
+: My number is zero seven seven zero zero, nine zero zero, one two three.
 
 OK. Thank you.
 : OK. Thank you.

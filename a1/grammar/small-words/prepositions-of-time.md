@@ -24,13 +24,13 @@ A {term}`preposition` of time says when something happens. *At*, *on* and *in* e
 :::{ol-examples}
 :presenters: mark
 I start work {prep}`at` eight.
-: I start work at eight.
+: I start work {prep}`at` eight.
 
 The shop opens {prep}`at` nine.
-: The shop opens at nine.
+: The shop opens {prep}`at` nine.
 
 I ride my bike {prep}`at` the weekend.
-: I ride my bike at the weekend.
+: I ride my bike {prep}`at` the weekend.
 :::
 
 :::{note}
@@ -78,7 +78,7 @@ We go to the park at the weekend.
 : We go to the park at the weekend.
 
 I'm at home at the weekend.
-: I am at home at the weekend.
+: I'm at home at the weekend.
 
 We rest at the weekend.
 : We rest at the weekend.
@@ -97,13 +97,13 @@ Does the bus come at ten?
 :::{ol-examples}
 :presenters: meera
 I have art {prep}`on` Monday.
-: I have art on Monday.
+: I have art {prep}`on` Monday.
 
 I play football {prep}`on` Sunday.
-: I play football on Sunday.
+: I play football {prep}`on` Sunday.
 
 The party is {prep}`on` 3 May.
-: The party is on the third of May.
+: The party is {prep}`on` 3 May.
 :::
 
 Days and dates help to [make an appointment](#a1-how-to-make-an-appointment).
@@ -137,10 +137,10 @@ I play football on Sunday.
 : I play football on Sunday.
 
 The party is on 3 May.
-: The party is on the third of May.
+: The party is on 3 May.
 
 The concert is on 12 June.
-: The concert is on the twelfth of June.
+: The concert is on 12 June.
 
 The college is closed on Sunday.
 : The college is closed on Sunday.
@@ -155,7 +155,7 @@ Mum works on Monday.
 : Mum works on Monday.
 
 The trip is on 20 July.
-: The trip is on the twentieth of July.
+: The trip is on 20 July.
 
 Is the test on Thursday?
 : Is the test on Thursday?
@@ -168,13 +168,13 @@ Is the test on Thursday?
 :::{ol-examples}
 :presenters: anjali
 I work {prep}`in` the morning.
-: I work in the morning.
+: I work {prep}`in` the morning.
 
 It is cold {prep}`in` January.
-: It is cold in January.
+: It is cold {prep}`in` January.
 
 Meera's course ends {prep}`in` 2028.
-: Meera's course ends in 2028.
+: Meera's course ends {prep}`in` 2028.
 :::
 
 :::{audio-examples}
@@ -282,10 +282,10 @@ We have a meeting this morning.
 : We have a meeting this morning.
 
 I'm busy today.
-: I am busy today.
+: I'm busy today.
 
 It's my day off tomorrow.
-: It is my day off tomorrow.
+: It's my day off tomorrow.
 
 My birthday is next week.
 : My birthday is next week.

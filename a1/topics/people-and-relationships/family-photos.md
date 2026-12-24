@@ -31,24 +31,24 @@ anjali: Do you want to see a photo?
 sarah: Yes, please. Is this your daughter?
 : Yes, please. Is this your daughter?
 anjali: Yes, that's Meera. She's sixteen.
-: Yes, that is Meera. She is sixteen.
+: Yes, that's Meera. She's sixteen.
 sarah: She's got long hair. She's tall!
-: She has long hair. She is tall!
+: She's got long hair. She's tall!
 anjali: Yes! And this is Meera's football team.
 : Yes! And this is Meera's football team.
 sarah: Who's this?
-: Who is this?
+: Who's this?
 anjali: That's my husband, Mark. He's an electrician.
-: That is my husband, Mark. He is an electrician.
+: That's my husband, Mark. He's an electrician.
 
 anjali: Have you got any children, Sarah?
 : Have you got any children, Sarah?
 sarah: No, we haven't.
-: No, we have not.
+: No, we haven't.
 anjali: Have you got a photo of your family?
 : Have you got a photo of your family?
 sarah: Yes. This is my husband, Sam. He's tall too.
-: Yes. This is my husband, Sam. He is tall too.
+: Yes. This is my husband, Sam. He's tall too.
 sarah: And these are my parents. They live in Berlin.
 : And these are my parents. They live in Berlin.
 anjali: They look very happy.

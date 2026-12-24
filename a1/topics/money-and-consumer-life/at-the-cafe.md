@@ -27,33 +27,33 @@ It is Saturday, and Anjali is at the café near the market in Brixton for the fi
 :tags: ordering food, drink
 
 jordan: Hi. What can I get you?
-: Hello. What do you want to order?
+: Hi. What can I get you?
 anjali: Hello. Could I have a coffee, please?
-: Hello. Can I have a coffee, please?
+: Hello. Could I have a coffee, please?
 jordan: Sure. Small, medium or large?
-: Yes. Do you want a small, a medium or a large coffee?
+: Sure. Small, medium or large?
 anjali: Medium, please.
-: A medium coffee, please.
+: Medium, please.
 
 jordan: OK. Anything else?
-: OK. Do you want anything more?
+: OK. Anything else?
 anjali: Yes. Can I have a piece of chocolate cake, please?
 : Yes. Can I have a piece of chocolate cake, please?
 jordan: Of course. Eat in or take away?
-: Of course. Do you want to sit here, or take it with you?
+: Of course. Eat in or take away?
 anjali: Eat in, please. Oh, sorry, where can I sit?
-: I want to sit here, please. Oh, I am sorry, where can I sit?
+: Eat in, please. Oh, sorry, where can I sit?
 
 jordan: Sit anywhere you like. That's six pounds fifty.
-: Sit in any seat you like. The price is £6.50.
+: Sit anywhere you like. That's six pounds fifty.
 anjali: Here you go. Can I pay by card?
-: Here is my card. Can I pay with a card?
+: Here you go. Can I pay by card?
 jordan: Yes, of course. Just touch it here.
-: Yes, of course. Touch the card on this machine.
+: Yes, of course. Just touch it here.
 anjali: Great. Thank you very much.
 : Great. Thank you very much.
 jordan: You're welcome. Enjoy!
-: You are welcome. I hope you like it!
+: You're welcome. Enjoy!
 :::
 
 ## What to listen for

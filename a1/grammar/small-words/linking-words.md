@@ -24,13 +24,13 @@ Linking words join words and short sentences. The A1 ones are *and*, *or*, *but*
 :::{ol-examples}
 :presenters: jordan
 Tea {conj}`or` coffee?
-: Tea or coffee?
+: Tea {conj}`or` coffee?
 
 Fish {conj}`and` chips.
-: Fish and chips.
+: Fish {conj}`and` chips.
 
 I make coffee {conj}`and` I draw the menu boards.
-: I make coffee and I draw the menu boards.
+: I make coffee {conj}`and` I draw the menu boards.
 :::
 
 :::{audio-examples}
@@ -90,13 +90,13 @@ Do you want a muffin or a cake?
 :::{ol-examples}
 :presenters: anna
 I like tea, {conj}`but` I don't like coffee.
-: I like tea, but I do not like coffee.
+: I like tea, {conj}`but` I don't like coffee.
 
 The flat is small, {conj}`but` it's nice.
-: The flat is small, but it is nice.
+: The flat is small, {conj}`but` it's nice.
 
 I like London, {conj}`but` I miss Kraków.
-: I like London, but I miss Kraków.
+: I like London, {conj}`but` I miss Kraków.
 :::
 
 :::{audio-examples}
@@ -107,46 +107,46 @@ I like London, {conj}`but` I miss Kraków.
 :tags: conjunction
 
 I like tea, but I don't like coffee.
-: I like tea, but I do not like coffee.
+: I like tea, but I don't like coffee.
 
 The flat is small, but it's nice.
-: The flat is small, but it is nice.
+: The flat is small, but it's nice.
 
 Emily is busy, but she comes on Sunday.
 : Emily is busy, but she comes on Sunday.
 
 I'm tired, but I'm happy.
-: I am tired, but I am happy.
+: I'm tired, but I'm happy.
 
 It's cold, but it's sunny.
-: It is cold, but it is sunny.
+: It's cold, but it's sunny.
 
 The school is big, but the classes are small.
 : The school is big, but the classes are small.
 
 The bus is slow, but it's cheap.
-: The bus is slow, but it is cheap.
+: The bus is slow, but it's cheap.
 
 I like London, but I miss Kraków.
 : I like London, but I miss Kraków.
 
 The soup is good, but it's expensive.
-: The soup is good, but it is expensive.
+: The soup is good, but it's expensive.
 
 Sorry, but I can't come.
-: Sorry, but I cannot come.
+: Sorry, but I can't come.
 
 It's early, but I'm ready.
-: It is early, but I am ready.
+: It's early, but I'm ready.
 
 Yes, but it's expensive.
-: Yes, but it is expensive.
+: Yes, but it's expensive.
 
 Tom likes football, but Emily likes music.
 : Tom likes football, but Emily likes music.
 
 I like my job, but it's hard.
-: I like my job, but it is hard.
+: I like my job, but it's hard.
 :::
 
 ## *because*
@@ -156,13 +156,13 @@ I like my job, but it's hard.
 :::{ol-examples}
 :presenters: meera
 I like art {conj}`because` it's fun.
-: I like art because it is fun.
+: I like art {conj}`because` it's fun.
 
 I'm late {conj}`because` the bus is slow.
-: I am late because the bus is slow.
+: I'm late {conj}`because` the bus is slow.
 
 I'm happy {conj}`because` it's Friday.
-: I am happy because it is Friday.
+: I'm happy {conj}`because` it's Friday.
 :::
 
 :::{audio-examples}
@@ -173,46 +173,46 @@ I'm happy {conj}`because` it's Friday.
 :tags: conjunction
 
 I like art because it's fun.
-: I like art because it is fun.
+: I like art because it's fun.
 
 I'm tired because I study late.
-: I am tired because I study late.
+: I'm tired because I study late.
 
 I like chemistry because the lessons are fun.
 : I like chemistry because the lessons are fun.
 
 I'm happy because it's Friday.
-: I am happy because it is Friday.
+: I'm happy because it's Friday.
 
 I'm late because the bus is slow.
-: I am late because the bus is slow.
+: I'm late because the bus is slow.
 
 I like football because my friends play.
 : I like football because my friends play.
 
 I stay at home because I'm ill.
-: I stay at home because I am ill.
+: I stay at home because I'm ill.
 
 I like my college because the teachers are kind.
 : I like my college because the teachers are kind.
 
 I drink water because I'm thirsty.
-: I drink water because I am thirsty.
+: I drink water because I'm thirsty.
 
 I go to bed early because I'm tired.
-: I go to bed early because I am tired.
+: I go to bed early because I'm tired.
 
 I love Sundays because I play football.
 : I love Sundays because I play football.
 
 We stay in because it's cold.
-: We stay in because it is cold.
+: We stay in because it's cold.
 
 My mum is happy because I have good marks.
 : My mum is happy because I have good marks.
 
 Why are you late? I'm late because the bus is slow.
-: Why are you late? I am late because the bus is slow.
+: Why are you late? I'm late because the bus is slow.
 :::
 
 ## *then*
@@ -222,13 +222,13 @@ Why are you late? I'm late because the bus is slow.
 :::{ol-examples}
 :presenters: mark
 I have breakfast, {adv}`then` I go to work.
-: I have breakfast, then I go to work.
+: I have breakfast, {adv}`then` I go to work.
 
 I park the van, {adv}`then` I open the box.
-: I park the van, then I open the box.
+: I park the van, {adv}`then` I open the box.
 
 We have tea, {adv}`then` we watch TV.
-: We have tea, then we watch TV.
+: We have tea, {adv}`then` we watch TV.
 :::
 
 :::{audio-examples}

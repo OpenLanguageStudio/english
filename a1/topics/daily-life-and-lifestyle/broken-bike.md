@@ -30,7 +30,7 @@ It is Saturday at home in Catford, and Meera has a broken bike. She wants to rid
 meera: Dad, can you help me, please?
 : Dad, can you help me, please?
 mark: Yes, of course. What's wrong?
-: Yes, of course. What is wrong?
+: Yes, of course. What's wrong?
 meera: My bike is broken.
 : My bike is broken.
 mark: Oh dear. Could you bring it to the shed, please?
@@ -39,18 +39,18 @@ meera: Yes, of course.
 : Yes, of course.
 
 meera: Can you fix it today? I've got football on Sunday.
-: Can you fix it today? I have football on Sunday.
+: Can you fix it today? I've got football on Sunday.
 mark: Sorry, I can't today. I'm busy. I can do it tomorrow morning.
-: Sorry, I cannot do it today. I am busy. I can do it tomorrow morning.
+: Sorry, I can't today. I'm busy. I can do it tomorrow morning.
 meera: OK, thanks, Dad.
 : OK, thanks, Dad.
 
 mark: Can you change a tyre, Meera?
 : Can you change a tyre, Meera?
 meera: No, I can't. I can change a plug.
-: No, I cannot. I can change a plug.
+: No, I can't. I can change a plug.
 mark: I can show you. It's easy.
-: I can show you. It is easy.
+: I can show you. It's easy.
 meera: Yes, please!
 : Yes, please!
 :::

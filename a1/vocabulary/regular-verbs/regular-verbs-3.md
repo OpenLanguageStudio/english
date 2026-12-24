@@ -17,16 +17,16 @@ myst:
 
 | Verb | Past simple |
 |---|---|
-| {stack}`need \| to feel you must have something` | needed |
-| {stack}`call \| to phone someone` | called |
-| {stack}`turn \| to move round or to a new way` | turned |
-| {stack}`study \| to read and learn about something` | studied |
-| {stack}`miss \| to be sad that someone is not here; to be too late` | missed |
-| {stack}`happen \| to take place` | happened |
-| {stack}`answer \| to say or do something after a question or a call` | answered |
-| {stack}`learn \| to find out how to do something` | learned¹ |
-| {stack}`share \| to give some to other people` | shared |
-| {stack}`save \| to keep money for later` | saved |
+| {stack}`need \| need` | needed |
+| {stack}`call \| call` | called |
+| {stack}`turn \| turn` | turned |
+| {stack}`study \| study` | studied |
+| {stack}`miss \| miss` | missed |
+| {stack}`happen \| happen` | happened |
+| {stack}`answer \| answer` | answered |
+| {stack}`learn \| learn` | learned¹ |
+| {stack}`share \| share` | shared |
+| {stack}`save \| save` | saved |
 
 ¹ British English also says *learnt*.
 
@@ -51,7 +51,7 @@ We need more cups.
 : We need more cups.
 
 He doesn't need sugar.
-: He does not need sugar.
+: He doesn't need sugar.
 
 Do they need a chair?
 : Do they need a chair?
@@ -69,7 +69,7 @@ We call this drink a flat white.
 : We call this drink a flat white.
 
 He doesn't call me at work.
-: He does not call me at work.
+: He doesn't call me at work.
 
 Call me later, please.
 : Call me later, please.
@@ -87,7 +87,7 @@ We turn left at the market.
 : We turn left at the market.
 
 The bus doesn't turn here.
-: The bus does not turn here.
+: The bus doesn't turn here.
 
 Turn right at the lights, please.
 : Turn right at the lights, please.
@@ -105,10 +105,10 @@ We study the menu together.
 : We study the menu together.
 
 She doesn't study on Sundays.
-: She does not study on Sundays.
+: She doesn't study on Sundays.
 
 He's studying for a test now.
-: He is studying for a test now.
+: He's studying for a test now.
 
 I miss the summer.
 : I miss the summer.
@@ -123,13 +123,13 @@ We miss the last train on Saturday.
 : We miss the last train on Saturday.
 
 I don't miss early mornings.
-: I do not miss early mornings.
+: I don't miss early mornings.
 
 Don't miss the bus.
-: Do not miss the bus.
+: Don't miss the bus.
 
 What's happening outside?
-: What is happening outside?
+: What's happening outside?
 
 Does this happen every day?
 : Does this happen every day?
@@ -141,7 +141,7 @@ Nice things happen at the café.
 : Nice things happen at the café.
 
 It doesn't happen often.
-: It does not happen often.
+: It doesn't happen often.
 
 What happens here at night?
 : What happens here at night?
@@ -159,7 +159,7 @@ We answer every question.
 : We answer every question.
 
 He doesn't answer his phone.
-: He does not answer his phone.
+: He doesn't answer his phone.
 
 Answer the door, please.
 : Answer the door, please.
@@ -177,7 +177,7 @@ We learn something every day.
 : We learn something every day.
 
 He doesn't learn the names.
-: He does not learn the names.
+: He doesn't learn the names.
 
 Learn this word, please.
 : Learn this word, please.
@@ -195,7 +195,7 @@ We share one phone charger.
 : We share one phone charger.
 
 He doesn't share his chips.
-: He does not share his chips.
+: He doesn't share his chips.
 
 Share the cake, please.
 : Share the cake, please.
@@ -213,10 +213,10 @@ We save a little each week.
 : We save a little each week.
 
 He doesn't save much.
-: He does not save much.
+: He doesn't save much.
 
 I'm saving money for a coffee cart.
-: I am saving money for a coffee cart.
+: I'm saving money for a coffee cart.
 :::
 
 ## Related articles

@@ -25,24 +25,24 @@ A thing or an activity follows *like*: *I like music.* *I love fishing.* The *-i
 
 | Phrase | Notes |
 |---|---|
-| {stack}`I love … \| I like it a lot.` | the strongest like: *I love fishing.* |
-| {stack}`I really like … \| I like it very much.` | *really* makes *like* stronger |
-| {stack}`I like … \| I enjoy …` | a thing (*music*) or an activity (*fishing*) |
-| {stack}`I don't like … very much. \| I do not enjoy …` | a soft way to say no |
-| {stack}`I hate … \| I do not like … at all.` | very strong; use it for things, not for people |
-| {stack}`My favourite … is … \| I like … best.` | American English: *favorite* |
-| {stack}`I prefer … \| I like … more.` | a fixed phrase: *I prefer tea.* |
+| {stack}`I love … \| I love …` | the strongest like: *I love fishing.* |
+| {stack}`I really like … \| I really like …` | *really* makes *like* stronger |
+| {stack}`I like … \| I like …` | a thing (*music*) or an activity (*fishing*) |
+| {stack}`I don't like … very much. \| I don't like … very much.` | a soft way to say no |
+| {stack}`I hate … \| I hate …` | very strong; use it for things, not for people |
+| {stack}`My favourite … is … \| My favourite … is …` | American English: *favorite* |
+| {stack}`I prefer … \| I prefer …` | a fixed phrase: *I prefer tea.* |
 
 :::{ol-examples}
 :presenters: mark
 I love fishing.
-: I like fishing a lot.
+: I love fishing.
 
 I don't like cold weather very much.
-: I do not enjoy cold weather.
+: I don't like cold weather very much.
 
 I prefer tea.
-: I like tea more.
+: I prefer tea.
 :::
 
 :::{audio-examples}
@@ -54,49 +54,49 @@ I prefer tea.
 :tags: likes, free time
 
 I love fishing.
-: I like fishing a lot.
+: I love fishing.
 
 I really like woodworking.
-: I like woodworking very much.
+: I really like woodworking.
 
 I like old bikes.
-: I enjoy old bikes.
+: I like old bikes.
 
 I really like my shed.
-: I like my shed very much.
+: I really like my shed.
 
 I don't like cold weather very much.
-: I do not enjoy cold weather.
+: I don't like cold weather very much.
 
 I don't like waiting very much.
-: I do not enjoy waiting.
+: I don't like waiting very much.
 
 I hate the rain.
-: I do not like the rain at all.
+: I hate the rain.
 
 My favourite team is Manchester United.
-: I like Manchester United best.
+: My favourite team is Manchester United.
 
 My favourite place is the River Lea.
-: I like the River Lea best.
+: My favourite place is the River Lea.
 
 My favourite food is fish and chips.
-: I like fish and chips best.
+: My favourite food is fish and chips.
 
 I like Manchester United.
-: I enjoy Manchester United.
+: I like Manchester United.
 
 I prefer tea.
-: I like tea more.
+: I prefer tea.
 
 I prefer the river.
-: I like the river more.
+: I prefer the river.
 
 I prefer fishing alone.
-: I like fishing more when I am alone.
+: I prefer fishing alone.
 
 I love my shed.
-: I like my shed a lot.
+: I love my shed.
 :::
 
 ## Asking about likes
@@ -105,12 +105,12 @@ Start a question with *Do*: *Do you like fishing?* Answer with a {term}`short an
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Do you like …? \| Do you enjoy …?` | the question always starts with *Do* |
-| {stack}`Yes, I do. \| Yes, I like it.` | a short answer: repeat *do* |
-| {stack}`No, I don't. \| No, I do not like it.` | a short answer: *don't* |
-| {stack}`What music do you like? \| Which music do you enjoy?` | *what* and a noun |
-| {stack}`What's your favourite …? \| What do you like best?` | answer *My favourite … is …* |
-| {stack}`What do you like doing at the weekend? \| What do you enjoy on Saturday and Sunday?` | answer *I like …* with an activity |
+| {stack}`Do you like …? \| Do you like …?` | the question always starts with *Do* |
+| {stack}`Yes, I do. \| Yes, I do.` | a short answer: repeat *do* |
+| {stack}`No, I don't. \| No, I don't.` | a short answer: *don't* |
+| {stack}`What music do you like? \| What music do you like?` | *what* and a noun |
+| {stack}`What's your favourite …? \| What's your favourite …?` | answer *My favourite … is …* |
+| {stack}`What do you like doing at the weekend? \| What do you like doing at the weekend?` | answer *I like …* with an activity |
 
 :::{audio-examples}
 :track: a1/how-to/talk-about-likes-and-dislikes-asking
@@ -121,46 +121,46 @@ Start a question with *Do*: *Do you like fishing?* Answer with a {term}`short an
 :tags: likes, free time
 
 Do you like hiking?
-: Do you enjoy hiking?
+: Do you like hiking?
 
 Yes, I do.
-: Yes, I like it.
+: Yes, I do.
 
 What do you like doing at the weekend?
-: What do you enjoy on Saturday and Sunday?
+: What do you like doing at the weekend?
 
 I like hiking in the Chilterns.
-: I enjoy hiking in the Chilterns.
+: I like hiking in the Chilterns.
 
 Do you like loud music?
-: Do you enjoy loud music?
+: Do you like loud music?
 
 No, I don't.
-: No, I do not like it.
+: No, I don't.
 
 What's your favourite wood?
-: Which wood do you like best?
+: What's your favourite wood?
 
 My favourite wood is oak.
-: I like oak best.
+: My favourite wood is oak.
 
 What music do you like?
-: Which music do you enjoy?
+: What music do you like?
 
 I like quiet music.
-: I enjoy quiet music.
+: I like quiet music.
 
 Do you like London?
-: Do you enjoy London?
+: Do you like London?
 
 Not very much.
-: No, not a lot.
+: Not very much.
 
 What do you like doing in the evening?
-: What do you enjoy at night?
+: What do you like doing in the evening?
 
 I like carving small animals.
-: I enjoy making small animals from wood.
+: I like carving small animals.
 :::
 
 ## Summary

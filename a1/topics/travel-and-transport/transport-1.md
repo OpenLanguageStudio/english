@@ -17,21 +17,21 @@ myst:
 
 | Singular | Plural |
 |---|---|
-| {stack}`a bus \| a big car for many people` | buses |
-| {stack}`a bus stop \| a place where the bus stops` | bus stops |
-| {stack}`a train \| it goes from station to station` | trains |
-| {stack}`a station \| a place where trains stop` | stations |
-| {stack}`the Tube \| the London underground trains` | ¹ |
-| {stack}`a line \| the Central line or the Victoria line, for example` | lines |
-| {stack}`a platform \| the place where you wait for a train` | platforms |
-| {stack}`a ticket \| a paper or card to travel` | tickets |
-| {stack}`a taxi \| a car with a driver you pay` | taxis |
-| {stack}`a car \| it has four wheels and you drive it` | cars |
-| {stack}`a bike \| it has two wheels and you ride it` | bikes |
-| {stack}`a plane \| it flies in the sky` | planes |
-| {stack}`an airport \| a place where planes start and stop` | airports |
-| {stack}`a journey \| a trip from one place to another` | journeys |
-| {stack}`a driver \| a person who drives a bus, a taxi or a car` | drivers |
+| {stack}`a bus \| a bus` | buses |
+| {stack}`a bus stop \| a bus stop` | bus stops |
+| {stack}`a train \| a train` | trains |
+| {stack}`a station \| a station` | stations |
+| {stack}`the Tube \| the Tube` | ¹ |
+| {stack}`a line \| a line` | lines |
+| {stack}`a platform \| a platform` | platforms |
+| {stack}`a ticket \| a ticket` | tickets |
+| {stack}`a taxi \| a taxi` | taxis |
+| {stack}`a car \| a car` | cars |
+| {stack}`a bike \| a bike` | bikes |
+| {stack}`a plane \| a plane` | planes |
+| {stack}`an airport \| an airport` | airports |
+| {stack}`a journey \| a journey` | journeys |
+| {stack}`a driver \| a driver` | drivers |
 
 ¹ Only one form. American English: the subway.
 
@@ -39,14 +39,14 @@ myst:
 
 | Verb | He, she, it | -ing form |
 |---|---|---|
-| {stack}`go \| move to a place` | goes | going |
-| {stack}`take \| use a bus, a train or a taxi` | takes | taking |
-| {stack}`change \| leave one train and get another` | changes | changing |
-| {stack}`get on \| go into a bus or a train` | gets on | getting on |
-| {stack}`get off \| leave a bus or a train` | gets off | getting off |
-| {stack}`walk \| go on your feet` | walks | walking |
-| {stack}`drive \| move a car or a bus` | drives | driving |
-| {stack}`cycle \| go on a bike` | cycles | cycling |
+| {stack}`go \| go` | goes | going |
+| {stack}`take \| take` | takes | taking |
+| {stack}`change \| change` | changes | changing |
+| {stack}`get on \| get on` | gets on | getting on |
+| {stack}`get off \| get off` | gets off | getting off |
+| {stack}`walk \| walk` | walks | walking |
+| {stack}`drive \| drive` | drives | driving |
+| {stack}`cycle \| cycle` | cycles | cycling |
 
 :::{audio-examples}
 :track: a1/topics/transport-1
@@ -90,7 +90,7 @@ I take the Victoria line to Brixton.
 : I take the Victoria line to Brixton.
 
 It's a long journey.
-: It is a long journey.
+: It's a long journey.
 
 The journey is not boring.
 : The journey is not boring.
@@ -105,7 +105,7 @@ Then I get off at Brixton.
 : Then I get off at Brixton.
 
 I'm getting off here.
-: I am getting off here.
+: I'm getting off here.
 
 Do you take the Tube to work?
 : Do you take the Tube to work?
@@ -114,22 +114,22 @@ Yes, I do.
 : Yes, I do.
 
 No, I don't. I walk.
-: No, I do not. I walk.
+: No, I don't. I walk.
 
 Does Tom go to work by Tube?
 : Does Tom go to work by Tube?
 
 No, he doesn't. He cycles.
-: No, he does not. He cycles.
+: No, he doesn't. He cycles.
 
 He's cycling to his office now.
-: He is cycling to his office now.
+: He's cycling to his office now.
 
 My bike is old.
 : My bike is old.
 
 I don't have a car.
-: I do not have a car.
+: I don't have a car.
 
 Many people drive to work in London.
 : Many people drive to work in London.
@@ -141,10 +141,10 @@ She drives to her office every day.
 : She drives to her office every day.
 
 She's driving now.
-: She is driving now.
+: She's driving now.
 
 There's a bus stop outside my office.
-: There is a bus stop outside my office.
+: There's a bus stop outside my office.
 
 I take the bus on Saturday.
 : I take the bus on Saturday.
@@ -156,7 +156,7 @@ The bus driver is friendly.
 : The bus driver is friendly.
 
 He's driving a red bus.
-: He is driving a red bus.
+: He's driving a red bus.
 
 Do you get on at the front?
 : Do you get on at the front?
@@ -177,7 +177,7 @@ Is the taxi driver waiting?
 : Is the taxi driver waiting?
 
 Yes, he's waiting at the station.
-: Yes, he is waiting at the station.
+: Yes, he's waiting at the station.
 
 I have a ticket for the train.
 : I have a ticket for the train.
@@ -222,7 +222,7 @@ Andrei changes trains at Marylebone.
 : Andrei changes trains at Marylebone.
 
 He's waiting on the platform.
-: He is waiting on the platform.
+: He's waiting on the platform.
 
 We walk in the hills.
 : We walk in the hills.
@@ -231,7 +231,7 @@ We walk for four hours.
 : We walk for four hours.
 
 I'm tired but happy now.
-: I am tired but happy now.
+: I'm tired but happy now.
 
 We take the train home.
 : We take the train home.
@@ -240,7 +240,7 @@ The journey home is quiet.
 : The journey home is quiet.
 
 I'm going home now.
-: I am going home now.
+: I'm going home now.
 
 :::
 

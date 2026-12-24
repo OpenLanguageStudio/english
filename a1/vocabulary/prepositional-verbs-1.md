@@ -17,16 +17,16 @@ myst:
 
 | Verb | Example |
 |---|---|
-| {stack}`think about \| to have thoughts about something` | He thinks {prep}`about` football all day. |
-| {stack}`work for \| to have a job with a company` | My sister works {prep}`for` the NHS. |
-| {stack}`look for \| to try to find` | We're looking {prep}`for` the station. |
-| {stack}`look at \| to turn your eyes towards` | Look {prep}`at` this photo. |
-| {stack}`come from \| to have a place as your home town or country` | Where does your teacher come {prep}`from`? |
-| {stack}`talk to / about \| to speak with someone, or on a topic`¹ | I often talk {prep}`to` Jordan {prep}`about` music. |
-| {stack}`pay for \| to give money for something` | Who pays {prep}`for` the pizza? |
-| {stack}`wait for \| to stay until something comes` | I'm waiting {prep}`for` a phone call. |
-| {stack}`ask for \| to say that you want something` | Can I ask {prep}`for` some water? |
-| {stack}`listen to \| to pay attention to a sound` | We listen {prep}`to` music in the kitchen. |
+| {stack}`think about \| think about` | He thinks {prep}`about` football all day. |
+| {stack}`work for \| work for` | My sister works {prep}`for` the NHS. |
+| {stack}`look for \| look for` | We're looking {prep}`for` the station. |
+| {stack}`look at \| look at` | Look {prep}`at` this photo. |
+| {stack}`come from \| come from` | Where does your teacher come {prep}`from`? |
+| {stack}`talk to / about \| talk to / about`¹ | I often talk {prep}`to` Jordan {prep}`about` music. |
+| {stack}`pay for \| pay for` | Who pays {prep}`for` the pizza? |
+| {stack}`wait for \| wait for` | I'm waiting {prep}`for` a phone call. |
+| {stack}`ask for \| ask for` | Can I ask {prep}`for` some water? |
+| {stack}`listen to \| listen to` | We listen {prep}`to` music in the kitchen. |
 
 ¹ *To* names the person, and *about* names the topic.
 
@@ -66,22 +66,22 @@ We work for the same company.
 : We work for the same company.
 
 He doesn't work for a big company.
-: He does not work for a big company.
+: He doesn't work for a big company.
 
 I'm looking for my keys.
-: I am looking for my keys.
+: I'm looking for my keys.
 
 What are you looking for?
 : What are you looking for?
 
 She's looking for her phone.
-: She is looking for her phone.
+: She's looking for her phone.
 
 They're looking for a flat in Stratford.
-: They are looking for a flat in Stratford.
+: They're looking for a flat in Stratford.
 
 I'm not looking for a new job.
-: I am not looking for a new job.
+: I'm not looking for a new job.
 
 Look at the map.
 : Look at the map.
@@ -96,7 +96,7 @@ We look at the board.
 : We look at the board.
 
 He doesn't look at the screen.
-: He does not look at the screen.
+: He doesn't look at the screen.
 
 Where do you come from?
 : Where do you come from?
@@ -111,7 +111,7 @@ We come from Lewisham.
 : We come from Lewisham.
 
 He doesn't come from here.
-: He does not come from here.
+: He doesn't come from here.
 
 I talk to my mum on Sundays.
 : I talk to my mum on Sundays.
@@ -123,7 +123,7 @@ She talks to her friend.
 : She talks to her friend.
 
 He doesn't talk to me.
-: He does not talk to me.
+: He doesn't talk to me.
 
 I talk about work.
 : I talk about work.
@@ -150,7 +150,7 @@ She pays for the tickets.
 : She pays for the tickets.
 
 We don't pay for the Wi-Fi here.
-: We do not pay for the Wi-Fi here.
+: We don't pay for the Wi-Fi here.
 
 We wait for the bus here.
 : We wait for the bus here.
@@ -162,7 +162,7 @@ She waits for her friend.
 : She waits for her friend.
 
 I'm waiting for the train.
-: I am waiting for the train.
+: I'm waiting for the train.
 
 Wait for me, please.
 : Wait for me, please.
@@ -180,7 +180,7 @@ She asks for a window seat.
 : She asks for a window seat.
 
 He doesn't ask for a menu.
-: He does not ask for a menu.
+: He doesn't ask for a menu.
 
 He listens to music on the bus.
 : He listens to music on the bus.

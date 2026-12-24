@@ -27,22 +27,22 @@ To say how long, learn one fixed phrase: *I've had it for …* or *I've had it s
 
 | Phrase | Notes |
 |---|---|
-| {stack}`I've got a headache. \| My head hurts.` | *headache*: pain in the head |
-| {stack}`I've got a cold. \| I have a cold.` | a *cold* is a small illness with a runny nose; also *I've got a cough.* |
-| {stack}`I've got a temperature. \| My body is too hot.` | *temperature*: your body is hotter than normal; also *a fever* |
-| {stack}`My … hurts. \| I have pain in my …` | use it with any part of the body: *back*, *head*, *throat* |
-| {stack}`I feel ill. \| I do not feel well.` | *ill* is the usual British word |
-| {stack}`I feel sick. \| My stomach is bad.` | in British English, *sick* often means your stomach is bad; in American English, *sick* means *ill* |
-| {stack}`I've had it for two days. \| For two days now.` | say it as one phrase |
-| {stack}`I've had it since Monday. \| From Monday until now.` | do not say *I've got it since Monday* |
+| {stack}`I've got a headache. \| I've got a headache.` | *headache*: pain in the head |
+| {stack}`I've got a cold. \| I've got a cold.` | a *cold* is a small illness with a runny nose; also *I've got a cough.* |
+| {stack}`I've got a temperature. \| I've got a temperature.` | *temperature*: your body is hotter than normal; also *a fever* |
+| {stack}`My … hurts. \| My … hurts.` | use it with any part of the body: *back*, *head*, *throat* |
+| {stack}`I feel ill. \| I feel ill.` | *ill* is the usual British word |
+| {stack}`I feel sick. \| I feel sick.` | in British English, *sick* often means your stomach is bad; in American English, *sick* means *ill* |
+| {stack}`I've had it for two days. \| I've had it for two days.` | say it as one phrase |
+| {stack}`I've had it since Monday. \| I've had it since Monday.` | do not say *I've got it since Monday* |
 
 :::{ol-examples}
 :presenters: anna
 My throat hurts.
-: I have pain in my throat.
+: My throat hurts.
 
 My stomach hurts.
-: I have pain in my stomach.
+: My stomach hurts.
 :::
 
 :::{audio-examples}
@@ -54,49 +54,49 @@ My stomach hurts.
 :tags: health, body
 
 I've got a headache.
-: My head hurts.
-
-I've got a cold.
-: I've got a small illness with a runny nose.
-
-I've got a cough.
-: I cough a lot.
-
-I've got a temperature.
-: My body is too hot.
-
-My head hurts.
 : I've got a headache.
 
+I've got a cold.
+: I've got a cold.
+
+I've got a cough.
+: I've got a cough.
+
+I've got a temperature.
+: I've got a temperature.
+
+My head hurts.
+: My head hurts.
+
 My back hurts.
-: I have pain in my back.
+: My back hurts.
 
 My throat hurts.
-: I have pain in my throat.
+: My throat hurts.
 
 My stomach hurts.
-: I have pain in my stomach.
+: My stomach hurts.
 
 I feel ill.
-: I do not feel well.
+: I feel ill.
 
 I feel sick.
-: My stomach is bad.
+: I feel sick.
 
 I've had it for two days.
-: For two days now.
+: I've had it for two days.
 
 I've had it since Monday.
-: From Monday until now.
+: I've had it since Monday.
 
 Is it a cold?
-: Is this a small illness with a runny nose?
+: Is it a cold?
 
 What can I do?
-: What can I do to get better?
+: What can I do?
 
 Where is the pharmacy?
-: Where is the shop for medicine?
+: Where is the pharmacy?
 
 Thank you, doctor.
 : Thank you, doctor.
@@ -110,12 +110,12 @@ The doctor also gives simple advice with the [imperative](#a1-grammar-sentences-
 
 | Phrase | Notes |
 |---|---|
-| {stack}`What's the problem? \| What is wrong?` | also *How can I help?* |
-| {stack}`Where does it hurt? \| Which part of your body hurts?` | point and say *My back hurts.* |
-| {stack}`How long have you had it? \| For how many days?` | answer *I've had it for two days.* |
-| {stack}`Have you got a temperature? \| Is your body too hot?` | answer *Yes, I have.* or *No, I haven't.* |
-| {stack}`Take this twice a day. \| Take this two times each day.` | *twice*: two times |
-| {stack}`Drink lots of water. \| Drink a lot of water.` | simple advice |
+| {stack}`What's the problem? \| What's the problem?` | also *How can I help?* |
+| {stack}`Where does it hurt? \| Where does it hurt?` | point and say *My back hurts.* |
+| {stack}`How long have you had it? \| How long have you had it?` | answer *I've had it for two days.* |
+| {stack}`Have you got a temperature? \| Have you got a temperature?` | answer *Yes, I have.* or *No, I haven't.* |
+| {stack}`Take this twice a day. \| Take this twice a day.` | *twice*: two times |
+| {stack}`Drink lots of water. \| Drink lots of water.` | simple advice |
 
 :::{culture-note}
 In Britain, your family doctor is a *GP*. A GP works at a local *surgery*. That place is the GP surgery. The *NHS* is the public health service. You often register with a GP first.
@@ -130,49 +130,49 @@ In Britain, your family doctor is a *GP*. A GP works at a local *surgery*. That 
 :tags: health, body
 
 What's the problem?
-: What is wrong?
+: What's the problem?
 
 How can I help?
-: What do you need?
+: How can I help?
 
 Where does it hurt?
-: Which part of your body hurts?
+: Where does it hurt?
 
 Does it hurt here?
-: Is there pain in this place?
+: Does it hurt here?
 
 How long have you had it?
-: For how many days?
+: How long have you had it?
 
 Have you got a temperature?
-: Is your body too hot?
+: Have you got a temperature?
 
 Have you got a cough?
-: Do you cough a lot?
+: Have you got a cough?
 
 Sit down, please.
-: Please sit on the chair.
+: Sit down, please.
 
 Open your mouth, please.
-: Please open your mouth.
+: Open your mouth, please.
 
 Take this twice a day.
-: Take this two times each day.
+: Take this twice a day.
 
 Take one tablet in the morning.
-: Take one small piece of medicine in the morning.
+: Take one tablet in the morning.
 
 Drink lots of water.
-: Drink a lot of water.
+: Drink lots of water.
 
 Stay at home.
-: Do not go out.
+: Stay at home.
 
 Rest for two days.
-: Do not work for two days.
+: Rest for two days.
 
 Come back next week.
-: Come here again in one week.
+: Come back next week.
 :::
 
 ## Summary

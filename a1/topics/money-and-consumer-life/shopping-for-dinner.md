@@ -27,35 +27,35 @@ Anjali and Mark are shopping for dinner in a supermarket in Catford, and they wa
 :tags: shopping, food, numbers
 
 anjali: OK, here's the list. We need some rice and six eggs.
-: OK, here is the list. We need some rice and six eggs.
+: OK, here's the list. We need some rice and six eggs.
 mark: Right. Where can I find the rice?
-: Right. Where is the rice?
+: Right. Where can I find the rice?
 anjali: Look, it's there, next to the pasta.
-: Look, it is over there, next to the pasta.
+: Look, it's there, next to the pasta.
 mark: How much is it?
-: What is the price?
+: How much is it?
 anjali: The label says two pounds.
-: The label says £2.
+: The label says two pounds.
 
 mark: Have we got any tomatoes at home?
-: Do we have tomatoes at home?
+: Have we got any tomatoes at home?
 anjali: No, we haven't.
-: No, we do not have any.
+: No, we haven't.
 mark: How many do we need?
-: What number of tomatoes do we need?
+: How many do we need?
 anjali: Four, please. How much are they?
-: Four, please. What is the price of the tomatoes?
+: Four, please. How much are they?
 mark: They're one pound twenty. Great.
-: They are £1.20. Great.
+: They're one pound twenty. Great.
 
 anjali: Now the self-checkout. Can we pay by card here?
-: Now the self-checkout. Can we pay with a card here?
+: Now the self-checkout. Can we pay by card here?
 mark: Yes, look. Contactless.
-: Yes, look. You touch the card on the machine.
+: Yes, look. Contactless.
 mark: The machine says, "Do you need a bag?"
-: The machine asks, "Do you want a bag?"
+: The machine says, "Do you need a bag?"
 anjali: Yes, one bag, please. Press yes.
-: Yes, one bag, please. Press the button for yes.
+: Yes, one bag, please. Press yes.
 :::
 
 ## What to listen for

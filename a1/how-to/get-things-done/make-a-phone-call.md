@@ -24,12 +24,12 @@ Then ask for the person with *Can I speak to …, please?* The question uses the
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Hello, it's … from … \| Hello, this is … from …` | formal, for example *Hello, it's Emily Clarke from the magazine.* |
-| {stack}`Hi, it's … here. \| Hi, this is …` | casual, with a friend or family |
-| {stack}`Can I speak to …, please? \| Is … there, please?` | the polite way to ask for someone |
-| {stack}`Speaking. \| I am the person you want.` | the answer when you are the person |
-| {stack}`Just a moment, please. \| Please wait a little.` | you hear it before someone comes to the phone |
-| {stack}`Sorry, wrong number. \| You have the wrong phone number.` | for a call to the wrong person |
+| {stack}`Hello, it's … from … \| Hello, it's … from …` | formal, for example *Hello, it's Emily Clarke from the magazine.* |
+| {stack}`Hi, it's … here. \| Hi, it's … here.` | casual, with a friend or family |
+| {stack}`Can I speak to …, please? \| Can I speak to …, please?` | the polite way to ask for someone |
+| {stack}`Speaking. \| Speaking.` | the answer when you are the person |
+| {stack}`Just a moment, please. \| Just a moment, please.` | you hear it before someone comes to the phone |
+| {stack}`Sorry, wrong number. \| Sorry, wrong number.` | for a call to the wrong person |
 
 :::{culture-note}
 Many people in Britain send a text before they call. A call at work often starts with the name of the company. Phone habits change, so a short text first is a safe choice.
@@ -44,49 +44,49 @@ Many people in Britain send a text before they call. A call at work often starts
 :tags: phone, requests
 
 Hello, it's Emily Clarke from the magazine.
-: Hello, this is Emily Clarke. I work at the magazine.
+: Hello, it's Emily Clarke from the magazine.
 
 Can I speak to Mr Okafor, please?
-: Is Mr Okafor there, please?
+: Can I speak to Mr Okafor, please?
 
 Speaking.
-: I am the person you want.
+: Speaking.
 
 Just a moment, please.
-: Please wait a little.
+: Just a moment, please.
 
 Hello, it's Emily Clarke. Can I speak to Ben, please?
-: Hello, this is Emily Clarke. Is Ben there, please?
+: Hello, it's Emily Clarke. Can I speak to Ben, please?
 
 Who's calling, please?
-: What is your name, please?
+: Who's calling, please?
 
 Hi, it's Emily here.
-: Hi, this is Emily.
+: Hi, it's Emily here.
 
 Hi, Mum, it's Emily.
-: Hi, Mum, this is Emily.
+: Hi, Mum, it's Emily.
 
 Can I speak to Anna, please?
-: Is Anna there, please?
+: Can I speak to Anna, please?
 
 Sorry, wrong number.
-: You have the wrong phone number.
+: Sorry, wrong number.
 
 Sorry, I think it's the wrong number.
-: Sorry, I think you have the wrong phone number.
+: Sorry, I think it's the wrong number.
 
 Can you say that again, please?
-: Please say it one more time.
+: Can you say that again, please?
 
 Can you speak slowly, please?
-: Please do not speak fast.
+: Can you speak slowly, please?
 
 Thank you very much. Goodbye.
 : Thank you very much. Goodbye.
 
 Thanks. Bye.
-: Thank you. Goodbye.
+: Thanks. Bye.
 :::
 
 ## Leaving a message
@@ -97,14 +97,14 @@ Say the number slowly, in small groups. The page on [counting and giving numbers
 
 | Phrase | Notes |
 |---|---|
-| {stack}`This is … My number is … \| My name is … My phone number is …` | the voicemail opening; say the number slowly |
-| {stack}`Can you call me back, please? \| Please phone me again.` | a fixed phrase, useful at the end of a message |
-| {stack}`Thanks. Bye. \| Thank you. Goodbye.` | a short, friendly end |
+| {stack}`This is … My number is … \| This is … My number is …` | the voicemail opening; say the number slowly |
+| {stack}`Can you call me back, please? \| Can you call me back, please?` | a fixed phrase, useful at the end of a message |
+| {stack}`Thanks. Bye. \| Thanks. Bye.` | a short, friendly end |
 
 :::{ol-examples}
 :presenters: sam
 This is Sam Hall. My number is oh seven seven double oh, nine double oh, seven four one.
-: My name is Sam Hall. My phone number is 07700 900741.
+: This is Sam Hall. My number is oh seven seven double oh, nine double oh, seven four one.
 :::
 
 :::{audio-examples}
@@ -116,40 +116,40 @@ This is Sam Hall. My number is oh seven seven double oh, nine double oh, seven f
 :tags: phone, requests
 
 Hello, it's Sam.
-: Hello, this is Sam.
+: Hello, it's Sam.
 
 Is that Mark?
-: Are you Mark?
+: Is that Mark?
 
 Can I speak to Mark, please?
-: Is Mark there, please?
+: Can I speak to Mark, please?
 
 Hi Mark, it's Sam here.
-: Hi Mark, this is Sam.
+: Hi Mark, it's Sam here.
 
 The kitchen lights don't work.
-: The kitchen lights are not working.
+: The kitchen lights don't work.
 
 Can you hear me?
-: Can you hear my voice?
+: Can you hear me?
 
 Sorry, can you say that again, please?
-: Please say it one more time.
+: Sorry, can you say that again, please?
 
 This is Sam Hall. My number is oh seven seven double oh, nine double oh, seven four one.
-: My name is Sam Hall. My phone number is 07700 900741.
+: This is Sam Hall. My number is oh seven seven double oh, nine double oh, seven four one.
 
 It's about the kitchen lights.
-: I am calling about the kitchen lights.
+: It's about the kitchen lights.
 
 Can you call me back, please?
-: Please phone me again.
+: Can you call me back, please?
 
 Please call me back. My number is oh seven seven double oh, nine double oh, seven four one.
-: Please phone me again. My phone number is 07700 900741.
+: Please call me back. My number is oh seven seven double oh, nine double oh, seven four one.
 
 Thanks. Bye.
-: Thank you. Goodbye.
+: Thanks. Bye.
 :::
 
 ## Summary

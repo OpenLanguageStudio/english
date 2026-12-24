@@ -20,13 +20,13 @@ Every {term}`personal pronoun <personal pronoun>` takes one form. In speech, peo
 :::{ol-examples}
 :presenters: emily
 I {verb}`am` a journalist.
-: I am a journalist.
+: I {verb}`am` a journalist.
 
 She {verb}`is` from Kraków.
-: She is from Kraków.
+: She {verb}`is` from Kraków.
 
 My brother and I {verb}`are` in London.
-: My brother and I are in London.
+: My brother and I {verb}`are` in London.
 :::
 
 ## How to conjugate
@@ -50,28 +50,28 @@ A name or a {term}`noun` takes the form of its {term}`pronoun`. *Tom is*, like *
 :tags: present simple, contraction
 
 I'm Emily.
-: I am Emily.
+: I'm Emily.
 
 You're early.
-: You are early.
+: You're early.
 
 He's my brother.
-: He is my brother.
+: He's my brother.
 
 She's my mother.
-: She is my mother.
+: She's my mother.
 
 It's cold today.
-: It is cold today.
+: It's cold today.
 
 We're at the office.
-: We are at the office.
+: We're at the office.
 
 You're all here.
-: You are all here.
+: You're all here.
 
 They're in the kitchen.
-: They are in the kitchen.
+: They're in the kitchen.
 
 I am a journalist.
 : I am a journalist.
@@ -95,7 +95,7 @@ The windows are old.
 : The windows are old.
 
 I'm in the office today.
-: I am in the office today.
+: I'm in the office today.
 :::
 
 ## Questions & short answers
@@ -105,13 +105,13 @@ In a question, *be* goes before the {term}`subject`. *You are tired* becomes *Ar
 :::{ol-examples}
 :presenters: tom
 {verb}`Are` you a student? Yes, I {verb}`am`.
-: Are you a student? Yes, I am (a student).
+: {verb}`Are` you a student? Yes, I {verb}`am`.
 
 {verb}`Is` he at work? No, he {verb}`isn't`.
-: Is he at work? No, he is not (at work).
+: {verb}`Is` he at work? No, he {verb}`isn't`.
 
 {verb}`Is` it far? No, it {verb}`isn't`.
-: Is it far? No, it is not (far).
+: {verb}`Is` it far? No, it {verb}`isn't`.
 :::
 
 :::{note}
@@ -126,46 +126,46 @@ A short answer with *yes* always uses the full form. Say *Yes, I am*, never *Yes
 :tags: short answer
 
 Are you a student? Yes, I am.
-: Are you a student? Yes, I am (a student).
+: Are you a student? Yes, I am.
 
 Is he at work? No, he isn't.
-: Is he at work? No, he is not (at work).
+: Is he at work? No, he isn't.
 
 Is she your sister? Yes, she is.
-: Is she your sister? Yes, she is (my sister).
+: Is she your sister? Yes, she is.
 
 Is it far? No, it isn't.
-: Is it far? No, it is not (far).
+: Is it far? No, it isn't.
 
 Are we late? Yes, we are.
-: Are we late? Yes, we are (late).
+: Are we late? Yes, we are.
 
 Are they in the kitchen? No, they aren't.
-: Are they in the kitchen? No, they are not (in the kitchen).
+: Are they in the kitchen? No, they aren't.
 
 Are you hungry? No, I'm not.
-: Are you hungry? No, I am not (hungry).
+: Are you hungry? No, I'm not.
 
 Is the house big? Yes, it is.
-: Is the house big? Yes, it is (big).
+: Is the house big? Yes, it is.
 
 Are you from London? Yes, I am.
-: Are you from London? Yes, I am (from London).
+: Are you from London? Yes, I am.
 
 Am I right? Yes, you are.
-: Am I right? Yes, you are (right).
+: Am I right? Yes, you are.
 
 Is Sam at work? Yes, he is.
-: Is Sam at work? Yes, he is (at work).
+: Is Sam at work? Yes, he is.
 
 Are Emily and Anna at home? No, they aren't.
-: Are Emily and Anna at home? No, they are not (at home).
+: Are Emily and Anna at home? No, they aren't.
 
 Where are you from? I'm from London.
-: Where are you from? I am from London.
+: Where are you from? I'm from London.
 
 Is your flat in London? Yes, it is.
-: Is your flat in London? Yes, it is (in London).
+: Is your flat in London? Yes, it is.
 :::
 
 ## Negatives with *not*
@@ -175,13 +175,13 @@ For a {term}`negative <negation>`, put *not* after *be*. Speech has two short wa
 :::{ol-examples}
 :presenters: mark
 I'm {verb}`not` a plumber.
-: I am not a plumber.
+: I'm {verb}`not` a plumber.
 
 It {verb}`isn't` far.
-: It is not far.
+: It {verb}`isn't` far.
 
 We {verb}`aren't` ready.
-: We are not ready.
+: We {verb}`aren't` ready.
 :::
 
 :::{audio-examples}
@@ -192,49 +192,49 @@ We {verb}`aren't` ready.
 :tags: negation, contraction
 
 I'm not a plumber.
-: I am not a plumber.
+: I'm not a plumber.
 
 You aren't late.
-: You are not late.
+: You aren't late.
 
 He isn't at home.
-: He is not at home.
+: He isn't at home.
 
 She isn't at work today.
-: She is not at work today.
+: She isn't at work today.
 
 It isn't far.
-: It is not far.
+: It isn't far.
 
 We aren't ready.
-: We are not ready.
+: We aren't ready.
 
 You're not ready.
-: You are not ready.
+: You're not ready.
 
 They aren't here.
-: They are not here.
+: They aren't here.
 
 Anjali isn't a doctor.
-: Anjali is not a doctor.
+: Anjali isn't a doctor.
 
 My van isn't new.
-: My van is not new.
+: My van isn't new.
 
 The lights aren't on.
-: The lights are not on.
+: The lights aren't on.
 
 Meera isn't at home.
-: Meera is not at home.
+: Meera isn't at home.
 
 I'm not hungry.
-: I am not hungry.
+: I'm not hungry.
 
 She's not in the garden.
-: She is not in the garden.
+: She's not in the garden.
 
 We're not late.
-: We are not late.
+: We're not late.
 :::
 
 ## Age, jobs & feelings with *be*
@@ -244,13 +244,13 @@ We're not late.
 :::{ol-examples}
 :presenters: meera
 {verb}`I'm` sixteen.
-: I am sixteen years old.
+: {verb}`I'm` sixteen.
 
 {verb}`She's` a nurse.
-: She is a nurse.
+: {verb}`She's` a nurse.
 
 {verb}`We're` thirsty.
-: We are thirsty.
+: {verb}`We're` thirsty.
 :::
 
 :::{admonition} Common mistakes
@@ -268,49 +268,49 @@ We're not late.
 :tags: present simple
 
 I'm sixteen.
-: I am sixteen years old.
+: I'm sixteen.
 
 You're right.
-: You are right.
+: You're right.
 
 He's an electrician.
-: He is an electrician.
+: He's an electrician.
 
 She's a nurse.
-: She is a nurse.
+: She's a nurse.
 
 It's cold today.
-: It is cold today.
+: It's cold today.
 
 We're thirsty.
-: We are thirsty.
+: We're thirsty.
 
 You're hungry.
-: You are hungry.
+: You're hungry.
 
 They're in Lewisham.
-: They are in Lewisham.
+: They're in Lewisham.
 
 I'm from Kochi.
-: I am from Kochi.
+: I'm from Kochi.
 
 I'm in sixth form.
-: I am in sixth form.
+: I'm in sixth form.
 
 How old are you? I'm sixteen.
-: How old are you? I am sixteen years old.
+: How old are you? I'm sixteen.
 
 My mum is forty-one.
-: My mum is forty-one years old.
+: My mum is forty-one.
 
 Mark is forty-five.
-: Mark is forty-five years old.
+: Mark is forty-five.
 
 Are you cold? Yes, I am.
-: Are you cold? Yes, I am (cold).
+: Are you cold? Yes, I am.
 
 I'm hungry.
-: I am hungry.
+: I'm hungry.
 
 My college is in Lewisham.
 : My college is in Lewisham.

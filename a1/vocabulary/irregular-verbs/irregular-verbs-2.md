@@ -17,16 +17,16 @@ myst:
 
 | Verb | Past simple | Past participle |
 |---|---|---|
-| {stack}`say \| to speak words out loud` | said | said |
-| {stack}`come \| to move towards the speaker or to a place` | came | come |
-| {stack}`find \| to see something you were looking for` | found | found |
-| {stack}`give \| to hand something to someone` | gave | given |
-| {stack}`show \| to let someone see something` | showed | shown |
-| {stack}`feel \| to be hot, cold, happy or tired in your body` | felt | felt |
-| {stack}`put \| to place something somewhere` | put | put |
-| {stack}`keep \| to have something and not give it away` | kept | kept |
-| {stack}`read \| to look at words and understand them` | read¹ | read |
-| {stack}`tell \| to give someone news or facts in words` | told | told |
+| {stack}`say \| say` | said | said |
+| {stack}`come \| come` | came | come |
+| {stack}`find \| find` | found | found |
+| {stack}`give \| give` | gave | given |
+| {stack}`show \| show` | showed | shown |
+| {stack}`feel \| feel` | felt | felt |
+| {stack}`put \| put` | put | put |
+| {stack}`keep \| keep` | kept | kept |
+| {stack}`read \| read` | read¹ | read |
+| {stack}`tell \| tell` | told | told |
 
 ¹ The past is spelt *read* but sounds like *red*.
 
@@ -51,7 +51,7 @@ We say thank you.
 : We say thank you.
 
 He doesn't say much.
-: He does not say much.
+: He doesn't say much.
 
 Say that again, please.
 : Say that again, please.
@@ -69,7 +69,7 @@ We come to work by van.
 : We come to work by van.
 
 He doesn't come on Fridays.
-: He does not come on Fridays.
+: He doesn't come on Fridays.
 
 Come in, please.
 : Come in, please.
@@ -87,7 +87,7 @@ We find the house on the map.
 : We find the house on the map.
 
 He can't find the key.
-: He cannot find the key.
+: He can't find the key.
 
 I give Meera a lift to college.
 : I give Meera a lift to college.
@@ -102,7 +102,7 @@ We give her flowers on Sundays.
 : We give her flowers on Sundays.
 
 He doesn't give his number to anyone.
-: He does not give his number to anyone.
+: He doesn't give his number to anyone.
 
 Give me the screwdriver, please.
 : Give me the screwdriver, please.
@@ -120,7 +120,7 @@ We show the house to the buyer.
 : We show the house to the buyer.
 
 He doesn't show the price.
-: He does not show the price.
+: He doesn't show the price.
 
 Show me the way, please.
 : Show me the way, please.
@@ -138,10 +138,10 @@ We feel at home here.
 : We feel at home here.
 
 He doesn't feel well.
-: He does not feel well.
+: He doesn't feel well.
 
 I'm feeling hungry.
-: I am feeling hungry.
+: I'm feeling hungry.
 
 I put my tools in the van.
 : I put my tools in the van.
@@ -156,7 +156,7 @@ We put the lights on at six.
 : We put the lights on at six.
 
 He doesn't put his shoes away.
-: He does not put his shoes away.
+: He doesn't put his shoes away.
 
 Put the bag here, please.
 : Put the bag here, please.
@@ -174,7 +174,7 @@ We keep the milk in the fridge.
 : We keep the milk in the fridge.
 
 He doesn't keep the receipt.
-: He does not keep the receipt.
+: He doesn't keep the receipt.
 
 Keep left, please.
 : Keep left, please.
@@ -192,10 +192,10 @@ We read the sign together.
 : We read the sign together.
 
 He doesn't read the paper.
-: He does not read the paper.
+: He doesn't read the paper.
 
 I'm reading a book.
-: I am reading a book.
+: I'm reading a book.
 
 I tell my wife about my day.
 : I tell my wife about my day.
@@ -210,7 +210,7 @@ We tell the customer the price.
 : We tell the customer the price.
 
 He doesn't tell lies.
-: He does not tell lies.
+: He doesn't tell lies.
 
 Tell me your name, please.
 : Tell me your name, please.

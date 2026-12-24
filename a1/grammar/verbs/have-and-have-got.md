@@ -41,13 +41,13 @@ American speakers mostly say *have* and ask *Do you have …?* British speakers 
 :::{ol-examples}
 :presenters: mark
 I've {verb}`got` a van.
-: I have got a van.
+: I've {verb}`got` a van.
 
 {verb}`Have` you got a pen? Yes, I {verb}`have`.
-: Have you got a pen? Yes, I have (got a pen).
+: {verb}`Have` you got a pen? Yes, I {verb}`have`.
 
 Meera {verb}`hasn't` got a bike.
-: Meera has not got a bike.
+: Meera {verb}`hasn't` got a bike.
 :::
 
 :::{audio-examples}
@@ -58,49 +58,49 @@ Meera {verb}`hasn't` got a bike.
 :tags: contraction, short answer
 
 I've got a van.
-: I have got a van.
+: I've got a van.
 
 You've got a message.
-: You have got a message.
+: You've got a message.
 
 He's got a new bike.
-: He has got a new bike.
+: He's got a new bike.
 
 She's got a day off.
-: She has got a day off.
+: She's got a day off.
 
 It's got four wheels.
-: It has got four wheels.
+: It's got four wheels.
 
 We've got a garden.
-: We have got a garden.
+: We've got a garden.
 
 You've got the keys.
-: You have got the keys.
+: You've got the keys.
 
 They've got a workshop.
-: They have got a workshop.
+: They've got a workshop.
 
 Have you got a pen? Yes, I have.
-: Have you got a pen? Yes, I have (got a pen).
+: Have you got a pen? Yes, I have.
 
 Has she got a car? No, she hasn't.
-: Has she got a car? No, she has not (got a car).
+: Has she got a car? No, she hasn't.
 
 Have they got a garden? Yes, they have.
-: Have they got a garden? Yes, they have (got a garden).
+: Have they got a garden? Yes, they have.
 
 Has it got a battery? Yes, it has.
-: Has it got a battery? Yes, it has (got a battery).
+: Has it got a battery? Yes, it has.
 
 I haven't got time.
-: I have not got time.
+: I haven't got time.
 
 Meera hasn't got a bike.
-: Meera has not got a bike.
+: Meera hasn't got a bike.
 
 We haven't got a key.
-: We have not got a key.
+: We haven't got a key.
 :::
 
 ## *have*
@@ -110,13 +110,13 @@ We haven't got a key.
 :::{ol-examples}
 :presenters: anjali
 I {verb}`have` a daughter.
-: I have a daughter.
+: I {verb}`have` a daughter.
 
 {verb}`Do` you {verb}`have` a pen? Yes, I {verb}`do`.
-: Do you have a pen? Yes, I do (have a pen).
+: {verb}`Do` you {verb}`have` a pen? Yes, I {verb}`do`.
 
 She {verb}`doesn't` {verb}`have` a brother.
-: She does not have a brother.
+: She {verb}`doesn't` {verb}`have` a brother.
 :::
 
 :::{audio-examples}
@@ -151,25 +151,25 @@ They have a good doctor.
 : They have a good doctor.
 
 Do you have a pen? Yes, I do.
-: Do you have a pen? Yes, I do (have a pen).
+: Do you have a pen? Yes, I do.
 
 Does he have a fever? No, he doesn't.
-: Does he have a fever? No, he does not (have a fever).
+: Does he have a fever? No, he doesn't.
 
 Does she have a headache? Yes, she does.
-: Does she have a headache? Yes, she does (have a headache).
+: Does she have a headache? Yes, she does.
 
 Do they have a garden? Yes, they do.
-: Do they have a garden? Yes, they do (have a garden).
+: Do they have a garden? Yes, they do.
 
 I don't have a car.
-: I do not have a car.
+: I don't have a car.
 
 She doesn't have a brother.
-: She does not have a brother.
+: She doesn't have a brother.
 
 We don't have time.
-: We do not have time.
+: We don't have time.
 :::
 
 ## *Have you got* or *Do you have*
@@ -183,13 +183,13 @@ The short form *'s* can mean *is* or *has*. When *got* comes next, *'s* means *h
 :::{ol-examples}
 :presenters: emily
 He{verb}`'s` got a cat.
-: He has got a cat.
+: He{verb}`'s` got a cat.
 
 He{verb}`'s` tired.
-: He is tired.
+: He{verb}`'s` tired.
 
 She{verb}`'s` got a headache.
-: She has got a headache.
+: She{verb}`'s` got a headache.
 :::
 
 :::{admonition} Common mistakes
@@ -207,52 +207,52 @@ She{verb}`'s` got a headache.
 :tags: contraction
 
 He's got a cat.
-: He has got a cat.
+: He's got a cat.
 
 He's tired.
-: He is tired.
+: He's tired.
 
 She's got a headache.
-: She has got a headache.
+: She's got a headache.
 
 She's at work.
-: She is at work.
+: She's at work.
 
 It's got a big window.
-: It has got a big window.
+: It's got a big window.
 
 It's cold.
-: It is cold.
+: It's cold.
 
 He's got a new phone.
-: He has got a new phone.
+: He's got a new phone.
 
 He's in the kitchen.
-: He is in the kitchen.
+: He's in the kitchen.
 
 She's got a brother.
-: She has got a brother.
+: She's got a brother.
 
 He's got a cold.
-: He has got a cold.
+: He's got a cold.
 
 She's tired.
-: She is tired.
+: She's tired.
 
 He's got a room in Stratford.
-: He has got a room in Stratford.
+: He's got a room in Stratford.
 
 She's in Brixton.
-: She is in Brixton.
+: She's in Brixton.
 
 It's late.
-: It is late.
+: It's late.
 
 It's got four rooms.
-: It has got four rooms.
+: It's got four rooms.
 
 He's got a meeting at ten.
-: He has got a meeting at ten.
+: He's got a meeting at ten.
 :::
 
 ## Summary

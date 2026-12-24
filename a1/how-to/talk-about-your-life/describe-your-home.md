@@ -25,20 +25,20 @@ Say *I live in a flat.* Say *I live in a house* for one building with one home. 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`I live in a flat. \| My home is a flat.` | American English: *apartment* |
-| {stack}`I live in a house. \| My home is a house.` | one building for one home |
-| {stack}`I live in a shared house. \| I live in a house with other people.` | each person has a room |
-| {stack}`It's on the ground floor. \| It is at street level.` | American English: *the first floor* |
-| {stack}`It's on the first floor. \| It is one floor above the ground floor.` | American English: *the second floor* |
-| {stack}`It's small but nice. \| It is not big, but it is good.` | *but* joins two ideas |
+| {stack}`I live in a flat. \| I live in a flat.` | American English: *apartment* |
+| {stack}`I live in a house. \| I live in a house.` | one building for one home |
+| {stack}`I live in a shared house. \| I live in a shared house.` | each person has a room |
+| {stack}`It's on the ground floor. \| It's on the ground floor.` | American English: *the first floor* |
+| {stack}`It's on the first floor. \| It's on the first floor.` | American English: *the second floor* |
+| {stack}`It's small but nice. \| It's small but nice.` | *but* joins two ideas |
 
 :::{ol-examples}
 :presenters: tom
 I live in a shared house.
-: My home is a house with other people.
+: I live in a shared house.
 
 My room is small but nice.
-: My room is not big, but it is good.
+: My room is small but nice.
 :::
 
 :::{audio-examples}
@@ -50,40 +50,40 @@ My room is small but nice.
 :tags: home
 
 I live in a shared house.
-: My home is a house with other people.
+: I live in a shared house.
 
 It's in Stratford.
-: The house is in Stratford.
+: It's in Stratford.
 
 My room is small but nice.
-: My room is not big, but it is good.
+: My room is small but nice.
 
 Emily lives in a flat in Bethnal Green.
-: Emily's home is a flat in Bethnal Green.
+: Emily lives in a flat in Bethnal Green.
 
 My friend's flat is on the first floor.
-: My friend's flat is one floor above the ground floor.
+: My friend's flat is on the first floor.
 
 My other friend's flat is on the ground floor.
-: My other friend's flat is at street level.
+: My other friend's flat is on the ground floor.
 
 Sam lives in a house in Brockley.
-: Sam's home is a house in Brockley.
+: Sam lives in a house in Brockley.
 
 It's a nice house.
-: It is a good house.
+: It's a nice house.
 
 Do you live in a flat?
-: Is your home a flat?
+: Do you live in a flat?
 
 No, I live in a shared house.
-: No, my home is a house with other people.
+: No, I live in a shared house.
 
 It's small but nice.
-: It is not big, but it is good.
+: It's small but nice.
 
 My mum lives in a house in Lewisham.
-: My mother's home is a house in Lewisham.
+: My mum lives in a house in Lewisham.
 :::
 
 ## Rooms
@@ -92,11 +92,11 @@ My mum lives in a house in Lewisham.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`There's a kitchen. \| There is a kitchen.` | *there is* for one thing |
-| {stack}`There are two bedrooms. \| The flat has two bedrooms.` | *there are* for more than one |
-| {stack}`There isn't a garden. \| There is no garden.` | the negative of *there is* |
-| {stack}`It's got a big window. \| It has a big window.` | an adjective comes before the noun |
-| {stack}`The bathroom is next to the kitchen. \| The bathroom is beside the kitchen.` | *next to* says where |
+| {stack}`There's a kitchen. \| There's a kitchen.` | *there is* for one thing |
+| {stack}`There are two bedrooms. \| There are two bedrooms.` | *there are* for more than one |
+| {stack}`There isn't a garden. \| There isn't a garden.` | the negative of *there is* |
+| {stack}`It's got a big window. \| It's got a big window.` | an adjective comes before the noun |
+| {stack}`The bathroom is next to the kitchen. \| The bathroom is next to the kitchen.` | *next to* says where |
 
 :::{audio-examples}
 :track: a1/how-to/describe-your-home-rooms
@@ -107,49 +107,49 @@ My mum lives in a house in Lewisham.
 :tags: home
 
 I live in a small flat.
-: My home is a small flat.
+: I live in a small flat.
 
 It's in Walthamstow.
-: The flat is in Walthamstow.
+: It's in Walthamstow.
 
 There's a kitchen.
-: There is a kitchen.
+: There's a kitchen.
 
 There's one bedroom.
-: There is one bedroom.
+: There's one bedroom.
 
 There isn't a garden.
-: There is no garden.
+: There isn't a garden.
 
 There are two windows in the kitchen.
-: The kitchen has two windows.
+: There are two windows in the kitchen.
 
 The bedroom's got a big window.
-: The bedroom has a big window.
+: The bedroom's got a big window.
 
 The bathroom is next to the kitchen.
-: The bathroom is beside the kitchen.
+: The bathroom is next to the kitchen.
 
 The bedroom is next to the bathroom.
-: The bedroom is beside the bathroom.
+: The bedroom is next to the bathroom.
 
 There's a table in the kitchen.
-: There is a table in the kitchen.
+: There's a table in the kitchen.
 
 There are two chairs.
 : There are two chairs.
 
 My workshop is near the flat.
-: My workshop is not far from the flat.
+: My workshop is near the flat.
 
 The workshop is in the railway arches.
-: The workshop is under the railway.
+: The workshop is in the railway arches.
 
 There are a lot of tools there.
-: There are many tools there.
+: There are a lot of tools there.
 
 It's small but nice.
-: It is not big, but it is good.
+: It's small but nice.
 :::
 
 ## Asking about a home
@@ -158,11 +158,11 @@ Ask about a home with *Do you live in …?* or *Is there …?* Answer *Is there 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Do you live in a flat or a house? \| Is your home a flat or a house?` | *or* gives two choices |
-| {stack}`How many bedrooms are there? \| What is the number of bedrooms?` | answer *There are two.* |
-| {stack}`Is there a garden? \| Does the home have a garden?` | *Yes, there is.* or *No, there isn't.* |
-| {stack}`Have you got a garden? \| Do you have a garden?` | the same question, about the person |
-| {stack}`Where do you live? \| Where is your home?` | answer with a town or an area |
+| {stack}`Do you live in a flat or a house? \| Do you live in a flat or a house?` | *or* gives two choices |
+| {stack}`How many bedrooms are there? \| How many bedrooms are there?` | answer *There are two.* |
+| {stack}`Is there a garden? \| Is there a garden?` | *Yes, there is.* or *No, there isn't.* |
+| {stack}`Have you got a garden? \| Have you got a garden?` | the same question, about the person |
+| {stack}`Where do you live? \| Where do you live?` | answer with a town or an area |
 
 :::{audio-examples}
 :track: a1/how-to/describe-your-home-asking
@@ -173,40 +173,40 @@ Ask about a home with *Do you live in …?* or *Is there …?* Answer *Is there 
 :tags: home
 
 Where do you live?
-: Where is your home?
+: Where do you live?
 
 I live in Catford.
-: My home is in Catford.
+: I live in Catford.
 
 I live in a small house.
-: My home is a small house.
+: I live in a small house.
 
 Do you live in a flat or a house?
-: Is your home a flat or a house?
+: Do you live in a flat or a house?
 
 Is there a garden?
-: Does the home have a garden?
+: Is there a garden?
 
 Yes, there is.
-: Yes, there is a garden.
+: Yes, there is.
 
 No, there isn't.
-: No, there is no garden.
+: No, there isn't.
 
 Have you got a garden?
-: Do you have a garden?
+: Have you got a garden?
 
 There's a garden at my house.
-: My house has a garden.
+: There's a garden at my house.
 
 There's a shed in the garden.
-: The garden has a shed.
+: There's a shed in the garden.
 
 How many bedrooms are there?
-: What is the number of bedrooms?
+: How many bedrooms are there?
 
 There are two bedrooms.
-: The house has two bedrooms.
+: There are two bedrooms.
 :::
 
 ## Summary

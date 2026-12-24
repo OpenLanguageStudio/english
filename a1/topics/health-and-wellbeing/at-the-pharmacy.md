@@ -29,27 +29,27 @@ It is Saturday afternoon, and Meera has a cold, so she is at the pharmacy on Lew
 emeka: Hello, Meera. How are you?
 : Hello, Meera. How are you?
 meera: Not good. I've got a cold. Have you got something for a cold?
-: Not good. I have a cold. Do you have medicine for a cold?
+: Not good. I've got a cold. Have you got something for a cold?
 emeka: Yes. These are good.
 : Yes. These are good.
 
 meera: How much are they?
-: What is the price?
+: How much are they?
 emeka: Three pounds fifty.
-: £3.50.
+: Three pounds fifty.
 meera: OK. I'll take them. How many do I take?
-: OK. I want to buy them. How many do I take?
+: OK. I'll take them. How many do I take?
 emeka: Take two tablets, three times a day.
-: Take two tablets, three times in one day.
+: Take two tablets, three times a day.
 
 meera: Great. Oh, are you open on Sunday?
-: Great. Oh, is the pharmacy open on Sunday?
+: Great. Oh, are you open on Sunday?
 emeka: No, we're closed on Sunday. We open at nine on Monday.
-: No, we are closed on Sunday. We open at 9 o'clock on Monday.
+: No, we're closed on Sunday. We open at nine on Monday.
 meera: OK. Thank you very much.
 : OK. Thank you very much.
 emeka: You're welcome. Get well soon!
-: You are welcome. I hope you feel better soon!
+: You're welcome. Get well soon!
 :::
 
 ## What to listen for

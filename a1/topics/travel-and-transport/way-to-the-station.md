@@ -27,22 +27,22 @@ Ben is on Lewisham High Street, and he wants to find the way to the station. He 
 :tags: directions, in town
 
 ben: Excuse me, where's the station?
-: Excuse me, where is the station?
+: Excuse me, where's the station?
 sarah: Lewisham station? Go straight on. Turn left at the traffic lights. It's on the right.
-: Lewisham station? Go forward. Turn left at the traffic lights. It is on the right.
+: Lewisham station? Go straight on. Turn left at the traffic lights. It's on the right.
 ben: Is it far?
-: Is it a long way?
+: Is it far?
 sarah: No, it's five minutes from here.
-: No, it is five minutes from here.
+: No, it's five minutes from here.
 
 ben: So, straight on, then left?
-: So, go forward, and then turn left?
+: So, straight on, then left?
 sarah: Yes, that's right. Left at the traffic lights.
-: Yes, that is right. Left at the traffic lights.
+: Yes, that's right. Left at the traffic lights.
 ben: OK, great. Thank you very much.
 : OK, great. Thank you very much.
 sarah: You're welcome. Have a good day!
-: You are welcome. Have a good day!
+: You're welcome. Have a good day!
 :::
 
 ## What to listen for

@@ -24,13 +24,13 @@ Use *some* in statements: *some eggs*, *some milk*. Use *some* in offers and req
 :::{ol-examples}
 :presenters: anjali
 I have {adj}`some` eggs.
-: I have some eggs.
+: I have {adj}`some` eggs.
 
 Would you like {adj}`some` tea?
-: Would you like some tea?
+: Would you like {adj}`some` tea?
 
 Can I have {adj}`some` water, please?
-: Can I have some water, please?
+: Can I have {adj}`some` water, please?
 :::
 
 :::{audio-examples}
@@ -50,10 +50,10 @@ We have some apples.
 : We have some apples.
 
 There's some bread on the table.
-: There is some bread on the table.
+: There's some bread on the table.
 
 I'd like some fruit.
-: I would like some fruit.
+: I'd like some fruit.
 
 I bring some sandwiches to work.
 : I bring some sandwiches to work.
@@ -90,10 +90,10 @@ Use *any* in questions and negatives.
 :::{ol-examples}
 :presenters: mark
 Have you got {adj}`any` bread?
-: Have you got any bread?
+: Have you got {adj}`any` bread?
 
 We haven't got {adj}`any` milk.
-: We have not got any milk.
+: We haven't got {adj}`any` milk.
 :::
 
 :::{note}
@@ -111,7 +111,7 @@ Have you got any bread?
 : Have you got any bread?
 
 We haven't got any milk.
-: We have not got any milk.
+: We haven't got any milk.
 
 Are there any eggs?
 : Are there any eggs?
@@ -123,13 +123,13 @@ Have we got any bread?
 : Have we got any bread?
 
 We haven't got any eggs.
-: We have not got any eggs.
+: We haven't got any eggs.
 
 We don't have any tea.
-: We do not have any tea.
+: We don't have any tea.
 
 I haven't got any money.
-: I have not got any money.
+: I haven't got any money.
 
 Do you have any tools?
 : Do you have any tools?
@@ -141,10 +141,10 @@ Are there any bikes in the garage?
 : Are there any bikes in the garage?
 
 There aren't any shops here.
-: There are not any shops here.
+: There aren't any shops here.
 
 I don't have any sugar.
-: I do not have any sugar.
+: I don't have any sugar.
 
 Do we have any rice?
 : Do we have any rice?
@@ -157,10 +157,10 @@ Do we have any rice?
 :::{ol-examples}
 :presenters: emily
 There are {adj}`a lot of` people in Brixton.
-: There are a lot of people in Brixton.
+: There are {adj}`a lot of` people in Brixton.
 
 I drink {adj}`a lot of` coffee.
-: I drink a lot of coffee.
+: I drink {adj}`a lot of` coffee.
 :::
 
 :::{admonition} Common mistakes
@@ -198,7 +198,7 @@ I read a lot of books.
 : I read a lot of books.
 
 There's a lot of news today.
-: There is a lot of news today.
+: There's a lot of news today.
 
 I write a lot of emails.
 : I write a lot of emails.

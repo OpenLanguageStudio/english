@@ -27,21 +27,21 @@ Use *at* with a time: *at nine o'clock*. This is one of the [prepositions of tim
 
 | Phrase | Notes |
 |---|---|
-| {stack}`What time is it? \| What is the time now?` | also *What's the time?* |
-| {stack}`It's six o'clock. \| It is 6.00.` | *o'clock* is only for the hour |
-| {stack}`It's half past six. \| It's six thirty.` | two ways to say 6.30 |
-| {stack}`It's quarter past seven. \| It's seven fifteen.` | 7.15 |
-| {stack}`It's a quarter to seven. \| It's six forty-five.` | 6.45 |
-| {stack}`It's ten past nine. \| It's nine ten.` | for other times, say the minutes first: *twenty to ten* |
-| {stack}`at seven a.m. \| at seven in the morning` | *p.m.* is the afternoon or evening: *at seven p.m.* |
+| {stack}`What time is it? \| What time is it?` | also *What's the time?* |
+| {stack}`It's six o'clock. \| It's six o'clock.` | *o'clock* is only for the hour |
+| {stack}`It's half past six. \| It's half past six.` | two ways to say 6.30 |
+| {stack}`It's quarter past seven. \| It's quarter past seven.` | 7.15 |
+| {stack}`It's a quarter to seven. \| It's a quarter to seven.` | 6.45 |
+| {stack}`It's ten past nine. \| It's ten past nine.` | for other times, say the minutes first: *twenty to ten* |
+| {stack}`at seven a.m. \| at seven a.m.` | *p.m.* is the afternoon or evening: *at seven p.m.* |
 
 :::{ol-examples}
 :presenters: tom
 It's half past six.
-: It is 6.30.
+: It's half past six.
 
 It's six thirty.
-: It is half past six.
+: It's six thirty.
 :::
 
 :::{audio-examples}
@@ -53,61 +53,61 @@ It's six thirty.
 :tags: time, numbers
 
 Excuse me, what time is it?
-: Excuse me, what is the time now?
+: Excuse me, what time is it?
 
 It's six o'clock.
-: It is 6.00.
+: It's six o'clock.
 
 What's the time, please?
-: What is the time now, please?
+: What's the time, please?
 
 It's half past six.
-: It is 6.30.
+: It's half past six.
 
 It's six thirty.
-: It is half past six.
+: It's six thirty.
 
 What time is the lecture?
-: When does the lecture start?
+: What time is the lecture?
 
 It's at quarter past seven.
-: It starts at 7.15.
+: It's at quarter past seven.
 
 Is it a quarter to seven?
-: Is it 6.45 now?
+: Is it a quarter to seven?
 
 No, it's ten past nine.
-: No, it is 9.10.
+: No, it's ten past nine.
 
 It's nine ten.
-: It is ten past nine.
+: It's nine ten.
 
 It's twenty to ten.
-: It is 9.40.
+: It's twenty to ten.
 
 What time is the party?
-: When does the party start?
+: What time is the party?
 
 It's at seven p.m.
-: It is at seven in the evening.
+: It's at seven p.m.
 
 Seven a.m. is very early.
-: Seven in the morning is very early.
+: Seven a.m. is very early.
 
 What time is your class?
-: When does your class start?
+: What time is your class?
 
 It's at half past two.
-: It starts at 2.30.
+: It's at half past two.
 
 Is it nine o'clock?
-: Is it 9.00 now?
+: Is it nine o'clock?
 
 No, it's quarter to nine.
-: No, it is 8.45.
+: No, it's quarter to nine.
 
 Thanks a lot.
-: Thank you very much.
+: Thanks a lot.
 :::
 
 ## Days and months
@@ -118,12 +118,12 @@ Ask *What day is it today?* and answer *It's Tuesday.* Use *on* with a day and *
 
 | Phrase | Notes |
 |---|---|
-| {stack}`What day is it today? \| Which day of the week is it?` | answer *It's Tuesday.* |
-| {stack}`It's Tuesday. \| Today is Tuesday.` | also *It's Tuesday today.* |
+| {stack}`What day is it today? \| What day is it today?` | answer *It's Tuesday.* |
+| {stack}`It's Tuesday. \| It's Tuesday.` | also *It's Tuesday today.* |
 | {stack}`on Monday \| on Monday` | *on* with a day |
-| {stack}`in May \| in the month of May` | *in* with a month |
-| {stack}`today, tomorrow \| this day, the next day` | no preposition |
-| {stack}`at the weekend \| on Saturday and Sunday` | British English; American English says *on the weekend* |
+| {stack}`in May \| in May` | *in* with a month |
+| {stack}`today, tomorrow \| today, tomorrow` | no preposition |
+| {stack}`at the weekend \| at the weekend` | British English; American English says *on the weekend* |
 
 :::{audio-examples}
 :track: a1/how-to/tell-the-time-and-day-days
@@ -134,40 +134,40 @@ Ask *What day is it today?* and answer *It's Tuesday.* Use *on* with a day and *
 :tags: days, time
 
 What day is it today?
-: Which day of the week is it?
+: What day is it today?
 
 It's Tuesday.
-: Today is Tuesday.
+: It's Tuesday.
 
 What day is it tomorrow?
-: Which day is the next day?
+: What day is it tomorrow?
 
 It's Wednesday tomorrow.
-: Tomorrow is Wednesday.
+: It's Wednesday tomorrow.
 
 The surgery is open on Monday.
-: You can come to the surgery on Monday.
+: The surgery is open on Monday.
 
 Is the pharmacy open at the weekend?
-: Is the pharmacy open on Saturday and Sunday?
+: Is the pharmacy open at the weekend?
 
 What month is it?
-: Which month of the year is it?
+: What month is it?
 
 It's December.
-: The month is December.
+: It's December.
 
 Is the clinic in May?
-: Is the clinic in the month of May?
+: Is the clinic in May?
 
 No, it's in June.
-: No, it is in the month of June.
+: No, it's in June.
 
 The clinic is closed today.
-: You cannot go to the clinic today.
+: The clinic is closed today.
 
 Come back tomorrow.
-: Please come again tomorrow.
+: Come back tomorrow.
 :::
 
 (a1-how-to-tell-the-time-and-day-dates)=
@@ -181,13 +181,13 @@ A date uses *first*, *second*, *third* and so on: *the first of March*. To say a
 
 | Phrase | Notes |
 |---|---|
-| {stack}`What's the date today? \| Which day of the month is it?` | the question for a date |
-| {stack}`It's the third of May. \| It is 3 May.` | also *the first*, *the second*, *the twenty-first* |
-| {stack}`3 May \| the third of May` | written form; say *the third of May* |
-| {stack}`24/12 \| 24 December` | British order: day, month; American English says 12/24 |
-| {stack}`nineteen ninety \| 1990` | year in two parts |
-| {stack}`two thousand and five \| 2005` | years 2000 to 2009; American English often says *two thousand five* |
-| {stack}`twenty twenty-six \| 2026` | years from 2010 |
+| {stack}`What's the date today? \| What's the date today?` | the question for a date |
+| {stack}`It's the third of May. \| It's the third of May.` | also *the first*, *the second*, *the twenty-first* |
+| {stack}`3 May \| 3 May` | written form; say *the third of May* |
+| {stack}`24/12 \| 24/12` | British order: day, month; American English says 12/24 |
+| {stack}`nineteen ninety \| nineteen ninety` | year in two parts |
+| {stack}`two thousand and five \| two thousand and five` | years 2000 to 2009; American English often says *two thousand five* |
+| {stack}`twenty twenty-six \| twenty twenty-six` | years from 2010 |
 
 :::{audio-examples}
 :track: a1/how-to/tell-the-time-and-day-dates
@@ -198,43 +198,43 @@ A date uses *first*, *second*, *third* and so on: *the first of March*. To say a
 :tags: time, numbers, birthday
 
 What's the date today?
-: Which day of the month is it?
+: What's the date today?
 
 It's the twenty-fourth of December.
-: It is 24 December.
+: It's the twenty-fourth of December.
 
 My birthday is on the ninth of June.
-: My birthday is on 9 June.
+: My birthday is on the ninth of June.
 
 When is your birthday?
-: Which day is your birthday?
+: When is your birthday?
 
 It's on the third of May.
-: It is on 3 May.
+: It's on the third of May.
 
 Is it the first of March?
-: Is it 1 March?
+: Is it the first of March?
 
 No, it's the second of March.
-: No, it is 2 March.
+: No, it's the second of March.
 
 What's the date, please? Is it the twenty-fourth?
-: What is the date, please? Is it 24 December?
+: What's the date, please? Is it the twenty-fourth?
 
 Yes, the twenty-fourth of December.
-: Yes, it is 24 December.
+: Yes, the twenty-fourth of December.
 
 The year is twenty twenty-six.
-: The year is 2026.
+: The year is twenty twenty-six.
 
 This film is from nineteen ninety.
-: This film is from 1990.
+: This film is from nineteen ninety.
 
 Is your date of birth the twenty-first of July, two thousand and five?
-: Is your date of birth 21 July 2005?
+: Is your date of birth the twenty-first of July, two thousand and five?
 
 Yes, that's right.
-: Yes, it is correct.
+: Yes, that's right.
 :::
 
 ## Summary

@@ -22,18 +22,18 @@ Ask someone to do something in English with *Could you …, please?* or *Can you
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Could you …, please? \| Please …, if you can.` | the most polite form, good with a stranger |
-| {stack}`Can you …, please? \| Please …` | everyday, fine with most people |
-| {stack}`Can you help me, please? \| Please help me.` | a short way to ask for help |
+| {stack}`Could you …, please? \| Could you …, please?` | the most polite form, good with a stranger |
+| {stack}`Can you …, please? \| Can you …, please?` | everyday, fine with most people |
+| {stack}`Can you help me, please? \| Can you help me, please?` | a short way to ask for help |
 | {stack}`Please … \| Please …` | a very short request, with a friend or family |
 
 :::{ol-examples}
 :presenters: mark
 Can you look at my bike, please?
-: Please look at my bike.
+: Can you look at my bike, please?
 
 Could you turn on the light, please?
-: Please turn on the light, if you can.
+: Could you turn on the light, please?
 :::
 
 :::{audio-examples}
@@ -45,52 +45,52 @@ Could you turn on the light, please?
 :tags: requests, politeness
 
 Can you help me, please?
-: Please help me.
+: Can you help me, please?
 
 Can you look at my bike, please?
-: Please look at my bike.
+: Can you look at my bike, please?
 
 Could you open the door, please?
-: Please open the door, if you can.
+: Could you open the door, please?
 
 Can you hold this, please?
-: Please hold this.
+: Can you hold this, please?
 
 Could you turn on the light, please?
-: Please turn on the light, if you can.
+: Could you turn on the light, please?
 
 Can you wait here, please?
-: Please wait here.
+: Can you wait here, please?
 
 Could you close the window, please?
-: Please close the window, if you can.
+: Could you close the window, please?
 
 Can you show me, please?
-: Please show me.
+: Can you show me, please?
 
 Can you help me with this box, please?
-: Please help me with this box.
+: Can you help me with this box, please?
 
 Could you give me my bag, please?
-: Please give me my bag, if you can.
+: Could you give me my bag, please?
 
 Can you turn off the light, please?
-: Please turn off the light.
+: Can you turn off the light, please?
 
 Can you call me later, please?
-: Please call me later.
+: Can you call me later, please?
 
 Please come in.
-: Come in, please.
+: Please come in.
 
 Please sit down.
-: Sit down, please.
+: Please sit down.
 
 Please wait here.
-: Wait here, please.
+: Please wait here.
 
 Thanks, that's great.
-: Thank you, that is very good.
+: Thanks, that's great.
 :::
 
 ## Asking to do something
@@ -99,11 +99,11 @@ Use *Can I …?* to ask about doing something. *Could I …?* is a little more p
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Could I …, please? \| May I …, please?` | polite, good with a stranger or a teacher |
-| {stack}`Can I …? \| Is it OK if I …?` | everyday and friendly |
+| {stack}`Could I …, please? \| Could I …, please?` | polite, good with a stranger or a teacher |
+| {stack}`Can I …? \| Can I …?` | everyday and friendly |
 | {stack}`Can I use your phone? \| Can I use your phone?` | a very useful question when you need to call |
-| {stack}`Can I sit here? \| Is this seat free?` | the same pattern for a seat |
-| {stack}`Can I open the window? \| Is it OK if I open the window?` | the same pattern for an action |
+| {stack}`Can I sit here? \| Can I sit here?` | the same pattern for a seat |
+| {stack}`Can I open the window? \| Can I open the window?` | the same pattern for an action |
 
 :::{audio-examples}
 :track: a1/how-to/make-and-answer-requests-can-i
@@ -114,43 +114,43 @@ Use *Can I …?* to ask about doing something. *Could I …?* is a little more p
 :tags: requests, politeness
 
 Can I use your phone?
-: Is it OK if I use your phone?
+: Can I use your phone?
 
 Could I use your phone, please?
-: May I use your phone, please?
+: Could I use your phone, please?
 
 Can I sit here?
-: Is this seat free?
+: Can I sit here?
 
 Could I sit here, please?
-: May I sit here, please?
+: Could I sit here, please?
 
 Can I open the window?
-: Is it OK if I open the window?
+: Can I open the window?
 
 Can I come in?
-: Is it OK if I come in?
+: Can I come in?
 
 Can I have a look?
-: Is it OK if I look?
+: Can I have a look?
 
 Can I take a photo?
-: Is it OK if I take a photo?
+: Can I take a photo?
 
 Can I turn on the music?
-: Is it OK if I turn on the music?
+: Can I turn on the music?
 
 Can I ask a question?
-: Is it OK if I ask a question?
+: Can I ask a question?
 
 Could I go now, please?
-: May I go now, please?
+: Could I go now, please?
 
 Can I play football on Sunday?
-: Is it OK if I play football on Sunday?
+: Can I play football on Sunday?
 
 Thanks, that's great.
-: Thank you, that is very good.
+: Thanks, that's great.
 :::
 
 ## Answering a request
@@ -159,11 +159,11 @@ Say yes with *Yes, of course.*, *Sure.* or *No problem.* To say no, start with *
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Yes, of course. \| Yes, I can.` | polite and warm |
-| {stack}`Sure. \| Yes.` | casual, with friends and in shops |
-| {stack}`No problem. \| Yes, it is easy.` | friendly, a little casual |
-| {stack}`Sorry, I can't. I'm busy. \| No, I cannot. I have no time.` | add a short reason after *Sorry* |
-| {stack}`Sorry, no. \| No, sorry.` | a very short, polite no |
+| {stack}`Yes, of course. \| Yes, of course.` | polite and warm |
+| {stack}`Sure. \| Sure.` | casual, with friends and in shops |
+| {stack}`No problem. \| No problem.` | friendly, a little casual |
+| {stack}`Sorry, I can't. I'm busy. \| Sorry, I can't. I'm busy.` | add a short reason after *Sorry* |
+| {stack}`Sorry, no. \| Sorry, no.` | a very short, polite no |
 
 A request can come in writing too. [Send a text to a neighbour](#a1-writing-sms-informal-1) or [write an email](#a1-writing-email-formal-1) as a request.
 
@@ -176,40 +176,40 @@ A request can come in writing too. [Send a text to a neighbour](#a1-writing-sms-
 :tags: requests, politeness
 
 Can I use the Wi-Fi?
-: Is it OK if I use the Wi-Fi?
+: Can I use the Wi-Fi?
 
 Yes, of course.
-: Yes, I can.
+: Yes, of course.
 
 Can you make it with oat milk, please?
-: Please make it with oat milk.
+: Can you make it with oat milk, please?
 
 Sure.
-: Yes.
+: Sure.
 
 Can I sit here?
-: Is this seat free?
+: Can I sit here?
 
 No problem.
-: Yes, it is easy.
+: No problem.
 
 Can you help me with the chairs, please?
-: Please help me with the chairs.
+: Can you help me with the chairs, please?
 
 Sorry, I can't. I'm busy.
-: No, I cannot. I have no time.
+: Sorry, I can't. I'm busy.
 
 Can I have a glass of water, please?
-: Please give me a glass of water.
+: Can I have a glass of water, please?
 
 Yes, of course. Here you are.
-: Yes, I can. Take it.
+: Yes, of course. Here you are.
 
 Can I use the toilet?
-: Is it OK if I use the toilet?
+: Can I use the toilet?
 
 Sorry, no. It's for customers.
-: No, sorry. It is only for people who buy something.
+: Sorry, no. It's for customers.
 :::
 
 ## Summary

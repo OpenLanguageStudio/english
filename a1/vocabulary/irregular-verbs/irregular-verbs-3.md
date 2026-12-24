@@ -17,16 +17,16 @@ myst:
 
 | Verb | Past simple | Past participle |
 |---|---|---|
-| {stack}`mean \| to have a certain meaning` | meant | meant |
-| {stack}`run \| to move fast on your feet` | ran | run |
-| {stack}`pay \| to give money for something` | paid | paid |
-| {stack}`become \| to start to be something new` | became | become |
-| {stack}`understand \| to know what something means` | understood | understood |
-| {stack}`leave \| to go away from a place` | left | left |
-| {stack}`buy \| to get something for money` | bought | bought |
-| {stack}`meet \| to see someone and talk to them` | met | met |
-| {stack}`bring \| to carry something with you to a place` | brought | brought |
-| {stack}`cost \| to have a price` | cost | cost |
+| {stack}`mean \| mean` | meant | meant |
+| {stack}`run \| run` | ran | run |
+| {stack}`pay \| pay` | paid | paid |
+| {stack}`become \| become` | became | become |
+| {stack}`understand \| understand` | understood | understood |
+| {stack}`leave \| leave` | left | left |
+| {stack}`buy \| buy` | bought | bought |
+| {stack}`meet \| meet` | met | met |
+| {stack}`bring \| bring` | brought | brought |
+| {stack}`cost \| cost` | cost | cost |
 
 :::{audio-examples}
 :track: a1/vocabulary/irregular-verbs-3
@@ -49,7 +49,7 @@ We mean the next stop.
 : We mean the next stop.
 
 He doesn't mean it.
-: He does not mean it.
+: He doesn't mean it.
 
 I mean the blue bag.
 : I mean the blue bag.
@@ -67,10 +67,10 @@ They run along the river on Sundays.
 : They run along the river on Sundays.
 
 He doesn't run much.
-: He does not run much.
+: He doesn't run much.
 
 I'm running to the Tube.
-: I am running to the Tube.
+: I'm running to the Tube.
 
 I pay by card.
 : I pay by card.
@@ -85,7 +85,7 @@ We pay four pounds.
 : We pay four pounds.
 
 He doesn't pay by card.
-: He does not pay by card.
+: He doesn't pay by card.
 
 Can I pay by card?
 : Can I pay by card?
@@ -103,7 +103,7 @@ They want to become doctors.
 : They want to become doctors.
 
 She doesn't want to become a chef.
-: She does not want to become a chef.
+: She doesn't want to become a chef.
 
 Can I become a member?
 : Can I become a member?
@@ -121,10 +121,10 @@ We understand the rules.
 : We understand the rules.
 
 He doesn't understand.
-: He does not understand.
+: He doesn't understand.
 
 I don't understand. Can you say that again?
-: I do not understand. Can you say that again?
+: I don't understand. Can you say that again?
 
 I leave home at eight.
 : I leave home at eight.
@@ -139,7 +139,7 @@ We leave the flat at seven.
 : We leave the flat at seven.
 
 He doesn't leave a tip.
-: He does not leave a tip.
+: He doesn't leave a tip.
 
 Leave your bag here, please.
 : Leave your bag here, please.
@@ -157,7 +157,7 @@ We buy bread on Saturday.
 : We buy bread on Saturday.
 
 He doesn't buy lunch.
-: He does not buy lunch.
+: He doesn't buy lunch.
 
 Can I buy a ticket here?
 : Can I buy a ticket here?
@@ -175,7 +175,7 @@ We meet outside the station.
 : We meet outside the station.
 
 He doesn't meet me on Tuesdays.
-: He does not meet me on Tuesdays.
+: He doesn't meet me on Tuesdays.
 
 Can we meet at one?
 : Can we meet at one?
@@ -193,7 +193,7 @@ We bring cakes to the party.
 : We bring cakes to the party.
 
 He doesn't bring his bag.
-: He does not bring his bag.
+: He doesn't bring his bag.
 
 Bring your coat, please.
 : Bring your coat, please.
@@ -211,7 +211,7 @@ The tickets cost ten pounds.
 : The tickets cost ten pounds.
 
 It doesn't cost much.
-: It does not cost much.
+: It doesn't cost much.
 
 Does the book cost ten pounds?
 : Does the book cost ten pounds?

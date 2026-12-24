@@ -21,10 +21,10 @@ A note is for people at home: family or flatmates. Very short forms are fine: *B
 
 | Phrase | Notes |
 |---|---|
-| {stack}`I'm at … . \| I am at … .` | where you are: *I'm at the park.* |
-| {stack}`Back at … . / I'm back at … . \| I am back at … .` | a time later today |
+| {stack}`I'm at … . \| I'm at … .` | where you are: *I'm at the park.* |
+| {stack}`Back at … . / I'm back at … . \| Back at … . / I'm back at … .` | a time later today |
 | {stack}`Please … . \| Please … .` | one thing to do: *Please buy bread.* |
-| {stack}`Don't forget … . \| Remember … .` | an important thing: *Don't forget my match.* |
+| {stack}`Don't forget … . \| Don't forget … .` | an important thing: *Don't forget my match.* |
 | {stack}`See you later! \| See you later!` | the last line, then your name |
 
 ## Example: Notes on the kitchen table

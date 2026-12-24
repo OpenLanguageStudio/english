@@ -37,10 +37,10 @@ The owner decides *his* or *her*, not the thing. These words also help to [intro
 :::{ol-examples}
 :presenters: meera
 Mark and {adj}`his` wife are at home.
-: Mark and his wife are at home.
+: Mark and {adj}`his` wife are at home.
 
 Anjali and {adj}`her` husband are at work.
-: Anjali and her husband are at work.
+: Anjali and {adj}`her` husband are at work.
 :::
 
 :::{audio-examples}
@@ -112,10 +112,10 @@ Add *'s* to a name or a family word to show the owner. The owner comes first: *M
 :::{ol-examples}
 :presenters: tom
 {noun}`Emily's` flat has big windows.
-: Emily's flat has big windows.
+: {noun}`Emily's` flat has big windows.
 
 My {noun}`mum's` name is Anna.
-: My mum's name is Anna.
+: My {noun}`mum's` name is Anna.
 :::
 
 :::{audio-examples}
@@ -169,13 +169,13 @@ My friend's phone is new.
 :::{ol-examples}
 :presenters: emily
 This is {adj}`my` phone.
-: This is my phone.
+: This is {adj}`my` phone.
 
 It's {pronoun}`mine`.
-: It is mine.
+: It's {pronoun}`mine`.
 
 Is this pen {pronoun}`yours`?
-: Is this pen yours?
+: Is this pen {pronoun}`yours`?
 :::
 
 :::{audio-examples}
@@ -189,13 +189,13 @@ This is my phone.
 : This is my phone.
 
 It's mine.
-: It is mine.
+: It's mine.
 
 Is this pen yours?
 : Is this pen yours?
 
 No, it isn't mine.
-: No, it is not mine.
+: No, it isn't mine.
 
 The red bag is mine.
 : The red bag is mine.
@@ -219,10 +219,10 @@ The keys on the table are mine.
 : The keys on the table are mine.
 
 My office is small. Yours is big.
-: My office is small. Your office is big.
+: My office is small. Yours is big.
 
 Her phone is red. Mine is black.
-: Her phone is red. My phone is black.
+: Her phone is red. Mine is black.
 :::
 
 ## *its* or *it's*
@@ -232,7 +232,7 @@ The two words sound the same. They are different words. *Its* means "belongs to 
 :::{ol-examples}
 :presenters: meera
 The dog is in {adj}`its` bed.
-: The dog is in its bed.
+: The dog is in {adj}`its` bed.
 :::
 
 *It's* means *it is*,
@@ -240,7 +240,7 @@ The dog is in {adj}`its` bed.
 :::{ol-examples}
 :presenters: emily
 {pronoun}`It's` mine.
-: It is mine.
+: {pronoun}`It's` mine.
 :::
 
 :::{admonition} Common mistakes

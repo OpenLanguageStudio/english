@@ -17,31 +17,31 @@ myst:
 
 | Singular | Plural |
 |---|---|
-| {stack}`an animal \| a cat, a dog, a bird or a fish, for example` | animals |
-| {stack}`a pet \| an animal that lives in your home` | pets |
-| {stack}`a cat \| a small pet that says miaow` | cats |
-| {stack}`a dog \| a pet that says woof` | dogs |
-| {stack}`a bird \| it has wings and can fly` | birds |
-| {stack}`a fish \| it lives and swims in water` | fish |
-| {stack}`a horse \| a big animal that people ride` | horses |
-| {stack}`a cow \| a farm animal that gives milk` | cows |
-| {stack}`a sheep \| a farm animal with wool` | sheep |
-| {stack}`a pig \| a pink farm animal` | pigs |
-| {stack}`a chicken \| a farm bird, and we eat its eggs` | chickens |
-| {stack}`a duck \| a bird that swims on a river` | ducks |
-| {stack}`a mouse \| a very small grey animal` | mice |
-| {stack}`a rabbit \| a small animal with long ears` | rabbits |
-| {stack}`a fox \| a wild red animal, a bit like a dog` | foxes |
-| {stack}`a squirrel \| a small animal that lives in trees` | squirrels |
-| {stack}`a farm \| a place with fields and animals` | farms |
-| {stack}`a zoo \| a place where people look at wild animals` | zoos |
+| {stack}`an animal \| an animal` | animals |
+| {stack}`a pet \| a pet` | pets |
+| {stack}`a cat \| a cat` | cats |
+| {stack}`a dog \| a dog` | dogs |
+| {stack}`a bird \| a bird` | birds |
+| {stack}`a fish \| a fish` | fish |
+| {stack}`a horse \| a horse` | horses |
+| {stack}`a cow \| a cow` | cows |
+| {stack}`a sheep \| a sheep` | sheep |
+| {stack}`a pig \| a pig` | pigs |
+| {stack}`a chicken \| a chicken` | chickens |
+| {stack}`a duck \| a duck` | ducks |
+| {stack}`a mouse \| a mouse` | mice |
+| {stack}`a rabbit \| a rabbit` | rabbits |
+| {stack}`a fox \| a fox` | foxes |
+| {stack}`a squirrel \| a squirrel` | squirrels |
+| {stack}`a farm \| a farm` | farms |
+| {stack}`a zoo \| a zoo` | zoos |
 
 ### Verbs
 
 | Verb | He, she, it | -ing form |
 |---|---|---|
-| {stack}`feed \| give food to an animal` | feeds | feeding |
-| {stack}`walk \| go with an animal on foot` | walks | walking |
+| {stack}`feed \| feed` | feeds | feeding |
+| {stack}`walk \| walk` | walks | walking |
 
 :::{audio-examples}
 :track: a1/topics/animals-1
@@ -70,7 +70,7 @@ I see a fox in our street at night.
 : I see a fox in our street at night.
 
 It's looking in the bins.
-: It is looking in the bins.
+: It's looking in the bins.
 
 Foxes are not pets.
 : Foxes are not pets.
@@ -115,22 +115,22 @@ A bird has two wings.
 : A bird has two wings.
 
 There's a bird in our garden.
-: There is a bird in our garden.
+: There's a bird in our garden.
 
 It's singing now.
-: It is singing now.
+: It's singing now.
 
 A fish lives in water.
 : A fish lives in water.
 
 A fish can swim, but it can't walk.
-: A fish can swim, but it cannot walk.
+: A fish can swim, but it can't walk.
 
 There are fish in the river.
 : There are fish in the river.
 
 I don't have a pet.
-: I do not have a pet.
+: I don't have a pet.
 
 A pet is an animal in your home.
 : A pet is an animal in your home.
@@ -151,7 +151,7 @@ I walk the dog with her on Sunday.
 : I walk the dog with her on Sunday.
 
 We're walking the dog now.
-: We are walking the dog now.
+: We're walking the dog now.
 
 Does the dog like the park?
 : Does the dog like the park?
@@ -163,7 +163,7 @@ She feeds her dog in the morning.
 : She feeds her dog in the morning.
 
 She's feeding her dog now.
-: She is feeding her dog now.
+: She's feeding her dog now.
 
 My neighbour has a cat.
 : My neighbour has a cat.
@@ -181,7 +181,7 @@ Does the cat like fish?
 : Does the cat like fish?
 
 At my college there's a mouse in the kitchen.
-: At my college there is a mouse in the kitchen.
+: At my college there's a mouse in the kitchen.
 
 A mouse is very small.
 : A mouse is very small.
@@ -190,7 +190,7 @@ Now there are two mice in the kitchen.
 : Now there are two mice in the kitchen.
 
 Mice are very small, but I don't like them.
-: Mice are very small, but I do not like them.
+: Mice are very small, but I don't like them.
 
 A school trip to a farm is fun.
 : A school trip to a farm is fun.

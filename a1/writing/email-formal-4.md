@@ -58,11 +58,11 @@ Tom Clarke
 
 : Dear Ms Shah,
 
-: I am sorry, but I am ill today. I have got a temperature and a sore throat (my throat hurts). I cannot come to work.
+: I am sorry, but I am ill today. I have got a temperature and a sore throat. I cannot come to work.
 
 : My work for this week is on the shared drive. Tomorrow I can answer emails at home. I work part-time, so I am back on Monday. I am sorry about this.
 
-: Kind regards (a polite goodbye),
+: Kind regards,
 : Tom Clarke
 :::
 
@@ -99,13 +99,13 @@ Jordan Campbell
 
 : Dear Mr Okoro,
 
-: Can I have Saturday 12 June off, please? It is my grandmother's 80th birthday, and the family has a big lunch.
+: Can I have Saturday 12 June off, please? It is my nan's 80th birthday, and the family has a big lunch.
 
 : I can work on Sunday morning. I can also work on two evenings that week, on Tuesday and on Thursday. Please tell me what is good for you.
 
 : Thank you very much.
 
-: Kind regards (a polite goodbye),
+: Kind regards,
 : Jordan Campbell
 :::
 

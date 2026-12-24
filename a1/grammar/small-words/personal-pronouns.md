@@ -34,13 +34,13 @@ The {term}`subject` is the person or thing that does the action. A subject {term
 :::{ol-examples}
 :presenters: emily
 {pronoun}`I` work in Brixton.
-: I work in Brixton.
+: {pronoun}`I` work in Brixton.
 
 {pronoun}`She` teaches at a school.
-: She teaches at a school.
+: {pronoun}`She` teaches at a school.
 
 {pronoun}`We` have lunch at one.
-: We have lunch at one.
+: {pronoun}`We` have lunch at one.
 :::
 
 :::{note}
@@ -73,13 +73,13 @@ We have lunch at one.
 : We have lunch at one.
 
 You are my friends.
-: You are my friends (more than one person).
+: You are my friends.
 
 They work at the office.
 : They work at the office.
 
 I'm a journalist.
-: I am a journalist.
+: I'm a journalist.
 
 Tom is my brother. He is a student.
 : Tom is my brother. He is a student.
@@ -97,7 +97,7 @@ Tom and I are at home. We are tired.
 : Tom and I are at home. We are tired.
 
 You are all very kind.
-: You are all very kind (more than one person).
+: You are all very kind.
 
 I like my job.
 : I like my job.
@@ -112,13 +112,13 @@ Words like *my* and *his* are a different group, the [possessives](#a1-grammar-n
 :::{ol-examples}
 :presenters: mark
 Meera helps {pronoun}`me`.
-: Meera helps me.
+: Meera helps {pronoun}`me`.
 
 I work with {pronoun}`him`.
-: I work with him.
+: I work with {pronoun}`him`.
 
 This present is for {pronoun}`her`.
-: This present is for her.
+: This present is for {pronoun}`her`.
 :::
 
 :::{audio-examples}
@@ -147,7 +147,7 @@ Anjali comes with us.
 : Anjali comes with us.
 
 I can help you all.
-: I can help you all (more than one person).
+: I can help you all.
 
 I know them.
 : I know them.
@@ -188,13 +188,13 @@ Use *he* or *she* for a person. *He* is for a man or a boy. *She* is for a woman
 :::{ol-examples}
 :presenters: anna
 Tom is my son. {pronoun}`He`'s a student.
-: Tom is my son. He is a student.
+: Tom is my son. {pronoun}`He`'s a student.
 
 Emily is my daughter. {pronoun}`She`'s a journalist.
-: Emily is my daughter. She is a journalist.
+: Emily is my daughter. {pronoun}`She`'s a journalist.
 
 I teach young children. {pronoun}`It`'s a good job.
-: I teach young children. It is a good job.
+: I teach young children. {pronoun}`It`'s a good job.
 :::
 
 :::{admonition} Common mistakes
@@ -212,40 +212,40 @@ I teach young children. {pronoun}`It`'s a good job.
 :tags: personal pronoun
 
 Tom is my son. He's a student.
-: Tom is my son. He is a student.
+: Tom is my son. He's a student.
 
 Emily is my daughter. She's a journalist.
-: Emily is my daughter. She is a journalist.
+: Emily is my daughter. She's a journalist.
 
 Anjali is a nurse. She's from Kochi.
-: Anjali is a nurse. She is from Kochi.
+: Anjali is a nurse. She's from Kochi.
 
 Mark is an electrician. He's married to Anjali.
-: Mark is an electrician. He is married to Anjali.
+: Mark is an electrician. He's married to Anjali.
 
 This is my bag. It's old.
-: This is my bag. It is old.
+: This is my bag. It's old.
 
 The school is big. It's in Lewisham.
-: The school is big. It is in Lewisham.
+: The school is big. It's in Lewisham.
 
 I have a new class. It's a good class.
-: I have a new class. It is a good class.
+: I have a new class. It's a good class.
 
 I teach young children. It's a good job.
-: I teach young children. It is a good job.
+: I teach young children. It's a good job.
 
 The dog is in the garden. It's happy.
-: The dog is in the garden. It is happy.
+: The dog is in the garden. It's happy.
 
 Look at the book. It's a present for Tom.
-: Look at the book. It is a present for Tom.
+: Look at the book. It's a present for Tom.
 
 Meera is sixteen. She's a student.
-: Meera is sixteen. She is a student.
+: Meera is sixteen. She's a student.
 
 Andrei is a carpenter. He's from Cluj.
-: Andrei is a carpenter. He is from Cluj.
+: Andrei is a carpenter. He's from Cluj.
 :::
 
 ## Summary

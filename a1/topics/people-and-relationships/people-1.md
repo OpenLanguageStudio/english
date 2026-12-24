@@ -17,19 +17,19 @@ myst:
 
 | Singular | Plural |
 |---|---|
-| {stack}`a man \| a grown-up male person` | men |
-| {stack}`a woman \| a grown-up female person` | women |
-| {stack}`a boy \| a young male person` | boys |
-| {stack}`a girl \| a young female person` | girls |
-| {stack}`a person \| a man, a woman, a boy or a girl` | people |
-| {stack}`an adult \| a man or a woman, not a child` | adults |
-| {stack}`a teenager \| not a child and not an adult` | teenagers |
-| {stack}`a friend \| a person you like and know well` | friends |
-| {stack}`a neighbour \| a person who lives next door` | neighbours¹ |
-| {stack}`hair \| what grows on your head`² | |
-| {stack}`an eye \| you see with it` | eyes |
-| {stack}`a beard \| hair on a man's face` | beards |
-| {stack}`glasses \| you wear them to see well`³ | |
+| {stack}`a man \| a man` | men |
+| {stack}`a woman \| a woman` | women |
+| {stack}`a boy \| a boy` | boys |
+| {stack}`a girl \| a girl` | girls |
+| {stack}`a person \| a person` | people |
+| {stack}`an adult \| an adult` | adults |
+| {stack}`a teenager \| a teenager` | teenagers |
+| {stack}`a friend \| a friend` | friends |
+| {stack}`a neighbour \| a neighbour` | neighbours¹ |
+| {stack}`hair \| hair`² | |
+| {stack}`an eye \| an eye` | eyes |
+| {stack}`a beard \| a beard` | beards |
+| {stack}`glasses \| glasses`³ | |
 
 ¹ American English: *neighbor*.
 
@@ -41,11 +41,11 @@ myst:
 
 | Adjective | Example |
 |---|---|
-| {stack}`tall \| a long way from head to foot` | A giraffe is very {adj}`tall`. |
-| {stack}`short \| not tall` | Small children are {adj}`short`. |
-| {stack}`young \| not old` | A baby is {adj}`young`. |
-| {stack}`old \| with a lot of years` | The Tower of London is very {adj}`old`. |
-| {stack}`beautiful \| very nice to see` | The river at night is {adj}`beautiful`. |
+| {stack}`tall \| tall` | A giraffe is very {adj}`tall`. |
+| {stack}`short \| short` | Small children are {adj}`short`. |
+| {stack}`young \| young` | A baby is {adj}`young`. |
+| {stack}`old \| old` | The Tower of London is very {adj}`old`. |
+| {stack}`beautiful \| beautiful` | The river at night is {adj}`beautiful`. |
 
 :::{audio-examples}
 :track: a1/topics/people-1
@@ -58,7 +58,7 @@ myst:
 A man comes to the café every morning.
 : A man comes to the café every morning.
 He's tall, and he's got a beard.
-: He is tall, and he has a beard.
+: He's tall, and he's got a beard.
 The man with the beard has a black coffee.
 : The man with the beard has a black coffee.
 A woman with glasses sits by the window.
@@ -66,7 +66,7 @@ A woman with glasses sits by the window.
 Her glasses are new.
 : Her glasses are new.
 She's reading a book.
-: She is reading a book.
+: She's reading a book.
 Two women talk at the table.
 : Two women talk at the table.
 The men are at the counter.
@@ -78,7 +78,7 @@ The girl has long hair.
 The boy has short hair.
 : The boy has short hair.
 I've got short hair.
-: I have short hair.
+: I've got short hair.
 My nan has grey hair.
 : My nan has grey hair.
 My mum cuts hair in her salon.
@@ -110,9 +110,9 @@ His glasses are on his head.
 Where are my glasses?
 : Where are my glasses?
 They're on the table.
-: They are on the table.
+: They're on the table.
 I haven't got glasses.
-: I have not got glasses.
+: I haven't got glasses.
 We see with our eyes.
 : We see with our eyes.
 I have two eyes.
@@ -124,13 +124,13 @@ Her eyes are brown.
 My neighbour is an old woman.
 : My neighbour is an old woman.
 She's very nice.
-: She is very nice.
+: She's very nice.
 My neighbours are nice.
 : My neighbours are nice.
 My nan is short, but she's strong.
-: My nan is short, but she is strong.
+: My nan is short, but she's strong.
 My nan is old, and she's beautiful.
-: My nan is old, and she is beautiful.
+: My nan is old, and she's beautiful.
 The market is beautiful in the morning.
 : The market is beautiful in the morning.
 A giraffe is very tall.
@@ -140,7 +140,7 @@ Small children are short.
 A baby is young.
 : A baby is young.
 Tom isn't old. He's young.
-: Tom is not old. He is young.
+: Tom isn't old. He's young.
 Is the man tall?
 : Is the man tall?
 Yes, he is.
@@ -148,11 +148,11 @@ Yes, he is.
 Is she young or old?
 : Is she young or old?
 She's old.
-: She is old.
+: She's old.
 Is Ben short?
 : Is Ben short?
 No, he isn't.
-: No, he is not.
+: No, he isn't.
 The old man at the window is my friend.
 : The old man at the window is my friend.
 A young woman is waiting at the door.

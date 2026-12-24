@@ -26,11 +26,11 @@ Three words do most of the work: *thanks*, *sorry* and *excuse me*. *Thanks* oft
 | Phrase | Notes |
 |---|---|
 | {stack}`Thank you. \| Thank you.` | For anyone. |
-| {stack}`Thanks. \| Thank you.` | Casual. Friends and shops. |
+| {stack}`Thanks. \| Thanks.` | Casual. Friends and shops. |
 | {stack}`Thank you very much. \| Thank you very much.` | Warm. Use it for a big favour. |
-| {stack}`Cheers. \| Thank you.` | British and casual. American English says *thanks*. |
-| {stack}`You're welcome. \| It is nothing.` | The usual reply to *thank you*. |
-| {stack}`No problem. \| It is no trouble.` | Casual reply. Friends and colleagues. |
+| {stack}`Cheers. \| Cheers.` | British and casual. American English says *thanks*. |
+| {stack}`You're welcome. \| You're welcome.` | The usual reply to *thank you*. |
+| {stack}`No problem. \| No problem.` | Casual reply. Friends and colleagues. |
 
 :::{audio-examples}
 :track: a1/how-to/say-thank-you-and-sorry
@@ -44,43 +44,43 @@ Thank you.
 : Thank you.
 
 Thanks.
-: Thank you.
+: Thanks.
 
 Thank you very much.
 : Thank you very much.
 
 Cheers.
-: Thank you.
+: Cheers.
 
 Cheers, Anjali.
-: Thank you, Anjali.
+: Cheers, Anjali.
 
 You're welcome.
-: It is nothing.
+: You're welcome.
 
 No problem.
-: It is no trouble.
+: No problem.
 
 That's OK.
-: It is fine.
+: That's OK.
 
 Here you are. Thank you.
-: Here it is. Thank you.
+: Here you are. Thank you.
 
 Thanks. Have a nice day.
-: Thank you. I hope your day is nice.
+: Thanks. Have a nice day.
 
 Thanks, you too.
-: Thank you. I hope your day is nice too.
+: Thanks, you too.
 
 Thanks, I'm fine.
-: Thank you, I am all right.
+: Thanks, I'm fine.
 
 Thank you very much for your help.
-: Thank you very much for helping me.
+: Thank you very much for your help.
 
 No problem. See you tomorrow.
-: It is no trouble. Goodbye until tomorrow.
+: No problem. See you tomorrow.
 :::
 
 ## Saying sorry & replying
@@ -89,12 +89,12 @@ To say sorry in English, choose the words by the size of the mistake. The usual 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Sorry. \| I am sorry.` | Small mistakes. Everyday. |
-| {stack}`I'm sorry. \| I am sorry.` | A little more serious. |
-| {stack}`I'm really sorry. \| I am very sorry.` | A bigger mistake. |
-| {stack}`Sorry I'm late. \| I am sorry that I am late.` | Say it when you arrive. |
-| {stack}`That's OK. \| It is fine.` | The usual reply. |
-| {stack}`Don't worry. \| It is not a problem.` | Warm. Use it to help the other person feel better. |
+| {stack}`Sorry. \| Sorry.` | Small mistakes. Everyday. |
+| {stack}`I'm sorry. \| I'm sorry.` | A little more serious. |
+| {stack}`I'm really sorry. \| I'm really sorry.` | A bigger mistake. |
+| {stack}`Sorry I'm late. \| Sorry I'm late.` | Say it when you arrive. |
+| {stack}`That's OK. \| That's OK.` | The usual reply. |
+| {stack}`Don't worry. \| Don't worry.` | Warm. Use it to help the other person feel better. |
 
 :::{culture-note}
 Many British people say *sorry* very often, even for small things. They say it when someone else bumps into them. Do not take it as a real apology. It is a polite habit.
@@ -103,10 +103,10 @@ Many British people say *sorry* very often, even for small things. They say it w
 :::{ol-examples}
 :presenters: meera
 Sorry I'm late.
-: I am sorry that I am late.
+: Sorry I'm late.
 
 That's OK.
-: It is fine.
+: That's OK.
 :::
 
 :::{audio-examples}
@@ -118,46 +118,46 @@ That's OK.
 :tags: politeness
 
 Sorry.
-: I am sorry.
+: Sorry.
 
 I'm sorry.
-: I am sorry.
+: I'm sorry.
 
 I'm really sorry.
-: I am very sorry.
+: I'm really sorry.
 
 Sorry I'm late.
-: I am sorry that I am late.
+: Sorry I'm late.
 
 That's OK.
-: It is fine.
+: That's OK.
 
 Don't worry.
-: It is not a problem.
+: Don't worry.
 
 No problem.
-: It is no trouble.
+: No problem.
 
 Sorry, I don't understand.
-: I am sorry, I do not understand.
+: Sorry, I don't understand.
 
 That's OK. Don't worry.
-: It is fine. It is not a problem.
+: That's OK. Don't worry.
 
 I'm sorry, I don't know.
-: I am sorry, I do not know the answer.
+: I'm sorry, I don't know.
 
 Sorry, what's your name again?
-: Sorry, please tell me your name once more.
+: Sorry, what's your name again?
 
 Don't worry, it's Meera.
-: It is fine. My name is Meera.
+: Don't worry, it's Meera.
 
 I'm really sorry. That's my bag.
-: I am very sorry. The bag is mine.
+: I'm really sorry. That's my bag.
 
 That's OK. Thank you.
-: It is fine. Thank you.
+: That's OK. Thank you.
 :::
 
 ## *Excuse me* or *sorry*
@@ -166,9 +166,9 @@ Say *Excuse me* before speaking to someone or passing them. Say *Sorry* after a 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Excuse me, … ? \| Please listen. I have a question.` | To get attention. Say *Excuse me, where is the station?* |
-| {stack}`Excuse me. \| Please let me pass.` | To get past someone, on a bus or in a shop. |
-| {stack}`Sorry! \| I am sorry!` | After a bump or a small accident. |
+| {stack}`Excuse me, … ? \| Excuse me, … ?` | To get attention. Say *Excuse me, where is the station?* |
+| {stack}`Excuse me. \| Excuse me.` | To get past someone, on a bus or in a shop. |
+| {stack}`Sorry! \| Sorry!` | After a bump or a small accident. |
 
 :::{audio-examples}
 :track: a1/how-to/say-thank-you-and-sorry-excuse-me
@@ -179,40 +179,40 @@ Say *Excuse me* before speaking to someone or passing them. Say *Sorry* after a 
 :tags: politeness
 
 Excuse me.
-: Please listen. I have a question.
+: Excuse me.
 
 Excuse me, where is the station?
-: Please listen. Where is the station?
+: Excuse me, where is the station?
 
 Excuse me, can I get past?
-: Please let me pass.
+: Excuse me, can I get past?
 
 Excuse me, is this seat free?
-: Please listen. Is this seat free?
+: Excuse me, is this seat free?
 
 Excuse me, what time is it?
-: Please listen. What time is it?
+: Excuse me, what time is it?
 
 Sorry!
-: I am sorry!
+: Sorry!
 
 Oh, sorry!
-: Oh, I am sorry!
+: Oh, sorry!
 
 Sorry, I'm in your way.
-: I am sorry. I am standing in your way.
+: Sorry, I'm in your way.
 
 That's OK.
-: It is fine.
+: That's OK.
 
 Thanks. Excuse me, one more question.
-: Thank you. Please listen, I have one more question.
+: Thanks. Excuse me, one more question.
 
 Sorry? Can you say that again?
-: Please say that one more time.
+: Sorry? Can you say that again?
 
 Excuse me, is that seat free?
-: Please listen. Is that seat free?
+: Excuse me, is that seat free?
 :::
 
 ## Summary

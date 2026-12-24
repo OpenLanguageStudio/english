@@ -27,20 +27,20 @@ Emily and Andrei are at Marylebone station, and they want to go on a hike near W
 :tags: tickets, transport, signs
 
 emily: OK, the ticket machine. Two adult returns to Wendover.
-: OK, the ticket machine. Two adult return tickets to Wendover.
+: OK, the ticket machine. Two adult returns to Wendover.
 andrei: How much is it?
-: What is the price?
+: How much is it?
 emily: Look at the screen. Forty pounds.
-: Look at the screen. It is £40.
+: Look at the screen. Forty pounds.
 andrei: OK. Here's my card.
-: OK. Here is my card.
+: OK. Here's my card.
 
 emily: Touch it here. Done. Here are the tickets.
 : Touch it here. Done. Here are the tickets.
 andrei: Which platform?
-: Which platform is it?
+: Which platform?
 emily: Platform three, look.
-: Platform 3, look.
+: Platform three, look.
 andrei: Wait. Listen: "The train to Aylesbury is ten minutes late."
 : Wait. Listen: "The train to Aylesbury is ten minutes late."
 

@@ -25,18 +25,18 @@ Most of these sentences use the {term}`verb` *be*: *I'm Andrei*, *I'm from Roman
 
 | Phrase | Notes |
 |---|---|
-| {stack}`I'm … \| My name is …` | The most common way. *My name is …* is a little formal. |
-| {stack}`Call me … \| You can call me …` | Use a short name. *Call me Andy.* |
-| {stack}`I'm from … \| I come from …` | A country or a city. Use *from* for origin. |
-| {stack}`I live in … \| My home is in …` | A city or an area. Use *in* for home. |
+| {stack}`I'm … \| I'm …` | The most common way. *My name is …* is a little formal. |
+| {stack}`Call me … \| Call me …` | Use a short name. *Call me Andy.* |
+| {stack}`I'm from … \| I'm from …` | A country or a city. Use *from* for origin. |
+| {stack}`I live in … \| I live in …` | A city or an area. Use *in* for home. |
 | {stack}`I speak … and a little English. \| I speak … and a little English.` | Say your language, then *and a little English*. Say *I speak English* if you are sure. |
-| {stack}`Nice to meet you. \| I am happy to meet you.` | Say it at a first meeting. |
-| {stack}`Nice to meet you too. \| I am happy to meet you too.` | The usual answer. |
+| {stack}`Nice to meet you. \| Nice to meet you.` | Say it at a first meeting. |
+| {stack}`Nice to meet you too. \| Nice to meet you too.` | The usual answer. |
 
 :::{ol-examples}
 :presenters: andrei
 I'm Andrei. Nice to meet you.
-: My name is Andrei. I am happy to meet you.
+: I'm Andrei. Nice to meet you.
 
 I speak Romanian and English.
 : I speak Romanian and English.
@@ -51,25 +51,25 @@ I speak Romanian and English.
 :tags: introductions, countries
 
 Hello, I'm Andrei.
-: Hello, my name is Andrei.
+: Hello, I'm Andrei.
 
 My name is Andrei Popescu.
 : My name is Andrei Popescu.
 
 Call me Andrei.
-: You can call me Andrei.
+: Call me Andrei.
 
 I'm from Romania.
-: I come from Romania.
+: I'm from Romania.
 
 I'm from Cluj.
-: I come from Cluj.
+: I'm from Cluj.
 
 I live in London.
-: My home is in London.
+: I live in London.
 
 I live in Walthamstow.
-: My home is in Walthamstow.
+: I live in Walthamstow.
 
 I speak Romanian and English.
 : I speak Romanian and English.
@@ -81,16 +81,16 @@ I speak Romanian, English and a little Hungarian.
 : I speak Romanian, English and a little Hungarian.
 
 Nice to meet you.
-: I am happy to meet you.
+: Nice to meet you.
 
 Nice to meet you too.
-: I am happy to meet you too.
+: Nice to meet you too.
 
 I'm Andrei. Nice to meet you.
-: My name is Andrei. I am happy to meet you.
+: I'm Andrei. Nice to meet you.
 
 Hi, I'm Andrei. I live in London.
-: Hello, my name is Andrei. My home is in London.
+: Hi, I'm Andrei. I live in London.
 :::
 
 ## Asking back
@@ -101,11 +101,11 @@ A conversation goes both ways. *And you?* is the quickest way to ask back. It wo
 
 | Phrase | Notes |
 |---|---|
-| {stack}`What's your name? \| What is your name?` | The usual question. |
-| {stack}`Where are you from? \| What country do you come from?` | *From* comes last. |
-| {stack}`Where do you live? \| Where is your home?` | Use *do* in this question. |
-| {stack}`What languages do you speak? \| Which languages do you speak?` | Ask it with a plural *languages*. |
-| {stack}`And you? \| And what about you?` | Use it after any question. |
+| {stack}`What's your name? \| What's your name?` | The usual question. |
+| {stack}`Where are you from? \| Where are you from?` | *From* comes last. |
+| {stack}`Where do you live? \| Where do you live?` | Use *do* in this question. |
+| {stack}`What languages do you speak? \| What languages do you speak?` | Ask it with a plural *languages*. |
+| {stack}`And you? \| And you?` | Use it after any question. |
 
 :::{audio-examples}
 :track: a1/how-to/introducing-yourself-asking
@@ -116,46 +116,46 @@ A conversation goes both ways. *And you?* is the quickest way to ask back. It wo
 :tags: introductions, personal details
 
 Hi, I'm Emily. What's your name?
-: Hello, my name is Emily. What is your name?
+: Hi, I'm Emily. What's your name?
 
 Nice to meet you, David.
-: I am happy to meet you, David.
+: Nice to meet you, David.
 
 Where are you from?
-: What country do you come from?
+: Where are you from?
 
 I'm from London. And you?
-: I come from London. What about you?
+: I'm from London. And you?
 
 Where do you live?
-: Where is your home?
+: Where do you live?
 
 I live in Bethnal Green. And you?
-: My home is in Bethnal Green. What about you?
+: I live in Bethnal Green. And you?
 
 What languages do you speak?
-: Which languages do you speak?
+: What languages do you speak?
 
 I speak English and Polish. And you?
-: I speak English and Polish. What about you?
+: I speak English and Polish. And you?
 
 My mum is from Poland.
-: My mother comes from Poland.
+: My mum is from Poland.
 
 Where is your family from?
-: Where does your family come from?
+: Where is your family from?
 
 Is your name Polish?
-: Does your name come from Poland?
+: Is your name Polish?
 
 What's your surname?
-: What is your family name?
+: What's your surname?
 
 I'm Emily. And you?
-: My name is Emily. What about you?
+: I'm Emily. And you?
 
 Nice to meet you too.
-: I am happy to meet you too.
+: Nice to meet you too.
 :::
 
 ## Summary

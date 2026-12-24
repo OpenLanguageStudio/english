@@ -18,22 +18,22 @@ myst:
 
 | Singular | Plural |
 |---|---|
-| {stack}`breakfast \| the first meal of the day`¹ | |
-| {stack}`lunch \| the meal in the middle of the day`¹ | |
-| {stack}`dinner \| the meal in the evening`¹ | |
-| {stack}`a meal \| food you eat at one time` | meals |
-| {stack}`a sandwich \| bread with food inside` | sandwiches |
-| {stack}`soup \| a hot food you eat with a spoon`¹ | |
-| {stack}`a salad \| cold vegetables in a bowl` | salads |
-| {stack}`a pizza \| a flat round bread with cheese` | pizzas |
-| {stack}`pasta \| long or short food from flour, cooked in water`¹ | |
-| {stack}`chips \| hot potatoes in sticks`² | |
-| {stack}`crisps \| thin potatoes in a packet`³ | |
-| {stack}`toast \| bread made hot and brown`¹ | |
-| {stack}`cereal \| small pieces of grain, with milk`¹ | |
-| {stack}`a cake \| a sweet food for a party` | cakes |
-| {stack}`a biscuit \| a small, hard, sweet cake`⁴ | biscuits |
-| {stack}`a dessert \| the sweet food at the end of a meal` | desserts |
+| {stack}`breakfast \| breakfast`¹ | |
+| {stack}`lunch \| lunch`¹ | |
+| {stack}`dinner \| dinner`¹ | |
+| {stack}`a meal \| a meal` | meals |
+| {stack}`a sandwich \| a sandwich` | sandwiches |
+| {stack}`soup \| soup`¹ | |
+| {stack}`a salad \| a salad` | salads |
+| {stack}`a pizza \| a pizza` | pizzas |
+| {stack}`pasta \| pasta`¹ | |
+| {stack}`chips \| chips`² | |
+| {stack}`crisps \| crisps`³ | |
+| {stack}`toast \| toast`¹ | |
+| {stack}`cereal \| cereal`¹ | |
+| {stack}`a cake \| a cake` | cakes |
+| {stack}`a biscuit \| a biscuit`⁴ | biscuits |
+| {stack}`a dessert \| a dessert` | desserts |
 
 ¹ Only one form: some soup, some toast.
 
@@ -47,10 +47,10 @@ myst:
 
 | Verb | He, she, it | -ing form |
 |---|---|---|
-| {stack}`eat \| put food in your mouth` | eats | eating |
-| {stack}`have \| eat or drink, as in have lunch` | has | having |
-| {stack}`cook \| make food hot to eat` | cooks | cooking |
-| {stack}`order \| ask for food in a café` | orders | ordering |
+| {stack}`eat \| eat` | eats | eating |
+| {stack}`have \| have` | has | having |
+| {stack}`cook \| cook` | cooks | cooking |
+| {stack}`order \| order` | orders | ordering |
 
 :::{audio-examples}
 :track: a1/topics/meals-1
@@ -61,7 +61,7 @@ myst:
 :tags: food, ordering food
 
 I'm Jordan and I work in a café.
-: I am Jordan and I work in a café.
+: I'm Jordan and I work in a café.
 
 I start work at seven o'clock.
 : I start work at seven o'clock.
@@ -79,7 +79,7 @@ Cereal is quick.
 : Cereal is quick.
 
 I don't have time for a big breakfast.
-: I do not have time for a big breakfast.
+: I don't have time for a big breakfast.
 
 My friend Tom has breakfast at noon.
 : My friend Tom has breakfast at noon.
@@ -88,7 +88,7 @@ He has a big breakfast.
 : He has a big breakfast.
 
 He's having toast now.
-: He is having toast now.
+: He's having toast now.
 
 What do you have for breakfast?
 : What do you have for breakfast?
@@ -109,7 +109,7 @@ I eat my sandwich at the back of the café.
 : I eat my sandwich at the back of the café.
 
 Today I'm having soup.
-: Today I am having soup.
+: Today I'm having soup.
 
 Soup is hot and good in winter.
 : Soup is hot and good in winter.
@@ -139,7 +139,7 @@ A customer orders a cake.
 : A customer orders a cake.
 
 She's ordering a cake now.
-: She is ordering a cake now.
+: She's ordering a cake now.
 
 He orders a biscuit with his tea.
 : He orders a biscuit with his tea.
@@ -196,7 +196,7 @@ Crisps are in a packet.
 : Crisps are in a packet.
 
 My nan hasn't got any crisps.
-: My nan has not got any crisps.
+: My nan hasn't got any crisps.
 
 Sunday dinner is at my nan's.
 : Sunday dinner is at my nan's.
@@ -205,7 +205,7 @@ We all have dinner at her house.
 : We all have dinner at her house.
 
 It's a big meal.
-: It is a big meal.
+: It's a big meal.
 
 My nan cooks for six people.
 : My nan cooks for six people.
@@ -232,7 +232,7 @@ I eat well on Sunday.
 : I eat well on Sunday.
 
 I'm eating a lot now!
-: I am eating a lot now!
+: I'm eating a lot now!
 
 Then I go to bed.
 : Then I go to bed.

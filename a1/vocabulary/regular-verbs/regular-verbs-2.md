@@ -17,16 +17,16 @@ myst:
 
 | Verb | Past simple |
 |---|---|
-| {stack}`change \| to make something different` | changed |
-| {stack}`stop \| to not move or go on` | stopped |
-| {stack}`open \| to move a door so you can go in or out` | opened |
-| {stack}`talk \| to say words to someone` | talked |
-| {stack}`remember \| to have something in your mind` | remembered |
-| {stack}`close \| to shut a door or a shop` | closed |
-| {stack}`wait \| to stay until something happens` | waited |
-| {stack}`watch \| to look at something that moves` | watched |
-| {stack}`ask \| to say a question to someone` | asked |
-| {stack}`stay \| to be in one place` | stayed |
+| {stack}`change \| change` | changed |
+| {stack}`stop \| stop` | stopped |
+| {stack}`open \| open` | opened |
+| {stack}`talk \| talk` | talked |
+| {stack}`remember \| remember` | remembered |
+| {stack}`close \| close` | closed |
+| {stack}`wait \| wait` | waited |
+| {stack}`watch \| watch` | watched |
+| {stack}`ask \| ask` | asked |
+| {stack}`stay \| stay` | stayed |
 
 :::{audio-examples}
 :track: a1/vocabulary/regular-verbs-2
@@ -49,7 +49,7 @@ We often change our plans.
 : We often change our plans.
 
 The menu doesn't change.
-: The menu does not change.
+: The menu doesn't change.
 
 Change here for the Tube, please.
 : Change here for the Tube, please.
@@ -67,7 +67,7 @@ We stop at the shop on the way home.
 : We stop at the shop on the way home.
 
 He doesn't stop talking.
-: He does not stop talking.
+: He doesn't stop talking.
 
 Stop here, please.
 : Stop here, please.
@@ -85,7 +85,7 @@ We open the door for our friends.
 : We open the door for our friends.
 
 The bank doesn't open on Sunday.
-: The bank does not open on Sunday.
+: The bank doesn't open on Sunday.
 
 Open the door, please.
 : Open the door, please.
@@ -103,7 +103,7 @@ We talk about football.
 : We talk about football.
 
 He doesn't talk in the morning.
-: He does not talk in the morning.
+: He doesn't talk in the morning.
 
 Can we talk later, please?
 : Can we talk later, please?
@@ -121,7 +121,7 @@ We remember the way to the pub.
 : We remember the way to the pub.
 
 I don't remember his number.
-: I do not remember his number.
+: I don't remember his number.
 
 Remember your keys, please.
 : Remember your keys, please.
@@ -139,7 +139,7 @@ We close the door quietly.
 : We close the door quietly.
 
 The café doesn't close on Sunday.
-: The café does not close on Sunday.
+: The café doesn't close on Sunday.
 
 Close the door, please.
 : Close the door, please.
@@ -157,7 +157,7 @@ We wait at the station.
 : We wait at the station.
 
 The train doesn't wait.
-: The train does not wait.
+: The train doesn't wait.
 
 Wait here, please.
 : Wait here, please.
@@ -175,10 +175,10 @@ We watch the match at home.
 : We watch the match at home.
 
 I don't watch the news.
-: I do not watch the news.
+: I don't watch the news.
 
 They're watching a film now.
-: They are watching a film now.
+: They're watching a film now.
 
 I ask a lot of questions.
 : I ask a lot of questions.
@@ -193,7 +193,7 @@ We ask the waiter for the bill.
 : We ask the waiter for the bill.
 
 He doesn't ask for help.
-: He does not ask for help.
+: He doesn't ask for help.
 
 Ask her, please.
 : Ask her, please.
@@ -211,7 +211,7 @@ We stay in on Sunday evenings.
 : We stay in on Sunday evenings.
 
 She doesn't stay late.
-: She does not stay late.
+: She doesn't stay late.
 
 Stay here, please.
 : Stay here, please.

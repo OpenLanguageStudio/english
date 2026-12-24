@@ -18,30 +18,30 @@ myst:
 
 | Singular | Plural |
 |---|---|
-| {stack}`Monday \| the day after Sunday` | Mondays |
-| {stack}`Tuesday \| the day after Monday` | Tuesdays |
-| {stack}`Wednesday \| the day after Tuesday` | Wednesdays |
-| {stack}`Thursday \| the day after Wednesday` | Thursdays |
-| {stack}`Friday \| the day after Thursday` | Fridays |
-| {stack}`Saturday \| the day after Friday` | Saturdays |
-| {stack}`Sunday \| the day after Saturday` | Sundays |
-| {stack}`January \| the first month of the year`¹ | |
-| {stack}`February \| the month after January`¹ | |
-| {stack}`March \| the month after February`¹ | |
-| {stack}`April \| the month after March`¹ | |
-| {stack}`May \| the month after April`¹ | |
-| {stack}`June \| the month after May`¹ | |
-| {stack}`July \| the month after June`¹ | |
-| {stack}`August \| the month after July`¹ | |
-| {stack}`September \| the month after August`¹ | |
-| {stack}`October \| the month after September`¹ | |
-| {stack}`November \| the month after October`¹ | |
-| {stack}`December \| the month after November`¹ | |
-| {stack}`a day \| twenty-four hours` | days |
-| {stack}`a week \| seven days` | weeks |
-| {stack}`a month \| January, February or March, for example` | months |
-| {stack}`a year \| twelve months` | years |
-| {stack}`a weekend \| Saturday and Sunday` | weekends |
+| {stack}`Monday \| Monday` | Mondays |
+| {stack}`Tuesday \| Tuesday` | Tuesdays |
+| {stack}`Wednesday \| Wednesday` | Wednesdays |
+| {stack}`Thursday \| Thursday` | Thursdays |
+| {stack}`Friday \| Friday` | Fridays |
+| {stack}`Saturday \| Saturday` | Saturdays |
+| {stack}`Sunday \| Sunday` | Sundays |
+| {stack}`January \| January`¹ | |
+| {stack}`February \| February`¹ | |
+| {stack}`March \| March`¹ | |
+| {stack}`April \| April`¹ | |
+| {stack}`May \| May`¹ | |
+| {stack}`June \| June`¹ | |
+| {stack}`July \| July`¹ | |
+| {stack}`August \| August`¹ | |
+| {stack}`September \| September`¹ | |
+| {stack}`October \| October`¹ | |
+| {stack}`November \| November`¹ | |
+| {stack}`December \| December`¹ | |
+| {stack}`a day \| a day` | days |
+| {stack}`a week \| a week` | weeks |
+| {stack}`a month \| a month` | months |
+| {stack}`a year \| a year` | years |
+| {stack}`a weekend \| a weekend` | weekends |
 
 ¹ We almost never use the months in the {term}`plural`.
 
@@ -54,7 +54,7 @@ myst:
 :tags: days, time
 
 I'm Meera and I'm sixteen.
-: I am Meera and I am sixteen.
+: I'm Meera and I'm sixteen.
 
 I go to sixth form in Lewisham.
 : I go to sixth form in Lewisham.
@@ -111,7 +111,7 @@ I like Fridays too.
 : I like Fridays too.
 
 I don't like Mondays.
-: I do not like Mondays.
+: I don't like Mondays.
 
 Tuesday comes after Monday.
 : Tuesday comes after Monday.
@@ -147,7 +147,7 @@ January is the first month of the year.
 : January is the first month of the year.
 
 It's very cold in January.
-: It is very cold in January.
+: It's very cold in January.
 
 February is cold too.
 : February is cold too.
@@ -183,7 +183,7 @@ December is the last month of the year.
 : December is the last month of the year.
 
 There's a big holiday in December.
-: There is a big holiday in December.
+: There's a big holiday in December.
 
 I stay at home in December.
 : I stay at home in December.
@@ -192,13 +192,13 @@ Which month do you like?
 : Which month do you like?
 
 I like July. It's hot.
-: I like July. It is hot.
+: I like July. It's hot.
 
 What month is it?
 : What month is it?
 
 It's December.
-: It is December.
+: It's December.
 
 My friend has a birthday in May.
 : My friend has a birthday in May.
@@ -222,7 +222,7 @@ I see my grandmother on a video call every Sunday.
 : I see my grandmother on a video call every Sunday.
 
 I'm busy this weekend.
-: I am busy this weekend.
+: I'm busy this weekend.
 
 Have a good weekend!
 : Have a good weekend!

@@ -17,24 +17,24 @@ myst:
 
 | Singular | Plural |
 |---|---|
-| {stack}`a head \| the top part of your body` | heads |
-| {stack}`a face \| the front of your head` | faces |
-| {stack}`hair \| what grows on your head`¹ | |
-| {stack}`an eye \| you see with it` | eyes |
-| {stack}`an ear \| you hear with it` | ears |
-| {stack}`a nose \| you smell with it` | noses |
-| {stack}`a mouth \| you eat and talk with it` | mouths |
-| {stack}`a tooth \| you eat with it, in your mouth` | teeth |
-| {stack}`a neck \| between your head and your body` | necks |
-| {stack}`a shoulder \| between your neck and your arm` | shoulders |
-| {stack}`a back \| the part behind your body` | backs |
-| {stack}`an arm \| from your shoulder to your hand` | arms |
-| {stack}`a hand \| at the end of your arm` | hands |
-| {stack}`a finger \| there are five on each hand` | fingers |
-| {stack}`a stomach \| the place where food goes` | stomachs |
-| {stack}`a leg \| you walk with it` | legs |
-| {stack}`a knee \| in the middle of your leg` | knees |
-| {stack}`a foot \| at the end of your leg` | feet |
+| {stack}`a head \| a head` | heads |
+| {stack}`a face \| a face` | faces |
+| {stack}`hair \| hair`¹ | |
+| {stack}`an eye \| an eye` | eyes |
+| {stack}`an ear \| an ear` | ears |
+| {stack}`a nose \| a nose` | noses |
+| {stack}`a mouth \| a mouth` | mouths |
+| {stack}`a tooth \| a tooth` | teeth |
+| {stack}`a neck \| a neck` | necks |
+| {stack}`a shoulder \| a shoulder` | shoulders |
+| {stack}`a back \| a back` | backs |
+| {stack}`an arm \| an arm` | arms |
+| {stack}`a hand \| a hand` | hands |
+| {stack}`a finger \| a finger` | fingers |
+| {stack}`a stomach \| a stomach` | stomachs |
+| {stack}`a leg \| a leg` | legs |
+| {stack}`a knee \| a knee` | knees |
+| {stack}`a foot \| a foot` | feet |
 
 ¹ Only one form: my hair is short.
 
@@ -42,8 +42,8 @@ myst:
 
 | Verb | He, she, it | -ing form |
 |---|---|---|
-| {stack}`hurt \| feel pain` | hurts | hurting |
-| {stack}`wash \| make clean with water` | washes | washing |
+| {stack}`hurt \| hurt` | hurts | hurting |
+| {stack}`wash \| wash` | washes | washing |
 
 :::{audio-examples}
 :track: a1/topics/body-1
@@ -118,7 +118,7 @@ I stand all day, so my legs are tired.
 Mum washes hair in her salon.
 : Mum washes hair in her salon.
 She's washing a woman's hair.
-: She is washing a woman's hair.
+: She's washing a woman's hair.
 I wash my hands before work.
 : I wash my hands before work.
 I wash my face in the morning.
@@ -126,7 +126,7 @@ I wash my face in the morning.
 I wash the cups with my hands.
 : I wash the cups with my hands.
 I'm washing my hands now.
-: I am washing my hands now.
+: I'm washing my hands now.
 He washes his face and his neck.
 : He washes his face and his neck.
 My hair is short.
@@ -156,7 +156,7 @@ Yes, it is.
 Do your feet hurt?
 : Do your feet hurt?
 No, they don't.
-: No, they do not.
+: No, they don't.
 :::
 
 ## Related articles

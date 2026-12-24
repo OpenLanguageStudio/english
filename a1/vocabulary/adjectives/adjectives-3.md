@@ -17,16 +17,16 @@ myst:
 
 | Adjective | Example |
 |---|---|
-| {stack}`open \| not closed` | Many shops are {adj}`open` on Saturday. |
-| {stack}`closed \| not open` | Schools are {adj}`closed` in August. |
-| {stack}`young \| not old` | A puppy is a {adj}`young` dog. |
-| {stack}`nice \| good; pleasant` | A hot bath is {adj}`nice`. |
-| {stack}`happy \| feeling pleased` | People are {adj}`happy` at a wedding. |
-| {stack}`sad \| not happy` | A child with a broken toy is {adj}`sad`. |
-| {stack}`late \| after the right time` | Eleven at night is {adj}`late` for a child. |
-| {stack}`easy \| not hard to do` | Making toast is {adj}`easy`. |
-| {stack}`difficult \| not easy to do` | Climbing Mount Everest is {adj}`difficult`. |
-| {stack}`ready \| prepared; able to start` | The bread is out of the oven. It is {adj}`ready`. |
+| {stack}`open \| open` | Many shops are {adj}`open` on Saturday. |
+| {stack}`closed \| closed` | Schools are {adj}`closed` in August. |
+| {stack}`young \| young` | A puppy is a {adj}`young` dog. |
+| {stack}`nice \| nice` | A hot bath is {adj}`nice`. |
+| {stack}`happy \| happy` | People are {adj}`happy` at a wedding. |
+| {stack}`sad \| sad` | A child with a broken toy is {adj}`sad`. |
+| {stack}`late \| late` | Eleven at night is {adj}`late` for a child. |
+| {stack}`easy \| easy` | Making toast is {adj}`easy`. |
+| {stack}`difficult \| difficult` | Climbing Mount Everest is {adj}`difficult`. |
+| {stack}`ready \| ready` | The bread is out of the oven. It is {adj}`ready`. |
 
 :::{audio-examples}
 :track: a1/vocabulary/adjectives-3
@@ -43,7 +43,7 @@ The bank is open at nine o'clock.
 : The bank is open at nine o'clock.
 
 The window is open. It's cold.
-: The window is open. It is cold.
+: The window is open. It's cold.
 
 Is the post office open today?
 : Is the post office open today?
@@ -64,7 +64,7 @@ A baby is very young.
 : A baby is very young.
 
 Meera is young. She's sixteen.
-: Meera is young. She is sixteen.
+: Meera is young. She's sixteen.
 
 Young people like football.
 : Young people like football.
@@ -82,19 +82,19 @@ We have a nice house in Catford.
 : We have a nice house in Catford.
 
 It's a nice day.
-: It is a nice day.
+: It's a nice day.
 
 A child with an ice cream is happy.
 : A child with an ice cream is happy.
 
 I'm happy at home.
-: I am happy at home.
+: I'm happy at home.
 
 Anjali is happy today.
 : Anjali is happy today.
 
 I'm happy with my job.
-: I am happy with my job.
+: I'm happy with my job.
 
 A child with no ice cream is sad.
 : A child with no ice cream is sad.
@@ -106,7 +106,7 @@ Why are you sad?
 : Why are you sad?
 
 Don't be sad.
-: Do not be sad.
+: Don't be sad.
 
 Midnight is very late.
 : Midnight is very late.
@@ -115,10 +115,10 @@ The train is late.
 : The train is late.
 
 I'm late for work.
-: I am late for work.
+: I'm late for work.
 
 Sorry, I'm late.
-: Sorry, I am late.
+: Sorry, I'm late.
 
 Two plus two is easy.
 : Two plus two is easy.
@@ -154,7 +154,7 @@ Dinner is ready.
 : Dinner is ready.
 
 I'm ready for work.
-: I am ready for work.
+: I'm ready for work.
 :::
 
 ## Related articles

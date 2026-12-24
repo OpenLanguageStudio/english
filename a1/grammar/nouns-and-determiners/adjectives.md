@@ -24,13 +24,13 @@ An adjective comes before the noun, or alone after *be*.
 :::{ol-examples}
 :presenters: andrei
 It's an {adj}`old` house.
-: It is an old house.
+: It's an {adj}`old` house.
 
 The windows are very {adj}`old`.
-: The windows are very old.
+: The windows are very {adj}`old`.
 
 The sky is {adj}`blue`.
-: The sky is blue.
+: The sky is {adj}`blue`.
 :::
 
 [Adjectives: Top 10](#a1-vocabulary-adjectives-adjectives-1) and [Colours](#a1-vocabulary-adjectives-colours-1) teach the most common adjectives.
@@ -43,7 +43,7 @@ The sky is {adj}`blue`.
 :tags: adjective
 
 It's an old house.
-: It is an old house.
+: It's an old house.
 
 The windows are very old.
 : The windows are very old.
@@ -67,16 +67,16 @@ The flat is small.
 : The flat is small.
 
 It's a heavy door.
-: It is a heavy door.
+: It's a heavy door.
 
 They're heavy doors.
-: They are heavy doors.
+: They're heavy doors.
 
 It's a big window.
-: It is a big window.
+: It's a big window.
 
 They're big windows.
-: They are big windows.
+: They're big windows.
 
 The door is heavy.
 : The door is heavy.
@@ -88,10 +88,10 @@ The wood is hard.
 : The wood is hard.
 
 It's a long hike.
-: It is a long hike.
+: It's a long hike.
 
 It's a cold day.
-: It is a cold day.
+: It's a cold day.
 
 The hill is high.
 : The hill is high.
@@ -104,10 +104,10 @@ An adjective takes no *-s* before a {term}`plural` noun: *one big car*, *two big
 :::{ol-examples}
 :presenters: andrei
 It's a {adj}`heavy` door.
-: It is a heavy door.
+: It's a {adj}`heavy` door.
 
 They're {adj}`heavy` doors.
-: They are heavy doors.
+: They're {adj}`heavy` doors.
 :::
 
 ## *very* & *really*
@@ -117,10 +117,10 @@ They're {adj}`heavy` doors.
 :::{ol-examples}
 :presenters: meera
 The exam is {adv}`very` hard.
-: The exam is very hard.
+: The exam is {adv}`very` hard.
 
 The film is {adv}`really` good.
-: The film is really good.
+: The film is {adv}`really` good.
 :::
 
 :::{admonition} Common mistakes
@@ -144,7 +144,7 @@ The film is really good.
 : The film is really good.
 
 I'm really tired.
-: I am really tired.
+: I'm really tired.
 
 My teacher is very kind.
 : My teacher is very kind.
@@ -159,10 +159,10 @@ This book is really good.
 : This book is really good.
 
 It's a very big school.
-: It is a very big school.
+: It's a very big school.
 
 She's really happy.
-: She is really happy.
+: She's really happy.
 
 My bag is very heavy.
 : My bag is very heavy.
@@ -177,7 +177,7 @@ Football is really fun.
 : Football is really fun.
 
 It's a really nice day.
-: It is a really nice day.
+: It's a really nice day.
 :::
 
 ## Summary

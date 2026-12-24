@@ -29,27 +29,27 @@ Anna has a headache and a cough, so she is at the doctor's, a GP surgery in Lewi
 sarah: Hello, Mrs Clarke. Come in and sit down. Can I have your date of birth, please?
 : Hello, Mrs Clarke. Come in and sit down. Can I have your date of birth, please?
 anna: Yes. It's the fourth of March, nineteen seventy-two.
-: Yes. It is 4 March 1972.
+: Yes. It's the fourth of March, nineteen seventy-two.
 sarah: Thank you. What's the problem?
-: Thank you. What is wrong?
+: Thank you. What's the problem?
 anna: I've got a headache and a cough.
-: I have a headache and a cough.
+: I've got a headache and a cough.
 
 sarah: How long?
-: For how many days?
+: How long?
 anna: I've had it for two days.
-: I have had it for two days.
+: I've had it for two days.
 sarah: Where does it hurt?
-: Which part of your body hurts?
+: Where does it hurt?
 anna: My head hurts, and my throat.
 : My head hurts, and my throat.
 sarah: Have you got a temperature?
-: Is your body hot?
+: Have you got a temperature?
 anna: No, I haven't.
-: No, I do not.
+: No, I haven't.
 
 sarah: OK. It's a cold. Drink lots of water, and rest at home.
-: OK. It is a cold. Drink a lot of water, and rest at home.
+: OK. It's a cold. Drink lots of water, and rest at home.
 anna: Thank you, doctor.
 : Thank you, doctor.
 :::

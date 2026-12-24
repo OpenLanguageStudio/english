@@ -28,9 +28,9 @@ To introduce a friend, use *This is* for a person who is here. Do not say *He is
 | {stack}`This is … \| This is …` | The usual way. *This is Anjali.* |
 | {stack}`This is my friend … \| This is my friend …` | Say who the person is. *My* is a [possessive](#a1-grammar-nouns-and-determiners-possessives). |
 | {stack}`This is my daughter … \| This is my daughter …` | Also *my son*, *my mother*, *my colleague*. More in [Talk about family](#a1-how-to-talk-about-family). |
-| {stack}`He's from … \| He comes from …` | One fact. Use *She's from …* for a woman. |
-| {stack}`She's a teacher. \| She is a teacher.` | A job is a good fact. |
-| {stack}`Have you met …? \| Do you know …?` | Other people may say it to you. A good answer: *No, not yet.* |
+| {stack}`He's from … \| He's from …` | One fact. Use *She's from …* for a woman. |
+| {stack}`She's a teacher. \| She's a teacher.` | A job is a good fact. |
+| {stack}`Have you met …? \| Have you met …?` | Other people may say it to you. A good answer: *No, not yet.* |
 
 :::{ol-examples}
 :presenters: anna
@@ -38,7 +38,7 @@ This is my friend Anjali.
 : This is my friend Anjali.
 
 Anjali, this is Andrei. He's from Romania.
-: Anjali, this is Andrei. He comes from Romania.
+: Anjali, this is Andrei. He's from Romania.
 :::
 
 :::{audio-examples}
@@ -53,40 +53,40 @@ This is my daughter, Emily.
 : This is my daughter, Emily.
 
 She's a journalist.
-: She is a journalist.
+: She's a journalist.
 
 This is my son, Tom.
 : This is my son, Tom.
 
 He's a student.
-: He is a student.
+: He's a student.
 
 This is my friend Anjali.
 : This is my friend Anjali.
 
 She's a nurse.
-: She is a nurse.
+: She's a nurse.
 
 Anjali, this is Andrei. He's from Romania.
-: Anjali, this is Andrei. He comes from Romania.
+: Anjali, this is Andrei. He's from Romania.
 
 He's from Cluj.
-: He comes from Cluj.
+: He's from Cluj.
 
 This is my colleague Sue. She's a teacher.
-: This is my colleague Sue. She is a teacher.
+: This is my colleague Sue. She's a teacher.
 
 Have you met my son, Tom?
-: Do you know my son, Tom?
+: Have you met my son, Tom?
 
 No, not yet. Hello!
-: No, I do not know him yet. Hello!
+: No, not yet. Hello!
 
 This is my friend. She's from India.
-: This is my friend. She comes from India.
+: This is my friend. She's from India.
 
 Where is he from?
-: Where does he come from?
+: Where is he from?
 
 Is she a nurse?
 : Is she a nurse?
@@ -98,10 +98,10 @@ When someone says *This is …*, say hello and a name. A short reply is enough. 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Nice to meet you. \| I am happy to meet you.` | The usual reply. |
-| {stack}`Pleased to meet you. \| I am happy to meet you.` | A little formal. Good for work. |
-| {stack}`Hi, I'm … \| Hello, my name is …` | Casual. Say your own name. |
-| {stack}`Nice to meet you too. \| I am happy to meet you too.` | Use *too* when the other person speaks first. |
+| {stack}`Nice to meet you. \| Nice to meet you.` | The usual reply. |
+| {stack}`Pleased to meet you. \| Pleased to meet you.` | A little formal. Good for work. |
+| {stack}`Hi, I'm … \| Hi, I'm …` | Casual. Say your own name. |
+| {stack}`Nice to meet you too. \| Nice to meet you too.` | Use *too* when the other person speaks first. |
 
 :::{audio-examples}
 :track: a1/how-to/introduce-someone-else-replying
@@ -112,40 +112,40 @@ When someone says *This is …*, say hello and a name. A short reply is enough. 
 :tags: introductions, people
 
 Nice to meet you.
-: I am happy to meet you.
+: Nice to meet you.
 
 Nice to meet you too.
-: I am happy to meet you too.
+: Nice to meet you too.
 
 Pleased to meet you.
-: I am happy to meet you.
+: Pleased to meet you.
 
 Pleased to meet you too.
-: I am happy to meet you too.
+: Pleased to meet you too.
 
 Hi, I'm Sarah.
-: Hello, my name is Sarah.
+: Hi, I'm Sarah.
 
 Hello, I'm Sarah Neumann.
-: Hello, my name is Sarah Neumann.
+: Hello, I'm Sarah Neumann.
 
 Hi, Andrei. Nice to meet you.
-: Hello, Andrei. I am happy to meet you.
+: Hi, Andrei. Nice to meet you.
 
 No, I don't know him. Hello!
-: No, I do not know him. Hello!
+: No, I don't know him. Hello!
 
 Where are you from, Andrei?
-: Which country do you come from, Andrei?
+: Where are you from, Andrei?
 
 I'm from Berlin. And you?
-: I come from Berlin. What about you?
+: I'm from Berlin. And you?
 
 Sorry, what's your name?
-: Sorry, what is your name?
+: Sorry, what's your name?
 
 Pleased to meet you, Mrs Clarke.
-: I am happy to meet you, Mrs Clarke.
+: Pleased to meet you, Mrs Clarke.
 :::
 
 ## Summary

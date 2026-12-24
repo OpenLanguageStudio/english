@@ -17,16 +17,16 @@ myst:
 
 | Verb | Past simple | Past participle |
 |---|---|---|
-| {stack}`be \| a verb for who, what or where someone is` | was / were | been |
-| {stack}`have \| to own something` | had | had |
-| {stack}`do \| to act or work at something` | did | done |
-| {stack}`get \| to receive, buy or go somewhere` | got | got¹ |
-| {stack}`know \| to have facts in your head` | knew | known |
-| {stack}`see \| to notice with your eyes` | saw | seen |
-| {stack}`make \| to cook, build or produce something` | made | made |
-| {stack}`think \| to have an idea in your head` | thought | thought |
-| {stack}`go \| to move from one place to another` | went | gone |
-| {stack}`take \| to carry something, or to travel on a bus or train` | took | taken |
+| {stack}`be \| be` | was / were | been |
+| {stack}`have \| have` | had | had |
+| {stack}`do \| do` | did | done |
+| {stack}`get \| get` | got | got¹ |
+| {stack}`know \| know` | knew | known |
+| {stack}`see \| see` | saw | seen |
+| {stack}`make \| make` | made | made |
+| {stack}`think \| think` | thought | thought |
+| {stack}`go \| go` | went | gone |
+| {stack}`take \| take` | took | taken |
 
 ¹ American English often says *gotten*.
 
@@ -39,25 +39,25 @@ myst:
 :tags: present simple
 
 I'm a teacher.
-: I am a teacher.
+: I'm a teacher.
 
 Are you tired?
 : Are you tired?
 
 She's in the kitchen.
-: She is in the kitchen.
+: She's in the kitchen.
 
 We're at school today.
-: We are at school today.
+: We're at school today.
 
 They aren't at home.
-: They are not at home.
+: They aren't at home.
 
 Be quiet, please.
 : Be quiet, please.
 
 I've got two children.
-: I have got two children.
+: I've got two children.
 
 Have you got a pen?
 : Have you got a pen?
@@ -69,7 +69,7 @@ We have lunch at one.
 : We have lunch at one.
 
 He hasn't got a key.
-: He has not got a key.
+: He hasn't got a key.
 
 I have a cup of tea at break.
 : I have a cup of tea at break.
@@ -87,7 +87,7 @@ We do yoga on Tuesday.
 : We do yoga on Tuesday.
 
 He doesn't do any sport.
-: He does not do any sport.
+: He doesn't do any sport.
 
 Do your work, please.
 : Do your work, please.
@@ -105,7 +105,7 @@ They get a coffee at break.
 : They get a coffee at break.
 
 He doesn't get the bus.
-: He does not get the bus.
+: He doesn't get the bus.
 
 Get your coat, please.
 : Get your coat, please.
@@ -123,7 +123,7 @@ We know the teacher.
 : We know the teacher.
 
 They don't know the answer.
-: They do not know the answer.
+: They don't know the answer.
 
 I see the bus.
 : I see the bus.
@@ -138,7 +138,7 @@ They see their grandmother every Sunday.
 : They see their grandmother every Sunday.
 
 He doesn't see the sign.
-: He does not see the sign.
+: He doesn't see the sign.
 
 Can you see the bus?
 : Can you see the bus?
@@ -156,10 +156,10 @@ We make soup on Sundays.
 : We make soup on Sundays.
 
 He doesn't make much noise.
-: He does not make much noise.
+: He doesn't make much noise.
 
 I'm making tea.
-: I am making tea.
+: I'm making tea.
 
 I think so.
 : I think so.
@@ -171,10 +171,10 @@ She thinks the film is good.
 : She thinks the film is good.
 
 We think it's cold today.
-: We think it is cold today.
+: We think it's cold today.
 
 They don't think so.
-: They do not think so.
+: They don't think so.
 
 I go to school by bus.
 : I go to school by bus.
@@ -189,7 +189,7 @@ We go to the market on Saturday.
 : We go to the market on Saturday.
 
 He doesn't go out on Mondays.
-: He does not go out on Mondays.
+: He doesn't go out on Mondays.
 
 Go straight on, please.
 : Go straight on, please.
@@ -207,7 +207,7 @@ They take a taxi home.
 : They take a taxi home.
 
 He doesn't take the bus.
-: He does not take the bus.
+: He doesn't take the bus.
 
 Take a seat, please.
 : Take a seat, please.

@@ -30,7 +30,7 @@ It is a busy morning at home in Brockley, and Sarah and Sam have breakfast. Sara
 sarah: What time is it, Sam?
 : What time is it, Sam?
 sam: It's half past seven.
-: It is half past seven.
+: It's half past seven.
 sarah: Oh no! I go to the lido at eight.
 : Oh no! I go to the lido at eight.
 sam: Then you go to work?
@@ -41,7 +41,7 @@ sarah: Yes. I get up at half past six, and then I swim.
 sarah: What about you? Do you cycle to work?
 : What about you? Do you cycle to work?
 sam: Yes, I cycle to work over Tower Bridge. I'm at my desk at nine.
-: Yes, I cycle to work over Tower Bridge. I am at my desk at nine.
+: Yes, I cycle to work over Tower Bridge. I'm at my desk at nine.
 
 sarah: What time do you finish today?
 : What time do you finish today?
@@ -50,7 +50,7 @@ sam: I finish at half past five. And you?
 sarah: At six.
 : At six.
 sam: Great. Let's have dinner together.
-: Great. Let us have dinner together.
+: Great. Let's have dinner together.
 sarah: Yes, please. See you tonight.
 : Yes, please. See you tonight.
 :::

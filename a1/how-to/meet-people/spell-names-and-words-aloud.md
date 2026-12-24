@@ -25,17 +25,17 @@ Each letter has a name. Some names are easy to mix up. The table shows the hard 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`A \| A, like day` | Not like *ah*. |
-| {stack}`E \| E, like see` | Not like *egg*. |
-| {stack}`I \| I, like eye` | Not like *it*. |
-| {stack}`G \| G, like jeans` | Do not mix it up with *J*. |
-| {stack}`J \| J, like jay` | It starts with *j*, and it ends like *day*. |
-| {stack}`R \| R, like are` | In most British accents, no *r* sound at the end. |
-| {stack}`H \| aitch` | It starts with *ai*, not with *h*. |
-| {stack}`W \| double-u` | Two *u* letters. |
-| {stack}`Y \| why` | Sounds like the question word *why*. |
-| {stack}`Z \| zed` | British English. American English says *zee*. |
-| {stack}`Q \| queue` | Sounds like the word for a line of people. |
+| {stack}`A \| A` | Not like *ah*. |
+| {stack}`E \| E` | Not like *egg*. |
+| {stack}`I \| I` | Not like *it*. |
+| {stack}`G \| G` | Do not mix it up with *J*. |
+| {stack}`J \| J` | It starts with *j*, and it ends like *day*. |
+| {stack}`R \| R` | In most British accents, no *r* sound at the end. |
+| {stack}`H \| H` | It starts with *ai*, not with *h*. |
+| {stack}`W \| W` | Two *u* letters. |
+| {stack}`Y \| Y` | Sounds like the question word *why*. |
+| {stack}`Z \| Z` | British English. American English says *zee*. |
+| {stack}`Q \| Q` | Sounds like the word for a line of people. |
 
 Four sets are easy to mix up: *A*, *E* and *I*, then *G* and *J*, then *B*, *P* and *V*, then *M* and *N*. Ask *Is that M or N?* to check.
 
@@ -48,55 +48,55 @@ Four sets are easy to mix up: *A*, *E* and *I*, then *G* and *J*, then *B*, *P* 
 :tags: spelling
 
 A, B, C, D, E.
-: The letters A to E.
+: A, B, C, D, E.
 
 F, G, H, I, J.
-: The letters F to J.
+: F, G, H, I, J.
 
 K, L, M, N, O.
-: The letters K to O.
+: K, L, M, N, O.
 
 P, Q, R, S, T.
-: The letters P to T.
+: P, Q, R, S, T.
 
 U, V, W, X, Y, Z.
-: The letters U to Z.
+: U, V, W, X, Y, Z.
 
 H is aitch.
-: The letter H is called aitch.
+: H is aitch.
 
 W is double-u.
-: The letter W is called double-u.
+: W is double-u.
 
 Z is zed.
-: The letter Z is called zed. Americans say zee.
+: Z is zed.
 
 A, E, I.
-: The letters A, E and I.
+: A, E, I.
 
 G and J.
-: The letters G and J.
+: G and J.
 
 B, P, V.
-: The letters B, P and V.
+: B, P, V.
 
 M and N.
-: The letters M and N.
+: M and N.
 
 Is that M or N?
-: Is the letter M or N?
+: Is that M or N?
 
 Is that B or P?
-: Is the letter B or P?
+: Is that B or P?
 
 G for jeans, J for jay.
-: G sounds like jeans. J sounds like jay.
+: G for jeans, J for jay.
 
 Can you say that again, please?
-: Please say that one more time.
+: Can you say that again, please?
 
 Sorry, is that G or J?
-: Sorry, is the letter G or J?
+: Sorry, is that G or J?
 :::
 
 ## Spelling a name
@@ -105,20 +105,20 @@ A name goes letter by letter. Two of the same letter in a row are *double*, as i
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Can you spell that, please? \| Please say the letters.` | Polite. Use it at a desk or on the phone. |
-| {stack}`How do you spell that? \| How do you write that?` | The everyday question. |
-| {stack}`That's C-L-A-R-K-E. \| The letters are C-L-A-R-K-E.` | Say each letter. Pause between letters. |
-| {stack}`Double L \| Two L letters` | Also *double S*. Use it for two letters the same. |
-| {stack}`Capital letter \| Big letter` | Names start with a capital letter. The other letters are small. |
-| {stack}`Is that with a K or a C? \| Is the letter K or C?` | Use it to check a letter. |
+| {stack}`Can you spell that, please? \| Can you spell that, please?` | Polite. Use it at a desk or on the phone. |
+| {stack}`How do you spell that? \| How do you spell that?` | The everyday question. |
+| {stack}`That's C-L-A-R-K-E. \| That's C-L-A-R-K-E.` | Say each letter. Pause between letters. |
+| {stack}`Double L \| Double L` | Also *double S*. Use it for two letters the same. |
+| {stack}`Capital letter \| Capital letter` | Names start with a capital letter. The other letters are small. |
+| {stack}`Is that with a K or a C? \| Is that with a K or a C?` | Use it to check a letter. |
 
 :::{ol-examples}
 :presenters: emeka
 Can you spell that, please?
-: Please say the letters.
+: Can you spell that, please?
 
 Is that with a K or a C?
-: Is the letter K or C?
+: Is that with a K or a C?
 :::
 
 :::{audio-examples}
@@ -133,43 +133,43 @@ My name is Emeka Okafor.
 : My name is Emeka Okafor.
 
 How do you spell that?
-: How do you write that?
+: How do you spell that?
 
 Emeka is E-M-E-K-A.
-: The letters are E-M-E-K-A.
+: Emeka is E-M-E-K-A.
 
 Okafor is O-K-A-F-O-R.
-: The letters are O-K-A-F-O-R.
+: Okafor is O-K-A-F-O-R.
 
 Is that with a K or a C?
-: Is the letter K or C?
+: Is that with a K or a C?
 
 With a K.
-: It is K.
+: With a K.
 
 Can you spell that, please?
-: Please say the letters.
+: Can you spell that, please?
 
 That's C-L-A-R-K-E.
-: The letters are C-L-A-R-K-E.
+: That's C-L-A-R-K-E.
 
 Clarke, with an E at the end.
-: Clarke has the letter E at the end.
+: Clarke, with an E at the end.
 
 Campbell is C-A-M-P-B-E-L-L. Double L.
-: The letters are C-A-M-P-B-E-L-L. There are two L letters.
+: Campbell is C-A-M-P-B-E-L-L. Double L.
 
 Russell has a double S and a double L.
-: Russell has two S letters and two L letters.
+: Russell has a double S and a double L.
 
 Is that a capital letter or a small letter?
-: Is it a big letter or a little letter?
+: Is that a capital letter or a small letter?
 
 Capital O, small k.
-: A big O, then a little k.
+: Capital O, small k.
 
 Sorry, is that M or N?
-: Sorry, is the letter M or N?
+: Sorry, is that M or N?
 
 Thank you.
 : Thank you.
@@ -181,11 +181,11 @@ To say an email address, use a few short words for its symbols.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`at \| @` | Say *at*. Never say *a*. |
-| {stack}`dot \| .` | Say *dot* before *com*. |
-| {stack}`dash \| -` | A short line in the middle of a word. |
-| {stack}`All one word. \| There is no space.` | Say it at the start or the end. |
-| {stack}`All small letters. \| No capital letters.` | An email address does not need capitals. |
+| {stack}`at \| at` | Say *at*. Never say *a*. |
+| {stack}`dot \| dot` | Say *dot* before *com*. |
+| {stack}`dash \| dash` | A short line in the middle of a word. |
+| {stack}`All one word. \| All one word.` | Say it at the start or the end. |
+| {stack}`All small letters. \| All small letters.` | An email address does not need capitals. |
 
 :::{audio-examples}
 :track: a1/how-to/spell-names-and-words-aloud-email
@@ -196,40 +196,40 @@ To say an email address, use a few short words for its symbols.
 :tags: spelling, internet
 
 What's your email address?
-: What is your email address?
+: What's your email address?
 
 It's emily dot clarke at example dot com.
-: It is emily.clarke@example.com.
+: It's emily dot clarke at example dot com.
 
 All one word, all small letters.
-: There are no spaces and no capital letters.
+: All one word, all small letters.
 
 Is that dot or dash?
-: Is it a point or a short line?
+: Is that dot or dash?
 
 It's tom dash smith at example dot com.
-: It is tom-smith@example.com.
+: It's tom dash smith at example dot com.
 
 It's anna dot c at example dot com.
-: It is anna.c@example.com.
+: It's anna dot c at example dot com.
 
 How do you spell that?
-: How do you write that?
+: How do you spell that?
 
 Sorry, can you say that again?
-: Sorry, please say that one more time.
+: Sorry, can you say that again?
 
 Is that at, or a?
-: Is it the word at, or the letter a?
+: Is that at, or a?
 
 At. A-T.
-: It is the word at. The letters are A-T.
+: At. A-T.
 
 Thanks. I've got it.
-: Thank you. I have it.
+: Thanks. I've got it.
 
 Is that all one word?
-: Is it one word with no spaces?
+: Is that all one word?
 :::
 
 ## Summary

@@ -25,21 +25,21 @@ Feelings use the {term}`verb` *be*. The [verb *be*](#a1-grammar-the-verb-be) has
 
 | Phrase | Notes |
 |---|---|
-| {stack}`I'm happy / sad / tired / bored. \| I am happy / sad / tired / bored.` | *I'm tired* is the most common one. *Bored* is a feeling, so it ends with *-ed*. |
-| {stack}`I'm hungry / thirsty. \| I want to eat / drink.` | Use *be*, not *have*. *I'm hungry*, not *I have hunger*. |
-| {stack}`I'm cold / hot. \| I am cold / hot.` | The person feels cold. For the weather, the word *it* comes first. |
-| {stack}`I'm very tired. / I'm a bit tired. \| I am very tired. / I am a little tired.` | *Very* is more. *A bit* is less. Both go before the word. |
-| {stack}`I feel tired. \| I am tired.` | Same meaning as *I'm tired*. *Feel* comes before the word. |
-| {stack}`I'm fine, thanks. \| I am fine, thank you.` | The usual answer to *How are you?* after a [greeting](#a1-how-to-greetings-and-farewells). People say it even on a tired day. |
-| {stack}`I'm not very well. \| I am a little ill.` | *Not very well* means a little ill. |
+| {stack}`I'm happy / sad / tired / bored. \| I'm happy / sad / tired / bored.` | *I'm tired* is the most common one. *Bored* is a feeling, so it ends with *-ed*. |
+| {stack}`I'm hungry / thirsty. \| I'm hungry / thirsty.` | Use *be*, not *have*. *I'm hungry*, not *I have hunger*. |
+| {stack}`I'm cold / hot. \| I'm cold / hot.` | The person feels cold. For the weather, the word *it* comes first. |
+| {stack}`I'm very tired. / I'm a bit tired. \| I'm very tired. / I'm a bit tired.` | *Very* is more. *A bit* is less. Both go before the word. |
+| {stack}`I feel tired. \| I feel tired.` | Same meaning as *I'm tired*. *Feel* comes before the word. |
+| {stack}`I'm fine, thanks. \| I'm fine, thanks.` | The usual answer to *How are you?* after a [greeting](#a1-how-to-greetings-and-farewells). People say it even on a tired day. |
+| {stack}`I'm not very well. \| I'm not very well.` | *Not very well* means a little ill. |
 
 :::{ol-examples}
 :presenters: tom
 I'm very tired today.
-: I am very tired today.
+: I'm very tired today.
 
 I'm hungry and thirsty.
-: I am hungry and I am thirsty.
+: I'm hungry and thirsty.
 :::
 
 :::{audio-examples}
@@ -51,49 +51,49 @@ I'm hungry and thirsty.
 :tags: feelings, adjective
 
 I'm tired.
-: I am tired.
+: I'm tired.
 
 I'm very tired today.
-: I am very tired today.
+: I'm very tired today.
 
 I'm a bit tired.
-: I am a little tired.
+: I'm a bit tired.
 
 I'm hungry.
-: I am hungry.
+: I'm hungry.
 
 I'm hungry and thirsty.
-: I am hungry and I am thirsty.
+: I'm hungry and thirsty.
 
 I'm cold.
-: I am cold.
+: I'm cold.
 
 I'm hot.
-: I am hot.
+: I'm hot.
 
 I'm happy today.
-: I am happy today.
+: I'm happy today.
 
 I'm bored.
-: I am bored.
+: I'm bored.
 
 I'm not sad. I'm just a bit bored.
-: I am not sad. I am only a little bored.
+: I'm not sad. I'm just a bit bored.
 
 I feel tired.
-: I am tired.
+: I feel tired.
 
 I feel happy.
-: I am happy.
+: I feel happy.
 
 I have an exam on Tuesday. I'm a bit tired.
-: I have an exam on Tuesday. I am a little tired.
+: I have an exam on Tuesday. I'm a bit tired.
 
 I'm fine, thanks.
-: I am fine, thank you.
+: I'm fine, thanks.
 
 I'm not very well.
-: I am a little ill.
+: I'm not very well.
 :::
 
 ## Asking someone
@@ -102,11 +102,11 @@ A question with *Are you …?* takes a {term}`short answer` with *am*.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Are you OK? \| Are you all right?` | A kind question. Say it to someone who looks tired or sad. |
-| {stack}`What's wrong? \| What is the problem?` | Ask it when something is not good. Answer with *I'm …*. |
+| {stack}`Are you OK? \| Are you OK?` | A kind question. Say it to someone who looks tired or sad. |
+| {stack}`What's wrong? \| What's wrong?` | Ask it when something is not good. Answer with *I'm …*. |
 | {stack}`Are you tired? \| Are you tired?` | Answer *Yes, I am.* or *No, I'm not.* |
 | {stack}`How do you feel? \| How do you feel?` | Answer with *I feel …* or *I'm …*. |
-| {stack}`Are you hungry? \| Do you want to eat?` | Answer *Yes, I am.* Then someone can give food. |
+| {stack}`Are you hungry? \| Are you hungry?` | Answer *Yes, I am.* Then someone can give food. |
 
 :::{ol-examples}
 :presenters: anna
@@ -114,7 +114,7 @@ Are you tired?
 : Are you tired?
 
 Yes, I am.
-: Yes, I am tired.
+: Yes, I am.
 :::
 
 :::{audio-examples}
@@ -126,40 +126,40 @@ Yes, I am.
 :tags: feelings, short answer
 
 Are you OK?
-: Are you all right?
+: Are you OK?
 
 What's wrong?
-: What is the problem?
+: What's wrong?
 
 Are you tired?
 : Are you tired?
 
 Yes, I am.
-: Yes, I am tired.
+: Yes, I am.
 
 No, I'm not.
-: No, I am not.
+: No, I'm not.
 
 How do you feel?
 : How do you feel?
 
 Are you hungry?
-: Do you want to eat?
+: Are you hungry?
 
 Yes, I am. I'm hungry too.
-: Yes, I am hungry. I am hungry too.
+: Yes, I am. I'm hungry too.
 
 Are you cold?
-: Do you feel cold?
+: Are you cold?
 
 I'm fine, thanks.
-: I am fine, thank you.
+: I'm fine, thanks.
 
 I'm a bit tired today.
-: I am a little tired today.
+: I'm a bit tired today.
 
 Are you happy?
-: Do you feel happy?
+: Are you happy?
 :::
 
 ## Summary

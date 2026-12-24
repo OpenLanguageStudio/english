@@ -29,25 +29,25 @@ Ben and Andrei are friends, and they are on the Tube to Marylebone for a train t
 ben: Which line is it, Andrei?
 : Which line is it, Andrei?
 andrei: The Victoria line. Then we change at Oxford Circus.
-: The Victoria line. Then we change trains at Oxford Circus.
+: The Victoria line. Then we change at Oxford Circus.
 ben: OK. Touch in with your card here.
-: OK. Touch your card on the reader here.
+: OK. Touch in with your card here.
 andrei: Done. Look, the train is here.
 : Done. Look, the train is here.
 
 ben: How many stops?
-: How many stops is it?
+: How many stops?
 andrei: Nine on the Victoria line.
-: Nine stops on the Victoria line.
+: Nine on the Victoria line.
 ben: Nine. OK. Are you hungry?
 : Nine. OK. Are you hungry?
 andrei: A bit. I've got sandwiches in my bag.
-: A little. I have sandwiches in my bag.
+: A bit. I've got sandwiches in my bag.
 
 andrei: Listen: "The next station is Oxford Circus."
 : Listen: "The next station is Oxford Circus."
 ben: That's us. Mind the gap!
-: That is our station. Be careful of the gap!
+: That's us. Mind the gap!
 andrei: Now the Bakerloo line to Marylebone.
 : Now the Bakerloo line to Marylebone.
 ben: Three stops. Follow the signs.

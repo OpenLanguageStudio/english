@@ -25,14 +25,14 @@ Staff use the same questions every time. A {term}`short answer` is fine. *Surnam
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Can I have your name, please? \| Please tell me your name.` | A polite way to ask. *Can I have your …?* works for every detail. |
-| {stack}`What's your surname? \| What is your family name?` | Also *What's your first name?* |
-| {stack}`What's your address? \| Where do you live?` | Number first, then the street. |
-| {stack}`What's your postcode? \| What is your postcode?` | A *postcode* is letters and numbers, such as *SE6 2AB*. American English says *zip code*. |
-| {stack}`What's your date of birth? \| When were you born?` | You answer with the day, the month and the year. |
-| {stack}`How old are you? \| What is your age?` | Answer with *I'm* and a number. |
-| {stack}`What's your phone number? \| What is your phone number?` | You say it digit by digit. |
-| {stack}`What's your nationality? \| Which country is your passport from?` | Answer with *I'm Polish*. |
+| {stack}`Can I have your name, please? \| Can I have your name, please?` | A polite way to ask. *Can I have your …?* works for every detail. |
+| {stack}`What's your surname? \| What's your surname?` | Also *What's your first name?* |
+| {stack}`What's your address? \| What's your address?` | Number first, then the street. |
+| {stack}`What's your postcode? \| What's your postcode?` | A *postcode* is letters and numbers, such as *SE6 2AB*. American English says *zip code*. |
+| {stack}`What's your date of birth? \| What's your date of birth?` | You answer with the day, the month and the year. |
+| {stack}`How old are you? \| How old are you?` | Answer with *I'm* and a number. |
+| {stack}`What's your phone number? \| What's your phone number?` | You say it digit by digit. |
+| {stack}`What's your nationality? \| What's your nationality?` | Answer with *I'm Polish*. |
 | {stack}`Are you married? \| Are you married?` | Staff may ask it. You can answer *Yes* or *No*. |
 
 :::{audio-examples}
@@ -44,46 +44,46 @@ Staff use the same questions every time. A {term}`short answer` is fine. *Surnam
 :tags: personal details, health
 
 Hello. Can I have your name, please?
-: Hello. Please tell me your name.
+: Hello. Can I have your name, please?
 
 What's your surname?
-: What is your family name?
+: What's your surname?
 
 And your first name?
-: And what is your first name?
+: And your first name?
 
 How do you spell that?
-: How do you write that, letter by letter?
+: How do you spell that?
 
 What's your address?
-: Where do you live? What is your home address?
+: What's your address?
 
 What's your postcode?
-: What is your postcode?
+: What's your postcode?
 
 What's your date of birth?
-: When were you born?
+: What's your date of birth?
 
 How old are you?
-: What is your age?
+: How old are you?
 
 Can I have your phone number, please?
-: Please tell me your phone number.
+: Can I have your phone number, please?
 
 What's your nationality?
-: Which country is your passport from?
+: What's your nationality?
 
 Are you married?
 : Are you married?
 
 Do you have a mobile number?
-: Do you have a mobile phone number?
+: Do you have a mobile number?
 
 Thank you. Take a seat, please.
-: Thank you. Please sit down.
+: Thank you. Take a seat, please.
 
 Can you wait here, please?
-: Please wait here.
+: Can you wait here, please?
 :::
 
 ## Giving answers
@@ -92,21 +92,21 @@ Say *It's …* or only the detail. Say a spelling, a postcode and a phone number
 
 | Phrase | Notes |
 |---|---|
-| {stack}`My surname is … \| My family name is …` | Or only *It's …* |
-| {stack}`I'm 30. \| I am thirty years old.` | Age uses *be*, never *have*. |
-| {stack}`My address is 14 Elm Road, Catford. \| My home is at 14 Elm Road, Catford.` | Say the number, then the street, then the area. |
+| {stack}`My surname is … \| My surname is …` | Or only *It's …* |
+| {stack}`I'm 30. \| I'm 30.` | Age uses *be*, never *have*. |
+| {stack}`My address is 14 Elm Road, Catford. \| My address is 14 Elm Road, Catford.` | Say the number, then the street, then the area. |
 | {stack}`My postcode is … \| My postcode is …` | Say each letter and number, one by one. |
-| {stack}`I'm single. \| I am not married.` | Also *I'm married* and *I'm divorced*. |
-| {stack}`I'm Romanian. \| I come from Romania.` | A nationality has a capital letter: *Polish*, *Romanian*. |
-| {stack}`My date of birth is … \| I was born on …` | Say the day, the month, then the year. |
+| {stack}`I'm single. \| I'm single.` | Also *I'm married* and *I'm divorced*. |
+| {stack}`I'm Romanian. \| I'm Romanian.` | A nationality has a capital letter: *Polish*, *Romanian*. |
+| {stack}`My date of birth is … \| My date of birth is …` | Say the day, the month, then the year. |
 
 :::{ol-examples}
 :presenters: andrei
 I'm thirty-three.
-: I am thirty-three years old.
+: I'm thirty-three.
 
 I'm single.
-: I am not married.
+: I'm single.
 :::
 
 :::{audio-examples}
@@ -121,40 +121,40 @@ My name is Andrei Popescu.
 : My name is Andrei Popescu.
 
 My surname is Popescu. P-O-P-E-S-C-U.
-: My family name is Popescu. The letters are P-O-P-E-S-C-U.
+: My surname is Popescu. P-O-P-E-S-C-U.
 
 My first name is Andrei.
 : My first name is Andrei.
 
 I'm thirty-three.
-: I am thirty-three years old.
+: I'm thirty-three.
 
 My address is fourteen Elm Road, Walthamstow.
-: My home is at 14 Elm Road, Walthamstow.
+: My address is fourteen Elm Road, Walthamstow.
 
 My postcode is E, one seven, nine, X, Y.
-: My postcode is E17 9XY.
+: My postcode is E, one seven, nine, X, Y.
 
 It's the seventh of March, nineteen ninety-three.
-: My date of birth is 7 March 1993.
+: It's the seventh of March, nineteen ninety-three.
 
 I'm Romanian.
-: I come from Romania.
+: I'm Romanian.
 
 I'm single.
-: I am not married.
+: I'm single.
 
 My number is oh seven seven double oh, nine double oh, one two three.
-: My phone number is 07700 900123.
+: My number is oh seven seven double oh, nine double oh, one two three.
 
 Sorry, what's your surname? Can you spell that?
-: Sorry, what is your family name? Can you write it letter by letter?
+: Sorry, what's your surname? Can you spell that?
 
 Yes, it's Popescu.
-: Yes, it is Popescu.
+: Yes, it's Popescu.
 
 Is that all?
-: Is that everything?
+: Is that all?
 
 Thank you very much.
 : Thank you very much.
@@ -167,14 +167,14 @@ A form asks for the same details in writing. *BLOCK CAPITALS* means big letters,
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Title \| Mr, Mrs or Ms` | Choose one. *Mr* for a man, *Mrs* or *Ms* for a woman. |
-| {stack}`Surname \| Your family name` | Example: POPESCU, in block capitals. |
-| {stack}`First name \| Your first name` | Example: ANDREI. |
-| {stack}`Date of birth \| Your birthday and year` | Example: 07/03/1993. Day, month, year. |
-| {stack}`Address \| Where you live` | Example: 14 ELM ROAD, WALTHAMSTOW. |
-| {stack}`Postcode \| Your postcode` | Example: E17 9XY. |
-| {stack}`Phone number \| Your phone number` | Example: 07700 900123. |
-| {stack}`Signature \| Your name, written by you` | You write it by hand at the end. |
+| {stack}`Title \| Title` | Choose one. *Mr* for a man, *Mrs* or *Ms* for a woman. |
+| {stack}`Surname \| Surname` | Example: POPESCU, in block capitals. |
+| {stack}`First name \| First name` | Example: ANDREI. |
+| {stack}`Date of birth \| Date of birth` | Example: 07/03/1993. Day, month, year. |
+| {stack}`Address \| Address` | Example: 14 ELM ROAD, WALTHAMSTOW. |
+| {stack}`Postcode \| Postcode` | Example: E17 9XY. |
+| {stack}`Phone number \| Phone number` | Example: 07700 900123. |
+| {stack}`Signature \| Signature` | You write it by hand at the end. |
 
 :::{audio-examples}
 :track: a1/how-to/give-your-personal-details-forms
@@ -185,25 +185,25 @@ A form asks for the same details in writing. *BLOCK CAPITALS* means big letters,
 :tags: personal details, health
 
 Please fill in this form.
-: Please write your details on this form.
+: Please fill in this form.
 
 Can you write your surname here, please?
-: Please write your family name here.
+: Can you write your surname here, please?
 
 In block capitals, please.
-: Please use big letters.
+: In block capitals, please.
 
 Your first name goes here.
-: Write your first name here.
+: Your first name goes here.
 
 What's your title? Mr, Mrs or Ms?
-: Which title do you use? Mr, Mrs or Ms?
+: What's your title? Mr, Mrs or Ms?
 
 What's your date of birth? Day, month, year.
-: When were you born? Say the day, the month and the year.
+: What's your date of birth? Day, month, year.
 
 Write your address here, and your postcode here.
-: Write your home address here, and your postcode here.
+: Write your address here, and your postcode here.
 
 Is this your phone number?
 : Is this your phone number?
@@ -212,13 +212,13 @@ Do you have an email address?
 : Do you have an email address?
 
 Is that right?
-: Is that correct?
+: Is that right?
 
 Please sign here.
-: Please write your name here.
+: Please sign here.
 
 Thank you. That's everything.
-: Thank you. That is all.
+: Thank you. That's everything.
 :::
 
 ## Summary

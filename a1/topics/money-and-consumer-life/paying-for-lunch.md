@@ -26,31 +26,31 @@ Emily and Ben are paying for lunch at the café near their office, and Ben's fri
 :tags: money, ordering food
 
 ben: Good soup, Jordan. Can we have the check, please?
-: The soup is good, Jordan. Can we have the bill, please?
+: Good soup, Jordan. Can we have the check, please?
 emily: The bill, Ben. In London it's the bill.
-: The bill, Ben. In London we say "the bill".
+: The bill, Ben. In London it's the bill.
 ben: Oh, right. Sorry. Can we have the bill, please?
-: Oh, right. I am sorry. Can we have the bill, please?
+: Oh, right. Sorry. Can we have the bill, please?
 
 jordan: Sure. Together or separately?
-: Yes. Do you want one bill or two?
+: Sure. Together or separately?
 emily: Separately, please. Can we pay separately?
-: Two bills, please. Can we pay for our food on two bills?
+: Separately, please. Can we pay separately?
 jordan: No problem. Emily, that's seven pounds twenty.
-: No problem. Emily, that is £7.20.
+: No problem. Emily, that's seven pounds twenty.
 emily: Thanks. Can I pay by card?
-: Thank you. Can I pay with my card?
+: Thanks. Can I pay by card?
 jordan: Yes, just touch it here.
-: Yes, touch your card on this machine.
+: Yes, just touch it here.
 
 jordan: And Ben, yours is six pounds fifty.
-: And Ben, your bill is £6.50.
+: And Ben, yours is six pounds fifty.
 ben: I'm paying in cash. Here's ten pounds. Keep the change.
-: I am paying with money, not a card. Here is £10. You can keep the extra money.
+: I'm paying in cash. Here's ten pounds. Keep the change.
 jordan: Thanks, Ben! See you tomorrow.
-: Thank you, Ben! See you tomorrow.
+: Thanks, Ben! See you tomorrow.
 emily: Bye, Jordan!
-: Goodbye, Jordan!
+: Bye, Jordan!
 :::
 
 ## What to listen for

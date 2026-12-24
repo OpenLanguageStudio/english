@@ -25,12 +25,12 @@ Use *have got* for the people in a family. Use *be* for age, job and looks. [Int
 
 | Phrase | Notes |
 |---|---|
-| {stack}`I've got two brothers. \| I have two brothers.` | a number and a group of people |
-| {stack}`I've got a daughter. \| I have a daughter.` | *a* for one person |
-| {stack}`I haven't got any children. \| I have no children.` | *any* in a negative sentence |
-| {stack}`I'm an only child. \| I have no brothers or sisters.` | you are the only child in the family |
-| {stack}`My parents live in … \| My mother and father live in …` | *parents*: mother and father |
-| {stack}`My husband is … \| My husband's name is …` | also *My wife is …* |
+| {stack}`I've got two brothers. \| I've got two brothers.` | a number and a group of people |
+| {stack}`I've got a daughter. \| I've got a daughter.` | *a* for one person |
+| {stack}`I haven't got any children. \| I haven't got any children.` | *any* in a negative sentence |
+| {stack}`I'm an only child. \| I'm an only child.` | you are the only child in the family |
+| {stack}`My parents live in … \| My parents live in …` | *parents*: mother and father |
+| {stack}`My husband is … \| My husband is …` | also *My wife is …* |
 
 :::{audio-examples}
 :track: a1/how-to/talk-about-family
@@ -41,46 +41,46 @@ Use *have got* for the people in a family. Use *be* for age, job and looks. [Int
 :tags: family, people
 
 I've got a husband.
-: I have a husband.
+: I've got a husband.
 
 My husband is Sam.
-: My husband's name is Sam.
+: My husband is Sam.
 
 He's from Australia.
-: His home country is Australia.
+: He's from Australia.
 
 My parents live in Berlin.
-: My mother and father live in Berlin.
+: My parents live in Berlin.
 
 I see my parents twice a year.
-: I see my mother and father two times a year.
+: I see my parents twice a year.
 
 I haven't got any children.
-: I have no children.
+: I haven't got any children.
 
 Kate's got two brothers.
-: Kate has two brothers.
+: Kate's got two brothers.
 
 Kate's got a sister, too.
-: Kate has a sister as well.
+: Kate's got a sister, too.
 
 Her parents live in Leeds.
-: Her mother and father live in Leeds.
+: Her parents live in Leeds.
 
 Kate's husband is an only child.
-: Kate's husband has no brothers or sisters.
+: Kate's husband is an only child.
 
 Sam's sister lives in Sydney.
-: Sam's sister's home is in Sydney.
+: Sam's sister lives in Sydney.
 
 My husband's got a sister.
-: My husband has a sister.
+: My husband's got a sister.
 
 His parents live in Sydney.
-: His mother and father live in Sydney.
+: His parents live in Sydney.
 
 My parents haven't got a car.
-: My mother and father have no car.
+: My parents haven't got a car.
 :::
 
 ## Describing someone
@@ -89,22 +89,22 @@ Describe a person in English with *be* and *have got*. Say age with *be*: *She's
 
 | Phrase | Notes |
 |---|---|
-| {stack}`He's tall. \| He is tall.` | *be* and an adjective |
-| {stack}`She's got long hair. \| She has long hair.` | *have got* for hair and eyes |
-| {stack}`She's sixteen. \| She is sixteen years old.` | age with *be*; *years old* is not needed |
-| {stack}`He's a teacher. \| He works as a teacher.` | a job takes *a* or *an* |
-| {stack}`My sister's name is … \| My sister is called …` | *'s* shows who has the name |
+| {stack}`He's tall. \| He's tall.` | *be* and an adjective |
+| {stack}`She's got long hair. \| She's got long hair.` | *have got* for hair and eyes |
+| {stack}`She's sixteen. \| She's sixteen.` | age with *be*; *years old* is not needed |
+| {stack}`He's a teacher. \| He's a teacher.` | a job takes *a* or *an* |
+| {stack}`My sister's name is … \| My sister's name is …` | *'s* shows who has the name |
 
 :::{ol-examples}
 :presenters: anjali
 She's sixteen.
-: She is sixteen years old.
+: She's sixteen.
 
 She's got dark brown hair.
-: She has dark brown hair.
+: She's got dark brown hair.
 
 He's an electrician.
-: He works as an electrician.
+: He's an electrician.
 :::
 
 :::{audio-examples}
@@ -116,46 +116,46 @@ He's an electrician.
 :tags: family, people
 
 My daughter's name is Meera.
-: My daughter is called Meera.
+: My daughter's name is Meera.
 
 She's sixteen.
-: She is sixteen years old.
+: She's sixteen.
 
 She's got dark brown hair.
-: She has dark brown hair.
+: She's got dark brown hair.
 
 She's got brown eyes.
-: She has brown eyes.
+: She's got brown eyes.
 
 She's funny.
-: She makes people laugh.
+: She's funny.
 
 Meera is an only child.
-: Meera has no brothers or sisters.
+: Meera is an only child.
 
 My husband's name is Mark.
-: My husband is called Mark.
+: My husband's name is Mark.
 
 He's an electrician.
-: He works as an electrician.
+: He's an electrician.
 
 He's forty-five.
-: He is forty-five years old.
+: He's forty-five.
 
 He's got brown hair.
-: He has brown hair.
+: He's got brown hair.
 
 He's tall.
-: He is tall.
+: He's tall.
 
 He's quiet.
-: He does not talk a lot.
+: He's quiet.
 
 My friend Anna is a teacher.
-: My friend Anna works as a teacher.
+: My friend Anna is a teacher.
 
 Her daughter's name is Emily.
-: Her daughter is called Emily.
+: Her daughter's name is Emily.
 :::
 
 ## Asking about family
@@ -164,11 +164,11 @@ Use *any* in questions: *Have you got any children?* Ask *How old is she?* for a
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Have you got any brothers or sisters? \| Do you have any brothers or sisters?` | the answer can be *No, I haven't.* |
-| {stack}`Have you got any children? \| Do you have children?` | a friendly question; answer *Yes, I have.* or *No, I haven't.* |
-| {stack}`What's his name? \| What is his name?` | *her* for a woman |
-| {stack}`How old is she? \| What is her age?` | ask for a person's age with *be* |
-| {stack}`Where do they live? \| Where is their home?` | *they*: two or more people |
+| {stack}`Have you got any brothers or sisters? \| Have you got any brothers or sisters?` | the answer can be *No, I haven't.* |
+| {stack}`Have you got any children? \| Have you got any children?` | a friendly question; answer *Yes, I have.* or *No, I haven't.* |
+| {stack}`What's his name? \| What's his name?` | *her* for a woman |
+| {stack}`How old is she? \| How old is she?` | ask for a person's age with *be* |
+| {stack}`Where do they live? \| Where do they live?` | *they*: two or more people |
 
 :::{audio-examples}
 :track: a1/how-to/talk-about-family-asking
@@ -179,43 +179,43 @@ Use *any* in questions: *Have you got any children?* Ask *How old is she?* for a
 :tags: family, people
 
 Have you got any brothers or sisters?
-: Do you have any brothers or sisters?
+: Have you got any brothers or sisters?
 
 Yes, I've got a brother.
-: Yes, I have a brother.
+: Yes, I've got a brother.
 
 What's his name?
-: What is his name?
+: What's his name?
 
 His name's Tom.
-: His name is Tom.
+: His name's Tom.
 
 How old is he?
-: What is his age?
+: How old is he?
 
 He's twenty-five.
-: He is twenty-five years old.
+: He's twenty-five.
 
 Have you got any children?
-: Do you have children?
+: Have you got any children?
 
 No, I haven't.
-: No, I have no children.
+: No, I haven't.
 
 Where do your parents live?
-: Where is your parents' home?
+: Where do your parents live?
 
 My mother lives in Lewisham.
-: My mother's home is in Lewisham.
+: My mother lives in Lewisham.
 
 What's her name?
-: What is her name?
+: What's her name?
 
 Her name's Anna.
-: Her name is Anna.
+: Her name's Anna.
 
 Where do they live?
-: Where is their home?
+: Where do they live?
 :::
 
 ## Summary

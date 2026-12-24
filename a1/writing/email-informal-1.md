@@ -21,12 +21,12 @@ Use this kind of email for a friend or for family. Short forms such as *I'm* and
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Hi …, \| Hello …,` | a first name, then a comma |
+| {stack}`Hi …, \| Hi …,` | a first name, then a comma |
 | {stack}`How are you? \| How are you?` | the first question |
 | {stack}`I live in … now. \| I live in … now.` | news about the place |
-| {stack}`There's a … near my flat. \| There is a … near my flat.` | *there's* is a short form |
-| {stack}`Write soon! \| Please write to me soon.` | the last line |
-| {stack}`Love, … \| With love, …` | then your first name; or *Best wishes,* |
+| {stack}`There's a … near my flat. \| There's a … near my flat.` | *there's* is a short form |
+| {stack}`Write soon! \| Write soon!` | the last line |
+| {stack}`Love, … \| Love, …` | then your first name; or *Best wishes,* |
 
 ## Example: Life in London
 
@@ -65,11 +65,11 @@ Andrei
 
 : How are you? How is the family?
 
-: My flat in Walthamstow is small, but it is nice. My workshop (a room where I work with wood) is near the station. I work on old windows and doors. Every day I walk to work. There is a big market on Saturdays. London is very loud, but I like it. At the weekend I take photos.
+: My flat in Walthamstow is small, but it's nice. My workshop is near the station. I work on old windows and doors. Every day I walk to work. There's a big market on Saturdays. London is very loud, but I like it. At the weekend I take photos.
 
-: I am home in August. See you then!
+: I'm home in August. See you then!
 
-: Please write to me soon!
+: Write soon!
 
 : Best wishes,
 : Andrei

@@ -18,23 +18,23 @@ myst:
 
 | Singular | Plural |
 |---|---|
-| {stack}`a flat \| a home on one floor of a building`¹ | flats |
-| {stack}`a house \| a home for one family, with its own door` | houses |
-| {stack}`a room \| one space in a home, with walls` | rooms |
-| {stack}`a living room \| the room for the sofa and the TV` | living rooms |
-| {stack}`a bedroom \| the room with a bed` | bedrooms |
-| {stack}`a bathroom \| the room with a bath or shower` | bathrooms |
-| {stack}`a kitchen \| the room for cooking` | kitchens |
-| {stack}`a garden \| the grass and flowers by a house` | gardens |
-| {stack}`a door \| you open it to go in a room` | doors |
-| {stack}`a window \| you look through it to see outside` | windows |
-| {stack}`a floor \| you walk on it, or one level of a building` | floors |
-| {stack}`stairs \| steps up and down in a building`² | |
-| {stack}`a lift \| a small room that takes you up and down`³ | lifts |
-| {stack}`a key \| you open a door with it` | keys |
-| {stack}`a bed \| you sleep on it` | beds |
-| {stack}`a sofa \| a soft seat for two or three people` | sofas |
-| {stack}`a cupboard \| a box with doors, for things` | cupboards |
+| {stack}`a flat \| a flat`¹ | flats |
+| {stack}`a house \| a house` | houses |
+| {stack}`a room \| a room` | rooms |
+| {stack}`a living room \| a living room` | living rooms |
+| {stack}`a bedroom \| a bedroom` | bedrooms |
+| {stack}`a bathroom \| a bathroom` | bathrooms |
+| {stack}`a kitchen \| a kitchen` | kitchens |
+| {stack}`a garden \| a garden` | gardens |
+| {stack}`a door \| a door` | doors |
+| {stack}`a window \| a window` | windows |
+| {stack}`a floor \| a floor` | floors |
+| {stack}`stairs \| stairs`² | |
+| {stack}`a lift \| a lift`³ | lifts |
+| {stack}`a key \| a key` | keys |
+| {stack}`a bed \| a bed` | beds |
+| {stack}`a sofa \| a sofa` | sofas |
+| {stack}`a cupboard \| a cupboard` | cupboards |
 
 ¹ American English: apartment.
 
@@ -46,10 +46,10 @@ myst:
 
 | Verb | He, she, it | -ing form |
 |---|---|---|
-| {stack}`live \| have your home in a place` | lives | living |
-| {stack}`open \| make a door or window not shut` | opens | opening |
-| {stack}`close \| make a door or window shut` | closes | closing |
-| {stack}`clean \| make a place not dirty` | cleans | cleaning |
+| {stack}`live \| live` | lives | living |
+| {stack}`open \| open` | opens | opening |
+| {stack}`close \| close` | closes | closing |
+| {stack}`clean \| clean` | cleans | cleaning |
 
 :::{audio-examples}
 :track: a1/topics/home-1
@@ -69,13 +69,13 @@ There are two floors in the house.
 : There are two floors in the house.
 
 There's a kitchen and a living room downstairs.
-: There is a kitchen and a living room downstairs.
+: There's a kitchen and a living room downstairs.
 
 There are two bedrooms upstairs.
 : There are two bedrooms upstairs.
 
 There's one small bathroom.
-: There is one small bathroom.
+: There's one small bathroom.
 
 The stairs are next to the front door.
 : The stairs are next to the front door.
@@ -87,7 +87,7 @@ Meera's room is small, but she likes it.
 : Meera's room is small, but she likes it.
 
 There's a bed, a desk and a window in her room.
-: There is a bed, a desk and a window in her room.
+: There's a bed, a desk and a window in her room.
 
 She keeps her photos on the wall.
 : She keeps her photos on the wall.
@@ -96,25 +96,25 @@ Is there a sofa in the living room?
 : Is there a sofa in the living room?
 
 Yes, there is. It's a big sofa.
-: Yes, there is. It is a big sofa.
+: Yes, there is. It's a big sofa.
 
 There's a TV in front of the sofa.
-: There is a TV in front of the sofa.
+: There's a TV in front of the sofa.
 
 We watch football on the sofa.
 : We watch football on the sofa.
 
 There's a garden behind the house.
-: There is a garden behind the house.
+: There's a garden behind the house.
 
 I'm in the garden now.
-: I am in the garden now.
+: I'm in the garden now.
 
 There are a lot of flowers in the garden.
 : There are a lot of flowers in the garden.
 
 There's a shed at the end of the garden.
-: There is a shed at the end of the garden.
+: There's a shed at the end of the garden.
 
 I make furniture in the shed.
 : I make furniture in the shed.
@@ -135,31 +135,31 @@ He opens the door and goes in.
 : He opens the door and goes in.
 
 Open the window, please. It's hot.
-: Open the window, please. It is hot.
+: Open the window, please. It's hot.
 
 She's opening the window now.
-: She is opening the window now.
+: She's opening the window now.
 
 I close the window at night.
 : I close the window at night.
 
 I've got a key for the front door.
-: I have got a key for the front door.
+: I've got a key for the front door.
 
 Where's my key?
-: Where is my key?
+: Where's my key?
 
 It's on the table.
-: It is on the table.
+: It's on the table.
 
 Don't lose your keys.
-: Do not lose your keys.
+: Don't lose your keys.
 
 There are two keys by the door.
 : There are two keys by the door.
 
 There's a cupboard in the kitchen.
-: There is a cupboard in the kitchen.
+: There's a cupboard in the kitchen.
 
 There are plates in the cupboard.
 : There are plates in the cupboard.
@@ -180,13 +180,13 @@ This flat is on the third floor.
 : This flat is on the third floor.
 
 There's no lift.
-: There is no lift.
+: There's no lift.
 
 Is there a lift in the building?
 : Is there a lift in the building?
 
 No, there isn't. We take the stairs.
-: No, there is not. We take the stairs.
+: No, there isn't. We take the stairs.
 
 There are a lot of stairs.
 : There are a lot of stairs.
@@ -198,7 +198,7 @@ There are three rooms in the flat.
 : There are three rooms in the flat.
 
 There's a big window in the living room.
-: There is a big window in the living room.
+: There's a big window in the living room.
 
 The kitchen is small.
 : The kitchen is small.
@@ -207,7 +207,7 @@ There are two bedrooms.
 : There are two bedrooms.
 
 There isn't a garden.
-: There is not a garden.
+: There isn't a garden.
 
 Do you live in a house or a flat?
 : Do you live in a house or a flat?
@@ -231,7 +231,7 @@ Meera cleans her room.
 : Meera cleans her room.
 
 I'm cleaning the bathroom now.
-: I am cleaning the bathroom now.
+: I'm cleaning the bathroom now.
 
 I clean the windows from the garden.
 : I clean the windows from the garden.

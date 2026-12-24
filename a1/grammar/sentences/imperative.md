@@ -25,10 +25,10 @@ Start with the verb. Add *please* at the start or at the end to sound kinder.
 :::{ol-examples}
 :presenters: anjali
 {verb}`Sit` down, please.
-: Sit down, please.
+: {verb}`Sit` down, please.
 
 {verb}`Open` your mouth.
-: Open your mouth.
+: {verb}`Open` your mouth.
 :::
 
 :::{important}
@@ -98,10 +98,10 @@ For a negative imperative, put *don't* before the verb. *Don't* is short for *do
 :::{ol-examples}
 :presenters: anna
 {verb}`Don't` touch.
-: Do not touch.
+: {verb}`Don't` touch.
 
 {verb}`Don't` run.
-: Do not run.
+: {verb}`Don't` run.
 :::
 
 :::{admonition} Common mistakes
@@ -118,46 +118,46 @@ For a negative imperative, put *don't* before the verb. *Don't* is short for *do
 :tags: imperative, negation
 
 Don't touch.
-: Do not touch.
+: Don't touch.
 
 Don't run.
-: Do not run.
+: Don't run.
 
 Don't talk, please.
-: Do not talk, please.
+: Don't talk, please.
 
 Don't open the window.
-: Do not open the window.
+: Don't open the window.
 
 Don't be late.
-: Do not be late.
+: Don't be late.
 
 Don't shout in the classroom.
-: Do not shout in the classroom.
+: Don't shout in the classroom.
 
 Please don't push.
-: Please do not push.
+: Please don't push.
 
 Don't forget your book.
-: Do not forget your book.
+: Don't forget your book.
 
 Don't eat in the library.
-: Do not eat in the library.
+: Don't eat in the library.
 
 Don't write on the desk.
-: Do not write on the desk.
+: Don't write on the desk.
 
 Don't open your books.
-: Do not open your books.
+: Don't open your books.
 
 Don't use your phone.
-: Do not use your phone.
+: Don't use your phone.
 
 Don't stand on the chair.
-: Do not stand on the chair.
+: Don't stand on the chair.
 
 Don't be afraid.
-: Do not be afraid.
+: Don't be afraid.
 :::
 
 ## Summary

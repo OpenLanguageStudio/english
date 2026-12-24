@@ -17,16 +17,16 @@ myst:
 
 | Adjective | Example |
 |---|---|
-| {stack}`clean \| not dirty` | A new towel is {adj}`clean`. |
-| {stack}`dirty \| not clean` | After a football match, the players are {adj}`dirty`. |
-| {stack}`wonderful \| very, very good` | A sunny day at the beach is {adj}`wonderful`. |
-| {stack}`busy \| with a lot to do or a lot of people` | Train stations are {adj}`busy` at eight in the morning. |
-| {stack}`lovely \| very nice` | Fresh flowers are {adj}`lovely`. |
-| {stack}`warm \| a little hot` | A wool jumper is {adj}`warm`. |
-| {stack}`cheap \| not costing much` | A banana is {adj}`cheap`. |
-| {stack}`expensive \| costing a lot` | Gold is {adj}`expensive`. |
-| {stack}`quiet \| with little noise` | The street at three in the morning is {adj}`quiet`. |
-| {stack}`favourite \| the one you choose first`¹ | Pizza is my {adj}`favourite` food. |
+| {stack}`clean \| clean` | A new towel is {adj}`clean`. |
+| {stack}`dirty \| dirty` | After a football match, the players are {adj}`dirty`. |
+| {stack}`wonderful \| wonderful` | A sunny day at the beach is {adj}`wonderful`. |
+| {stack}`busy \| busy` | Train stations are {adj}`busy` at eight in the morning. |
+| {stack}`lovely \| lovely` | Fresh flowers are {adj}`lovely`. |
+| {stack}`warm \| warm` | A wool jumper is {adj}`warm`. |
+| {stack}`cheap \| cheap` | A banana is {adj}`cheap`. |
+| {stack}`expensive \| expensive` | Gold is {adj}`expensive`. |
+| {stack}`quiet \| quiet` | The street at three in the morning is {adj}`quiet`. |
+| {stack}`favourite \| favourite`¹ | Pizza is my {adj}`favourite` food. |
 
 ¹ American English: *favorite*.
 
@@ -69,7 +69,7 @@ The market on Saturday is wonderful.
 : The market on Saturday is wonderful.
 
 That's a wonderful idea.
-: That is a wonderful idea.
+: That's a wonderful idea.
 
 The view from the train is wonderful.
 : The view from the train is wonderful.
@@ -78,7 +78,7 @@ Oxford Street is very busy.
 : Oxford Street is very busy.
 
 I'm busy at work today.
-: I am busy at work today.
+: I'm busy at work today.
 
 The market is busy on Saturday.
 : The market is busy on Saturday.
@@ -96,7 +96,7 @@ Your coat is lovely.
 : Your coat is lovely.
 
 It's a lovely flat.
-: It is a lovely flat.
+: It's a lovely flat.
 
 A summer evening is warm.
 : A summer evening is warm.
@@ -150,7 +150,7 @@ Tea is my favourite drink.
 : Tea is my favourite drink.
 
 What's your favourite food?
-: What is your favourite food?
+: What's your favourite food?
 
 Reading is my favourite hobby.
 : Reading is my favourite hobby.

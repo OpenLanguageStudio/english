@@ -17,16 +17,16 @@ myst:
 
 | Verb | Past simple |
 |---|---|
-| {stack}`like \| to think something is nice` | liked |
-| {stack}`want \| to wish to have or do something` | wanted |
-| {stack}`work \| to do a job` | worked |
-| {stack}`love \| to like very much` | loved |
-| {stack}`use \| to do something with a thing` | used |
-| {stack}`look \| to use your eyes` | looked |
-| {stack}`help \| to make things easier for someone` | helped |
-| {stack}`play \| to do something for fun` | played |
-| {stack}`start \| to begin` | started |
-| {stack}`live \| to have your home in a place` | lived |
+| {stack}`like \| like` | liked |
+| {stack}`want \| want` | wanted |
+| {stack}`work \| work` | worked |
+| {stack}`love \| love` | loved |
+| {stack}`use \| use` | used |
+| {stack}`look \| look` | looked |
+| {stack}`help \| help` | helped |
+| {stack}`play \| play` | played |
+| {stack}`start \| start` | started |
+| {stack}`live \| live` | lived |
 
 :::{audio-examples}
 :track: a1/vocabulary/regular-verbs-1
@@ -49,7 +49,7 @@ We like the market on Saturday.
 : We like the market on Saturday.
 
 My brother doesn't like early mornings.
-: My brother does not like early mornings.
+: My brother doesn't like early mornings.
 
 Do they like their new flat?
 : Do they like their new flat?
@@ -67,7 +67,7 @@ We want two tickets, please.
 : We want two tickets, please.
 
 My flatmate doesn't want tea.
-: My flatmate does not want tea.
+: My flatmate doesn't want tea.
 
 They want a table by the window.
 : They want a table by the window.
@@ -85,10 +85,10 @@ We work near Brixton market.
 : We work near Brixton market.
 
 She doesn't work on Sundays.
-: She does not work on Sundays.
+: She doesn't work on Sundays.
 
 I'm working at home today.
-: I am working at home today.
+: I'm working at home today.
 
 I love my job.
 : I love my job.
@@ -103,7 +103,7 @@ We love the market in Brixton.
 : We love the market in Brixton.
 
 He doesn't love getting up early.
-: He does not love getting up early.
+: He doesn't love getting up early.
 
 They love trains.
 : They love trains.
@@ -121,7 +121,7 @@ We use one bathroom in the flat.
 : We use one bathroom in the flat.
 
 He doesn't use the lift.
-: He does not use the lift.
+: He doesn't use the lift.
 
 Use the other door, please.
 : Use the other door, please.
@@ -139,7 +139,7 @@ We look at old books at the market.
 : We look at old books at the market.
 
 She doesn't look happy.
-: She does not look happy.
+: She doesn't look happy.
 
 Look at this photo, please.
 : Look at this photo, please.
@@ -157,7 +157,7 @@ We help each other in the flat.
 : We help each other in the flat.
 
 He doesn't help in the kitchen.
-: He does not help in the kitchen.
+: He doesn't help in the kitchen.
 
 Can you help me, please?
 : Can you help me, please?
@@ -175,7 +175,7 @@ We play cards after lunch.
 : We play cards after lunch.
 
 My flatmate doesn't play music at night.
-: My flatmate does not play music at night.
+: My flatmate doesn't play music at night.
 
 The children are playing in the park.
 : The children are playing in the park.
@@ -193,7 +193,7 @@ The yoga class starts at half past seven.
 : The yoga class starts at half past seven.
 
 The film doesn't start before eight.
-: The film does not start before eight.
+: The film doesn't start before eight.
 
 Start here, please.
 : Start here, please.
@@ -211,7 +211,7 @@ We live in a flat with two friends.
 : We live in a flat with two friends.
 
 My brother doesn't live with us.
-: My brother does not live with us.
+: My brother doesn't live with us.
 
 Where do you live?
 : Where do you live?

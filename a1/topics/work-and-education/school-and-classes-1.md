@@ -17,24 +17,24 @@ myst:
 
 | Singular | Plural |
 |---|---|
-| {stack}`a school \| a place where children learn` | schools |
-| {stack}`a college \| a place where older students learn` | colleges |
-| {stack}`a class \| a group of students and a teacher` | classes |
-| {stack}`a lesson \| the time when a teacher teaches` | lessons |
-| {stack}`a course \| a group of lessons on one subject` | courses |
-| {stack}`a teacher \| a person who helps students learn` | teachers |
-| {stack}`a student \| a person who goes to school or college` | students |
-| {stack}`a book \| pages with words to read` | books |
-| {stack}`a page \| one side of a paper in a book` | pages |
-| {stack}`a word \| a group of letters with a meaning` | words |
-| {stack}`a question \| you ask it to know something` | questions |
-| {stack}`an answer \| what you say to a question` | answers |
-| {stack}`homework \| work for school that you do at home`¹ | |
-| {stack}`a test \| a short paper with questions` | tests |
-| {stack}`an exam \| a big test at the end of a course` | exams |
-| {stack}`a dictionary \| a book with words and their meanings` | dictionaries |
-| {stack}`a pen \| you write with it, with ink` | pens |
-| {stack}`a pencil \| you write or draw with it` | pencils |
+| {stack}`a school \| a school` | schools |
+| {stack}`a college \| a college` | colleges |
+| {stack}`a class \| a class` | classes |
+| {stack}`a lesson \| a lesson` | lessons |
+| {stack}`a course \| a course` | courses |
+| {stack}`a teacher \| a teacher` | teachers |
+| {stack}`a student \| a student` | students |
+| {stack}`a book \| a book` | books |
+| {stack}`a page \| a page` | pages |
+| {stack}`a word \| a word` | words |
+| {stack}`a question \| a question` | questions |
+| {stack}`an answer \| an answer` | answers |
+| {stack}`homework \| homework`¹ | |
+| {stack}`a test \| a test` | tests |
+| {stack}`an exam \| an exam` | exams |
+| {stack}`a dictionary \| a dictionary` | dictionaries |
+| {stack}`a pen \| a pen` | pens |
+| {stack}`a pencil \| a pencil` | pencils |
 
 ¹ Only one form: some homework.
 
@@ -42,11 +42,11 @@ myst:
 
 | Verb | He, she, it | -ing form |
 |---|---|---|
-| {stack}`learn \| get new words or new things` | learns | learning |
-| {stack}`study \| learn from books and lessons` | studies | studying |
-| {stack}`read \| look at words and know them` | reads | reading |
-| {stack}`write \| put words on paper` | writes | writing |
-| {stack}`understand \| know the meaning` | understands | understanding |
+| {stack}`learn \| learn` | learns | learning |
+| {stack}`study \| study` | studies | studying |
+| {stack}`read \| read` | reads | reading |
+| {stack}`write \| write` | writes | writing |
+| {stack}`understand \| understand` | understands | understanding |
 
 :::{audio-examples}
 :track: a1/topics/school-and-classes-1
@@ -63,7 +63,7 @@ A school is for children.
 A college is for older students.
 : A college is for older students.
 I'm a student at the college.
-: I am a student at the college.
+: I'm a student at the college.
 I study biology, chemistry and art.
 : I study biology, chemistry and art.
 My biology class is on Monday.
@@ -73,29 +73,29 @@ We have a lesson after lunch.
 Our biology teacher is Mr Evans.
 : Our biology teacher is Mr Evans.
 He's a very good teacher.
-: He is a very good teacher.
+: He's a very good teacher.
 We learn a lot in his lessons.
 : We learn a lot in his lessons.
 Our course is for two years.
 : Our course is for two years.
 I'm studying chemistry now.
-: I am studying chemistry now.
+: I'm studying chemistry now.
 My friend Priya studies art too.
 : My friend Priya studies art too.
 I read a page in my book.
 : I read a page in my book.
 I'm reading a book for class.
-: I am reading a book for class.
+: I'm reading a book for class.
 Priya reads the page slowly.
 : Priya reads the page slowly.
 There's a picture of a cell on page ten.
-: There is a picture of a cell on page ten.
+: There's a picture of a cell on page ten.
 I learn new words every day.
 : I learn new words every day.
 I write the new word in my book.
 : I write the new word in my book.
 I'm writing an answer.
-: I am writing an answer.
+: I'm writing an answer.
 My friend writes the answer too.
 : My friend writes the answer too.
 The teacher asks a question.
@@ -145,15 +145,15 @@ My pencils are in my bag.
 Dad is learning Malayalam.
 : Dad is learning Malayalam.
 He's got a class on Tuesday.
-: He has a class on Tuesday.
+: He's got a class on Tuesday.
 He's studying hard.
-: He is studying hard.
+: He's studying hard.
 He reads Malayalam words slowly.
 : He reads Malayalam words slowly.
 He understands a few words.
 : He understands a few words.
 He's learning with a teacher from Kochi.
-: He is learning with a teacher from Kochi.
+: He's learning with a teacher from Kochi.
 Do you study at a college?
 : Do you study at a college?
 Yes, I do.

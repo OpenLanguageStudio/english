@@ -17,16 +17,16 @@ myst:
 
 | Preposition | Example |
 |---|---|
-| {stack}`in \| inside something` | My phone is {prep}`in` my bag. |
-| {stack}`on \| touching the top or side of something` | The plates are {prep}`on` the table. |
-| {stack}`at \| in a place, like home, work or the station` | I'm {prep}`at` home. |
-| {stack}`under \| below something` | The shoes are {prep}`under` the bed. |
-| {stack}`next to \| by the side of something` | The bathroom is {prep}`next to` the kitchen. |
-| {stack}`between \| in the middle of two things` | The bank is {prep}`between` the shop and the café. |
-| {stack}`behind \| at the back of something` | The car park is {prep}`behind` the shop. |
-| {stack}`near \| not far from something` | The school is {prep}`near` the station. |
-| {stack}`in front of \| close to the front of something` | The bus stop is {prep}`in front of` the bank. |
-| {stack}`opposite \| on the other side, facing something` | The post office is {prep}`opposite` the park. |
+| {stack}`in \| in` | My phone is {prep}`in` my bag. |
+| {stack}`on \| on` | The plates are {prep}`on` the table. |
+| {stack}`at \| at` | I'm {prep}`at` home. |
+| {stack}`under \| under` | The shoes are {prep}`under` the bed. |
+| {stack}`next to \| next to` | The bathroom is {prep}`next to` the kitchen. |
+| {stack}`between \| between` | The bank is {prep}`between` the shop and the café. |
+| {stack}`behind \| behind` | The car park is {prep}`behind` the shop. |
+| {stack}`near \| near` | The school is {prep}`near` the station. |
+| {stack}`in front of \| in front of` | The bus stop is {prep}`in front of` the bank. |
+| {stack}`opposite \| opposite` | The post office is {prep}`opposite` the park. |
 
 :::{audio-examples}
 :track: a1/vocabulary/prepositions-of-place-1
@@ -58,7 +58,7 @@ Is your phone on the sofa?
 : Is your phone on the sofa?
 
 There's a plug on the wall.
-: There is a plug on the wall.
+: There's a plug on the wall.
 
 Put the bag on the chair, please.
 : Put the bag on the chair, please.
@@ -67,7 +67,7 @@ The clock is on the wall.
 : The clock is on the wall.
 
 I'm at work now.
-: I am at work now.
+: I'm at work now.
 
 Are you at home?
 : Are you at home?
@@ -76,7 +76,7 @@ My daughter is at college.
 : My daughter is at college.
 
 We're at the station.
-: We are at the station.
+: We're at the station.
 
 Wait at the bus stop, please.
 : Wait at the bus stop, please.
@@ -139,7 +139,7 @@ The van is behind the bus.
 : The van is behind the bus.
 
 Don't stand behind the ladder, please.
-: Do not stand behind the ladder, please.
+: Don't stand behind the ladder, please.
 
 The shop is near my house.
 : The shop is near my house.
@@ -163,7 +163,7 @@ Is the bus in front of the station?
 : Is the bus in front of the station?
 
 There's a bench in front of the shop.
-: There is a bench in front of the shop.
+: There's a bench in front of the shop.
 
 The children are in front of the school.
 : The children are in front of the school.

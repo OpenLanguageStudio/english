@@ -27,19 +27,19 @@ A written invitation is often a short email, like [Inviting a friend](#a1-writin
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Are you free on Saturday? \| Can you come on Saturday?` | *free* means you have no plans |
-| {stack}`Do you want to come to my game night? \| Can you come to my game night?` | the usual way to invite a friend |
-| {stack}`Would you like to come on Saturday? \| Do you want to come on Saturday?` | you hear it; you do not need to say it |
-| {stack}`It's at my place on Saturday. \| It is at my home on Saturday.` | say the place and the day; *my place* means my home |
-| {stack}`Come at eight. \| Please arrive at 8.00.` | *at* with a time |
+| {stack}`Are you free on Saturday? \| Are you free on Saturday?` | *free* means you have no plans |
+| {stack}`Do you want to come to my game night? \| Do you want to come to my game night?` | the usual way to invite a friend |
+| {stack}`Would you like to come on Saturday? \| Would you like to come on Saturday?` | you hear it; you do not need to say it |
+| {stack}`It's at my place on Saturday. \| It's at my place on Saturday.` | say the place and the day; *my place* means my home |
+| {stack}`Come at eight. \| Come at eight.` | *at* with a time |
 
 :::{ol-examples}
 :presenters: ben
 Are you free on Saturday?
-: Can you come on Saturday?
+: Are you free on Saturday?
 
 Do you want to come to my board game night?
-: Can you come to my board game night?
+: Do you want to come to my board game night?
 :::
 
 :::{audio-examples}
@@ -51,40 +51,40 @@ Do you want to come to my board game night?
 :tags: invitations, free time
 
 Hi, Jordan. Are you free on Friday?
-: Hi, Jordan. Can you come on Friday?
+: Hi, Jordan. Are you free on Friday?
 
 Do you want to come to my board game night?
-: Can you come to my board game night?
+: Do you want to come to my board game night?
 
 It's at my place.
-: It is at my home.
+: It's at my place.
 
 Would you like to come on Friday?
-: Do you want to come on Friday?
+: Would you like to come on Friday?
 
 Oh, you're busy on Friday. That's OK.
-: You cannot come on Friday. That is fine.
+: Oh, you're busy on Friday. That's OK.
 
 Are you free on Saturday?
-: Can you come on Saturday?
+: Are you free on Saturday?
 
 Do you want to come on Saturday?
-: Can you come on Saturday?
+: Do you want to come on Saturday?
 
 It's at my place on Saturday.
-: It is at my home on Saturday.
+: It's at my place on Saturday.
 
 Come at eight.
-: Please arrive at 8.00.
+: Come at eight.
 
 Do you want to come at eight?
-: Can you come at 8.00?
+: Do you want to come at eight?
 
 Is eight OK?
-: Is 8.00 a good time?
+: Is eight OK?
 
 Great. See you on Saturday.
-: Good. So, we meet again on Saturday.
+: Great. See you on Saturday.
 :::
 
 ## Replying
@@ -97,12 +97,12 @@ Ask *What time?* and *Where?* before saying yes.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Yes, great. \| Yes, that is good.` | friendly, for a friend |
-| {stack}`Yes, I'd love to. \| Yes, I would like to very much.` | fixed phrase; warm |
-| {stack}`Sorry, I can't. I'm busy. \| I am sorry. I cannot come. I have other plans.` | always give a short reason |
-| {stack}`I'm free on Saturday. \| I can come on Saturday.` | after *Sorry, I can't.* |
-| {stack}`What time? \| At what time?` | ask before you say yes |
-| {stack}`Where? \| In which place?` | ask for the place |
+| {stack}`Yes, great. \| Yes, great.` | friendly, for a friend |
+| {stack}`Yes, I'd love to. \| Yes, I'd love to.` | fixed phrase; warm |
+| {stack}`Sorry, I can't. I'm busy. \| Sorry, I can't. I'm busy.` | always give a short reason |
+| {stack}`I'm free on Saturday. \| I'm free on Saturday.` | after *Sorry, I can't.* |
+| {stack}`What time? \| What time?` | ask before you say yes |
+| {stack}`Where? \| Where?` | ask for the place |
 
 :::{audio-examples}
 :track: a1/how-to/invite-someone-and-reply-replying
@@ -116,43 +116,43 @@ Hi, Ben.
 : Hi, Ben.
 
 Sorry, I can't. I'm busy on Friday.
-: I am sorry. I cannot come on Friday. I have other plans.
+: Sorry, I can't. I'm busy on Friday.
 
 I'm free on Saturday.
-: I can come on Saturday.
+: I'm free on Saturday.
 
 Yes, great.
-: Yes, that is good.
+: Yes, great.
 
 What time?
-: At what time?
+: What time?
 
 Where?
-: In which place?
+: Where?
 
 Yes, I'd love to.
-: Yes, I would like to very much.
+: Yes, I'd love to.
 
 Are you free on Sunday?
-: Can you come on Sunday?
+: Are you free on Sunday?
 
 Do you want to come to the café on Sunday?
-: Can you come to the café on Sunday?
+: Do you want to come to the café on Sunday?
 
 Sorry, I can't. I'm busy.
-: I am sorry. I cannot come. I have other plans.
+: Sorry, I can't. I'm busy.
 
 Would you like to come on Saturday?
-: Do you want to come on Saturday?
+: Would you like to come on Saturday?
 
 Yes, please.
-: Yes, I would like to.
+: Yes, please.
 
 OK, see you on Saturday.
-: Fine. So, we meet again on Saturday.
+: OK, see you on Saturday.
 
 Thanks for asking.
-: Thank you for the invitation.
+: Thanks for asking.
 :::
 
 ## Summary

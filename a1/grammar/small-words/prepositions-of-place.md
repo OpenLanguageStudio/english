@@ -24,13 +24,13 @@ A {term}`preposition` of place says where something is, or where it goes. The wo
 :::{ol-examples}
 :presenters: andrei
 The tools are {prep}`in` the van.
-: The tools are in the van.
+: The tools are {prep}`in` the van.
 
 The key is {prep}`under` the mat.
-: The key is under the mat.
+: The key is {prep}`under` the mat.
 
 The workshop is {prep}`between` the shop and the café.
-: The workshop is between the shop and the café.
+: The workshop is {prep}`between` the shop and the café.
 :::
 
 :::{audio-examples}
@@ -96,13 +96,13 @@ The window is in the kitchen.
 :::{ol-examples}
 :presenters: emily
 I'm {prep}`at` work.
-: I am at work.
+: I'm {prep}`at` work.
 
 Tom is {prep}`at` home.
-: Tom is at home.
+: Tom is {prep}`at` home.
 
 We're {prep}`at` the station.
-: We are at the station.
+: We're {prep}`at` the station.
 :::
 
 :::{audio-examples}
@@ -113,7 +113,7 @@ We're {prep}`at` the station.
 :tags: preposition
 
 I'm at work.
-: I am at work.
+: I'm at work.
 
 Tom is at home.
 : Tom is at home.
@@ -122,10 +122,10 @@ Anna is at school.
 : Anna is at school.
 
 We're at the station.
-: We are at the station.
+: We're at the station.
 
 I'm at the bus stop.
-: I am at the bus stop.
+: I'm at the bus stop.
 
 Anjali is at the surgery.
 : Anjali is at the surgery.
@@ -137,22 +137,22 @@ My brother is at university.
 : My brother is at university.
 
 I'm at the office.
-: I am at the office.
+: I'm at the office.
 
 Jordan is at the café.
 : Jordan is at the café.
 
 They're at the cinema.
-: They are at the cinema.
+: They're at the cinema.
 
 She's at the shop.
-: She is at the shop.
+: She's at the shop.
 
 I'm at the door.
-: I am at the door.
+: I'm at the door.
 
 We're at the bus stop.
-: We are at the bus stop.
+: We're at the bus stop.
 
 Is Tom at home?
 : Is Tom at home?
@@ -165,10 +165,10 @@ Is Tom at home?
 :::{ol-examples}
 :presenters: anjali
 I go {prep}`to` work.
-: I go to work.
+: I go {prep}`to` work.
 
 I'm {prep}`from` Kochi.
-: I am from Kochi.
+: I'm {prep}`from` Kochi.
 :::
 
 :::{audio-examples}
@@ -182,7 +182,7 @@ I go to work.
 : I go to work.
 
 I'm from Kochi.
-: I am from Kochi.
+: I'm from Kochi.
 
 Meera goes to college.
 : Meera goes to college.
@@ -231,10 +231,10 @@ Where are you from?
 :::{ol-examples}
 :presenters: jordan
 I go to the centre {prep}`by` Tube.
-: I go to the centre by Tube.
+: I go to the centre {prep}`by` Tube.
 
 I go to work {prep}`on foot`.
-: I go to work on foot.
+: I go to work {prep}`on foot`.
 :::
 
 :::{admonition} Common mistakes
@@ -284,7 +284,7 @@ I go home by bike.
 : I go home by bike.
 
 It's easy by Tube.
-: It is easy by Tube.
+: It's easy by Tube.
 
 My mum goes to the shop by car.
 : My mum goes to the shop by car.

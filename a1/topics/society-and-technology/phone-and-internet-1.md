@@ -17,21 +17,21 @@ myst:
 
 | Singular | Plural |
 |---|---|
-| {stack}`a phone \| you use it to call people` | phones |
-| {stack}`a mobile \| a phone you carry with you` | mobiles¹ |
-| {stack}`a phone number \| the numbers for your phone` | phone numbers |
-| {stack}`a call \| a talk on the phone` | calls |
-| {stack}`a message \| words you send to a person` | messages |
-| {stack}`a text \| a short message on a phone` | texts |
-| {stack}`an email \| a message on a computer` | emails |
-| {stack}`a computer \| a machine for work and games` | computers |
-| {stack}`a laptop \| a small computer you carry` | laptops |
-| {stack}`the internet \| web pages and email, from everywhere`² | |
-| {stack}`a website \| a place on the internet with pages` | websites |
-| {stack}`an app \| a small program on your phone` | apps |
-| {stack}`Wi-Fi \| the internet without a wire`² | |
-| {stack}`a password \| a secret word for your email or app` | passwords |
-| {stack}`a battery \| it gives power to your phone` | batteries |
+| {stack}`a phone \| a phone` | phones |
+| {stack}`a mobile \| a mobile` | mobiles¹ |
+| {stack}`a phone number \| a phone number` | phone numbers |
+| {stack}`a call \| a call` | calls |
+| {stack}`a message \| a message` | messages |
+| {stack}`a text \| a text` | texts |
+| {stack}`an email \| an email` | emails |
+| {stack}`a computer \| a computer` | computers |
+| {stack}`a laptop \| a laptop` | laptops |
+| {stack}`the internet \| the internet`² | |
+| {stack}`a website \| a website` | websites |
+| {stack}`an app \| an app` | apps |
+| {stack}`Wi-Fi \| Wi-Fi`² | |
+| {stack}`a password \| a password` | passwords |
+| {stack}`a battery \| a battery` | batteries |
 
 ¹ American English: *cell phone*.
 
@@ -41,10 +41,10 @@ myst:
 
 | Verb | He, she, it | -ing form |
 |---|---|---|
-| {stack}`call \| phone a person` | calls | calling |
-| {stack}`text \| send a short message on your phone` | texts | texting |
-| {stack}`send \| make a message go to a person` | sends | sending |
-| {stack}`check \| look to see if it is OK` | checks | checking |
+| {stack}`call \| call` | calls | calling |
+| {stack}`text \| text` | texts | texting |
+| {stack}`send \| send` | sends | sending |
+| {stack}`check \| check` | checks | checking |
 
 :::{audio-examples}
 :track: a1/topics/phone-and-internet-1
@@ -55,13 +55,13 @@ myst:
 :tags: phone, internet
 
 I've got a new phone.
-: I have a new phone.
+: I've got a new phone.
 My mobile is in my pocket.
 : My mobile is in my pocket.
 A mobile is a phone you carry with you.
 : A mobile is a phone you carry with you.
 I've got Jordan's phone number in my phone.
-: I have Jordan's phone number in my phone.
+: I've got Jordan's phone number in my phone.
 Phone numbers are in my phone.
 : Phone numbers are in my phone.
 I work on an app.
@@ -71,7 +71,7 @@ The app is for football.
 People book a pitch on the app.
 : People book a pitch on the app.
 An app is small, and it's on your phone.
-: An app is small, and it is on your phone.
+: An app is small, and it's on your phone.
 I make apps for a company called Kickabout.
 : I make apps for a company called Kickabout.
 The website has a page for every pitch.
@@ -93,7 +93,7 @@ I check my phone a lot.
 She checks her phone on the train.
 : She checks her phone on the train.
 I'm checking the website now.
-: I am checking the website now.
+: I'm checking the website now.
 An email is a message on a computer.
 : An email is a message on a computer.
 I send an email to Sam.
@@ -101,7 +101,7 @@ I send an email to Sam.
 Sam sends a message to me.
 : Sam sends a message to me.
 I'm sending a message to Jordan.
-: I am sending a message to Jordan.
+: I'm sending a message to Jordan.
 Jordan sends me a lot of messages.
 : Jordan sends me a lot of messages.
 Jordan texts me on Saturday.
@@ -111,9 +111,9 @@ I text Jordan after work.
 A text is a short message on a phone.
 : A text is a short message on a phone.
 I'm texting Jordan now.
-: I am texting Jordan now.
+: I'm texting Jordan now.
 She's texting a friend.
-: She is texting a friend.
+: She's texting a friend.
 Jordan's text is very short.
 : Jordan's text is very short.
 I call my mum on Sunday.
@@ -125,11 +125,11 @@ My calls with Mum are long.
 She calls Emily too.
 : She calls Emily too.
 He's calling his mum now.
-: He is calling his mum now.
+: He's calling his mum now.
 I need the internet for my work.
 : I need the internet for my work.
 There's no internet on the train.
-: There is no internet on the train.
+: There's no internet on the train.
 The internet is slow today.
 : The internet is slow today.
 Our house has Wi-Fi.
@@ -147,9 +147,9 @@ The password is on a card.
 My password is long.
 : My password is long.
 Don't tell people your password.
-: Do not tell people your password.
+: Don't tell people your password.
 I don't know the Wi-Fi password.
-: I do not know the Wi-Fi password.
+: I don't know the Wi-Fi password.
 My phone has a small battery.
 : My phone has a small battery.
 The battery in my laptop is new.

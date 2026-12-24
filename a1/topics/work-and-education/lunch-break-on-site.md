@@ -33,20 +33,20 @@ andrei: I go hiking in the Chilterns. I love it.
 mark: Do you like hiking in the rain?
 : Do you like hiking in the rain?
 andrei: No, I hate rain. And I like taking photos. I've got an old film camera.
-: No, I hate rain. And I like taking photos. I have an old film camera.
+: No, I hate rain. And I like taking photos. I've got an old film camera.
 
 mark: I love fishing. Do you like fishing?
 : I love fishing. Do you like fishing?
 andrei: No, not very much. I like hiking.
 : No, not very much. I like hiking.
 andrei: What's your favourite place?
-: What is your favourite place?
+: What's your favourite place?
 mark: My favourite place is the River Lea.
 : My favourite place is the River Lea.
 andrei: Is it nice?
 : Is it nice?
 mark: Yes, it's very quiet. I really like it.
-: Yes, it is very quiet. I really like it.
+: Yes, it's very quiet. I really like it.
 
 andrei: Do you want some more tea?
 : Do you want some more tea?

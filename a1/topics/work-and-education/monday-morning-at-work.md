@@ -33,22 +33,22 @@ tom: Morning, Sam. How are you?
 sam: Fine, thanks. And you?
 : Fine, thanks. And you?
 tom: I'm a bit tired.
-: I am a bit tired.
+: I'm a bit tired.
 sam: You all right?
-: Are you OK?
+: You all right?
 tom: Yes, I'm fine. Is there any coffee?
-: Yes, I am fine. Is there any coffee?
+: Yes, I'm fine. Is there any coffee?
 sam: Yes, there is some in the kitchen.
 : Yes, there is some in the kitchen.
 sam: Good game yesterday!
 : Good game yesterday!
 tom: Thanks! We're a good team.
-: Thank you! We are a good team.
+: Thanks! We're a good team.
 
 sam: Right, it's six o'clock. Bye, Tom.
-: Right, it is six o'clock. Goodbye, Tom.
+: Right, it's six o'clock. Bye, Tom.
 tom: Bye, Sam. See you tomorrow.
-: Goodbye, Sam. See you tomorrow.
+: Bye, Sam. See you tomorrow.
 sam: Have a nice evening.
 : Have a nice evening.
 tom: Thanks, you too.

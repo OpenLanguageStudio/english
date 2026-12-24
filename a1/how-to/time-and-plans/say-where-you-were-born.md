@@ -28,10 +28,10 @@ Two more fixed phrases help: *I grew up in …* means a childhood there. *I came
 | Phrase | Notes |
 |---|---|
 | {stack}`I was born in Kraków. \| I was born in Kraków.` | a place; *in* + town or country |
-| {stack}`I was born in 1972. \| I was born in the year 1972.` | a year; say *nineteen seventy-two* |
-| {stack}`I was born in Poland, in Kraków. \| I was born in the country Poland, in the city Kraków.` | country first, then town |
-| {stack}`I grew up in Kraków. \| I lived in Kraków as a child.` | fixed phrase |
-| {stack}`I came to London in 1993. \| I arrived in London in the year 1993.` | fixed phrase; say *nineteen ninety-three* |
+| {stack}`I was born in 1972. \| I was born in 1972.` | a year; say *nineteen seventy-two* |
+| {stack}`I was born in Poland, in Kraków. \| I was born in Poland, in Kraków.` | country first, then town |
+| {stack}`I grew up in Kraków. \| I grew up in Kraków.` | fixed phrase |
+| {stack}`I came to London in 1993. \| I came to London in 1993.` | fixed phrase; say *nineteen ninety-three* |
 
 :::{ol-examples}
 :presenters: anna
@@ -39,7 +39,7 @@ I was born in Kraków.
 : I was born in Kraków.
 
 I came to London in nineteen ninety-three.
-: I arrived in London in the year 1993.
+: I came to London in nineteen ninety-three.
 :::
 
 :::{audio-examples}
@@ -51,40 +51,40 @@ I came to London in nineteen ninety-three.
 :tags: personal details, countries
 
 Hello. I'm Anna.
-: Hello. I am Anna.
+: Hello. I'm Anna.
 
 I was born in Kraków.
 : I was born in Kraków.
 
 I was born in Poland, in Kraków.
-: I was born in the country Poland, in the city Kraków.
+: I was born in Poland, in Kraków.
 
 I grew up in Kraków.
-: I lived in Kraków as a child.
+: I grew up in Kraków.
 
 I came to London in nineteen ninety-three.
-: I arrived in London in the year 1993.
+: I came to London in nineteen ninety-three.
 
 Where were you born?
-: In which place were you born?
+: Where were you born?
 
 Where did you grow up?
-: In which place did you live as a child?
+: Where did you grow up?
 
 I grew up in Poland.
-: I lived in Poland as a child.
+: I grew up in Poland.
 
 When did you come to London?
-: In which year did you arrive in London?
+: When did you come to London?
 
 Ah, in twenty fourteen. Welcome!
-: Ah, in the year 2014. Welcome!
+: Ah, in twenty fourteen. Welcome!
 
 I was born in Poland. And you?
-: I was born in Poland. What about you?
+: I was born in Poland. And you?
 
 Nice to meet you.
-: I am happy to meet you.
+: Nice to meet you.
 :::
 
 ## Asking where someone was born
@@ -95,10 +95,10 @@ Other phrases are *Where did you grow up?* and *When did you come to London?* Un
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Where were you born? \| In which place were you born?` | a place |
-| {stack}`When were you born? \| In which year were you born?` | a year |
-| {stack}`Where did you grow up? \| In which place did you live as a child?` | you understand it; answer *I grew up in …* |
-| {stack}`When did you come to London? \| In which year did you arrive in London?` | you understand it; answer *In twenty fourteen.* |
+| {stack}`Where were you born? \| Where were you born?` | a place |
+| {stack}`When were you born? \| When were you born?` | a year |
+| {stack}`Where did you grow up? \| Where did you grow up?` | you understand it; answer *I grew up in …* |
+| {stack}`When did you come to London? \| When did you come to London?` | you understand it; answer *In twenty fourteen.* |
 
 :::{audio-examples}
 :track: a1/how-to/say-where-you-were-born-asking
@@ -109,40 +109,40 @@ Other phrases are *Where did you grow up?* and *When did you come to London?* Un
 :tags: personal details, countries
 
 Where were you born?
-: In which place were you born?
+: Where were you born?
 
 I was born in Cluj.
 : I was born in Cluj.
 
 And you? Where were you born?
-: What about you? In which place were you born?
+: And you? Where were you born?
 
 When were you born?
-: In which year were you born?
+: When were you born?
 
 Where did you grow up?
-: In which place did you live as a child?
+: Where did you grow up?
 
 I grew up in Cluj, in Romania.
-: I lived in Cluj, in Romania, as a child.
+: I grew up in Cluj, in Romania.
 
 When did you come to London?
-: In which year did you arrive in London?
+: When did you come to London?
 
 I came to London in twenty fourteen.
-: I arrived in London in the year 2014.
+: I came to London in twenty fourteen.
 
 I came in twenty fourteen.
-: I came to London in 2014.
+: I came in twenty fourteen.
 
 Where are you from?
-: Which country do you come from?
+: Where are you from?
 
 I'm from Romania.
-: I come from Romania.
+: I'm from Romania.
 
 Nice to meet you.
-: I am happy to meet you.
+: Nice to meet you.
 :::
 
 ## Summary
