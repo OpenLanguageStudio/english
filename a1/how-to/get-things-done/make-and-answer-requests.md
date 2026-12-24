@@ -27,6 +27,15 @@ You can ask someone to do something in English with *Could you …, please?* or 
 | {stack}`Can you help me, please? \| Please help me.` | a short way to ask for help |
 | {stack}`Please … \| Please …` | a very short request, with a friend or family |
 
+:::{ol-examples}
+:presenters: mark
+Can you look at my bike, please?
+: Please look at my bike.
+
+Could you turn on the light, please?
+: Please turn on the light, if you can.
+:::
+
 :::{audio-examples}
 :track: a1/how-to/make-and-answer-requests
 :mode: examples
@@ -86,7 +95,7 @@ Thanks, that's great.
 
 ## Asking to do something
 
-Use *Can I …?* to ask if you can do something. *Could I …?* is a little more polite. A person can say yes or no, so these questions are polite by themselves. *Can I use your phone?* is a very useful one. Add *please* when you ask a stranger.
+Use *Can I …?* to ask if you can do something. *Could I …?* is a little more polite. *Can I use your phone?* is a very useful one. Add *please* when you ask a stranger.
 
 | Phrase | Notes |
 |---|---|
@@ -146,28 +155,17 @@ Thanks, that's great.
 
 ## Answering a request
 
-Say yes with *Yes, of course.*, *Sure.* or *No problem.* These are all {term}`short answer` forms. To say no, start with *Sorry*. A short reason helps, such as *I'm busy*.
+Say yes with *Yes, of course.*, *Sure.* or *No problem.* To say no, start with *Sorry*. A short reason helps, such as *I'm busy*.
 
 | Phrase | Notes |
 |---|---|
 | {stack}`Yes, of course. \| Yes, I can.` | polite and warm |
 | {stack}`Sure. \| Yes.` | casual, with friends and in shops |
 | {stack}`No problem. \| Yes, it is easy.` | friendly, a little casual |
-| {stack}`Sorry, I can't. I'm busy. \| No, I can not. I have no time.` | add a short reason after *Sorry* |
+| {stack}`Sorry, I can't. I'm busy. \| No, I cannot. I have no time.` | add a short reason after *Sorry* |
 | {stack}`Sorry, no. \| No, sorry.` | a very short, polite no |
 
-A short reason after *Sorry* makes a no kind.
-
-:::{ol-examples}
-:presenters: jordan
-Sorry, I can't. I'm busy.
-: No, I can not. I have no time.
-
-Yes, of course. Here you are.
-: Yes, I can. Take it.
-:::
-
-A request can come in writing too. You can send a text to a neighbour ([Texting a neighbour](#a1-writing-sms-informal-1)) or an email ([Emailing a college](#a1-writing-email-formal-1)).
+A request can come in writing too. You can [send a text to a neighbour](#a1-writing-sms-informal-1) or [write an email](#a1-writing-email-formal-1).
 
 :::{audio-examples}
 :track: a1/how-to/make-and-answer-requests-answers
@@ -199,7 +197,7 @@ Can you help me with the chairs, please?
 : Please help me with the chairs.
 
 Sorry, I can't. I'm busy.
-: No, I can not. I have no time.
+: No, I cannot. I have no time.
 
 Can I have a glass of water, please?
 : Please give me a glass of water.
@@ -228,7 +226,7 @@ Sorry, no. It's for customers.
 :::{admonition} Common mistakes
 :class: caution
 
-- Leaving out *please*: a request with no *please* sounds rude. Say **Can you help me, please?**
+- Leaving out *please* when you ask someone to do something: *Help me.* can sound rude to a stranger. Say **Can you help me, please?**
 - Adding *to* after a [modal verb](#a1-grammar-verbs-modal-verbs-can): *can* takes the plain verb. Say **Can you help me?**, not *\*Can you to help me?*
 :::
 
