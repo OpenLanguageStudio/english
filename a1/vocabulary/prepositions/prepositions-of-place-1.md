@@ -3,10 +3,10 @@ skills: [a1-small-words]
 tags: [preposition, directions]
 myst:
   html_meta:
-    description: "The 10 English prepositions of place, in, on, at, under, next to, between, behind, near, in front of and opposite, each with a short example."
+    description: "Ten common English prepositions of place: in, on, at, under, next to, between, behind, near, in front of and opposite, each with a short example."
     keywords: "english, a1, vocabulary, prepositions of place, english prepositions, in on at, next to, opposite, behind, between"
     "property=og:title": "Prepositions of place"
-    "property=og:description": "The 10 English prepositions of place, in, on, at, under, next to, between, behind, near, in front of and opposite, each with a short example."
+    "property=og:description": "Ten common English prepositions of place: in, on, at, under, next to, between, behind, near, in front of and opposite, each with a short example."
     "property=og:type": "article"
     author: "Open Language - English"
 ---
@@ -17,16 +17,16 @@ myst:
 
 | Preposition | Example |
 |---|---|
-| {stack}`in \| inside something` | The milk is {prep}`in` the fridge. |
-| {stack}`on \| touching the top of something` | The keys are {prep}`on` the table. |
-| {stack}`at \| in a place or at a point` | I'm {prep}`at` home. |
-| {stack}`under \| below something` | The cat is {prep}`under` the chair. |
-| {stack}`next to \| by the side of something` | The lamp is {prep}`next to` the bed. |
+| {stack}`in \| inside something` | My phone is {prep}`in` my bag. |
+| {stack}`on \| touching the top or side of something` | The plates are {prep}`on` the table. |
+| {stack}`at \| in a place, like home, work or the station` | I'm {prep}`at` home. |
+| {stack}`under \| below something` | The shoes are {prep}`under` the bed. |
+| {stack}`next to \| by the side of something` | The bathroom is {prep}`next to` the kitchen. |
 | {stack}`between \| in the middle of two things` | The bank is {prep}`between` the shop and the café. |
-| {stack}`behind \| at the back of something` | The garden is {prep}`behind` the house. |
-| {stack}`near \| not far from something` | The station is {prep}`near` my house. |
-| {stack}`in front of \| at the front of something` | The van is {prep}`in front of` the house. |
-| {stack}`opposite \| on the other side, facing something` | The bank is {prep}`opposite` the station. |
+| {stack}`behind \| at the back of something` | The car park is {prep}`behind` the shop. |
+| {stack}`near \| not far from something` | The school is {prep}`near` the station. |
+| {stack}`in front of \| close to the front of something` | The bus stop is {prep}`in front of` the bank. |
+| {stack}`opposite \| on the other side, facing something` | The post office is {prep}`opposite` the park. |
 
 :::{audio-examples}
 :track: a1/vocabulary/prepositions-of-place-1
@@ -36,8 +36,8 @@ myst:
 :title-en: Prepositions of place
 :tags: preposition, directions
 
-Where's the milk?
-: Where is the milk?
+The milk is in the fridge.
+: The milk is in the fridge.
 
 The fuses are in the box.
 : The fuses are in the box.
@@ -72,8 +72,8 @@ I'm at work now.
 Are you at home?
 : Are you at home?
 
-My wife works at the hospital.
-: My wife works at the hospital.
+My daughter is at college.
+: My daughter is at college.
 
 We're at the station.
 : We are at the station.
