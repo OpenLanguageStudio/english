@@ -21,7 +21,7 @@ To say what you think in English, start with *I think it's …* and add one word
 
 *I think it's good* gives a simple opinion. An opinion is what a person thinks about a film, a place or a plan. *Think* is in the [present simple](#a1-grammar-present-simple).
 
-Opinion words are short: *good*, *great*, *boring*, *interesting*. *Really* makes the word stronger. To say a person does not like something, the [likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes) page has *I don't like it*.
+*Really* makes the word stronger. *I don't like it* is also on the [likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes) page.
 
 | Phrase | Notes |
 |---|---|
@@ -29,8 +29,8 @@ Opinion words are short: *good*, *great*, *boring*, *interesting*. *Really* make
 | {stack}`It's really good. \| It is very good.` | *Really* is strong and friendly. |
 | {stack}`I think it's boring. \| I think it is not interesting.` | A direct opinion. A smile makes it softer. |
 | {stack}`I don't think so. \| I think the answer is no.` | A polite *no*. It is softer than *No.* |
-| {stack}`I don't think it's good. \| I think it is not good.` | Put *don't* before *think*, not before *good*. |
-| {stack}`I don't like it. \| It is not good for me.` | A clear and honest answer. *Sorry* first makes it kinder. |
+| {stack}`I don't think it's good. \| I think it is not good.` | The usual way to say *I think it is not good*. |
+| {stack}`I don't like it. \| I do not like it.` | A clear answer. *Sorry* first makes it kinder. |
 
 :::{ol-examples}
 :presenters: ben
@@ -83,7 +83,7 @@ I don't think the film is great.
 : I think the film is not great.
 
 I don't like it.
-: It is not good for me.
+: I do not like it.
 
 It's great. I like it a lot.
 : It is great. I like it very much.
@@ -94,14 +94,10 @@ I think it's a good idea.
 
 ## Asking and agreeing
 
-*What do you think?* asks for an opinion. *Do you like it?* is a nearer question about a like. The answer to *What do you think?* is *I think it's …*.
-
-To agree, say *I agree*, *Me too* or *Yes, you're right*. To disagree, say *I don't agree* or *Really? I don't think so.* *Me too* answers a like or a feeling.
-
 | Phrase | Notes |
 |---|---|
 | {stack}`What do you think? \| What is your opinion?` | An open question. Answer with *I think it's …*. |
-| {stack}`Do you like it? \| Is it good for you?` | A simple question. Answer *Yes, I do.* or *No, I don't.* |
+| {stack}`Do you like it? \| Do you like it?` | A simple question. Answer *Yes, I do.* or *No, I don't.* |
 | {stack}`I agree. \| I think the same.` | Use it when the opinion is the same. |
 | {stack}`I don't agree. \| I think something different.` | A polite no. Say it with a smile. |
 | {stack}`Me too. \| I think the same.` | Short and friendly. It answers *I like it.* or *I'm tired.* |
@@ -114,13 +110,13 @@ To agree, say *I agree*, *Me too* or *Yes, you're right*. To disagree, say *I do
 :presenters: emily
 :title: Asking and agreeing
 :title-en: Asking and agreeing
-:tags: opinions, short answer
+:tags: opinions
 
 What do you think?
 : What is your opinion?
 
 Do you like it?
-: Is it good for you?
+: Do you like it?
 
 I think it's interesting.
 : I think it is interesting.
@@ -171,7 +167,6 @@ I don't agree. I think it's great.
 :class: caution
 
 - Using *be* with *agree*, as in *I am agree*: *agree* is a {term}`verb` on its own, so say **I agree.**
-- Putting *don't* after *think*, as in *I think it isn't good*: it sounds strange, so say **I don't think it's good.**
 :::
 
 ## Related articles
