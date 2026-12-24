@@ -15,11 +15,11 @@ myst:
 (a1-how-to-talk-about-the-weather)=
 # Talk about the weather
 
-To talk about the weather in English, start with *It's* and one word. Weather is also the first thing people talk about with a stranger.
+To talk about the weather in English, start with *It's* and one word. People often talk about the weather with a stranger.
 
 ## Describing the weather
 
-Weather sentences start with *it*. *It's sunny* never drops *it*, so *Is raining* is wrong. For rain and snow, the [present continuous](#a1-grammar-verbs-present-continuous) gives *It's raining* and *It's snowing*: *it's* and a word with *-ing*.
+Weather sentences start with *it*. For rain and snow, the [present continuous](#a1-grammar-verbs-present-continuous) gives *It's raining* and *It's snowing*: *it's* and a word with *-ing*.
 
 *It's cold* is about the weather. *I'm cold* is about a person, and it has its own page, [say how you feel](#a1-how-to-say-how-you-feel).
 
@@ -29,7 +29,7 @@ Weather sentences start with *it*. *It's sunny* never drops *it*, so *Is raining
 | {stack}`It's cold / hot / warm. \| It is cold / hot / warm.` | *Warm* is between *cold* and *hot*. |
 | {stack}`It's raining. \| It is raining.` | The *-ing* form is about now. |
 | {stack}`It's snowing. \| It is snowing.` | Snow is not common in London, so people talk about it a lot. |
-| {stack}`It's a lovely day. \| It is a very nice day.` | *Lovely* is a British word. Use it for good weather. |
+| {stack}`It's a lovely day. \| It is a very nice day.` | *Lovely* is very common in British English. Use it for good weather. |
 | {stack}`It's warm in summer. \| In summer the weather is warm.` | *In summer* and *in winter* are for the seasons. |
 
 :::{ol-examples}
@@ -88,15 +88,13 @@ It's cold in winter.
 It's sunny today, but it's windy.
 : It is sunny today, but it is windy.
 
-It's snowing in the garden.
-: It is snowing in the garden.
+Look, it's snowing!
+: Look, it is snowing!
 :::
 
 ## Weather small talk
 
-*What's the weather like?* asks about today. The answer is *It's* and a word. People also start a chat with *Lovely day, isn't it?* A {term}`short answer` is enough: *Yes, lovely!*
-
-*Cold today, isn't it?* works the same way. The answer is *Yes, very cold.* This kind of talk is easy to start and easy to end. It also makes [greetings](#a1-how-to-greetings-and-farewells) a little warmer.
+Weather talk often comes just after a [greeting](#a1-how-to-greetings-and-farewells).
 
 | Phrase | Notes |
 |---|---|
@@ -159,7 +157,7 @@ Is it windy today?
 :::{admonition} Key points
 :class: note
 
-- Start every weather sentence with *It's …*: *It's sunny*, *It's cold*.
+- Start a weather sentence with *It's …*: *It's sunny*, *It's cold*.
 - Say *It's raining* and *It's snowing* for now.
 - Ask *What's the weather like?* Answer *Lovely day, isn't it?* with *Yes, lovely!*
 - Use *in summer* and *in winter* for the seasons.
@@ -168,8 +166,7 @@ Is it windy today?
 :::{admonition} Common mistakes
 :class: caution
 
-- Leaving out *it*, as in *Is raining*: every weather sentence needs *it*, so say **It's raining.**
-- Using *I'm* for the weather, as in *I'm cold today* when the weather is meant: the weather is *it*, so say **It's cold today.**
+- Leaving out *it*, as in *Is raining*: *is* needs *it* before it, so say **It's raining.**
 :::
 
 ## Related articles
