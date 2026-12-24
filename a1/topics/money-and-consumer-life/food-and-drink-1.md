@@ -99,8 +99,8 @@ Is there any water on the table?
 Yes, there is.
 : Yes, there is.
 
-I'd like a glass of juice, please.
-: I would like a glass of juice, please.
+A glass of juice is good in the morning.
+: A glass of juice is good in the morning.
 
 We sell orange juice in the café.
 : We sell orange juice in the café.
@@ -141,8 +141,8 @@ My nan's chicken is very good.
 Do you like meat?
 : Do you like meat?
 
-No, I don't. I eat fish.
-: No, I do not. I eat fish.
+Yes, I do. I eat fish too.
+: Yes, I do. I eat fish too.
 
 Fish is good with potatoes.
 : Fish is good with potatoes.
@@ -168,8 +168,8 @@ We sell cheese sandwiches at the café.
 Put some butter on the bread.
 : Put some butter on the bread.
 
-Bread is on the table.
-: Bread is on the table.
+The bread is on the table.
+: The bread is on the table.
 
 Is there any bread?
 : Is there any bread?
