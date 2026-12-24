@@ -4,7 +4,7 @@ tags: [text message, free time, informal]
 myst:
   html_meta:
     description: "A1 writing: making plans by text message. Fix a day, a time and a place, say Sorry, I'm late, and end with See you there!"
-    keywords: "english, a1, writing, text message, making plans, are you free on, see you there, i'm late, i'm on the bus"
+    keywords: "text message, making plans, are you free on, see you there, i'm late, i'm on the bus"
     "property=og:title": "Making plans"
     "property=og:description": "A1 writing: making plans by text message. Fix a day, a time and a place, say Sorry, I'm late, and end with See you there!"
     "property=og:type": "article"
@@ -29,7 +29,7 @@ Plans by text need three things: the day, the time and the place. A clear yes en
 | {stack}`I'm there in … minutes. \| I am there in … minutes.` | when you arrive |
 
 :::{culture-note}
-Many people end a text to friends or family with *x*. It means a kiss. People do not use it with a neighbour, a teacher or a manager.
+Many people end a text to friends or family with *x*. It means a kiss. Most people do not use it with a neighbour, a teacher or a manager.
 :::
 
 ## Example: Meeting on Saturday
@@ -51,7 +51,7 @@ Tom asks about the day first. Then he gives the place and the time. Jordan says 
 
 tom:
 Hi Jordan! Are you free on Saturday? It's my day off from work.
-: Hi Jordan! Are you free on Saturday? It is my day off from work.
+: Hi Jordan! Are you free on Saturday? It is my day off, a day with no work.
 
 jordan:
 Hi Tom. I work until 3, then I'm free.
@@ -73,7 +73,7 @@ Yes, that one. I'm hungry too! Great, see you there!
 ## Example: Running late
 
 :::{scene}
-Emily and Ben are going for a walk out of London. They meet at the station, but Emily is late.
+Emily and Ben want a long walk outside London today. They meet at the station, but Emily is late.
 :::
 
 Emily starts with *Sorry*. The [present continuous](#a1-grammar-verbs-present-continuous) says where she is now. She gives the reason and then a time. Her last text ends with *x*, because Ben is a friend.
@@ -118,7 +118,7 @@ Thank you so much! You're the best x
 :::{admonition} Common mistakes
 :class: caution
 
-- The present simple for now: *I sit on the bus now.* Use the present continuous: *I'm on the bus.* or *I'm sitting on the bus.* ([Present continuous](#a1-grammar-verbs-present-continuous) has more.)
+- The present simple for now: *I sit on the bus now.* Use the present continuous: *I'm on the bus.* or *I'm sitting on the bus.* (learn more in [Present continuous](#a1-grammar-verbs-present-continuous))
 :::
 
 ## Related articles
