@@ -19,15 +19,15 @@ myst:
 |---|---|
 | {stack}`a bus \| a big car for many people` | buses |
 | {stack}`a bus stop \| a place where the bus stops` | bus stops |
-| {stack}`a train \| it goes on a railway` | trains |
+| {stack}`a train \| it goes from station to station` | trains |
 | {stack}`a station \| a place where trains stop` | stations |
 | {stack}`the Tube \| the London underground trains` | ¹ |
-| {stack}`a line \| one route of the Tube or a train` | lines |
+| {stack}`a line \| the Central line or the Victoria line, for example` | lines |
 | {stack}`a platform \| the place where you wait for a train` | platforms |
 | {stack}`a ticket \| a paper or card to travel` | tickets |
 | {stack}`a taxi \| a car with a driver you pay` | taxis |
-| {stack}`a car \| a small vehicle with four wheels` | cars |
-| {stack}`a bike \| it has two wheels and you push the pedals` | bikes |
+| {stack}`a car \| it has four wheels and you drive it` | cars |
+| {stack}`a bike \| it has two wheels and you ride it` | bikes |
 | {stack}`a plane \| it flies in the sky` | planes |
 | {stack}`an airport \| a place where planes start and stop` | airports |
 | {stack}`a journey \| a trip from one place to another` | journeys |
@@ -116,8 +116,8 @@ Yes, I do.
 No, I don't. I walk.
 : No, I do not. I walk.
 
-Does Ben go to work by Tube?
-: Does Ben go to work by Tube?
+Does Tom go to work by Tube?
+: Does Tom go to work by Tube?
 
 No, he doesn't. He cycles.
 : No, he does not. He cycles.
@@ -188,8 +188,8 @@ Where is my ticket?
 My ticket is in my bag.
 : My ticket is in my bag.
 
-Which line goes to the airport?
-: Which line goes to the airport?
+Many people take the Tube to the airport.
+: Many people take the Tube to the airport.
 
 The Piccadilly line goes to the airport.
 : The Piccadilly line goes to the airport.
