@@ -194,7 +194,7 @@ Yes, that's right.
 ## Related articles
 
 :::{related-articles}
-a1-how-to-use-buses-and-the-tube
+a1-how-to-say-thank-you-and-sorry
 a1-topics-in-town-1
 a1-vocabulary-prepositions-prepositions-of-place-1
 :::
