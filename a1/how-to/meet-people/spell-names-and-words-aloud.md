@@ -15,9 +15,9 @@ myst:
 (a1-how-to-spell-names-and-words-aloud)=
 # Spell names and words aloud
 
-You often spell your name in English, on the phone or at a desk. Say the letters one by one, slowly.
+People often hear *How do you spell that?* on the phone or at a desk. The answer is the letters, one by one, slowly.
 
-You need the letter names, a way to ask for a spelling, and the words for an email address. If you do not catch a letter, ask again: see [say you don't understand](#a1-how-to-say-you-dont-understand).
+A letter that is hard to catch can be asked again. More in [Say you don't understand](#a1-how-to-say-you-dont-understand).
 
 ## Letter names
 
@@ -25,19 +25,19 @@ Each letter has a name. Some names are easy to mix up. The table shows the hard 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`A \| A, like *day*` | Not like *ah*. |
-| {stack}`E \| E, like *see*` | Not like *egg*. |
-| {stack}`I \| I, like *eye*` | Not like *it*. |
-| {stack}`G \| G, like *jeans*` | Do not mix it up with *J*. |
-| {stack}`J \| J, like *jay*` | It starts with *j*, and it ends like *day*. |
-| {stack}`R \| R, like *are*` | |
+| {stack}`A \| A, like day` | Not like *ah*. |
+| {stack}`E \| E, like see` | Not like *egg*. |
+| {stack}`I \| I, like eye` | Not like *it*. |
+| {stack}`G \| G, like jeans` | Do not mix it up with *J*. |
+| {stack}`J \| J, like jay` | It starts with *j*, and it ends like *day*. |
+| {stack}`R \| R, like are` | In most British accents, no *r* sound at the end. |
 | {stack}`H \| aitch` | It starts with *ai*, not with *h*. |
 | {stack}`W \| double-u` | Two *u* letters. |
-| {stack}`Y \| why` | |
+| {stack}`Y \| why` | Sounds like the question word *why*. |
 | {stack}`Z \| zed` | British English. American English says *zee*. |
 | {stack}`Q \| queue` | Sounds like the word for a line of people. |
 
-Four sets are easy to mix up: *A*, *E* and *I*, then *G* and *J*, then *B*, *P* and *V*, then *M* and *N*. Say them slowly and ask *Is that M or N?* when you are not sure.
+Four sets are easy to mix up: *A*, *E* and *I*, then *G* and *J*, then *B*, *P* and *V*, then *M* and *N*. Ask *Is that M or N?* to check.
 
 :::{audio-examples}
 :track: a1/how-to/spell-names-and-words-aloud
@@ -101,7 +101,7 @@ Sorry, is that G or J?
 
 ## Spelling a name
 
-*How do you spell that?* and *Can you spell that, please?* are the usual questions. When you spell, say each letter. Say *double L* for two of the same letter, such as in *Campbell*. Say *capital letter* for a big letter and *small letter* for a little one.
+A name goes letter by letter. Two of the same letter in a row are *double*, as in *Campbell*.
 
 | Phrase | Notes |
 |---|---|
@@ -144,8 +144,8 @@ Okafor is O-K-A-F-O-R.
 Is that with a K or a C?
 : Is the letter K or C?
 
-Yes, with a K.
-: Yes, it is K.
+With a K.
+: It is K.
 
 Can you spell that, please?
 : Please say the letters.
@@ -177,7 +177,7 @@ Thank you.
 
 ## Email addresses
 
-To say an email address, you need a few symbol words. Say *at* for @ and *dot* for the point. Say *all one word* when a name has no space. Say *all small letters* when there are no capital letters. Use *dash* for -.
+To say an email address, use a few short words for its symbols.
 
 | Phrase | Notes |
 |---|---|
@@ -237,6 +237,7 @@ Is that all one word?
 :::{admonition} Key points
 :class: note
 
+- To spell your name in English, say each letter slowly.
 - Each letter has a name. Learn the hard ones: *A*, *E*, *I*, *G*, *J*, *H*, *W*, *Z*.
 - Ask *How do you spell that?* or *Can you spell that, please?*
 - Say *double L* for two letters the same.
