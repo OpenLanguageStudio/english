@@ -15,13 +15,13 @@ myst:
 (a1-how-to-give-your-personal-details)=
 # Give your personal details
 
-You give personal details in English at a GP surgery, a college or a new job. Staff ask short questions, and you give short answers.
+People give personal details in English at a GP surgery, a college or a new job. Staff ask short questions, and short answers are enough.
 
-Then you fill in a form with the same details. For your own name and home, see [introduce yourself](#a1-how-to-introducing-yourself).
+People often fill in a form with the same details. [Introduce yourself](#a1-how-to-introducing-yourself) covers name and home in a first chat.
 
 ## Desk questions
 
-Staff use the same questions every time. A {term}`short answer` is fine. *Surname* means your family name. *First name* is the name you use every day. For the question words, see [questions](#a1-grammar-sentences-questions).
+Staff use the same questions every time. A {term}`short answer` is fine. *Surname* means family name. *First name* is the everyday name, such as *Andrei*. Most of these [questions](#a1-grammar-sentences-questions) start with *What's your …?*
 
 | Phrase | Notes |
 |---|---|
@@ -88,7 +88,7 @@ Can you wait here, please?
 
 ## Giving answers
 
-Say *It's …* or only the detail. Use *I'm* for your age: *I'm 30*. Say a spelling, a postcode and a phone number slowly. For spelling, see [spell names and words aloud](#a1-how-to-spell-names-and-words-aloud). For phone numbers, see [phone numbers](#a1-how-to-count-and-give-numbers-phone).
+Say *It's …* or only the detail. Say a spelling, a postcode and a phone number slowly. [Spell names and words aloud](#a1-how-to-spell-names-and-words-aloud) has the letter names. [Phone numbers](#a1-how-to-count-and-give-numbers-phone) go digit by digit.
 
 | Phrase | Notes |
 |---|---|
@@ -163,7 +163,7 @@ Thank you very much.
 (a1-how-to-give-your-personal-details-forms)=
 ## Filling in a form
 
-A form asks for the same details in writing. *BLOCK CAPITALS* means big letters, like [capital letters](#a1-grammar-sentences-word-order-capital-letters). A British date goes day, month, year. See [dates](#a1-how-to-tell-the-time-and-day-dates). So *05/03/1990* is 5 March.
+A form asks for the same details in writing. *BLOCK CAPITALS* means big letters, like [capital letters](#a1-grammar-sentences-word-order-capital-letters). [Dates](#a1-how-to-tell-the-time-and-day-dates) on a British form go day, month, year. So *05/03/1990* is 5 March.
 
 | Phrase | Notes |
 |---|---|
@@ -196,7 +196,7 @@ In block capitals, please.
 Your first name goes here.
 : Write your first name here.
 
-Is that your title? Mr, Mrs or Ms?
+What's your title? Mr, Mrs or Ms?
 : Which title do you use? Mr, Mrs or Ms?
 
 What's your date of birth? Day, month, year.
@@ -211,7 +211,7 @@ Is this your phone number?
 Do you have an email address?
 : Do you have an email address?
 
-Is that all right?
+Is that right?
 : Is that correct?
 
 Please sign here.
