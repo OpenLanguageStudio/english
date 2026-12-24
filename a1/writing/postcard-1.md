@@ -4,7 +4,7 @@ tags: [postcard, holidays, informal]
 myst:
   html_meta:
     description: "A1 writing: a postcard from a trip. Say where you are, the weather and what you're doing now, and finish with Wish you were here!"
-    keywords: "postcard from a trip, greetings from, the weather is, right now we're, wish you were here, holiday postcard"
+    keywords: "postcard from a trip, greetings from, the weather is, right now we're, wish you were here"
     "property=og:title": "Postcard from a trip"
     "property=og:description": "A1 writing: a postcard from a trip. Say where you are, the weather and what you're doing now, and finish with Wish you were here!"
     "property=og:type": "article"
@@ -15,7 +15,7 @@ myst:
 
 A postcard from a trip is very short. It says where you are and what you are doing now.
 
-A postcard has only a few lines. Say where you are, the [weather](#a1-how-to-talk-about-the-weather) and what you are doing now. The {term}`present continuous` says what is happening now: learn more in the [present continuous](#a1-grammar-verbs-present-continuous) article. *Wish you were here!* is a fixed line, so learn it as it is. The greeting and the goodbye are the same as in an [email to a friend](#a1-writing-email-informal-1). For more words about trips, see [holidays](#a1-topics-holidays-1). This is a holiday postcard, but a weekend trip works too.
+A postcard has only a few lines. Say where you are, the [weather](#a1-how-to-talk-about-the-weather) and what you are doing now. The {term}`present continuous` says what is happening now. Learn more on the [present continuous](#a1-grammar-verbs-present-continuous) page. *Wish you were here!* is a fixed line, so learn it as it is. The greeting and the goodbye are the same as in an [email to a friend](#a1-writing-email-informal-1). For more words about trips, see [holidays](#a1-topics-holidays-1).
 
 ## Building blocks
 
