@@ -15,7 +15,7 @@ myst:
 
 The verb *be* is the most common verb in English. It has three forms in the present: *am*, *is* and *are*.
 
-Every {term}`personal pronoun <personal pronoun>` takes one form. *I* takes *am*. *He*, *she* and *it* take *is*. *You*, *we* and *they* take *are*. In speech, people nearly always use the short form of *be*, the {term}`contraction`: *I'm*, *she's*, *we're*. A sentence always needs a {term}`verb`. So *be* is there even when it means nothing more than "this is how it is".
+Every {term}`personal pronoun <personal pronoun>` takes one form. In speech, people nearly always use the short form of *be*, the {term}`contraction`: *I'm*, *she's*, *we're*.
 
 :::{ol-examples}
 :presenters: emily
@@ -35,7 +35,7 @@ My brother and I {verb}`are` in London.
 |---|---|---|
 | I | I am | I'm |
 | you | you are | you're |
-| he/she/it | she is | she's |
+| he/she/it | he/she/it is | he's/she's/it's |
 | we | we are | we're |
 | you | you are | you're |
 | they | they are | they're |
@@ -239,7 +239,7 @@ We're not late.
 
 ## Age, jobs & feelings with *be*
 
-*Be* says who someone is, what job they do and where they are. It also says how someone feels. English uses *be* for age, and for hungry, thirsty and cold. So you say *I'm sixteen*, not *I have sixteen*. To tell people about yourself, see [introduce yourself](#a1-how-to-introducing-yourself). To talk about feelings, see [say how you feel](#a1-how-to-say-how-you-feel).
+*Be* says who someone is, what job they do and where they are. It also says how someone feels. English uses *be* for age, and for hungry, thirsty and cold. For more, see [introduce yourself](#a1-how-to-introducing-yourself) and [say how you feel](#a1-how-to-say-how-you-feel).
 
 :::{ol-examples}
 :presenters: meera
@@ -256,7 +256,7 @@ We're not late.
 :::{admonition} Common mistakes
 :class: caution
 
-- Leaving out *be*: *\*She very tall.* → She **is** very tall. (Every English sentence needs a verb.)
+- Leaving out *be*: *\*She very tall.* → She **is** very tall. (Every English sentence needs a {term}`verb`.)
 - Age with *have*: *\*I have 25 years.* → I **am** 25. (English says age with *be*.)
 :::
 
