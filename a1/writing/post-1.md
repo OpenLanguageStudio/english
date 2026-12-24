@@ -4,7 +4,7 @@ tags: [social media, free time, informal]
 myst:
   html_meta:
     description: "A1 writing: a social media post with a photo. Say where you are and what you love, and answer comments with Thanks! and Come with us!"
-    keywords: "english, a1, writing, social media post, post with a photo, comments, i love, come with us, next time"
+    keywords: "social media post, post with a photo, comments, i love, come with us, next time"
     "property=og:title": "Social media post"
     "property=og:description": "A1 writing: a social media post with a photo. Say where you are and what you love, and answer comments with Thanks! and Come with us!"
     "property=og:type": "article"
@@ -15,7 +15,7 @@ myst:
 
 A social media post is a short message with a photo. You say where you are and what you love, and friends answer in the comments.
 
-A post with a photo says where you are and what you are doing now. Friends write comments, and you answer them. Everything is short. Use the [present continuous](#a1-grammar-verbs-present-continuous) for now: *We're skating.* You can say what you like with *I love …!* ([Likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes) has more.)
+A post with a photo says where you are and what you are doing now. Friends write comments, and you answer them. Everything is short. Use the [present continuous](#a1-grammar-verbs-present-continuous) for now: *We're skating.* You can say what you like with *I love …!* The page on [likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes) gives more ways.
 
 ## Building blocks
 
@@ -24,7 +24,7 @@ A post with a photo says where you are and what you are doing now. Friends write
 | {stack}`I'm at … with … . \| I am at … with … .` | the place and the people |
 | {stack}`We're …ing. \| We are …ing.` | what you do now: *We're skating.* |
 | {stack}`I love … ! \| I like … very much!` | one thing you like |
-| {stack}`Come with us next time! \| Please come with us the next time.` | the reply to a friend |
+| {stack}`Come with us next time! \| Please come with us next time.` | the reply to a friend |
 | {stack}`Thanks! \| Thank you!` | the reply to a nice comment |
 
 ## Example: Saturday on the South Bank
@@ -53,12 +53,12 @@ Great photo, Jordan! I'm at football now. See you later?
 : Great photo, Jordan! I am at football now. Are we meeting later?
 
 ben:
-Wow, nice! I'm at home with my sketchbook today. I'm not skating!
-: Wow, nice! I am at home with my sketchbook today. I am not skating!
+Wow, nice! I'm at home today with my pens and paper. I'm drawing, not skating!
+: Wow, nice! I am at home today with my pens and paper. I am drawing, not skating!
 
 jordan:
 Thanks, Tom! Yes, see you at 7 at the café. Thanks, Ben! Next time, come with us!
-: Thank you, Tom! Yes, I will see you at 7 at the café. Thank you, Ben! The next time, please come with us!
+: Thank you, Tom! Yes, I will see you at 7 at the café. Thank you, Ben! Please come with us next time!
 :::
 
 ## Summary
