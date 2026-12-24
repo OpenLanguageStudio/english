@@ -33,7 +33,7 @@ myst:
 | {stack}`a road \| a long way for cars` | roads |
 | {stack}`a square \| an open place in a town` | squares |
 | {stack}`a corner \| the place where two streets meet` | corners |
-| {stack}`traffic lights \| red, amber and green lights for cars` | ³ |
+| {stack}`traffic lights \| red and green lights for cars and people` | ³ |
 | {stack}`a building \| a house, a shop or an office` | buildings |
 
 ¹ American English: main street.
@@ -133,14 +133,14 @@ The food is very good.
 I know a nice pub near the market.
 : I know a nice pub near the market.
 
-A pub is not for children.
-: A pub is not for children.
+My friends and I meet in the pub on Friday.
+: My friends and I meet in the pub on Friday.
 
-My café is small.
-: My café is small.
+Our café is small.
+: Our café is small.
 
-There are four tables in my café.
-: There are four tables in my café.
+There are four tables in our café.
+: There are four tables in our café.
 
 Do you like cafés?
 : Do you like cafés?
@@ -157,8 +157,8 @@ I find a new café every month.
 Can you find a good restaurant here?
 : Can you find a good restaurant here?
 
-I'm finding a place for lunch now.
-: I am finding a place for lunch now.
+I'm looking for a place for lunch now.
+: I am looking for a place for lunch now.
 
 On Sunday I go to the park.
 : On Sunday I go to the park.
@@ -172,8 +172,8 @@ There are ducks in the park.
 I sit in the park with a coffee.
 : I sit in the park with a coffee.
 
-She walks in the park every day.
-: She walks in the park every day.
+My nan walks in the park every day.
+: My nan walks in the park every day.
 
 Where does she cross the road?
 : Where does she cross the road?
@@ -223,20 +223,26 @@ Tourists take photos on the bridge.
 A tourist is taking a photo of me.
 : A tourist is taking a photo of me.
 
+Tourists love the museums in London.
+: Tourists love the museums in London.
+
+Many museums in London are free.
+: Many museums in London are free.
+
 I turn here and I walk to the river.
 : I turn here and I walk to the river.
 
-My friend turns in the street now.
-: My friend turns in the street now.
+My friend always turns at the bank.
+: My friend always turns at the bank.
 
 He's turning into a small road.
 : He is turning into a small road.
 
-London is a big town.
-: London is a big town.
+London is a big city.
+: London is a big city.
 
-There are many buildings in the town.
-: There are many buildings in the town.
+There are many buildings in London.
+: There are many buildings in London.
 
 Brixton is my home.
 : Brixton is my home.
