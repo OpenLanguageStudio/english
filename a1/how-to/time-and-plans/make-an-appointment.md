@@ -36,11 +36,11 @@ Use *at* with a time and *on* with a day. These are [prepositions of time](#a1-g
 
 :::{ol-examples}
 :presenters: sam
-Can I come on Tuesday at ten?
-: Is Tuesday at 10.00 possible?
+What day is good for you?
+: Which day is OK for you?
 
-Ten thirty is fine.
-: Ten thirty is OK for me.
+Friday is fine.
+: Friday is OK for me.
 :::
 
 :::{audio-examples}

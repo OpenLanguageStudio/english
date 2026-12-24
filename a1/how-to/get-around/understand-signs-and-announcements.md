@@ -39,8 +39,8 @@ Signs are short. Many are one word: *Push*, *Pull*, *Open*, *Closed*. Others use
 
 :::{ol-examples}
 :presenters: tom
-No entry.
-: Do not go in.
+What does that sign say?
+: What is written on that sign?
 
 Please do not touch.
 : Please, you must not touch.

@@ -37,8 +37,8 @@ Ask the driver or a person at the stop. Start with *Excuse me*. *Does this bus g
 Excuse me, does this bus go to Lewisham?
 : Excuse me, does this bus stop at Lewisham?
 
-Where do I change?
-: Where do I get off and take another train?
+How many stops to Oxford Circus?
+: How many stops is it to Oxford Circus?
 :::
 
 :::{audio-examples}

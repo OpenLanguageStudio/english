@@ -35,8 +35,8 @@ Two more fixed phrases help: *I grew up in …* means a childhood there. *I came
 
 :::{ol-examples}
 :presenters: anna
-I was born in Kraków.
-: I was born in Kraków.
+I was born in Poland. And you?
+: I was born in Poland. What about you?
 
 I came to London in nineteen ninety-three.
 : I arrived in London in the year 1993.

@@ -36,8 +36,8 @@ A job takes *a* or *an*, as in [articles](#a1-grammar-articles). Use *an* before
 
 :::{ol-examples}
 :presenters: emeka
-I'm a pharmacist.
-: I work as a pharmacist.
+I work for myself.
+: I have my own business.
 
 I work in a pharmacy.
 : My workplace is a pharmacy.

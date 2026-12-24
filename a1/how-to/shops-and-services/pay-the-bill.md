@@ -39,8 +39,8 @@ With *Can we pay separately?*, each person pays alone. With *Can we pay together
 Can we have the check, please?
 : Can we have the bill, please? (American English)
 
-Could we have the bill, please?
-: Can we have the bill, please?
+Sorry, the bill, please.
+: Sorry, can we have the bill, please?
 :::
 
 :::{audio-examples}

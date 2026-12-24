@@ -34,8 +34,8 @@ Weather sentences start with *it*. For rain and snow, the [present continuous](#
 
 :::{ol-examples}
 :presenters: anna
-It's raining.
-: It is raining.
+Look, it's snowing!
+: Look, snow is falling!
 
 It's cold in winter.
 : In winter the weather is cold.

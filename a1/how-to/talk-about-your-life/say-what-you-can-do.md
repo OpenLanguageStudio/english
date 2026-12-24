@@ -35,8 +35,8 @@ To say what you can do in English, use *can* and an action word. *Can't* says a 
 I can speak Malayalam quite well.
 : I can speak Malayalam well enough.
 
-I can't drive.
-: I cannot drive.
+I can ride a bike.
+: I can ride a bike.
 :::
 
 :::{audio-examples}

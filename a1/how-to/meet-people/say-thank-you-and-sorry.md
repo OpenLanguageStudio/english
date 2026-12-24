@@ -102,11 +102,11 @@ Many British people say *sorry* very often, even for small things. They say it w
 
 :::{ol-examples}
 :presenters: meera
-Sorry I'm late.
-: I am sorry that I am late.
+I'm really sorry. That's my bag.
+: I am very sorry. That is my bag.
 
-That's OK.
-: It is fine.
+That's OK. Don't worry.
+: It is fine. Do not worry.
 :::
 
 :::{audio-examples}
