@@ -20,4 +20,5 @@ sentences/questions
 sentences/there-is-there-are
 sentences/word-order
 sentences/imperative
+verbs/verb-patterns
 ```
