@@ -5,7 +5,7 @@ tags: ["phone", "requests"]
 myst:
   html_meta:
     description: "How to make a phone call in English: Hello, it's …, Can I speak to …, please? and a short voicemail with This is … My number is …"
-    keywords: "make a phone call in english, answer the phone in english, can i speak to please, hello it's, leave a voicemail, phone english"
+    keywords: "make a phone call in english, answer the phone in english, can i speak to please, hello it's, leave a voicemail"
     "property=og:title": "Make a phone call"
     "property=og:description": "How to make a phone call in English: Hello, it's …, Can I speak to …, please? and a short voicemail with This is … My number is …"
     "property=og:type": "article"
@@ -18,7 +18,9 @@ You can make a phone call in English with a few short phrases. Say who you are, 
 
 ## Starting a call
 
-On the phone, English says *It's …*, not *I am …*. Start with *Hello, it's …* for a formal call. Use *Hi, it's … here* with a friend. Then ask for the person with *Can I speak to …, please?* To answer the phone in English, say *Speaking.* if you are the person. The question uses the [modal verb *can*](#a1-grammar-verbs-modal-verbs-can).
+On the phone, people say who they are with *It's …*. Start with *Hello, it's …* for a formal call. Use *Hi, it's … here* with a friend.
+
+Then ask for the person with *Can I speak to …, please?* The question uses the [modal verb *can*](#a1-grammar-verbs-modal-verbs-can). To answer the phone in English as that person, say *Speaking.*
 
 | Phrase | Notes |
 |---|---|
@@ -27,19 +29,7 @@ On the phone, English says *It's …*, not *I am …*. Start with *Hello, it's �
 | {stack}`Can I speak to …, please? \| Is … there, please?` | the polite way to ask for someone |
 | {stack}`Speaking. \| I am the person you want.` | the answer when you are the person |
 | {stack}`Just a moment, please. \| Please wait a little.` | you hear it before someone comes to the phone |
-| {stack}`Sorry, wrong number. \| You have the wrong phone number.` | when you called the wrong person, or someone did |
-
-:::{ol-examples}
-:presenters: emily
-Hello, it's Emily Clarke from the magazine.
-: Hello, this is Emily Clarke. I work at the magazine.
-
-Can I speak to Mr Okafor, please?
-: Is Mr Okafor there, please?
-
-Speaking.
-: I am the person you want.
-:::
+| {stack}`Sorry, wrong number. \| You have the wrong phone number.` | for a call to the wrong person |
 
 :::{culture-note}
 Many people in Britain send a text before they call. A call at work often starts with the name of the company. Phone habits change, so a short text first is a safe choice.
@@ -101,13 +91,21 @@ Thanks. Bye.
 
 ## Leaving a message
 
-You can leave a voicemail in a few words. Say *This is …* and your name. Then say *My number is …* and the number slowly, in small groups. The page on [counting and giving numbers](#a1-how-to-count-and-give-numbers-phone) shows how. If you do not understand, see [saying you don't understand](#a1-how-to-say-you-dont-understand). To ask for a time, see [making an appointment](#a1-how-to-make-an-appointment).
+You can leave a voicemail in a few words. Say *This is …* and your name. Then say *My number is …*.
+
+Say the number slowly, in small groups. The page on [counting and giving numbers](#a1-how-to-count-and-give-numbers-phone) shows how.
 
 | Phrase | Notes |
 |---|---|
 | {stack}`This is … My number is … \| My name is … My phone number is …` | the voicemail opening; say the number slowly |
 | {stack}`Can you call me back, please? \| Please phone me again.` | a fixed phrase, useful at the end of a message |
 | {stack}`Thanks. Bye. \| Thank you. Goodbye.` | a short, friendly end |
+
+:::{ol-examples}
+:presenters: sam
+This is Sam Hall. My number is 07700 900 123.
+: My name is Sam Hall. My phone number is zero seven seven zero zero, nine zero zero, one two three.
+:::
 
 :::{audio-examples}
 :track: a1/how-to/make-a-phone-call-message
@@ -141,8 +139,8 @@ Sorry, can you say that again, please?
 This is Sam Hall. My number is 07700 900 123.
 : My name is Sam Hall. My phone number is zero seven seven zero zero, nine zero zero, one two three.
 
-My number is 07700 900 456.
-: My phone number is zero seven seven zero zero, nine zero zero, four five six.
+It's about the kitchen lights.
+: I am calling about the kitchen lights.
 
 Can you call me back, please?
 : Please phone me again.
@@ -163,12 +161,14 @@ Thanks. Bye.
 - Ask for someone with *Can I speak to …, please?*
 - Answer with *Speaking.* when you are the person.
 - In a voicemail, say your name and your number slowly.
+- When you don't understand, use the phrases on [Say you don't understand](#a1-how-to-say-you-dont-understand).
+- To agree a day and a time, [make an appointment](#a1-how-to-make-an-appointment).
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- Starting with *I am …*: on the phone English says who is calling with *It's …*. Say **Hello, it's Emily**, not *\*Hello, I am Emily.*
+- Starting with *I am …* when the other person knows you: on the phone, say who is calling with *It's …*. Say **Hi, Mum, it's Emily**, not *\*Hi, Mum, I am Emily.*
 :::
 
 ## Related articles
