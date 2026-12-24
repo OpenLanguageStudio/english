@@ -15,13 +15,13 @@ myst:
 (a1-how-to-see-a-doctor)=
 # See a doctor
 
-At the doctor's, you say what is wrong and the doctor asks questions. You can see a doctor in English with a few short phrases.
+At the doctor's, the patient says what is wrong and the doctor asks questions. A few short phrases help to see a doctor in English.
 
-First you [make an appointment](#a1-how-to-make-an-appointment). At the desk, you [give your personal details](#a1-how-to-give-your-personal-details), like your name and date of birth.
+First [make an appointment](#a1-how-to-make-an-appointment). At the desk, [give personal details](#a1-how-to-give-your-personal-details), like a name and date of birth.
 
 ## Saying what is wrong
 
-Say *I've got …* for an illness or a pain. It uses [*have got*](#a1-grammar-verbs-have-and-have-got). Say *My … hurts* for a part of your body. Words like *tired* or *sad* are on [Say how you feel](#a1-how-to-say-how-you-feel).
+Say *I've got …* for an illness or a pain. It uses [*have got*](#a1-grammar-verbs-have-and-have-got). Say *My … hurts* for a part of the body. Words like *tired* or *sad* are on [Say how you feel](#a1-how-to-say-how-you-feel).
 
 To say how long, learn one fixed phrase: *I've had it for …* or *I've had it since …*.
 
@@ -104,7 +104,7 @@ Thank you, doctor.
 
 ## Doctor's questions
 
-The doctor asks short questions. *How long have you had it?* is a hard question. You do not say it. Answer with the fixed phrase from above.
+The doctor asks short questions. *How long have you had it?* is a hard question. Do not say it. Answer with the fixed phrase from above.
 
 The doctor also gives simple advice with the [imperative](#a1-grammar-sentences-imperative).
 

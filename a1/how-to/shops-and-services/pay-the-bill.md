@@ -15,9 +15,9 @@ myst:
 (a1-how-to-pay-the-bill)=
 # Pay the bill
 
-You can ask for the bill in English with one short question. Then you say how you want to pay.
+Ask for the bill in English with one short question. Then say how to pay.
 
-These phrases help you pay the bill in English at a café or a restaurant. First you [order food and drink](#a1-how-to-ordering-food-and-drink).
+These phrases pay the bill in English at a café or a restaurant. First [order food and drink](#a1-how-to-ordering-food-and-drink).
 
 ## Asking for the bill
 
@@ -96,7 +96,7 @@ Thank you very much.
 
 ## Tips and service
 
-Here *service* means a tip on the bill. Ask *Is service included?* before you pay. No service on the bill? Then leave a tip in a restaurant.
+Here *service* means a tip on the bill. Ask *Is service included?* before paying. No service on the bill? Then leave a tip in a restaurant.
 
 | Phrase | Notes |
 |---|---|
@@ -155,7 +155,7 @@ Have a nice day.
 
 ## Staff questions
 
-Staff ask how you want to pay. Answer with *Card, please.* or *Cash, please.* The staff say the price aloud: *That's twelve pounds fifty.* Learn more about prices in [Shop and pay](#a1-how-to-shop-and-pay).
+Staff ask about the way to pay. Answer with *Card, please.* or *Cash, please.* The staff say the price aloud: *That's twelve pounds fifty.* Learn more about prices in [Shop and pay](#a1-how-to-shop-and-pay).
 
 | Phrase | Notes |
 |---|---|

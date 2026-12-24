@@ -36,7 +36,7 @@ A drink or a dish takes [*a*, *an*](#a1-grammar-articles) or a number.
 *I want a coffee* sounds rude when you order. Say *Could I have a coffee, please?*
 :::
 
-You [pay the bill](#a1-how-to-pay-the-bill) at the end.
+The last step is to [pay the bill](#a1-how-to-pay-the-bill).
 
 :::{audio-examples}
 :track: a1/how-to/ordering-food-and-drink
@@ -103,7 +103,7 @@ Thank you very much.
 
 ## Asking about the food
 
-Ask what a dish is before you order. Does a food make you ill? Then say *I'm allergic to …*.
+Ask what a dish is before ordering. Is a food a problem? Then say *I'm allergic to …*.
 
 | Phrase | Notes |
 |---|---|
@@ -160,9 +160,9 @@ Thank you.
 
 ## Staff questions
 
-Staff ask short questions. You can answer with a few words. *Yes, please* and *No, thanks* are enough.
+Staff ask short questions. A few words are enough to answer. *Yes, please* and *No, thanks* are enough.
 
-*Would you like …?* is a polite way to ask *Do you want …?* Staff say it. You answer it.
+*Would you like …?* is a polite way to ask *Do you want …?* Staff say it. Customers answer it.
 
 | Phrase | Notes |
 |---|---|

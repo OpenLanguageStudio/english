@@ -19,7 +19,7 @@ Shops, surgeries and offices open and close at set times. Ask about opening time
 
 ## Asking about opening times
 
-Use *What time …?* for a time. Use *Are you open …?* for a day. You can ask *Are you open on Sunday?* in a shop, a café or an office.
+Use *What time …?* for a time. Use *Are you open …?* for a day. Ask *Are you open on Sunday?* in a shop, a café or an office.
 
 | Phrase | Notes |
 |---|---|

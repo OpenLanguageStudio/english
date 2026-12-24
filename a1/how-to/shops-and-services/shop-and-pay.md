@@ -15,11 +15,11 @@ myst:
 (a1-how-to-shop-and-pay)=
 # Shop and pay
 
-Shopping in English needs three things. You find what you want, you ask the price, and you pay.
+Shopping in English needs three things. Find the thing, ask the price, and pay.
 
 ## Finding things
 
-Say what you want with *I'm looking for …*. Staff often ask *Can I help you?* Only want to look? Then say *I'm just looking, thanks.*
+Name a thing with *I'm looking for …*. Staff often ask *Can I help you?* Only want to look? Then say *I'm just looking, thanks.*
 
 | Phrase | Notes |
 |---|---|
@@ -166,9 +166,9 @@ Thank you.
 
 ## Paying at the till
 
-The *till* is where you pay. You can pay by card or cash. Say *I'll take it* when you decide to buy. Learn it as one phrase.
+The *till* is the place to pay. Pay by card or cash. Say *I'll take it* to decide to buy. Learn it as one phrase.
 
-*Cash* means notes and coins. *Contactless* means you tap your card on the machine.
+*Cash* means notes and coins. *Contactless* means a tap of the card on the machine.
 
 | Phrase | Notes |
 |---|---|
