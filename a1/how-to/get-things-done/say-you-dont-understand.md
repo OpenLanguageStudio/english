@@ -148,7 +148,7 @@ Thank you. Now I know the word.
 
 ## Checking and correcting
 
-Say back what you heard. Start with *So, …?* or ask *Is that right?* You can also repeat the key word with your voice going up, such as *Ten o'clock?* If it is wrong, say *No, I said …*
+Say back what you heard. Start with *So, …?* or ask *Is that right?* You can also repeat the key word with your voice going up, such as *Ten o'clock?* To correct someone, say *No, I said …*
 
 | Phrase | Notes |
 |---|---|
@@ -163,8 +163,8 @@ Say back what you heard. Start with *So, …?* or ask *Is that right?* You can a
 So, ten o'clock on Thursday?
 : Do you mean ten o'clock on Thursday?
 
-No, I said Thursday.
-: No, the day is Thursday.
+No, I said fifteen, not fifty.
+: No, the number is fifteen. It is not fifty.
 :::
 
 :::{audio-examples}
@@ -220,7 +220,7 @@ Thank you. I understand now.
 - Say *Sorry?* or *Pardon?* with your voice going up to ask for a repeat.
 - When in doubt, add *please*: *Can you say that again, please?*
 - Ask *What does … mean?* for a word you do not know. The page on [learning English](#a1-how-to-talk-about-learning-english) has more.
-- On the phone, *Can you speak slowly, please?* helps a lot. See [making a phone call](#a1-how-to-make-a-phone-call).
+- *Can you speak slowly, please?* helps a lot when you [make a phone call](#a1-how-to-make-a-phone-call).
 :::
 
 :::{admonition} Common mistakes
