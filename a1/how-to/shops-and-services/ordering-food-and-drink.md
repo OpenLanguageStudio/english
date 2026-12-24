@@ -1,104 +1,224 @@
 ---
+target-title: "Ordering food and drink"
+skills: ["a1-shops-and-services"]
+tags: ["ordering food", "politeness", "drink"]
 myst:
   html_meta:
-    description: "A1 concept: ordering food and drink in English. Order in a café or pub, ask for the menu and the bill, and pay with can I have and I'd like."
-    keywords: "english, a1, how to, ordering food, ordering in english, can i have, i'd like, the bill please, cafe english"
+    description: "How to order food and drink in English: say Could I have …, please? or I'd like …, please, ask about the food and answer What can I get you?"
+    keywords: "order food in english, order a coffee in english, could i have, i'd like, what can i get you, eat in or take away, i'm allergic to"
     "property=og:title": "Order food and drink"
-    "property=og:description": "A1 concept: ordering food and drink in English. Order in a café or pub, ask for the menu and the bill, and pay with can I have and I'd like."
+    "property=og:description": "How to order food and drink in English: say Could I have …, please? or I'd like …, please, ask about the food and answer What can I get you?"
     "property=og:type": "article"
     author: "Open Language - English"
 ---
+
 (a1-how-to-ordering-food-and-drink)=
 # Order food and drink
 
-Order food and drink in English runs on two polite openers: *Can I have …?* and *I'd like …*. With *please* and *thank you*, they cover a café, a pub and a restaurant from the first order to the bill.
+To order food and drink in English, use a polite opener. Say *Could I have …?* or *I'd like …* and add *please*. These phrases help you order a coffee in English or order food in English at any counter.
 
-A café visit follows a short, predictable script. The staff ask *What can I get you?*, the order follows, and the bill or the payment closes it. *I'd like* is the short form of *I would like*, a softer way of saying *I want*. *I want* sounds rude when ordering, so English avoids it here. A drink or a dish takes *a*, *an* or a number in front: *a coffee*, *two teas*.
+## Giving the order
 
-## When to use it
+*Could I have …?* and *Can I have …?* both work in a café. *I'd like …* is the short form of *I would like*. It uses the [modal verb *would like*](#a1-grammar-verbs-modal-verbs-would-like).
 
-- Ordering at the counter of a café or a pub
-- Ordering at the table in a restaurant
-- Asking for the menu, for water or for the bill
-- Paying by card or in cash
-
-## Key phrases
-
-### Ordering
+A drink or a dish takes *a*, *an* or a number. See [*a*, *an* and *the*](#a1-grammar-articles).
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Can I have a coffee, please? \| I would like a coffee, please.` | the most common order |
-| {stack}`I'd like a cheese sandwich, please. \| I would like a cheese sandwich, please.` | a little more formal |
-| {stack}`A tea, please. \| I would like a tea, please.` | short and fine at a counter |
-| {stack}`Could I see the menu, please? \| Please give me the menu.` | |
+| {stack}`Could I have a coffee, please? \| I would like a coffee, please.` | the politest way to ask |
+| {stack}`Can I have a tea, please? \| I would like a tea, please.` | very common and friendly |
+| {stack}`I'd like a cheese sandwich, please. \| I would like a cheese sandwich, please.` | polite and clear |
+| {stack}`A coffee, please. \| I would like a coffee, please.` | short, fine at a counter |
+| {stack}`I'll have the soup, please. \| I choose the soup, please.` | use it when you decide; learn it as one phrase |
+| {stack}`Could I see the menu, please? \| Please show me the menu.` | the menu is the list of food |
 
-### Questions from the staff
-
-| Phrase | Notes |
-|---|---|
-| {stack}`What can I get you? \| What would you like?` | the usual opening |
-| {stack}`Anything else? \| Would you like anything more?` | *No, that's all, thanks.* |
-| {stack}`Eat in or take away? \| Do you want to eat here or take it with you?` | American English: *for here or to go* |
-
-### Paying
-
-| Phrase | Notes |
-|---|---|
-| {stack}`Can I have the bill, please? \| I would like to pay now, please.` | American English: *the check* |
-| {stack}`Can I pay by card? \| Can I pay by card?` | |
-| {stack}`How much is it? \| What is the price?` | |
-
-## Answering the staff
-
-The staff's questions need only short answers. *Yes, please* and *No, thanks* do most of the work, and a size or a choice can stand alone.
-
-:::{ol-examples}
-:presenters: amelia
-Anything else? No, that's all, thanks.
-: Would you like anything more? No, I do not want anything more, thank you.
-
-Small or large? Large, please.
-: Do you want a small one or a large one? A large one, please.
-
-Eat in or take away? Take away, please.
-: Do you want to eat here or take it with you? I want to take it with me, please.
+:::{important}
+*I want a coffee* sounds rude when you order. Say *Could I have a coffee, please?*
 :::
 
-## Culture note
-
-In a British pub, nobody comes to the table: drinks are ordered and paid for at the bar. Many cafés work the same way. In a restaurant, a tip of about ten percent is usual unless the bill already includes a service charge. *Cheers* means thank you as well as a toast.
+You pay at the end. See [Pay the bill](#a1-how-to-pay-the-bill).
 
 :::{audio-examples}
 :track: a1/how-to/ordering-food-and-drink
-:presenters: amelia
+:mode: examples
+:presenters: sam
 :title: Order food and drink
 :title-en: Order food and drink
-:tags: ordering food, drink
+:tags: ordering food, politeness, drink
 
-What can I get you?
-: What would you like?
+Could I see the menu, please?
+: Please show me the menu.
 
-Can I have a coffee, please?
+Could I have a coffee, please?
 : I would like a coffee, please.
 
-A tea with milk, please.
-: I would like a tea with milk, please.
+Can I have a tea, please?
+: I would like a tea, please.
 
 I'd like a cheese sandwich, please.
 : I would like a cheese sandwich, please.
 
+A coffee, please.
+: I would like a coffee, please.
+
+Two teas, please.
+: I would like two teas, please.
+
+I'll have the soup, please.
+: I choose the soup, please.
+
+Could I have a glass of water, please?
+: I would like a glass of water, please.
+
+I'd like an orange juice, please.
+: I would like an orange juice, please.
+
+An apple juice, please.
+: I would like an apple juice, please.
+
+Can I have a slice of cake, please?
+: I would like a slice of cake, please.
+
+Could we have two coffees, please?
+: We would like two coffees, please.
+
+I'll have a tea with milk, please.
+: I choose a tea with milk, please.
+
+Can I have a latte, please?
+: I would like a latte, please.
+
+I'd like a toasted sandwich, please.
+: I would like a toasted sandwich, please.
+
+Could I have a small coffee, please?
+: I would like a small coffee, please.
+
+What's the soup today?
+: What soup do you have today?
+
+Thank you very much.
+: Thank you very much.
+:::
+
+## Asking about the food
+
+Ask what a dish is before you order. Say *I'm allergic to …* if a food makes you ill.
+
+| Phrase | Notes |
+|---|---|
+| {stack}`What's this? \| What is this dish?` | point at the menu |
+| {stack}`Is there milk in it? \| Does this dish have milk?` | use *Is there … in it?* with any food |
+| {stack}`Does it have nuts in it? \| Are there nuts in this dish?` | another way to ask the same |
+| {stack}`Is it vegetarian? \| Is there no meat in it?` | *vegetarian* means no meat or fish |
+| {stack}`I'm allergic to nuts. \| My body reacts badly to nuts.` | *allergic*: your body reacts badly to a food |
+
+:::{audio-examples}
+:track: a1/how-to/ordering-food-and-drink-food
+:mode: examples
+:presenters: meera
+:title: Asking about the food
+:title-en: Asking about the food
+:tags: ordering food, food, politeness
+
+What's this?
+: What is this dish?
+
+What's in the sandwich?
+: What food is in the sandwich?
+
+Is there milk in it?
+: Does this dish have milk?
+
+Is there cheese in it?
+: Does this dish have cheese?
+
+Does it have nuts in it?
+: Are there nuts in this dish?
+
+Is it vegetarian?
+: Is there no meat in it?
+
+Is the soup vegetarian?
+: Is there no meat in the soup?
+
+I'm allergic to nuts.
+: My body reacts badly to nuts.
+
+I'm allergic to milk.
+: My body reacts badly to milk.
+
 Could I see the menu, please?
-: Please give me the menu.
+: Please show me the menu.
 
-Two orange juices, please.
-: I would like two orange juices, please.
+I'll have the cheese sandwich, please.
+: I choose the cheese sandwich, please.
 
-Small or large?
-: Do you want a small one or a large one?
+Thank you.
+: Thank you.
+:::
+
+## Staff questions
+
+Staff ask short questions. You can answer with a few words. *Yes, please* and *No, thanks* are enough.
+
+*Would you like …?* is a polite way to ask *Do you want …?* You do not say it. You answer it.
+
+| Phrase | Notes |
+|---|---|
+| {stack}`What can I get you? \| What would you like?` | the usual first question; also *Are you ready to order?* |
+| {stack}`Anything else? \| Would you like anything more?` | answer *No, that's all, thanks.* |
+| {stack}`Eat in or take away? \| Do you want to eat here or take it with you?` | American English: *for here or to go* |
+| {stack}`Small, medium or large? \| Which size do you want?` | answer with one word: *Large, please.* |
+| {stack}`Would you like milk? \| Do you want milk?` | answer *Yes, please.* or *No, thanks.* |
+
+:::{ol-examples}
+:presenters: jordan
+Small, medium or large?
+: Which size do you want?
 
 Large, please.
 : A large one, please.
+
+Eat in or take away?
+: Do you want to eat here or take it with you?
+
+Take away, please.
+: I want to take it with me, please.
+:::
+
+:::{culture-note}
+In a British pub, nobody comes to your table. You order and pay at the bar. Many cafés work the same way: you order at the counter, then sit down.
+:::
+
+:::{audio-examples}
+:track: a1/how-to/ordering-food-and-drink-staff
+:mode: examples
+:presenters: jordan
+:title: Staff questions
+:title-en: Staff questions
+:tags: ordering food, drink, politeness
+
+What can I get you?
+: What would you like?
+
+Are you ready to order?
+: Do you know what you want?
+
+Small, medium or large?
+: Which size do you want?
+
+Large, please.
+: A large one, please.
+
+Would you like milk?
+: Do you want milk?
+
+Yes, please.
+: Yes, I would like that.
+
+No, thanks.
+: No, I do not want that.
 
 Eat in or take away?
 : Do you want to eat here or take it with you?
@@ -112,32 +232,17 @@ Anything else?
 No, that's all, thanks.
 : No, I do not want anything more, thank you.
 
-Can I have a glass of water, please?
-: I would like a glass of water, please.
+Would you like a cake with that?
+: Do you want a cake with your drink?
 
-I'd like the soup, please.
-: I would like the soup, please.
-
-How much is it?
-: What is the price?
-
-That's six pounds fifty.
-: The price is six pounds and fifty pence.
-
-Can I pay by card?
-: Can I pay by card?
-
-Can I have the bill, please?
-: I would like to pay now, please.
+Would you like sugar?
+: Do you want sugar?
 
 Here you are.
-: Take this, please. (when giving something)
+: Take this, please.
 
-Thank you very much.
-: Thank you very much.
-
-Cheers.
-: Thank you. (British, casual)
+Enjoy!
+: I hope you like it.
 :::
 
 ## Summary
@@ -145,24 +250,23 @@ Cheers.
 :::{admonition} Key points
 :class: note
 
-- Order with *Can I have …, please?* or *I'd like …, please.*
+- To order, say *Could I have …, please?* or *I'd like …, please.*
 - A drink or a dish takes *a*, *an* or a number: *a coffee*, *two teas*.
-- Answer the staff briefly: *Yes, please*, *No, thanks*, *Large, please*.
-- Close with *Can I have the bill, please?*
+- To ask about the food, use *Is there … in it?* or *Is it vegetarian?*
+- Answer staff with a few words: *Yes, please.* *No, thanks.* *Large, please.*
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*I want a coffee.* → **Can I have** a coffee, please? (*I want* sounds rude)
-- *\*Can I have coffee?* at a counter → Can I have **a** coffee? (one cup takes *a*)
-- *\*Can I have the bill?* with no *please* → Can I have the bill, **please**? (*please* is expected)
+- Using *I want* to order: it sounds rude. Say *Could I have a coffee, please?*
+- Leaving out *a* with one drink: one cup takes the [indefinite article](#a1-grammar-articles). Say *Can I have **a** coffee?*
 :::
 
 ## Related articles
 
 :::{related-articles}
-a1-how-to-greetings-and-farewells
-a1-grammar-articles
-a1-vocabulary-in-the-supermarket-1
+a1-how-to-say-thank-you-and-sorry
+a1-how-to-make-and-answer-requests
+a1-topics-food-and-drink-1
 :::
