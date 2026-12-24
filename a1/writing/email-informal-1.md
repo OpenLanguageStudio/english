@@ -1,68 +1,78 @@
 ---
+skills: [a1-talk-about-life]
+tags: [email, informal, home]
 myst:
   html_meta:
-    description: "A1 writing: an email to a friend. A casual English email with news about a new flat, and the informal frame to reuse for any topic."
-    keywords: "english, a1, writing, email, informal email, email to a friend, hi, love, see you soon"
-    "property=og:title": "An email to a friend"
-    "property=og:description": "A1 writing: an email to a friend. A casual English email with news about a new flat, and the informal frame to reuse for any topic."
+    description: "A1 writing: an email to a friend with news about life in a new city. Use hi, how are you, there's, write soon and best wishes."
+    keywords: "email to a friend, informal email, how are you, there's, write soon, best wishes, short forms"
+    "property=og:title": "Email to a friend"
+    "property=og:description": "A1 writing: an email to a friend with news about life in a new city. Use hi, how are you, there's, write soon and best wishes."
     "property=og:type": "article"
     author: "Open Language - English"
 ---
 (a1-writing-email-informal-1)=
-# An email to a friend
+# Email to a friend
 
-An informal email to a friend in English has a simple frame: a casual greeting, a question, some news and a warm goodbye.
+An informal email to a friend is short and friendly. You tell your news in simple sentences.
 
-The register is the level of formality, and between friends it is casual. The greeting is *Hi* or *Hello* with the first name, and the goodbye is *Love*, *Best wishes* or *See you soon*. Short forms such as *I'm* and *it's* are normal here. The frame stays the same for any topic, so only the news in the middle changes.
+Use this kind of email for a friend or for family. Short forms such as *I'm* and *it's* are normal. The grammar word for a short form is {term}`contraction`. Start with a friendly [greeting](#a1-how-to-greetings-and-farewells) and ask *How are you?* first. Tell your news in the [present simple](#a1-grammar-present-simple). End with *Write soon!* and a goodbye. *Love* is for close friends and family. *Best wishes* fits any friend.
 
 ## Building blocks
 
-The informal frame, ready to reuse with any news:
-
 | Phrase | Notes |
 |---|---|
-| {stack}`Hi Tom, \| Hello Tom (casual)` | greeting, with a comma after the name |
-| {stack}`Hello Anna, \| Hello Anna,` | a little less casual than *Hi* |
-| {stack}`How are you? \| How are you?` | the usual first line |
-| {stack}`Thanks for your email! \| Thank you for your email!` | when replying |
-| {stack}`I'm in … now. \| I am in … now.` | for news about a place |
-| {stack}`Are you free in …? \| Do you have time in …?` | to make a plan |
-| {stack}`Write soon! \| Please write to me soon!` | closing line |
-| {stack}`See you soon! \| I hope to see you soon!` | closing line |
-| {stack}`Love, \| With love (a warm goodbye)` | close friends and family |
-| {stack}`Best wishes, \| I wish you well (a friendly goodbye)` | any friend |
+| {stack}`Hi …, \| Hello …,` | a first name, then a comma |
+| {stack}`How are you? \| How are you?` | the first question |
+| {stack}`I live in … now. \| I live in … now.` | news about the place |
+| {stack}`There's a … near my flat. \| There is a … near my flat.` | *there's* is a short form |
+| {stack}`Write soon! \| Please write to me soon.` | the last line |
+| {stack}`Love, … \| With love, …` | then your first name; or *Best wishes,* |
 
-## Example: News about a new flat
+## Example: Life in London
 
 :::{scene}
-Sophie has a new flat in Bristol, and she writes to her friend Tom in Leeds.
+Andrei lives in Walthamstow, in London. He writes to his friend Mihai in Cluj.
 :::
 
-The email opens with a question about Tom, then gives the news in short sentences. The invitation in the second paragraph asks for a reply. *Love* is a common goodbye between close friends, and *Best wishes* fits friends who are less close.
+Andrei asks a question first, then gives his news. Each sentence has one idea. He writes about his flat and his day: see how to [describe your home](#a1-how-to-describe-your-home) and a [daily routine](#a1-how-to-describe-a-daily-routine). The last line says when they can meet.
 
 :::{audio-examples}
 :track: a1/writing/email-informal-1
-:presenters: amelia
-:title: An email to a friend
-:title-en: An email to a friend
+:presenters: andrei
+:title: Life in London
+:title-en: Life in London
 :mode: passage
 :display: inline
-:tags: email
+:tags: email, home, informal
 
-Subject: My new flat.
-Hi Tom,
-How are you? I'm in my new flat in Bristol now! It's small, but it's very nice. The kitchen is new and there's a big window in the living room. My neighbours are friendly. I work near the flat, so I walk to work every day.
-Are you free in June? Come and visit me! Bristol is great in the summer.
+Subject: News from London
+
+Hi Mihai,
+
+How are you? How is the family?
+
+My flat in Walthamstow is small, but it's nice. My workshop is near the station. I work on old windows and doors. Every day I walk to work. There's a big market on Saturdays. London is very loud, but I like it. At the weekend I take photos.
+
+I'm home in August. See you then!
+
 Write soon!
-Love,
-Sophie
-: Subject: My new flat.
-: Hello Tom,
-: How are you? I am in my new flat in Bristol now! It is small, but it is very nice. The kitchen is new and there is a big window in the living room. My neighbours are friendly. I work near the flat, so I walk to work every day.
-: Do you have time in June? Please come and visit me! Bristol is very nice in the summer.
+
+Best wishes,
+Andrei
+: Subject: News from London
+
+: Hi Mihai,
+
+: How are you? How is the family?
+
+: My flat in Walthamstow is small, but it is nice. My workshop (a room where I work with wood) is near the station. I work on old windows and doors. Every day I walk to work. There is a big market on Saturdays. London is very loud, but I like it. At the weekend I take photos.
+
+: I am home in August. See you then!
+
 : Please write to me soon!
-: With love,
-: Sophie
+
+: Best wishes,
+: Andrei
 :::
 
 ## Summary
@@ -70,25 +80,23 @@ Sophie
 :::{admonition} Key points
 :class: note
 
-- Open with *Hi* or *Hello* and the first name, then a comma.
-- Ask a question before the news: *How are you?*
-- Give the news in short sentences, with short forms such as *I'm* and *it's*.
-- Close with *Write soon!* and *Love* or *Best wishes*.
+- Start with *Hi* or *Hello* and a first name.
+- Ask *How are you?* before the news.
+- Write short sentences with short forms: *I'm*, *it's*, *there's*.
+- End with *Write soon!* and *Love* or *Best wishes*.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *Dear Sir or Madam* to a friend: formal greeting, wrong register; use **Hi Tom**.
-- *\*How you are?* → **How are you?** (the {term}`verb` comes before *you* in a question)
-- *\*I'm live in Bristol.* → **I live** in Bristol. (no *am* in front of another verb)
-- No goodbye at the end: always finish with *Love* or *Best wishes* and the name.
+- Leaving out *there*: *\*In my flat are two rooms.* → **There are two rooms in my flat.** Learn more about [there is and there are](#a1-grammar-sentences-there-is-there-are).
+- Forgetting the *-s* with *he* or *she*: *\*My friend work in a café.* → **My friend works in a café.** See the [present simple](#a1-grammar-present-simple).
 :::
 
 ## Related articles
 
 :::{related-articles}
-a1-grammar-the-verb-be
 a1-how-to-greetings-and-farewells
-a1-writing-postcard-1
+a1-how-to-describe-your-home
+a1-how-to-describe-a-daily-routine
 :::
