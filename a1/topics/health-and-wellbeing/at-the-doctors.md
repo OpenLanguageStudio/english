@@ -16,7 +16,7 @@ myst:
 (a1-topics-at-the-doctors)=
 # At the doctor's
 
-Anna has a headache and a cough, so she is at the doctor's, a GP surgery in Lewisham. Dr Neumann asks about her date of birth and about the problem. Anna wants help.
+Anna has a headache and a cough, so she is at the doctor's, a GP surgery in Lewisham. Dr Neumann asks about her date of birth and the problem, and Anna wants help.
 
 :::{audio-examples}
 :track: a1/topics/at-the-doctors
@@ -56,8 +56,8 @@ anna: Thank you, doctor.
 
 ## What to listen for
 
-- *What's the problem?* asks why you are here. Anna says *I've got a headache and a cough.*
-- *I've had it for two days.* says how long she is ill.
+- *What's the problem?* asks why Anna is here. Anna says *I've got a headache and a cough.*
+- *I've had it for two days.* answers *How long?*
 - *Where does it hurt?* asks about the body. Anna answers *My head hurts.*
 - *Drink lots of water, and rest at home.* tells Anna what to do.
 
