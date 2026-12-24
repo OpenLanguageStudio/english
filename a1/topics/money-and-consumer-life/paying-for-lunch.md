@@ -15,7 +15,7 @@ myst:
 (a1-topics-paying-for-lunch)=
 # Paying for lunch
 
-Emily and Ben finish lunch at Jordan's café near their office, and now they are paying for lunch. Ben wants the bill, and each of them pays a different way.
+Emily and Ben are paying for lunch at the café near their office, and Ben's friend Jordan works there. They ask for the bill, and each of them pays a different way.
 
 :::{audio-examples}
 :track: a1/topics/paying-for-lunch
@@ -46,7 +46,7 @@ jordan: Yes, just touch it here.
 jordan: And Ben, yours is six pounds fifty.
 : And Ben, your bill is £6.50.
 ben: I'm paying in cash. Here's ten pounds. Keep the change.
-: I am paying with money, not a card. Here is £10. You can keep the money I do not need.
+: I am paying with money, not a card. Here is £10. You can keep the extra money.
 jordan: Thanks, Ben! See you tomorrow.
 : Thank you, Ben! See you tomorrow.
 emily: Bye, Jordan!
@@ -56,9 +56,9 @@ emily: Bye, Jordan!
 ## What to listen for
 
 - *The bill, Ben.* In Britain, people say *the bill*. Ben says *the check*, an American word.
-- *Together or separately?* asks if you want one bill or two.
+- *Together or separately?* asks if they want one bill or two.
 - *Can I pay by card?* asks about the way to pay. Ben says *in cash* instead.
-- *Keep the change.* means the waiter can keep the extra money.
+- *Keep the change.* means Jordan can keep the extra money.
 
 ## Related articles
 
