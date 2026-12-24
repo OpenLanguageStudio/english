@@ -17,16 +17,16 @@ myst:
 
 | Adjective | Example |
 |---|---|
-| {stack}`fine \| well; OK` | I am {adj}`fine`, thanks. |
-| {stack}`beautiful \| very nice to look at` | A rainbow is {adj}`beautiful`. |
-| {stack}`hot \| very warm` | A fire is {adj}`hot`. |
-| {stack}`cold \| not warm` | Snow is {adj}`cold`. |
-| {stack}`fast \| moving quickly` | A racing car is {adj}`fast`. |
-| {stack}`slow \| not fast` | A snail is very {adj}`slow`. |
-| {stack}`strong \| with a lot of power or taste` | A weightlifter is very {adj}`strong`. |
-| {stack}`funny \| making you laugh` | A clown is {adj}`funny`. |
-| {stack}`interesting \| making you want to know more` | A film about space is {adj}`interesting`. |
-| {stack}`boring \| not interesting` | Waiting in a long queue is {adj}`boring`. |
+| {stack}`fine \| well; OK` | My mum is {adj}`fine` now, thanks. |
+| {stack}`beautiful \| very nice to look at` | Flowers in spring are {adj}`beautiful`. |
+| {stack}`hot \| very warm` | The sun is very {adj}`hot`. |
+| {stack}`cold \| not warm` | A drink from the fridge is {adj}`cold`. |
+| {stack}`fast \| moving quickly` | A plane is very {adj}`fast`. |
+| {stack}`slow \| not fast` | A tortoise is very {adj}`slow`. |
+| {stack}`strong \| with a lot of power or taste` | An espresso is very {adj}`strong`. |
+| {stack}`funny \| making you laugh` | A good joke is {adj}`funny`. |
+| {stack}`interesting \| making you want to know more` | A museum with dinosaurs is {adj}`interesting`. |
+| {stack}`boring \| not interesting` | Waiting for a late bus is {adj}`boring`. |
 
 :::{audio-examples}
 :track: a1/vocabulary/adjectives-4
@@ -93,8 +93,8 @@ My skateboard is fast.
 The Tube is fast.
 : The Tube is fast.
 
-Do you want a fast coffee?
-: Do you want a fast coffee?
+The train is very fast.
+: The train is very fast.
 
 A snail is very slow.
 : A snail is very slow.
@@ -108,8 +108,8 @@ This coffee machine is slow.
 The bus is slow in the rush hour.
 : The bus is slow in the rush hour.
 
-A weightlifter is very strong.
-: A weightlifter is very strong.
+An elephant is very strong.
+: An elephant is very strong.
 
 I like strong coffee.
 : I like strong coffee.
@@ -129,7 +129,7 @@ My nan is very funny.
 The film is really funny.
 : The film is really funny.
 
-That is a funny story.
+That's a funny story.
 : That is a funny story.
 
 A film about space is interesting.
