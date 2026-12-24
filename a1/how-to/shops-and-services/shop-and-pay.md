@@ -19,13 +19,13 @@ Shopping in English needs three things. You find what you want, you ask the pric
 
 ## Finding things
 
-Say what you want with *I'm looking for …*. Staff often ask *Can I help you?* If you only want to look, say *I'm just looking, thanks.*
+Say what you want with *I'm looking for …*. Staff often ask *Can I help you?* Only want to look? Then say *I'm just looking, thanks.*
 
 | Phrase | Notes |
 |---|---|
-| {stack}`I'm looking for a phone case. \| I want to find a phone case.` | *I'm looking for …* is polite and common |
-| {stack}`Have you got any milk? \| Is there milk in this shop?` | also *Do you sell …?* |
-| {stack}`Where can I find the bread? \| Where is the bread?` | ask this in a big shop |
+| {stack}`I'm looking for … \| I want to find …` | polite and common |
+| {stack}`Have you got …? \| Is there … in this shop?` | also *Do you sell …?* |
+| {stack}`Where can I find …? \| Where is …?` | ask this in a big shop |
 | {stack}`Can I help you? \| Do you need help?` | staff say this; answer *I'm just looking, thanks.* |
 | {stack}`It's over there. \| It is in that place.` | staff also say *It's in aisle 4.* (*aisle*: a path between shelves) |
 
@@ -49,10 +49,10 @@ Have you got any milk?
 : Is there milk in this shop?
 
 Have you got this in black?
-: Is this here in the colour black?
+: Do you have this in black?
 
 Do you sell batteries?
-: Is there a shelf with batteries?
+: Can I buy batteries here?
 
 Do you sell stamps?
 : Can I buy stamps here?
@@ -84,9 +84,9 @@ Thank you.
 
 ## Prices
 
-To say prices in English, say the pounds first, then the pence. Prices in pounds are easy this way. People often drop the word *pence*. For *how much*, see [*how much* and *how many*](#a1-grammar-sentences-questions-how-much-and-how-many).
+To say prices in English, say the pounds first, then the pence. Prices in pounds are easy this way. People often drop the word *pence*. Ask a price with [*how much*](#a1-grammar-sentences-questions-how-much-and-how-many).
 
-For more numbers, see [Count and give numbers](#a1-how-to-count-and-give-numbers).
+Prices use the same [numbers](#a1-how-to-count-and-give-numbers) as counting.
 
 | Phrase | Notes |
 |---|---|
@@ -97,6 +97,15 @@ For more numbers, see [Count and give numbers](#a1-how-to-count-and-give-numbers
 | {stack}`£1 \| one pound` | also *a pound* |
 | {stack}`£20 \| twenty pounds` | notes are £5, £10, £20 and £50 |
 | {stack}`That's £3.20, please. \| The price is three pounds twenty.` | staff say this at the till |
+
+:::{ol-examples}
+:presenters: emeka
+That's five pounds fifty.
+: The price is £5.50.
+
+That's ninety-nine p.
+: The price is 99 pence.
+:::
 
 :::{audio-examples}
 :track: a1/how-to/shop-and-pay-prices
@@ -169,15 +178,6 @@ The *till* is where you pay. You can pay by card or cash. Say *I'll take it* whe
 | {stack}`Would you like a receipt? \| Do you want a paper with the price?` | answer *Yes, please.* or *No, thanks.* |
 | {stack}`I'll take it. \| I want to buy it.` | learn it as one phrase |
 
-:::{ol-examples}
-:presenters: anjali
-Can I pay by card?
-: Can I pay with my card?
-
-I'll take it.
-: I want to buy it.
-:::
-
 :::{audio-examples}
 :track: a1/how-to/shop-and-pay-till
 :mode: examples
@@ -239,7 +239,7 @@ Thank you very much.
 :::{admonition} Common mistakes
 :class: caution
 
-- Breaking the word order of a question: use the [question word](#a1-grammar-sentences-questions-how-much-and-how-many) first. Say *How much is it?*, not *How much it costs?*
+- Leaving out the verb in a [*how much*](#a1-grammar-sentences-questions-how-much-and-how-many) question: say *How much is it?*, not *How much it costs?*
 :::
 
 ## Related articles
