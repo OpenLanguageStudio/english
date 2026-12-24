@@ -132,5 +132,5 @@ Jordan Campbell
 :::{related-articles}
 a1-how-to-talk-about-work-and-study
 a1-how-to-say-how-you-feel
-a1-grammar-verbs-modal-verbs-can
+a1-grammar-verbs-modal-verbs
 :::
