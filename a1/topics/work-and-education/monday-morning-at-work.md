@@ -57,7 +57,7 @@ tom: Thanks, you too.
 
 ## What to listen for
 
-- *Morning, Tom!* is a short, friendly *Good morning*.
+- *Morning, Sam.* is a short, friendly *Good morning*.
 - *How are you?* gets *Fine, thanks. And you?* and the question comes back.
 - *You all right?* asks *Are you OK?* in a friendly way.
 - *Have a nice evening.* gets the answer *Thanks, you too.*
