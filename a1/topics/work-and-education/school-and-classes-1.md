@@ -80,14 +80,14 @@ Our course is for two years.
 : Our course is for two years.
 I'm studying chemistry now.
 : I am studying chemistry now.
-She studies art too.
-: She studies art too.
+My friend Priya studies art too.
+: My friend Priya studies art too.
 I read a page in my book.
 : I read a page in my book.
 I'm reading a book for class.
 : I am reading a book for class.
-She reads the page slowly.
-: She reads the page slowly.
+Priya reads the page slowly.
+: Priya reads the page slowly.
 There's a picture of a cell on page ten.
 : There is a picture of a cell on page ten.
 I learn new words every day.
@@ -156,8 +156,8 @@ He's learning with a teacher from Kochi.
 : He is learning with a teacher from Kochi.
 Do you study at a college?
 : Do you study at a college?
-No, I don't.
-: No, I do not.
+Yes, I do.
+: Yes, I do.
 Does your teacher give a lot of homework?
 : Does your teacher give a lot of homework?
 Yes, she does.
