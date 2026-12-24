@@ -15,7 +15,7 @@ myst:
 
 Adverbs of frequency are words like *always* and *never*. They say how often something happens.
 
-An {term}`adverb` of frequency says how often. The five words run from most to least: *always*, *usually*, *often*, *sometimes*, *never*. They have a fixed place in the sentence. The place changes with the {term}`verb`.
+An {term}`adverb` of frequency says how often. The five words run from most to least: *always*, *usually*, *often*, *sometimes*, *never*. They often go with the [present simple](#a1-grammar-present-simple). They have a fixed place in the sentence. The place changes with the {term}`verb`.
 
 ## Before the main verb
 
@@ -36,8 +36,6 @@ I {adv}`never` drink coffee.
 :::{note}
 *Never* already means *not*. A positive verb follows it: *I never eat meat*.
 :::
-
-Use it with the [present simple](#a1-grammar-present-simple).
 
 :::{audio-examples}
 :track: a1/grammar/adverbs-of-frequency
@@ -79,8 +77,8 @@ I always open the pharmacy at nine.
 Ngozi often works at night.
 : Ngozi often works at night.
 
-I usually play chess on Sunday.
-: I usually play chess on Sunday.
+I usually play chess on Thursday.
+: I usually play chess on Thursday.
 
 Sometimes I walk home.
 : Sometimes I walk home.
@@ -180,7 +178,7 @@ Are you always busy?
 - It goes before the main verb: *I always walk*.
 - It goes after *be*: *She is never late*.
 - *Sometimes* can also go first in the sentence.
-- *Never* is already negative, so *don't* is not needed.
+- *Never* is already negative, so there is no *don't* with it.
 :::
 
 ## Related articles
