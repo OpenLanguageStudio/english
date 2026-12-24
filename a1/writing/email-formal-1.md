@@ -25,7 +25,7 @@ You write a formal email to people you do not know well: a college, an office or
 | {stack}`Dear Mr … , / Dear Ms … , \| Dear Mr … , / Dear Ms … ,` | the surname, never the first name |
 | {stack}`Dear Sir or Madam, \| Dear Sir or Madam,` | when you do not know the name |
 | {stack}`I would like to … . \| I would like to … .` | the polite way to say what you want |
-| {stack}`Could you please send me …? \| Could you please send me …?` | a polite request; see [requests](#a1-how-to-make-and-answer-requests) |
+| {stack}`Could you please send me …? \| Could you please send me …?` | a polite request |
 | {stack}`Kind regards, \| Kind regards,` | then your full name |
 
 ## Example: Asking about a class
@@ -63,7 +63,7 @@ Andrei Popescu
 
 : My name is Andrei Popescu. I would like to do the evening photography class at your college. I work in the day, so the evening is good for me.
 
-: Which days is the class? What time does it start? How much does it cost? How can I register? Could you please send me the information?
+: Which days is the class? What time does it start? How much does it cost? How can I register (put my name on the list)? Could you please send me the information?
 
 : Thank you.
 
@@ -122,7 +122,7 @@ Meera Menon
 - Name the email in the first line, then write *Dear Mr …*, *Dear Ms …* or *Dear Sir or Madam*.
 - Use full forms: *I am*, *I would like*, *I cannot*.
 - Ask with the [present simple](#a1-grammar-present-simple): *What time does it start?*
-- Say what you cannot do with [*can*](#a1-grammar-verbs-modal-verbs-can).
+- Ask for something with a [polite request](#a1-how-to-make-and-answer-requests), and say what you cannot do with [*can*](#a1-grammar-verbs-modal-verbs-can).
 - End with *Kind regards* and your full name.
 :::
 
@@ -130,7 +130,7 @@ Meera Menon
 :class: caution
 
 - A question without *does*: *How much the class costs?* → *How much does the class cost?* Read about [questions](#a1-grammar-sentences-questions).
-- The first name after *Ms* or *Mr*: *Dear Ms Meera* → *Dear Ms Patel*.
+- The first name after *Ms* or *Mr*: *Dear Ms Priya* → *Dear Ms Patel*.
 :::
 
 ## Related articles
