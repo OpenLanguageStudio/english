@@ -13,7 +13,6 @@ Each grammar article covers one topic: its rules, forms, examples and common mis
 ```{toctree}
 :maxdepth: 1
 
-articles
 sentences/questions
 sentences/there-is-there-are
 sentences/word-order
@@ -24,4 +23,10 @@ verbs/present-simple
 verbs/have-and-have-got
 verbs/modal-verbs
 verbs/present-continuous
+nouns-and-determiners/articles
+nouns-and-determiners/nouns-and-plurals
+nouns-and-determiners/possessives
+nouns-and-determiners/this-that-these-those
+nouns-and-determiners/some-any-a-lot-of
+nouns-and-determiners/adjectives
 ```
