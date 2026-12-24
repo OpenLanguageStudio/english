@@ -25,6 +25,9 @@ never assumes the reader speaks German or anything else.
 
 ## Notes
 
-- Model articles. Grammar: `a1/grammar/the-verb-be.md`. How to: `a1/how-to/introducing-yourself.md`.
-  Writing: `a1/writing/email-informal-1.md`. Vocabulary: `a1/vocabulary/in-the-kitchen-1.md`.
+- Model articles. Grammar: `a1/grammar/verbs/the-verb-be.md`. How to: `a1/how-to/meet-people/introducing-yourself.md`.
+  Writing: `a1/writing/email-informal-1.md`. Vocabulary: `a1/vocabulary/irregular-verbs/irregular-verbs-1.md`.
+  Topics pack: `a1/topics/daily-life-and-lifestyle/kitchen-1.md`. Situation: `a1/topics/health-and-wellbeing/at-the-doctors.md`.
+- A1 explanations are short: sentences of 6 to 12 words, one to three per paragraph, explanation words from A1. The reader
+  is learning English while reading it.
 - Presenters live in the Open Language app only. `open-language.yml` holds none.

@@ -23,7 +23,7 @@ The pages are not a sequence. Each one stands on its own, so any page can be rea
 :link: a1/index
 :link-type: doc
 
-The first days: greetings, names, food and drink, and the basic sentence.
+The first weeks in London: greetings, personal details, shops, buses and the basic sentence.
 :::
 ::::
 
@@ -57,7 +57,14 @@ Model texts for everyday messages, with the phrases that frame them.
 :link: a1/vocabulary/index
 :link-type: doc
 
-Word packs on one theme, such as the kitchen or clothes.
+Word packs in series: common verbs, adjectives and prepositions.
+:::
+
+:::{grid-item-card} Topics
+:link: a1/topics/index
+:link-type: doc
+
+Word packs on one field of life, and Situations: short scenes in London.
 :::
 ::::
 
