@@ -39,7 +39,7 @@ jordan: Saturday is great. Why?
 ben: I've got a board game night. Do you want to come?
 : I have a board game night. Do you want to come?
 jordan: Yes, I'd love to! What time?
-: Yes, I would love to! What time is it?
+: Yes, I would love to! What time is your game night?
 ben: At half past seven.
 : At half past seven.
 jordan: And where?
