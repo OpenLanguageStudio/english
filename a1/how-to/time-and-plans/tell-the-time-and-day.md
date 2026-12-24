@@ -19,11 +19,11 @@ Ask *What time is it?* and give the time in short, simple phrases. Say the day, 
 
 ## Telling the time
 
-English has two ways to say a time. Both are correct. You can say *half past six* or *six thirty*.
+English has two ways to say a time. Both are correct: *half past six* and *six thirty*.
 
 Use *quarter past* and *quarter to* for 15 minutes. Say *o'clock* for the hour. *a.m.* means the morning. *p.m.* means the afternoon or the evening.
 
-Use *at* with a time: *at nine o'clock*. This is one of the [prepositions of time](#a1-grammar-small-words-prepositions-of-time).
+Use *at* with a time: *at nine o'clock*. This is one of the [prepositions of time](#a1-grammar-small-words-prepositions-of-time). A day and a time together [make an appointment](#a1-how-to-make-an-appointment).
 
 | Phrase | Notes |
 |---|---|

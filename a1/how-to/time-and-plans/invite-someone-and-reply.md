@@ -19,11 +19,11 @@ Invite someone in English with *Are you free on …?* Reply with a yes, or say n
 
 ## Inviting
 
-First ask if the person is free. Then ask *Do you want to come to …?* After *want*, say *to*, as in [verb patterns](#a1-grammar-verbs-verb-patterns). Say the time and the place.
+First ask if the person is free. Then ask *Do you want to come to …?* After *want*, say *to*, as in [verb patterns](#a1-grammar-verbs-verb-patterns). Then say the [time](#a1-how-to-tell-the-time-and-day) and the place.
 
 Other people often say *Would you like to come …?* You only need to understand it. Answer *Yes, please* or *Yes, I'd love to.* *Would you like …?* uses the [modal verb *would like*](#a1-grammar-verbs-modal-verbs-would-like).
 
-To invite a friend in writing, see [Inviting a friend](#a1-writing-email-informal-2).
+A written invitation is often a short email, like [Inviting a friend](#a1-writing-email-informal-2).
 
 | Phrase | Notes |
 |---|---|
