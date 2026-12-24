@@ -13,7 +13,7 @@ Each grammar article covers one topic: its rules, forms, examples and common mis
 ```{toctree}
 :maxdepth: 1
 
-articles
+nouns-and-determiners/articles
 the-verb-be
 present-simple
 ```
