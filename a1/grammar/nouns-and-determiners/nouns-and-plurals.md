@@ -99,13 +99,13 @@ There are three trees in the garden.
 
 The plural *-s* has three sounds. The last sound of the noun decides.
 
-| Sound | After | Plural |
-|---|---|---|
-| /s/ | p, t, k, f | cats |
-| /z/ | most other sounds | dogs |
-| /ɪz/ | s, z, sh, ch sounds | buses |
+| Sound | After |
+|---|---|
+| /s/ | p, t, k, f |
+| /z/ | most other sounds |
+| /ɪz/ | s, z, sh, ch, j sounds |
 
-{term}`Verbs <verb>` after *he*, *she* and *it* use the same three sounds. See the [present simple](#a1-grammar-present-simple).
+In the [present simple](#a1-grammar-present-simple), {term}`verbs <verb>` after *he*, *she* and *it* use the same three sounds.
 
 :::{ol-examples}
 :presenters: anna
@@ -156,14 +156,14 @@ The classes start at nine.
 The houses are old.
 : The houses are old.
 
-Emily works in Brixton.
-: Emily works in Brixton.
+The cups are clean.
+: The cups are clean.
 
-Tom plays football on Sundays.
-: Tom plays football on Sundays.
+The flowers are in the garden.
+: The flowers are in the garden.
 
-Tom watches football.
-: Tom watches football.
+The oranges are in the bag.
+: The oranges are in the bag.
 :::
 
 ## Irregular plurals
@@ -234,7 +234,7 @@ The children are in the park.
 
 ## Uncountable nouns
 
-Some nouns have no plural. These are {term}`uncountable noun` words, such as *milk*, *water*, *bread*, *money*, *weather* and *information*. They take no *-s* and no [*a*](#a1-grammar-articles). For an amount, use [*some*](#a1-grammar-nouns-and-determiners-some-any-a-lot-of).
+Some nouns have no plural. These are {term}`uncountable nouns <uncountable noun>`, such as *milk*, *water*, *bread*, *money*, *weather* and *information*. They take no *-s* and no [*a*](#a1-grammar-articles). For an amount, use [*some*](#a1-grammar-nouns-and-determiners-some-any-a-lot-of).
 
 :::{ol-examples}
 :presenters: jordan
