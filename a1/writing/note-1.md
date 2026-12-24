@@ -4,7 +4,7 @@ tags: [note, home, daily routine]
 myst:
   html_meta:
     description: "A1 writing: leaving a note at home. Say where you are, add Back at 6, and ask for one thing with Please buy milk or Don't forget."
-    keywords: "english, a1, writing, leaving a note, note at home, back at 6, please buy milk, don't forget, see you later"
+    keywords: "leaving a note, note at home, back at 6, please buy milk, don't forget, see you later"
     "property=og:title": "Leaving a note"
     "property=og:description": "A1 writing: leaving a note at home. Say where you are, add Back at 6, and ask for one thing with Please buy milk or Don't forget."
     "property=og:type": "article"
@@ -22,7 +22,7 @@ A note is for people at home: family or flatmates. Very short forms are fine: *B
 | Phrase | Notes |
 |---|---|
 | {stack}`I'm at … . \| I am at … .` | where you are: *I'm at the park.* |
-| {stack}`Back at … . / I'm back at … . \| I will be back at … .` | a time later today |
+| {stack}`Back at … . / I'm back at … . \| I am back at … .` | a time later today |
 | {stack}`Please … . \| Please … .` | one thing to do: *Please buy bread.* |
 | {stack}`Don't forget … . \| Remember … .` | an important thing: *Don't forget my match.* |
 | {stack}`See you later! \| I will see you later!` | the last line, then your name |
@@ -53,7 +53,7 @@ Mum x
 meera:
 Hi Mum! The bread and milk are on the table. I'm at my friend Priya's house. Back at 6. Don't forget my football match tomorrow at 10!
 Meera
-: Hi Mum! The bread and milk are on the table. I am at my friend Priya's house. I will be back at 6. Don't forget my football match tomorrow at 10!
+: Hi Mum! The bread and milk are on the table. I am at my friend Priya's house. I am back at 6. Do not forget my football match tomorrow at 10!
 : Meera
 
 mark:
@@ -63,9 +63,9 @@ Dad
 : Dad
 
 anjali:
-Don't worry! I'm at the match with Dad at 10. See you later!
+Don't worry, Meera! Dad and I are at your match tomorrow. See you later!
 Mum x
-: Don't worry! I will be at the match with Dad at 10. I will see you later!
+: Do not worry, Meera! Dad and I are at your match tomorrow. I will see you later!
 : Mum x
 :::
 
@@ -83,7 +83,7 @@ Mum x
 :::{admonition} Common mistakes
 :class: caution
 
-- Wrong word before a clock time: *Back in 6.* The right word is *at*: *Back at 6.* ([Prepositions of time](#a1-grammar-small-words-prepositions-of-time) has more.)
+- Wrong word before a clock time: *Back in 6.* The right word is *at*: *Back at 6.* (learn more in [Prepositions of time](#a1-grammar-small-words-prepositions-of-time))
 :::
 
 ## Related articles
