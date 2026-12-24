@@ -41,14 +41,14 @@ tom: Yes, I'm fine. Is there any coffee?
 sam: Yes, there is some in the kitchen.
 : Yes, there is some in the kitchen.
 sam: Good game yesterday!
-: Yesterday's football was good!
-tom: Thanks! See you on Sunday.
-: Thanks! I will see you on Sunday.
+: Good game yesterday!
+tom: Thanks! We're a good team.
+: Thank you! We are a good team.
 
 sam: Right, it's six o'clock. Bye, Tom.
 : Right, it is six o'clock. Goodbye, Tom.
 tom: Bye, Sam. See you tomorrow.
-: Goodbye, Sam. I will see you tomorrow.
+: Goodbye, Sam. See you tomorrow.
 sam: Have a nice evening.
 : Have a nice evening.
 tom: Thanks, you too.
