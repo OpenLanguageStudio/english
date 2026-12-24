@@ -41,7 +41,7 @@ myst:
 | Verb | He, she, it | -ing form |
 |---|---|---|
 | {stack}`feel \| know how your body is` | feels | feeling |
-| {stack}`take \| put in your mouth and swallow` | takes | taking |
+| {stack}`take \| have medicine in your mouth` | takes | taking |
 | {stack}`rest \| stop work and sit or lie down` | rests | resting |
 
 ### Adjectives
