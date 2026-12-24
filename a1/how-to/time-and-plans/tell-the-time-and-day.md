@@ -173,7 +173,7 @@ Come back tomorrow.
 (a1-how-to-tell-the-time-and-day-dates)=
 ## Dates
 
-To say the date in English, use *the* and *of*: *the third of May*. In writing, you see *3 May* or *3/5*. Ask *What's the date today?* for the date.
+To say the date in English, use *the* and *of*: *the third of May*. In writing, a date is *3 May* or *3/5*. Ask *What's the date today?* for the date.
 
 British dates go day first, then month. So *24/12* is 24 December. American English puts the month first.
 

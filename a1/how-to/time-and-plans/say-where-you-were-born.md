@@ -23,7 +23,7 @@ Say where you were born with *I was born in …* Ask *Where were you born?* to a
 
 Add a place or a year: *I was born in Kraków.* *I was born in Poland, in Kraków.* Say a year as in [Tell the time and day](#a1-how-to-tell-the-time-and-day-dates).
 
-Two more fixed phrases help: *I grew up in …* means you lived there as a child. *I came to London in …* gives the year you came.
+Two more fixed phrases help: *I grew up in …* means a childhood there. *I came to London in …* gives the year of arrival.
 
 | Phrase | Notes |
 |---|---|
@@ -91,7 +91,7 @@ Nice to meet you.
 
 Ask *Where were you born?* for a place. Ask *When were you born?* for a year. Add *And you?* to ask back.
 
-You may also hear *Where did you grow up?* and *When did you come to London?* Understand these as fixed questions. Answer *I came in …* or just *In 2014*.
+Other phrases are *Where did you grow up?* and *When did you come to London?* Understand these as fixed questions. Answer *I came in …* or just *In 2014*.
 
 | Phrase | Notes |
 |---|---|

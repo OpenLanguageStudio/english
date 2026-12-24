@@ -21,7 +21,7 @@ Invite someone in English with *Are you free on …?* Reply with a yes, or say n
 
 First ask if the person is free. Then ask *Do you want to come to …?* After *want*, say *to*, as in [verb patterns](#a1-grammar-verbs-verb-patterns). Then say the [time](#a1-how-to-tell-the-time-and-day) and the place.
 
-Other people often say *Would you like to come …?* You only need to understand it. Answer *Yes, please* or *Yes, I'd love to.* *Would you like …?* uses the [modal verb *would like*](#a1-grammar-verbs-modal-verbs-would-like).
+Other people often say *Would you like to come …?* It is enough to understand it. Answer *Yes, please* or *Yes, I'd love to.* *Would you like …?* uses the [modal verb *would like*](#a1-grammar-verbs-modal-verbs-would-like).
 
 A written invitation is often a short email, like [Inviting a friend](#a1-writing-email-informal-2).
 
@@ -91,9 +91,9 @@ Great. See you on Saturday.
 
 Say yes with *Yes, great.* or *Yes, I'd love to.* *I'd love to* is a fixed phrase. It is warm and polite.
 
-To say no, say *Sorry, I can't.* Then give a reason: *I'm busy.* Then say when you are free: *I'm free on Saturday.*
+To say no, say *Sorry, I can't.* Then give a reason: *I'm busy.* Then say the free time: *I'm free on Saturday.*
 
-Ask *What time?* and *Where?* before you say yes.
+Ask *What time?* and *Where?* before saying yes.
 
 | Phrase | Notes |
 |---|---|

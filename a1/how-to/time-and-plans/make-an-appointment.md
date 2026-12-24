@@ -17,11 +17,11 @@ myst:
 
 An appointment is a time to see someone. Make an appointment in English at a doctor's surgery, at an office or for a repair at home.
 
-To meet a friend, use [Invite someone and reply](#a1-how-to-invite-someone-and-reply). You can make an appointment by phone with [Make a phone call](#a1-how-to-make-a-phone-call). You can also write to the surgery in an [email to the GP surgery](#a1-writing-email-formal-3).
+To meet a friend, use [Invite someone and reply](#a1-how-to-invite-someone-and-reply). Make an appointment by phone with [Make a phone call](#a1-how-to-make-a-phone-call). Write to the surgery in an [email to the GP surgery](#a1-writing-email-formal-3).
 
 ## Asking for an appointment
 
-Start with *I'd like to make an appointment, please.* You can book a doctor's appointment the same way. Then give a day and a time. Say the time as in [Tell the time and day](#a1-how-to-tell-the-time-and-day).
+Start with *I'd like to make an appointment, please.* Book a doctor's appointment the same way. Then give a day and a time. Say the time as in [Tell the time and day](#a1-how-to-tell-the-time-and-day).
 
 Use *at* with a time and *on* with a day. These are [prepositions of time](#a1-grammar-small-words-prepositions-of-time).
 
@@ -96,9 +96,9 @@ Thank you. See you on Tuesday then.
 
 ## Receptionist questions
 
-At a surgery or an office, the receptionist (the person at the desk) asks the questions. Listen for a day, a time and your name. Answer with *fine* or say another day.
+At a surgery or an office, the receptionist (the person at the desk) asks the questions. Listen for a day, a time and a name. Answer with *fine* or say another day.
 
-At the doctor's, you also [give your personal details](#a1-how-to-give-your-personal-details): your name and date of birth.
+At the doctor's, also [give personal details](#a1-how-to-give-your-personal-details): a name and date of birth.
 
 | Phrase | Notes |
 |---|---|
