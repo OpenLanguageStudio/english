@@ -29,15 +29,6 @@ Shout *Help!* first. Then say what you need. *Call an ambulance!* is an [imperat
 | {stack}`There's a fire. \| There is a fire.` | *fire* is the word for burning; say it loudly |
 | {stack}`Are you OK? \| Are you all right?` | ask the person who needs help |
 
-:::{ol-examples}
-:presenters: meera
-Call an ambulance!
-: Phone for an ambulance!
-
-Someone is hurt.
-: A person is hurt.
-:::
-
 :::{audio-examples}
 :track: a1/how-to/get-help-in-an-emergency
 :mode: examples
@@ -97,9 +88,18 @@ You can call 999 in the UK to call an ambulance, the police or the fire brigade.
 | {stack}`What's the address? \| Where are you?` | answer with *The address is …* or *My address is …* |
 | {stack}`What's the postcode? \| What are the letters and numbers of the postcode?` | say it letter by letter and number by number |
 | {stack}`What's your phone number? \| What is your phone number?` | answer with *My number is …* |
-| {stack}`Is she breathing? \| Can she breathe?` | you only need to understand it, then say *Yes* or *No* |
+| {stack}`Is she breathing? \| Is she breathing?` | you only need to understand it, then say *Yes* or *No* |
 | {stack}`She can't get up. \| She cannot stand up.` | say what you see now, in the present |
 | {stack}`Her leg hurts. \| Her leg is in pain.` | name the body part that hurts |
+
+:::{ol-examples}
+:presenters: anjali
+The address is 14 Elm Road, Catford.
+: I am at 14 Elm Road, Catford.
+
+The postcode is SE6 1AB.
+: The postcode is S, E, six, one, A, B.
+:::
 
 :::{culture-note}
 In the UK, 999 is for emergencies. For urgent help that is not an emergency, people often call the NHS on 111. Services and numbers can change, so check the official NHS website. The page on [seeing a doctor](#a1-how-to-see-a-doctor) has more.
@@ -144,10 +144,10 @@ My number is 07700 900 123.
 : My phone number is zero seven seven zero zero, nine zero zero, one two three.
 
 Is she breathing?
-: Can she breathe?
+: Is she breathing?
 
 Yes, she's breathing.
-: Yes, she can breathe.
+: Yes, she is breathing.
 
 She's on the ground.
 : She is on the floor outside.
