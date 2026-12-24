@@ -14,11 +14,14 @@ Each grammar article covers one topic: its rules, forms, examples and common mis
 :maxdepth: 1
 
 articles
-the-verb-be
-present-simple
 sentences/questions
 sentences/there-is-there-are
 sentences/word-order
 sentences/imperative
 verbs/verb-patterns
+verbs/the-verb-be
+verbs/present-simple
+verbs/have-and-have-got
+verbs/modal-verbs
+verbs/present-continuous
 ```
