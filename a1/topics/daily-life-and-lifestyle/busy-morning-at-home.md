@@ -7,7 +7,7 @@ tags: [daily routine, time]
 myst:
   html_meta:
     description: "Sarah and Sam have breakfast at home in Brockley. They say what time it is, what they do today and when they finish."
-    keywords: "english, a1, situations, busy morning at home, what time is it, it's half past seven, i get up at, what time do you finish"
+    keywords: "a1, busy morning at home, what time is it, it's half past seven, i get up at, what time do you finish"
     "property=og:title": "Busy morning at home"
     "property=og:description": "Sarah and Sam have breakfast at home in Brockley. They say what time it is, what they do today and when they finish."
     "property=og:type": "article"

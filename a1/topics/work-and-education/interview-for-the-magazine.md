@@ -8,7 +8,7 @@ tags: [work, personal details, spelling]
 myst:
   html_meta:
     description: "Emily writes about shops on Lewisham High Street. Emeka spells his name, says where he is from, and says what he does in his pharmacy."
-    keywords: "english, a1, situations, interview for the magazine, how do you spell that, what do you do, where are you from, i came to london in"
+    keywords: "a1, interview for the magazine, how do you spell that, what do you do, where are you from, i came to london in"
     "property=og:title": "Interview for the magazine"
     "property=og:description": "Emily writes about shops on Lewisham High Street. Emeka spells his name, says where he is from, and says what he does in his pharmacy."
     "property=og:type": "article"

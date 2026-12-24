@@ -7,7 +7,7 @@ tags: [requests]
 myst:
   html_meta:
     description: "Meera asks her dad Mark for help with her broken bike. He says what he can and can't do today, and offers to show her."
-    keywords: "english, a1, situations, broken bike, can you help me please, can you fix it, sorry i can't, yes of course, can you change a tyre"
+    keywords: "a1, broken bike, can you help me please, can you fix it, sorry i can't, yes of course, can you change a tyre"
     "property=og:title": "Broken bike"
     "property=og:description": "Meera asks her dad Mark for help with her broken bike. He says what he can and can't do today, and offers to show her."
     "property=og:type": "article"

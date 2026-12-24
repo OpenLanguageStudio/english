@@ -6,7 +6,7 @@ tags: [likes, free time, work]
 myst:
   html_meta:
     description: "Mark and Andrei eat lunch on a job in an old house. They talk about what they like and hate doing at the weekend."
-    keywords: "english, a1, situations, lunch break on site, what do you do at the weekend, do you like fishing, i love fishing, my favourite place is, i hate"
+    keywords: "a1, lunch break on site, what do you do at the weekend, do you like fishing, i love fishing, my favourite place is, i hate"
     "property=og:title": "Lunch break on site"
     "property=og:description": "Mark and Andrei eat lunch on a job in an old house. They talk about what they like and hate doing at the weekend."
     "property=og:type": "article"

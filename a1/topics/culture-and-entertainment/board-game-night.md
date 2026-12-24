@@ -7,7 +7,7 @@ tags: [invitations, free time]
 myst:
   html_meta:
     description: "Ben asks Jordan to his board game night at the café counter. Jordan is busy on Friday, so Ben says Saturday. Jordan asks the time and the place."
-    keywords: "english, a1, situations, board game night, are you free on friday, do you want to come, sorry i can't, i'd love to, what time, where"
+    keywords: "a1, board game night, are you free on friday, do you want to come, sorry i can't, i'd love to, what time, where"
     "property=og:title": "Board game night"
     "property=og:description": "Ben asks Jordan to his board game night at the café counter. Jordan is busy on Friday, so Ben says Saturday. Jordan asks the time and the place."
     "property=og:type": "article"

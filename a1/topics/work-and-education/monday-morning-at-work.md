@@ -6,7 +6,7 @@ tags: [greetings, farewells, work]
 myst:
   html_meta:
     description: "Sam says good morning to Tom at Kickabout in Shoreditch. They talk about Sunday's football. In the evening they say goodbye."
-    keywords: "english, a1, situations, monday morning at work, good morning, how are you, see you tomorrow, have a nice evening"
+    keywords: "a1, monday morning at work, good morning, how are you, see you tomorrow, have a nice evening"
     "property=og:title": "Monday morning at work"
     "property=og:description": "Sam says good morning to Tom at Kickabout in Shoreditch. They talk about Sunday's football. In the evening they say goodbye."
     "property=og:type": "article"

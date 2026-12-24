@@ -6,7 +6,7 @@ tags: [family]
 myst:
   html_meta:
     description: "Anjali and Sarah look at photos on their phones at the surgery. They talk about a daughter, a husband, parents in Berlin and children."
-    keywords: "english, a1, situations, family photos, have you got any children, this is my husband, is this your daughter, she's got long hair"
+    keywords: "a1, family photos, have you got any children, this is my husband, is this your daughter, she's got long hair"
     "property=og:title": "Family photos"
     "property=og:description": "Anjali and Sarah look at photos on their phones at the surgery. They talk about a daughter, a husband, parents in Berlin and children."
     "property=og:type": "article"

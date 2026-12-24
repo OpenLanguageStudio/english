@@ -6,7 +6,7 @@ tags: [feelings, family]
 myst:
   html_meta:
     description: "Anna sees that her son Tom is tired at Sunday lunch. Tom says he is worried about an exam. Anna asks if he is hungry."
-    keywords: "english, a1, situations, tired before an exam, what's wrong, i'm tired, i'm a bit worried, are you hungry, i've got an exam"
+    keywords: "a1, tired before an exam, what's wrong, i'm tired, i'm a bit worried, are you hungry, i've got an exam"
     "property=og:title": "Tired before an exam"
     "property=og:description": "Anna sees that her son Tom is tired at Sunday lunch. Tom says he is worried about an exam. Anna asks if he is hungry."
     "property=og:type": "article"

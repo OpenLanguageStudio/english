@@ -8,7 +8,7 @@ tags: [education, likes]
 myst:
   html_meta:
     description: "Mark tells Meera about his Malayalam class. He says what is difficult, asks her to say a word again slowly, and asks what it means."
-    keywords: "english, a1, situations, learning malayalam, i'm learning malayalam, what does nanni mean, can you say that again please, can you speak slowly please"
+    keywords: "a1, learning malayalam, i'm learning malayalam, what does nanni mean, can you say that again please, can you speak slowly please"
     "property=og:title": "Learning Malayalam"
     "property=og:description": "Mark tells Meera about his Malayalam class. He says what is difficult, asks her to say a word again slowly, and asks what it means."
     "property=og:type": "article"

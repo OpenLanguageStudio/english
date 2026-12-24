@@ -6,7 +6,7 @@ tags: [home]
 myst:
   html_meta:
     description: "Ben visits Andrei's small flat in Walthamstow. Andrei says which rooms there are, and where his workshop is."
-    keywords: "english, a1, situations, flat in walthamstow, is there a garden, i live in a flat, there's a bedroom, it's small but nice, second floor"
+    keywords: "a1, flat in walthamstow, is there a garden, i live in a flat, there's a bedroom, it's small but nice, second floor"
     "property=og:title": "Flat in Walthamstow"
     "property=og:description": "Ben visits Andrei's small flat in Walthamstow. Andrei says which rooms there are, and where his workshop is."
     "property=og:type": "article"
