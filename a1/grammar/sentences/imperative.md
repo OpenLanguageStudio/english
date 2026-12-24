@@ -4,7 +4,7 @@ tags: ["imperative"]
 myst:
   html_meta:
     description: "The English imperative at A1: tell someone what to do with the base verb, add please, and say Don't + verb for a negative, with examples and tracks."
-    keywords: "imperative, sit down please, turn left"
+    keywords: "imperative, sit down please, negative imperative"
     "property=og:title": "Imperative"
     "property=og:description": "The English imperative at A1: tell someone what to do with the base verb, add please, and say Don't + verb for a negative, with examples and tracks."
     "property=og:type": "article"
@@ -14,9 +14,9 @@ myst:
 (a1-grammar-sentences-imperative)=
 # Imperative
 
-The imperative tells someone what to do. English uses the base verb with no subject: *Sit down.* *Turn left.*
+The imperative tells someone what to do.
 
-Signs and announcements use it, so [understand signs and announcements](#a1-how-to-understand-signs-and-announcements) first helps. People also use it to [give directions](#a1-how-to-ask-for-and-give-directions). The {term}`imperative` uses a {term}`verb` with no {term}`subject`. It has one form for one person or many.
+The {term}`imperative` uses the base {term}`verb` with no {term}`subject`. It has one form for one person or many. Signs and announcements use it, so knowing it helps to [understand signs and announcements](#a1-how-to-understand-signs-and-announcements). People also use it to [give directions](#a1-how-to-ask-for-and-give-directions).
 
 ## Telling someone what to do
 
@@ -93,7 +93,7 @@ Drink some water.
 
 ## Negatives with *don't*
 
-For a negative, put *don't* before the verb. *Don't* is short for *do not*.
+For a negative imperative, put *don't* before the verb. *Don't* is short for *do not*.
 
 :::{ol-examples}
 :presenters: anna
