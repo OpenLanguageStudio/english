@@ -5,11 +5,11 @@ html_theme.sidebar_secondary.remove:
 (a1-grammar-verbs-index)=
 # Verbs
 
-Verbs say what people are, have and do. English verbs change very little. Most of the work is done by a helper verb.
+Verbs say what people are, have and do. English verbs change very little. A helper verb does most of the work.
 
 ## Questions & negatives
 
-A helper verb makes the question and the negative. For a question, the helper goes before the subject. For a negative, *not* goes after the helper.
+A helper verb makes the question and the negative. For a question, the helper goes before the {term}`subject`. For a negative, *not* goes after the helper.
 
 | Verb | Question | Negative |
 |---|---|---|
@@ -18,7 +18,7 @@ A helper verb makes the question and the negative. For a question, the helper go
 | *can* | *Can you …?* | *can't* |
 | *have got* | *Have you got …?* | *haven't got* |
 
-*Be* is the helper for [*am*, *is* & *are*](#a1-grammar-the-verb-be). *Do* is the helper for the [present simple](#a1-grammar-present-simple). *Can* is a [modal verb](#a1-grammar-verbs-modal-verbs). [*Have got*](#a1-grammar-verbs-have-and-have-got) uses *have* as its own helper.
+*Be* is its own helper (see [*am*, *is* & *are*](#a1-grammar-the-verb-be)). *Do* is the helper for the [present simple](#a1-grammar-present-simple). *Can* is a [modal verb](#a1-grammar-verbs-modal-verbs). [*Have got*](#a1-grammar-verbs-have-and-have-got) uses *have* as its own helper.
 
 ## Summary
 
@@ -26,7 +26,7 @@ A helper verb makes the question and the negative. For a question, the helper go
 :class: note
 
 - A helper verb ({term}`auxiliary verb`) makes the question and the {term}`negation`.
-- *Be*, *can* and *have got* go before the subject in a question: *Are you …? Can you …? Have you got …?*
+- *Be*, *can* and the *have* of *have got* go before the subject in a question: *Are you …? Can you …? Have you got …?*
 - Other verbs use *do*: *Do you work here?* *She doesn't work here.*
 - After *can* and *do*, the next verb stays in its base form.
 :::
