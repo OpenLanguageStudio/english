@@ -15,7 +15,7 @@ myst:
 
 Prepositions of time are the small words *at*, *on* and *in* before a time. Each one goes with one kind of time.
 
-A {term}`preposition` of time says when something happens. *At*, *on* and *in* each go with their own kind of time. Some time words need no preposition at all. For the full word list, see [Prepositions of time](#a1-vocabulary-prepositions-prepositions-of-time-1).
+A {term}`preposition` of time says when something happens. *At*, *on* and *in* each go with their own kind of time. Some time words need no preposition at all. [Prepositions of time](#a1-vocabulary-prepositions-prepositions-of-time-1) has the full word list.
 
 ## *at*
 
@@ -25,7 +25,7 @@ A {term}`preposition` of time says when something happens. *At*, *on* and *in* e
 | *on* | days, dates |
 | *in* | months, years, parts of the day |
 
-*At* goes with a clock time. It also goes with *night* and *the weekend*. Learn more about [telling the time](#a1-how-to-tell-the-time-and-day).
+*At* goes with a clock time. It also goes with *night* and *the weekend*. *At eight* and *at half past seven* are ways to [tell the time](#a1-how-to-tell-the-time-and-day).
 
 :::{ol-examples}
 :presenters: mark
@@ -98,7 +98,7 @@ Does the bus come at ten?
 
 ## *on*
 
-*On* goes with a day and with a date. We say dates with a number: *3 May* is said *the third of May*.
+*On* goes with a day and with a date. A date is written with a number, like *3 May*. It is said *the third of May*.
 
 :::{ol-examples}
 :presenters: meera
@@ -112,7 +112,7 @@ The party is {prep}`on` 3 May.
 : The party is on the third of May.
 :::
 
-Make a plan with [an appointment](#a1-how-to-make-an-appointment).
+Days and dates help to [make an appointment](#a1-how-to-make-an-appointment).
 
 :::{audio-examples}
 :track: a1/grammar/prepositions-of-time-on
@@ -179,8 +179,8 @@ I work {prep}`in` the morning.
 It is cold {prep}`in` January.
 : It is cold in January.
 
-Meera's course ends {prep}`in` 2027.
-: Meera's course ends in 2027.
+Meera's course ends {prep}`in` 2028.
+: Meera's course ends in 2028.
 :::
 
 :::{audio-examples}
@@ -220,8 +220,8 @@ School starts in September.
 It rains in November.
 : It rains in November.
 
-Meera's course ends in 2027.
-: Meera's course ends in 2027.
+Meera's course ends in 2028.
+: Meera's course ends in 2028.
 
 The new surgery opens in 2027.
 : The new surgery opens in 2027.
@@ -293,14 +293,14 @@ I'm busy today.
 It's my day off tomorrow.
 : It is my day off tomorrow.
 
-My friends visit next week.
-: My friends visit next week.
+My birthday is next week.
+: My birthday is next week.
 
 I study every evening.
 : I study every evening.
 
-I see Emily next Sunday.
-: I see Emily next Sunday.
+I see Emily every Sunday.
+: I see Emily every Sunday.
 
 We have a party tomorrow.
 : We have a party tomorrow.
