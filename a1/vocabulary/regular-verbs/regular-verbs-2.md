@@ -45,8 +45,8 @@ Do you change trains at Stratford?
 The weather changes a lot in London.
 : The weather changes a lot in London.
 
-We change the plan on Friday.
-: We change the plan on Friday.
+We often change our plans.
+: We often change our plans.
 
 The menu doesn't change.
 : The menu does not change.
@@ -207,8 +207,8 @@ Do you stay for lunch?
 Jordan stays for dinner.
 : Jordan stays for dinner.
 
-We stay in tonight.
-: We stay in tonight.
+We stay in on Sunday evenings.
+: We stay in on Sunday evenings.
 
 She doesn't stay late.
 : She does not stay late.
