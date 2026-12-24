@@ -16,7 +16,7 @@ myst:
 (a1-topics-on-the-tube)=
 # On the Tube
 
-Ben and Andrei are friends, and they are on the Tube to Marylebone for a train to a hike. They take one line and then change to another.
+Ben and Andrei are friends, and they are on the Tube to Marylebone for a train to the Chilterns. They take one line and then change to another.
 
 :::{audio-examples}
 :track: a1/topics/on-the-tube
@@ -59,7 +59,7 @@ ben: Three stops. Follow the signs.
 - *Which line is it?* asks for the name of the line. Andrei says *The Victoria line.*
 - *How many stops?* asks for a number. Andrei answers *Nine.*
 - *Listen: "The next station is Oxford Circus."* repeats the announcement for a friend.
-- *Mind the gap!* is what Ben says after the announcement, as they get off.
+- *Mind the gap!* tells a friend to be careful as they get off the train.
 
 ## Related articles
 
