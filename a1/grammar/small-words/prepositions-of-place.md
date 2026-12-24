@@ -15,11 +15,11 @@ myst:
 
 Prepositions of place are small words like *in*, *on* and *at*. They say where something is and where someone goes.
 
-A {term}`preposition` of place says where something is, or where it goes. *The tools are in the van. I go to work.* The word comes before a {term}`noun` or a {term}`pronoun`. For the full list of place words, see [Prepositions of place](#a1-vocabulary-prepositions-prepositions-of-place-1).
+A {term}`preposition` of place says where something is, or where it goes. The word comes before a {term}`noun` or a {term}`pronoun`. [Prepositions of place](#a1-vocabulary-prepositions-prepositions-of-place-1) has the full list of place words.
 
 ## *in*, *on*, *under*, *next to* & *between*
 
-*In* means inside. *On* means on top of a surface. *Under* is below something. *Next to* is beside something. *Between* is in the middle of two things.
+*In* means inside. *On* means on top of something, or on a wall. *Under* is below something. *Next to* is beside something. *Between* is in the middle of two things.
 
 :::{ol-examples}
 :presenters: andrei
@@ -230,7 +230,7 @@ Where are you from?
 
 ## *by* & *on foot*
 
-*By* goes with a vehicle: *by bus*, *by train*, *by Tube*, *by car*. There is no *the* or *a* after *by*. For walking, we say *on foot*. Read more about [using buses and the Tube](#a1-how-to-use-buses-and-the-tube).
+*By* goes with a vehicle: *by bus*, *by train*, *by Tube*, *by car*. There is no *the* or *a* after *by*. For walking, we say *on foot*. These words help to [use buses and the Tube](#a1-how-to-use-buses-and-the-tube).
 
 :::{ol-examples}
 :presenters: jordan
@@ -266,11 +266,11 @@ Tom goes to university by train.
 I go to my nan's by bus.
 : I go to my nan's by bus.
 
-Emily goes to the office on foot.
-: Emily goes to the office on foot.
+Anna goes to school on foot.
+: Anna goes to school on foot.
 
-Mark goes to jobs by van.
-: Mark goes to jobs by van.
+Mark goes to work by van.
+: Mark goes to work by van.
 
 Anjali goes to work by bus.
 : Anjali goes to work by bus.
