@@ -15,13 +15,13 @@ myst:
 (a1-how-to-introducing-yourself)=
 # Introduce yourself
 
-You can introduce yourself in English with a few short sentences. Give your name, your country and your home. Then ask the same questions back.
+To introduce yourself in English, give a name, a country and a home. Then the same questions go back the other way.
 
-Most of these sentences use the {term}`verb` *be*: *I'm Andrei*, *I'm from Romania*. Only home uses another verb, *live*. Your job and your age have their own pages: [talk about work and study](#a1-how-to-talk-about-work-and-study) and [give your personal details](#a1-how-to-give-your-personal-details).
+Most of these sentences use the {term}`verb` *be*: *I'm Andrei*, *I'm from Romania*. Only home uses another verb, *live*. Jobs and age have their own pages: [talk about work and study](#a1-how-to-talk-about-work-and-study) and [give your personal details](#a1-how-to-give-your-personal-details).
 
 ## Name, origin & home
 
-*I'm* is the short form of *I am*. People nearly always say it. Use *from* for the place you come from. Use *in* for the place you live. For country names, see [countries and nationalities](#a1-topics-countries-and-nationalities-1).
+*I'm* is the short form of *I am*. People nearly always say it. The [countries and nationalities](#a1-topics-countries-and-nationalities-1) pack has the country names.
 
 | Phrase | Notes |
 |---|---|
@@ -77,8 +77,8 @@ I speak Romanian and English.
 I speak Romanian and a little French.
 : I speak Romanian and a little French.
 
-Sorry, I speak a little English.
-: Sorry, I do not speak much English.
+I speak Romanian, English and a little Hungarian.
+: I speak Romanian, English and a little Hungarian.
 
 Nice to meet you.
 : I am happy to meet you.
@@ -97,7 +97,7 @@ Hi, I'm Andrei. I live in London.
 
 A conversation goes both ways. *And you?* is the quickest way to ask back. It works after any question.
 
-Ask *Where are you from?* with {term}`question word` *where*. The word *from* comes last. See [questions](#a1-grammar-sentences-questions) for the word order.
+*Where are you from?* starts with the {term}`question word` *where*. The word *from* comes last. The [question word order](#a1-grammar-sentences-questions) puts *are* before *you*.
 
 | Phrase | Notes |
 |---|---|
@@ -118,8 +118,8 @@ Ask *Where are you from?* with {term}`question word` *where*. The word *from* co
 Hi, I'm Emily. What's your name?
 : Hello, my name is Emily. What is your name?
 
-Nice to meet you, Andrei.
-: I am happy to meet you, Andrei.
+Nice to meet you, David.
+: I am happy to meet you, David.
 
 Where are you from?
 : What country do you come from?
@@ -163,8 +163,8 @@ Nice to meet you too.
 :::{admonition} Key points
 :class: note
 
-- Start with *I'm …* and *I'm from …*. Add *I live in …*.
-- Say *I speak … and a little English* when your English is small.
+- To introduce yourself in English, start with *I'm …* and *I'm from …*. Add *I live in …*.
+- Say *I speak … and a little English* when you speak only a little English.
 - Ask back with *And you?* It works after any question.
 - *Nice to meet you* opens. *Nice to meet you too* answers.
 :::
