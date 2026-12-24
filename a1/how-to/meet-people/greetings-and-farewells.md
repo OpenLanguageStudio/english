@@ -1,91 +1,60 @@
 ---
+target-title: "Saying hello and goodbye"
+skills: ["a1-meet-people"]
+tags: ["greetings", "farewells"]
 myst:
   html_meta:
-    description: "A1 concept: greetings and farewells in English. Hello, hi, good morning, how are you, goodbye and see you, from formal to casual."
-    keywords: "english, a1, how to, greetings, hello, how are you, goodbye, see you, saying hello in english"
-    "property=og:title": "Greetings and farewells"
-    "property=og:description": "A1 concept: greetings and farewells in English. Hello, hi, good morning, how are you, goodbye and see you, from formal to casual."
+    description: "How to say hello and goodbye in English: Hello, Good morning, How are you?, Fine, thanks. And you?, Bye and See you tomorrow, for friends and for work."
+    keywords: "say hello in english, say goodbye in english, how are you, good morning, good evening, see you tomorrow"
+    "property=og:title": "Say hello and goodbye"
+    "property=og:description": "How to say hello and goodbye in English: Hello, Good morning, How are you?, Fine, thanks. And you?, Bye and See you tomorrow, for friends and for work."
     "property=og:type": "article"
     author: "Open Language - English"
 ---
+
 (a1-how-to-greetings-and-farewells)=
-# Greetings and farewells
+# Say hello and goodbye
 
-Greetings in English start with *hello* or *hi*, and farewells end with *goodbye* or *bye*. Between them sits one short question, *How are you?*, which expects an equally short answer.
+To say hello in English, one short word is enough. Goodbye is short too.
 
-English has one *you* for everyone, so the choice of greeting is what makes it formal or casual. *Hello* and *good morning* fit almost anyone, while *hi* and *see you* belong with friends and colleagues. *How are you?* is a greeting more than a real question. The usual answer is *Fine, thanks*, followed by *And you?*
+Use *Hello* or *Hi* to say hello. Use *Bye* or *See you later* to say goodbye in English. One short question sits between them: *How are you?* It needs a {term}`short answer`. At a first meeting, the next step is to [introduce yourself](#a1-how-to-introducing-yourself).
 
-## When to use it
+## Saying hello
 
-- Arriving at work, a shop or a class
-- Meeting a friend in the street
-- Answering the phone or starting a video call
-- Leaving a café, an office or a party
+*How are you?* is a greeting, not a real question. A short answer is enough. Then ask back with *And you?*
 
-## Key phrases
-
-### Saying hello
+*Good morning* and *good evening* name the time of day.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Hello. \| Hello.` | fits almost anyone |
-| {stack}`Hi. \| Hello. (casual)` | friends, colleagues, shops |
-| {stack}`Good morning. \| Good morning.` | until about noon |
-| {stack}`Good afternoon. \| Good afternoon.` | noon to about six, a little formal |
-| {stack}`Good evening. \| Good evening.` | arriving in the evening, never leaving |
+| {stack}`Hello. \| Hello.` | For anyone. Use it when you are not sure. |
+| {stack}`Hi. \| Hello.` | Casual. Friends, colleagues, shops. |
+| {stack}`Good morning. \| Good morning.` | Until about noon. |
+| {stack}`Good afternoon. \| Good afternoon.` | From noon to about six. A little formal. |
+| {stack}`Good evening. \| Good evening.` | Only when you arrive in the evening. |
+| {stack}`Hello, Mr Taylor. \| Hello, Mr Taylor.` | Formal. *Mr*, *Mrs* or *Ms* and a surname. Use a first name with friends and colleagues. |
+| {stack}`How are you? \| How are you?` | The usual question after hello. |
+| {stack}`Fine, thanks. And you? \| I am fine, thank you. How are you?` | The usual answer. Always ask back. |
+| {stack}`How's it going? \| How are you?` | Casual. Friends and colleagues. |
+| {stack}`You all right? \| Hello, how are you?` | British and casual. It means hello. Answer *Yes, fine, thanks.* |
 
-### Small talk
-
-| Phrase | Notes |
-|---|---|
-| {stack}`How are you? \| How are you?` | formal and casual |
-| {stack}`Fine, thanks. And you? \| I am fine, thank you. How are you?` | the usual answer |
-| {stack}`Not bad. \| I am fine.` | casual, means fine |
-| {stack}`How's it going? \| How are you?` | casual |
-
-### Saying goodbye
-
-| Phrase | Notes |
-|---|---|
-| {stack}`Goodbye. \| Goodbye.` | fits anyone, a little formal |
-| {stack}`Bye. \| Goodbye. (casual)` | the everyday farewell |
-| {stack}`See you later. \| I will see you later today.` | casual |
-| {stack}`See you tomorrow. \| I will see you tomorrow.` | casual |
-| {stack}`Have a nice day. \| I hope your day is nice.` | shops and cafés |
-| {stack}`Good night. \| Goodbye, at night.` | leaving at night, or going to bed |
-
-## *Good evening* or *good night*
-
-*Good evening* opens a meeting in the evening, and *good night* closes one. Arriving at a restaurant at eight is *good evening*. Leaving it at eleven is *good night* or simply *bye*.
-
-:::{ol-examples}
-:presenters: amelia
-Good evening. A table for two, please.
-: Good evening. We would like a table for two people, please.
-
-Good night. See you tomorrow.
-: Goodbye for tonight. I will see you tomorrow.
-
-Bye, Tom. Have a nice evening.
-: Goodbye, Tom. I hope your evening is nice.
+:::{culture-note}
+In a British shop, people often say *How are you?* as a hello. They do not want a long answer. *Fine, thanks* is right, even on a bad day. *You all right?* is the same: it is a greeting, so people usually answer *Yes, fine, thanks* or ask it back.
 :::
-
-## Culture note
-
-*How are you?* in a shop or at work is a polite ritual, not a request for news. A long answer about a bad week surprises people. *Fine, thanks* is enough, even on a bad day. In British English, *Are you all right?* or *You all right?* often just means *hello*, and *Yes, fine, thanks* answers it.
 
 :::{audio-examples}
 :track: a1/how-to/greetings-and-farewells
-:presenters: amelia
-:title: Greetings and farewells
-:title-en: Greetings and farewells
-:tags: greetings, farewells
+:mode: examples
+:presenters: jordan
+:title: Saying hello
+:title-en: Saying hello
+:tags: greetings
 
 Hello.
 : Hello.
 
-Hi, Anna.
-: Hi, Anna.
+Hi!
+: Hello!
 
 Good morning.
 : Good morning.
@@ -96,44 +65,93 @@ Good afternoon.
 Good evening.
 : Good evening.
 
+Hello, Mr Taylor.
+: Hello, Mr Taylor.
+
+Good morning, Ms Okafor.
+: Good morning, Ms Okafor.
+
 How are you?
 : How are you?
 
 Fine, thanks. And you?
 : I am fine, thank you. How are you?
 
-I'm very well, thank you.
-: I am very well, thank you.
+Very well, thanks. And you?
+: I am very well, thank you. How are you?
 
-Not bad.
-: I am fine.
+Not bad, thanks.
+: I am fine, thank you.
 
 How's it going?
-: How are you? (casual)
+: How are you?
+
+Good, thanks. How's it going?
+: I am fine, thank you. How are you?
 
 You all right?
-: Hello, how are you? (British, casual)
+: Hello, how are you?
 
-Yes, fine, thanks.
-: Yes, I am fine, thank you.
+Yes, fine, thanks. You all right?
+: Yes, I am fine, thank you. How are you?
 
-Nice to see you.
-: I am happy to see you.
+Hi, Tom. How are you?
+: Hello, Tom. How are you?
+:::
+
+## Saying goodbye
+
+*Goodbye* is a little formal. *Bye* is the everyday word. Use *See you* with a time word. *See you tomorrow* is a common one.
+
+| Phrase | Notes |
+|---|---|
+| {stack}`Goodbye. \| Goodbye.` | A little formal. Fine for anyone. |
+| {stack}`Bye. \| Goodbye.` | Everyday. The word most people use. |
+| {stack}`See you later. \| Goodbye for now.` | Casual. You expect to meet again today. |
+| {stack}`See you tomorrow. \| Goodbye until tomorrow.` | Casual. Add a day: *See you on Monday.* |
+| {stack}`See you soon. \| Goodbye, and I hope to meet again soon.` | Casual. You do not say when. |
+| {stack}`Have a nice day. \| I hope your day is nice.` | Shops and offices. Answer *Thanks, you too.* |
+| {stack}`Good night. \| Goodbye, at night.` | Only when you leave at night or go to bed. |
+
+*Good evening* says hello. *Good night* says goodbye.
+
+:::{ol-examples}
+:presenters: tom
+Good evening. How are you?
+: Good evening. How are you?
+
+Good night. See you tomorrow.
+: Goodbye for tonight, until tomorrow.
+:::
+
+:::{audio-examples}
+:track: a1/how-to/greetings-and-farewells-goodbye
+:mode: examples
+:presenters: tom
+:title: Saying goodbye
+:title-en: Saying goodbye
+:tags: farewells
 
 Goodbye.
 : Goodbye.
 
-Bye.
-: Goodbye. (casual)
+Bye!
+: Goodbye!
+
+Bye, Sam.
+: Goodbye, Sam.
 
 See you later.
-: I will see you later today.
+: Goodbye for now.
 
 See you tomorrow.
-: I will see you tomorrow.
+: Goodbye until tomorrow.
 
 See you on Monday.
-: I will see you on Monday.
+: Goodbye until Monday.
+
+See you soon.
+: Goodbye, and I hope to meet again soon.
 
 Have a nice day.
 : I hope your day is nice.
@@ -143,6 +161,18 @@ Thanks, you too.
 
 Good night.
 : Goodbye, at night.
+
+Good night. See you tomorrow.
+: Goodbye for tonight, until tomorrow.
+
+Good evening. How are you?
+: Good evening. How are you?
+
+Bye, Mum. Have a nice evening.
+: Goodbye, Mum. I hope your evening is nice.
+
+Thanks, you too. Bye!
+: Thank you. I hope your evening is nice too. Goodbye!
 :::
 
 ## Summary
@@ -150,24 +180,23 @@ Good night.
 :::{admonition} Key points
 :class: note
 
-- *Hello* and *good morning* fit anyone; *hi* and *see you* are casual.
+- Use *Hello* with anyone. Use *Hi* with friends and colleagues.
 - *How are you?* is a greeting. Answer *Fine, thanks. And you?*
-- *Good evening* says hello; *good night* says goodbye.
-- *Bye* is the everyday farewell; *goodbye* is a little formal.
+- *Good evening* says hello. *Good night* says goodbye.
+- *Bye* is the everyday word. *Goodbye* is a little formal.
+- Answer *Have a nice day* with *Thanks, you too.* More in [Say thank you and sorry](#a1-how-to-say-thank-you-and-sorry).
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Good night!* on arriving in the evening → **Good evening!** (good night only says goodbye)
-- *\*How are you? I'm good, I'm very tired and my week is bad.* → **Fine, thanks.** (a short answer is expected)
-- *\*Fine, thanks.* with nothing more → Fine, thanks. **And you?** (return the question)
+- Using *Good night* to say hello in the evening: *Good night* is only goodbye, so say **Good evening.**
+- Giving a long answer to *How are you?*: it is a greeting, so say **Fine, thanks.**
+- Stopping after *Fine, thanks.*: return the question and say **Fine, thanks. And you?**
 :::
 
 ## Related articles
 
 :::{related-articles}
 a1-grammar-the-verb-be
-a1-how-to-ordering-food-and-drink
-a1-writing-email-informal-1
 :::
