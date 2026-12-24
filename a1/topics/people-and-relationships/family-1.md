@@ -116,8 +116,8 @@ I speak to my grandmother on video.
 : I speak to my grandmother on video.
 My grandmother loves my photos.
 : My grandmother loves my photos.
-She's loving the new photos of the park.
-: She is loving the new photos of the park.
+My cousin is living with my grandmother now.
+: My cousin is living with my grandmother now.
 My dad loves football.
 : My dad loves football.
 Mum loves her garden.
