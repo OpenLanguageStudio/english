@@ -15,7 +15,7 @@ myst:
 (a1-how-to-make-an-appointment)=
 # Make an appointment
 
-An appointment is a time to see someone. Make an appointment in English at a surgery, an office or with a tradesperson.
+An appointment is a time to see someone. Make an appointment in English at a doctor's surgery, at an office or for a repair at home.
 
 To meet a friend, use [Invite someone and reply](#a1-how-to-invite-someone-and-reply). You can make an appointment by phone with [Make a phone call](#a1-how-to-make-a-phone-call). You can also write to the surgery in an [email to the GP surgery](#a1-writing-email-formal-3).
 
@@ -54,11 +54,23 @@ Ten thirty is fine.
 Hello, Mark. It's Sam.
 : Hello, Mark. This is Sam.
 
+The kitchen lights don't work.
+: The lights in my kitchen do not work.
+
+What day is good for you?
+: Which day can you come?
+
+What time is good for you?
+: When can you come?
+
+Friday is fine.
+: Friday is OK for me.
+
 I'd like to make an appointment, please.
 : I want to book a time to see you.
 
-The kitchen lights don't work.
-: The lights in my kitchen do not work.
+My name is Sam Hall.
+: My name is Sam Hall.
 
 Can I come on Tuesday at ten?
 : Is Tuesday at 10.00 possible?
@@ -72,41 +84,29 @@ Is Tuesday OK?
 Have you got anything on Friday?
 : Is there a free time on Friday?
 
-What day is good for you?
-: Which day can you come?
-
-What time is good for you?
-: When can you come?
-
 Is ten thirty OK?
 : Is 10.30 a good time?
 
 Ten thirty is fine.
 : Ten thirty is OK for me.
 
-Friday is fine.
-: Friday is OK for me.
-
-My name is Sam Hall.
-: My name is Sam Hall.
-
 Thank you. See you on Tuesday then.
-: Thank you. I will see you on Tuesday.
+: Thank you. So, we meet again on Tuesday.
 :::
 
 ## Receptionist questions
 
-At a surgery or an office, the receptionist asks the questions. Listen for a day, a time and your name. Answer with *fine* or say another day.
+At a surgery or an office, the receptionist (the person at the desk) asks the questions. Listen for a day, a time and your name. Answer with *fine* or say another day.
 
-At the doctor's, you also give your name and date of birth. See [Give your personal details](#a1-how-to-give-your-personal-details) and [See a doctor](#a1-how-to-see-a-doctor).
+At the doctor's, you also [give your personal details](#a1-how-to-give-your-personal-details): your name and date of birth.
 
 | Phrase | Notes |
 |---|---|
 | {stack}`Can you come at ten thirty? \| Is 10.30 possible for you?` | answer *Yes, that's fine.* |
 | {stack}`Is ten thirty OK? \| Is 10.30 a good time?` | the same question, shorter |
-| {stack}`What's your name and date of birth? \| Please tell me your name and the day you were born.` | at a surgery, always |
+| {stack}`What's your name and date of birth? \| Please tell me your name and the day you were born.` | often asked at a surgery |
 | {stack}`Thursday is fine. \| Thursday is OK.` | you agree to a day |
-| {stack}`See you on Tuesday then. \| I will see you on Tuesday.` | the end of the call |
+| {stack}`See you on Tuesday then. \| So, we meet again on Tuesday.` | the end of the call |
 
 :::{audio-examples}
 :track: a1/how-to/make-an-appointment-reception
@@ -153,7 +153,7 @@ Monday is fine.
 : Monday is OK.
 
 See you on Tuesday then.
-: I will see you on Tuesday.
+: So, we meet again on Tuesday.
 
 Goodbye.
 : Goodbye.
