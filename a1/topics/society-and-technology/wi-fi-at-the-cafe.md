@@ -7,7 +7,7 @@ tags: ["internet", "spelling"]
 myst:
   html_meta:
     description: "Emeka wants the Wi-Fi password at a café in Brixton. Listen to him ask Jordan to say it again, speak slowly and spell it out."
-    keywords: "english, a1, situations, wi-fi at the café, wi-fi password, what's the wi-fi password, can you say that again please, can you spell it, can you speak slowly"
+    keywords: "a1, wi-fi at the café, wi-fi password, what's the wi-fi password, can you say that again please, can you spell it, can you speak slowly"
     "property=og:title": "Wi-Fi at the café"
     "property=og:description": "Emeka wants the Wi-Fi password at a café in Brixton. Listen to him ask Jordan to say it again, speak slowly and spell it out."
     "property=og:type": "article"

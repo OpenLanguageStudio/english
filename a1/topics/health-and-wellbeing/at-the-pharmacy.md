@@ -7,7 +7,7 @@ tags: ["health", "shopping"]
 myst:
   html_meta:
     description: "Meera has a cold and goes to the pharmacy on Lewisham High Street. Listen to her ask for medicine, the price and the opening times."
-    keywords: "english, a1, situations, at the pharmacy, have you got something for a cold, are you open on sunday, get well soon"
+    keywords: "a1, at the pharmacy, have you got something for a cold, are you open on sunday, get well soon"
     "property=og:title": "At the pharmacy"
     "property=og:description": "Meera has a cold and goes to the pharmacy on Lewisham High Street. Listen to her ask for medicine, the price and the opening times."
     "property=og:type": "article"

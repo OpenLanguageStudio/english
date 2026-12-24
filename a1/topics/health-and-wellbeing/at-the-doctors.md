@@ -7,7 +7,7 @@ tags: ["health", "personal details"]
 myst:
   html_meta:
     description: "Anna has a headache and a cough, so she sees the GP in Lewisham. Listen to her give her date of birth and say what the problem is."
-    keywords: "english, a1, situations, at the doctor's, what's the problem, I've got a headache, I've had it for two days, date of birth"
+    keywords: "a1, at the doctor's, what's the problem, I've got a headache, I've had it for two days, date of birth"
     "property=og:title": "At the doctor's"
     "property=og:description": "Anna has a headache and a cough, so she sees the GP in Lewisham. Listen to her give her date of birth and say what the problem is."
     "property=og:type": "article"

@@ -7,7 +7,7 @@ tags: ["transport", "weather"]
 myst:
   html_meta:
     description: "Anna waits at a bus stop in Brixton on a cold, windy day. Listen to her ask Ben if the bus goes to Lewisham and talk about the weather."
-    keywords: "english, a1, situations, at the bus stop, does this bus go to Lewisham, is this the right stop, it's very cold today"
+    keywords: "a1, at the bus stop, does this bus go to Lewisham, is this the right stop, it's very cold today"
     "property=og:title": "At the bus stop"
     "property=og:description": "Anna waits at a bus stop in Brixton on a cold, windy day. Listen to her ask Ben if the bus goes to Lewisham and talk about the weather."
     "property=og:type": "article"

@@ -7,7 +7,7 @@ tags: ["phone", "appointments"]
 myst:
   html_meta:
     description: "Sam calls an electrician because the kitchen lights don't work. Listen to the call: the problem, a day and time, the address and the goodbye."
-    keywords: "english, a1, situations, calling the electrician, the lights in my kitchen don't work, can you come on Thursday, can you spell that, see you on Thursday"
+    keywords: "a1, calling the electrician, the lights in my kitchen don't work, can you come on Thursday, can you spell that, see you on Thursday"
     "property=og:title": "Calling the electrician"
     "property=og:description": "Sam calls an electrician because the kitchen lights don't work. Listen to the call: the problem, a day and time, the address and the goodbye."
     "property=og:type": "article"

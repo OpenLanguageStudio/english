@@ -7,7 +7,7 @@ tags: ["transport", "signs"]
 myst:
   html_meta:
     description: "Ben and Andrei take the Tube to Marylebone for a hike. Listen to them find the line, count the stops and hear the announcement at the station."
-    keywords: "english, a1, situations, on the tube, which line is it, the next station is Oxford Circus, mind the gap, how many stops"
+    keywords: "a1, on the tube, which line is it, the next station is Oxford Circus, mind the gap, how many stops"
     "property=og:title": "On the Tube"
     "property=og:description": "Ben and Andrei take the Tube to Marylebone for a hike. Listen to them find the line, count the stops and hear the announcement at the station."
     "property=og:type": "article"

@@ -7,7 +7,7 @@ tags: ["directions", "in town"]
 myst:
   html_meta:
     description: "Ben stops a stranger on Lewisham High Street and asks the way to the station. Listen to the directions: straight on, left, and on the right."
-    keywords: "english, a1, situations, way to the station, excuse me where's the station, turn left at the traffic lights, is it far, it's on the right"
+    keywords: "a1, way to the station, excuse me where's the station, turn left at the traffic lights, is it far, it's on the right"
     "property=og:title": "Way to the station"
     "property=og:description": "Ben stops a stranger on Lewisham High Street and asks the way to the station. Listen to the directions: straight on, left, and on the right."
     "property=og:type": "article"

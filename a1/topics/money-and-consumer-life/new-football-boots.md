@@ -6,7 +6,7 @@ tags: ["clothes", "shopping"]
 myst:
   html_meta:
     description: "Meera and her mother look for new football boots in a sports shop. Listen to colour, size, trying them on, the price and buying."
-    keywords: "english, a1, situations, new football boots, I'm looking for football boots, what size are you, how much are they, I'll take them"
+    keywords: "a1, new football boots, I'm looking for football boots, what size are you, how much are they, I'll take them"
     "property=og:title": "New football boots"
     "property=og:description": "Meera and her mother look for new football boots in a sports shop. Listen to colour, size, trying them on, the price and buying."
     "property=og:type": "article"

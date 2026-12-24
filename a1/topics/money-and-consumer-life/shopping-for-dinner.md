@@ -7,7 +7,7 @@ tags: ["shopping", "food", "numbers"]
 myst:
   html_meta:
     description: "Anjali and Mark shop for dinner in a supermarket in Catford. Listen to the shopping list, how much and how many, and the self-checkout."
-    keywords: "english, a1, situations, shopping for dinner, how much is it, where can I find the rice, can we pay by card here, have we got any tomatoes"
+    keywords: "a1, shopping for dinner, how much is it, where can I find the rice, can we pay by card here, have we got any tomatoes"
     "property=og:title": "Shopping for dinner"
     "property=og:description": "Anjali and Mark shop for dinner in a supermarket in Catford. Listen to the shopping list, how much and how many, and the self-checkout."
     "property=og:type": "article"

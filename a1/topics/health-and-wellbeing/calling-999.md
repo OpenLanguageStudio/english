@@ -8,7 +8,7 @@ tags: ["emergencies", "health"]
 myst:
   html_meta:
     description: "An old woman falls in the street in Catford, and Meera calls 999. Listen to her side of the call: the ambulance, the address and her number."
-    keywords: "english, a1, situations, calling an ambulance, calling 999, ambulance please, the address is, my number is, she can't get up"
+    keywords: "a1, calling an ambulance, calling 999, ambulance please, the address is, my number is, she can't get up"
     "property=og:title": "Calling an ambulance"
     "property=og:description": "An old woman falls in the street in Catford, and Meera calls 999. Listen to her side of the call: the ambulance, the address and her number."
     "property=og:type": "article"

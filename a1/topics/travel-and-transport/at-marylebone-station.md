@@ -7,7 +7,7 @@ tags: ["tickets", "transport", "signs"]
 myst:
   html_meta:
     description: "Emily and Andrei buy two tickets at a machine in Marylebone station. Listen to the choice, the price, the platform and an announcement."
-    keywords: "english, a1, situations, at marylebone station, two adult returns to Wendover, which platform, how much is it, ten minutes late"
+    keywords: "a1, at marylebone station, two adult returns to Wendover, which platform, how much is it, ten minutes late"
     "property=og:title": "At Marylebone station"
     "property=og:description": "Emily and Andrei buy two tickets at a machine in Marylebone station. Listen to the choice, the price, the platform and an announcement."
     "property=og:type": "article"
