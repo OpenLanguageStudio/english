@@ -17,9 +17,9 @@ myst:
 
 To talk about learning English, say *I'm learning English* and name the class. Then say how it is going.
 
-## Class and progress
+## Learning & classes
 
-*I'm learning English* is about now. It uses the [present continuous](#a1-grammar-verbs-present-continuous): *I'm* and a verb with *-ing*. A class on the same day each week uses *on*: *My English class is on Tuesday.*
+*I'm learning English* is about now. It uses the [present continuous](#a1-grammar-verbs-present-continuous): *I'm* and a verb with *-ing*. The day of the class takes *on*.
 
 *I go to a class on Tuesday evenings* is a habit, so it uses the {term}`present simple`. *I speak Romanian and English* has its own page, [introduce yourself](#a1-how-to-introducing-yourself).
 
@@ -28,12 +28,10 @@ To talk about learning English, say *I'm learning English* and name the class. T
 | {stack}`I'm learning English. \| I am studying English now.` | The *-ing* form is about this time of life, not one day. |
 | {stack}`My English class is on … at … \| My English lesson is on … at …` | A day, then a time: *on Tuesday at seven*. |
 | {stack}`I go to a class on Tuesday evenings. \| I have a lesson every Tuesday evening.` | *Evenings* with *-s* means every week. |
-| {stack}`My English is OK. \| My English is good enough.` | A modest and friendly answer. |
+| {stack}`My English is OK. \| My English is good enough.` | A friendly answer. It does not say too much. |
 | {stack}`My English is not very good. \| My English is a little weak.` | *Not very good* is polite, not rude. |
 | {stack}`English is difficult / easy for me. \| English is hard / not hard for me.` | Say what is hard: *Speaking is difficult for me.* |
 | {stack}`I can speak a little English. \| I speak some English.` | *A little* shows a small skill. |
-
-If a word is new in a class, the [say you don't understand](#a1-how-to-say-you-dont-understand) page has the phrases to ask for help.
 
 :::{ol-examples}
 :presenters: andrei
@@ -55,8 +53,8 @@ My English class is on Tuesday at seven.
 Hello, I'm Andrei. I'm learning English.
 : Hello, my name is Andrei. I am learning English.
 
-I'm learning English at a class.
-: I am learning English in a class.
+I'm learning English in an evening class.
+: I am learning English in a class in the evening.
 
 My English class is on Tuesday at seven.
 : My English class is on Tuesday at seven.
@@ -99,15 +97,13 @@ My teacher is nice.
 
 *Are you learning English?* starts with *are*. The answer is *Yes, I am.* *When is your class?* uses the {term}`question word` *when*.
 
-*Is it difficult?* asks about the class. A kind teacher says *Your English is very good!* It is a compliment, and the answer is *Thank you.*
-
 | Phrase | Notes |
 |---|---|
 | {stack}`Are you learning English? \| Do you study English now?` | Answer *Yes, I am.* or *No, I'm not.* |
 | {stack}`When is your class? \| What day is your class?` | Answer with *on* and a day: *It's on Tuesday.* |
 | {stack}`Where is your class? \| Where do you go to class?` | Answer with *at* and a place: *It's at the college.* |
 | {stack}`Is it difficult? \| Is it hard?` | Answer *Yes, it is.* or *No, it isn't.* |
-| {stack}`Your English is very good! \| You speak English very well!` | A compliment. Answer *Thank you.* or *Thanks, it's OK.* |
+| {stack}`Your English is very good! \| You speak English very well!` | Kind words. Answer *Thank you.* or *Thanks, it's OK.* |
 
 :::{audio-examples}
 :track: a1/how-to/talk-about-learning-english-asking
@@ -175,5 +171,6 @@ No, I don't. I speak Polish.
 ## Related articles
 
 :::{related-articles}
+a1-how-to-say-you-dont-understand
 a1-topics-school-and-classes-1
 :::
