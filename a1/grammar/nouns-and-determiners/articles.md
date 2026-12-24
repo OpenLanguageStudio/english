@@ -147,7 +147,7 @@ The sun is hot today.
 : The sun is hot today.
 
 Can you close the window?
-: Can you close the window, please?
+: Can you close the window?
 
 Open the door, please.
 : Open the door, please.
@@ -239,8 +239,8 @@ He's an electrician.
 Is he an engineer?
 : Is he an engineer?
 
-No, he isn't a teacher. He's a pharmacist.
-: No, he is not a teacher. He is a pharmacist.
+He isn't a teacher. He's a pharmacist.
+: He is not a teacher. He is a pharmacist.
 
 She isn't a doctor. She's a nurse.
 : She is not a doctor. She is a nurse.
