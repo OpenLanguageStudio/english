@@ -17,13 +17,13 @@ myst:
 
 You can ask for the bill in English with one short question. Then you say how you want to pay.
 
-These phrases help you pay the bill in English at a café or a restaurant. You order first: see [Order food and drink](#a1-how-to-ordering-food-and-drink).
+These phrases help you pay the bill in English at a café or a restaurant. First you [order food and drink](#a1-how-to-ordering-food-and-drink).
 
 ## Asking for the bill
 
 Ask for the bill with *Could we have …?* or *Can I have …?*. *Can* is a [modal verb](#a1-grammar-verbs-modal-verbs-can). It also asks for permission. To pay by card in English, say *Can I pay by card?*
 
-Say *Can we pay separately?* if each person pays alone. Say *Can we pay together?* if one person pays for all.
+With *Can we pay separately?*, each person pays alone. With *Can we pay together?*, one person pays for all.
 
 | Phrase | Notes |
 |---|---|
@@ -36,11 +36,11 @@ Say *Can we pay separately?* if each person pays alone. Say *Can we pay together
 
 :::{ol-examples}
 :presenters: ben
-Can we pay separately?
-: Can each person pay alone?
+Can we have the check, please?
+: Can we have the bill, please? (American English)
 
-Can we pay together?
-: Can one person pay for all of us?
+Could we have the bill, please?
+: Can we have the bill, please?
 :::
 
 :::{audio-examples}
@@ -96,7 +96,7 @@ Thank you very much.
 
 ## Tips and service
 
-*Service* means a tip that is already on the bill. Ask *Is service included?* before you pay. If it is not, leave a tip in a restaurant.
+Here *service* means a tip on the bill. Ask *Is service included?* before you pay. No service on the bill? Then leave a tip in a restaurant.
 
 | Phrase | Notes |
 |---|---|
@@ -160,7 +160,7 @@ Staff ask how you want to pay. Answer with *Card, please.* or *Cash, please.* Th
 | Phrase | Notes |
 |---|---|
 | {stack}`How would you like to pay? \| How do you want to pay?` | answer *Card, please.* |
-| {stack}`Card or cash? \| Do you pay with a card or with money?` | *cash*: notes and coins |
+| {stack}`Card or cash? \| Do you pay with a card or with notes and coins?` | *cash*: notes and coins |
 | {stack}`Tap your card here. \| Touch your card on the machine.` | this is contactless payment |
 | {stack}`Would you like a receipt? \| Do you want a paper with the price?` | a *receipt* shows what you paid |
 
@@ -182,7 +182,7 @@ How would you like to pay?
 : How do you want to pay?
 
 Card or cash?
-: Do you pay with a card or with money?
+: Do you pay with a card or with notes and coins?
 
 Card, please.
 : I want to pay with a card, please.
