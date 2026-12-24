@@ -16,7 +16,7 @@ myst:
 (a1-topics-flat-in-walthamstow)=
 # Flat in Walthamstow
 
-Ben visits Andrei's flat in Walthamstow for the first time. He wants to know where Andrei lives and which rooms there are. Andrei also talks about his workshop.
+Ben visits Andrei's flat in Walthamstow for the first time. He wants to see the flat and know which rooms there are. Andrei also talks about his workshop.
 
 :::{audio-examples}
 :track: a1/topics/flat-in-walthamstow
@@ -26,18 +26,16 @@ Ben visits Andrei's flat in Walthamstow for the first time. He wants to know whe
 :presenters: ben, andrei
 :tags: home
 
-ben: Is this your flat? It's nice.
-: Is this your flat? It is nice.
-andrei: Thanks. Come in. It's small but nice.
-: Thanks. Come in. It is small but nice.
-ben: Do you live in a house?
-: Do you live in a house?
-andrei: No, I live in a flat. It's on the second floor.
-: No, I live in a flat. It is on the second floor.
-ben: Is your apartment big?
-: Is your apartment big?
-andrei: We say flat here. And no, it's small.
-: We say flat here. And no, it is small.
+ben: Hi, Andrei. Is this your apartment?
+: Hi, Andrei. Is this your apartment?
+andrei: Yes. We say flat here. Come in.
+: Yes. We say flat here. Come in.
+ben: Thanks. Oh, it's nice!
+: Thanks. Oh, it is nice!
+andrei: It's small but nice. It's on the second floor.
+: It is small but nice. It is on the second floor.
+ben: I live in a flat too, in Hackney.
+: I live in a flat too, in Hackney.
 
 ben: How many rooms are there?
 : How many rooms are there?
