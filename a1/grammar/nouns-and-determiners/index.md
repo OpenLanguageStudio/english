@@ -5,7 +5,7 @@ html_theme.sidebar_secondary.remove:
 (a1-grammar-nouns-and-determiners-index)=
 # Nouns & words before them
 
-Nouns name people, things and places. Small words come before them: *a*, *my*, *this*, *some*. The pages can be read in any order.
+Nouns name people, things and places. Other words come before a noun: *a*, *my*, *this*, *some*, *big*. The pages can be read in any order.
 
 ```{toctree}
 :maxdepth: 1
