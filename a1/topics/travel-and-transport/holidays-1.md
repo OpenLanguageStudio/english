@@ -53,8 +53,8 @@ myst:
 :display: inline
 :tags: holidays
 
-Tourists come to my café every day.
-: Tourists come to my café every day.
+Tourists come to our café every day.
+: Tourists come to our café every day.
 
 They have a map in their hands.
 : They have a map in their hands.
@@ -86,8 +86,8 @@ No, I stay at home. I live in London.
 London is a good place for a holiday.
 : London is a good place for a holiday.
 
-A holiday is a rest from work.
-: A holiday is a rest from work.
+On holiday I don't go to work.
+: On holiday I do not go to work.
 
 I have a holiday in August.
 : I have a holiday in August.
@@ -200,8 +200,8 @@ I visit my uncle every summer.
 My family visits him too.
 : My family visits him too.
 
-He's visiting us in London now.
-: He is visiting us in London now.
+He visits us in London at Christmas.
+: He visits us in London at Christmas.
 
 I'm travelling with my sister now.
 : I am travelling with my sister now.
