@@ -144,8 +144,8 @@ Good game yesterday!
 My team wins and I am happy.
 : My team wins and I am happy.
 
-She plays tennis on Saturday.
-: She plays tennis on Saturday.
+My housemate plays tennis on Saturday.
+: My housemate plays tennis on Saturday.
 
 Tennis is a game with a ball and a net.
 : Tennis is a game with a ball and a net.
@@ -171,8 +171,8 @@ I run in the park on Monday.
 Running is good for me.
 : Running is good for me.
 
-She runs every morning.
-: She runs every morning.
+Sam runs every morning.
+: Sam runs every morning.
 
 I'm running now.
 : I am running now.
