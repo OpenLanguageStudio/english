@@ -104,7 +104,7 @@ A student *studies* biology or art. Use *at* with *college* and *university*. Do
 | Phrase | Notes |
 |---|---|
 | {stack}`I'm a student. \| I go to school or college.` | for any school or college |
-| {stack}`I study biology at college. \| I learn biology at college.` | *study* and a lesson topic |
+| {stack}`I study biology at college. \| I learn biology at college.` | *study* and a lesson |
 | {stack}`I'm at college. \| I go to college.` | no *a* or *the* |
 | {stack}`I'm at university. \| I go to university.` | *at the university* means one building |
 | {stack}`I go to college on … \| I have classes at college on …` | *on* and a day: *on Monday* |
