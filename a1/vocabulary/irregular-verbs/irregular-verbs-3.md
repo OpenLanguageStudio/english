@@ -84,8 +84,8 @@ She pays the bill.
 We pay four pounds.
 : We pay four pounds.
 
-He doesn't pay today.
-: He does not pay today.
+He doesn't pay by card.
+: He does not pay by card.
 
 Can I pay by card?
 : Can I pay by card?
@@ -99,14 +99,14 @@ Do you want to become a teacher?
 He wants to become a nurse.
 : He wants to become a nurse.
 
-We want to become friends.
-: We want to become friends.
+They want to become doctors.
+: They want to become doctors.
 
 She doesn't want to become a chef.
 : She does not want to become a chef.
 
-The days become short in winter.
-: The days become short in winter.
+Can I become a member?
+: Can I become a member?
 
 I understand the question.
 : I understand the question.
@@ -177,8 +177,8 @@ We meet outside the station.
 He doesn't meet me on Tuesdays.
 : He does not meet me on Tuesdays.
 
-I'm meeting Ben at one.
-: I am meeting Ben at one.
+Can we meet at one?
+: Can we meet at one?
 
 I bring my lunch to work.
 : I bring my lunch to work.
