@@ -16,7 +16,7 @@ myst:
 
 *There is* and *there are* say that something is in a place. Use *there is* for one thing and *there are* for more than one.
 
-English needs a {term}`subject` in every sentence. So *there* takes the first place, and the thing comes after the {term}`verb`. *In my flat are three rooms* is wrong. Say *There are three rooms in my flat.*
+English needs a {term}`subject` in every sentence. So *there* takes the subject's place before the {term}`verb`, and the thing comes after it. *In my flat are three rooms* is wrong. Say *There are three rooms in my flat.*
 
 ## One thing or more
 
@@ -83,9 +83,9 @@ There are old floors in this building.
 
 ## Questions & short answers
 
-For a question, put *is* or *are* before *there*. Use *any* in a question with a plural: [*any*](#a1-grammar-nouns-and-determiners-some-any-a-lot-of). Answer with *there is* or *there are*.
+For a question, put *is* or *are* before *there*. Use [*any*](#a1-grammar-nouns-and-determiners-some-any-a-lot-of) in a question with a plural. Answer with *there is* or *there are*.
 
-You can use questions like these to [ask for places](#a1-how-to-ask-for-and-give-directions) in a town.
+Questions like these are the way to [ask for places](#a1-how-to-ask-for-and-give-directions) in a town.
 
 :::{ol-examples}
 :presenters: emily
@@ -162,7 +162,7 @@ For a negative, put *not* after *is* or *are*. Speech uses the short forms *ther
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*In my home are three bedrooms.* → **There are** three bedrooms in my home. (the sentence starts with *there*)
+- *\*In my home are three bedrooms.* → **There are** three bedrooms in my home. (the sentence needs *there*)
 - *\*There is two banks.* → There **are** two banks. (more than one thing takes *are*)
 :::
 
@@ -218,7 +218,7 @@ There aren't any trains on Sunday.
 - *There is* goes with one thing. *There are* goes with more than one.
 - A question puts *is* or *are* first: *Is there a bank? Are there any shops?*
 - A negative uses *there isn't* and *there aren't*.
-- An English sentence starts with *there*, not with the place: *There are three rooms in my flat.*
+- *There* is never left out: *There are three rooms in my flat.*
 :::
 
 ## Related articles
