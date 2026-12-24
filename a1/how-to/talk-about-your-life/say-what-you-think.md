@@ -37,8 +37,8 @@ To say what you think in English, start with *I think it's …* and add one word
 I think it's great.
 : I think it is great.
 
-I think it's a good idea.
-: I think it is a good idea.
+I don't think so.
+: I think the answer is no.
 :::
 
 :::{audio-examples}

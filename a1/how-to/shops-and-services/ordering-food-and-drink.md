@@ -174,14 +174,14 @@ Staff ask short questions. A few words are enough to answer. *Yes, please* and *
 
 :::{ol-examples}
 :presenters: jordan
-Would you like a cake with that?
-: Do you want a cake with your drink?
+Small, medium or large?
+: Which size do you want?
 
 Large, please.
 : A large one, please.
 
-Would you like sugar?
-: Do you want sugar in it?
+Eat in or take away?
+: Do you want to eat here or take it with you?
 
 Take away, please.
 : I want to take it with me, please.

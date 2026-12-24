@@ -114,11 +114,11 @@ A name goes letter by letter. Two of the same letter in a row are *double*, as i
 
 :::{ol-examples}
 :presenters: emeka
-Is that a capital letter or a small letter?
-: Is it a big letter or a small letter?
+Can you spell that, please?
+: Please say the letters.
 
-Sorry, is that M or N?
-: Sorry, is the letter M or N?
+Is that with a K or a C?
+: Is the letter K or C?
 :::
 
 :::{audio-examples}

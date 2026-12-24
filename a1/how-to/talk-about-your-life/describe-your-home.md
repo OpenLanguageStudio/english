@@ -34,8 +34,8 @@ Say *I live in a flat.* Say *I live in a house* for one building with one home. 
 
 :::{ol-examples}
 :presenters: tom
-Sam lives in a house in Brockley.
-: Sam's home is a house in Brockley.
+I live in a shared house.
+: My home is a house with other people.
 
 My room is small but nice.
 : My room is not big, but it is good.

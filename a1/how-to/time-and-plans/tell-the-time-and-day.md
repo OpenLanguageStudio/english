@@ -37,8 +37,8 @@ Use *at* with a time: *at nine o'clock*. This is one of the [prepositions of tim
 
 :::{ol-examples}
 :presenters: tom
-It's at quarter past seven.
-: It is at 7.15.
+It's half past six.
+: It is 6.30.
 
 It's six thirty.
 : It is half past six.

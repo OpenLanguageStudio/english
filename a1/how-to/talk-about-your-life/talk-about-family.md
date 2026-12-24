@@ -97,8 +97,8 @@ Describe a person in English with *be* and *have got*. Say age with *be*: *She's
 
 :::{ol-examples}
 :presenters: anjali
-Meera is an only child.
-: Meera has no brothers or sisters.
+She's sixteen.
+: She is sixteen years old.
 
 She's got dark brown hair.
 : She has dark brown hair.

@@ -110,8 +110,8 @@ A question with *Are you …?* takes a {term}`short answer` with *am*.
 
 :::{ol-examples}
 :presenters: anna
-Are you cold?
-: Do you feel cold?
+Are you tired?
+: Are you tired?
 
 Yes, I am.
 : Yes, I am tired.

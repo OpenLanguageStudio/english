@@ -105,8 +105,8 @@ Say *It's …* or only the detail. Say a spelling, a postcode and a phone number
 I'm thirty-three.
 : I am thirty-three years old.
 
-My address is fourteen Elm Road, Walthamstow.
-: I live at fourteen Elm Road, in Walthamstow.
+I'm single.
+: I am not married.
 :::
 
 :::{audio-examples}

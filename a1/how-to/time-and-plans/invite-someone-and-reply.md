@@ -35,7 +35,7 @@ A written invitation is often a short email, like [Inviting a friend](#a1-writin
 
 :::{ol-examples}
 :presenters: ben
-Do you want to come on Saturday?
+Are you free on Saturday?
 : Can you come on Saturday?
 
 Do you want to come to my board game night?
