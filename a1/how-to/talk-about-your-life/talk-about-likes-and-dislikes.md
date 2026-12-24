@@ -15,9 +15,9 @@ myst:
 (a1-how-to-talk-about-likes-and-dislikes)=
 # Talk about likes and dislikes
 
-You talk about likes and dislikes in English with one small verb: *like*. Add *love* and *hate* for strong feelings. Then say what the thing is.
+You talk about likes and dislikes in English with one small verb: *like*. Add *love* and *hate* for strong feelings.
 
-Ask the same question back with *Do you like …?* To give an opinion about something, see [Say what you think](#a1-how-to-say-what-you-think).
+Ask the same question back with *Do you like …?* To give an opinion, [say what you think](#a1-how-to-say-what-you-think) with *I think …*.
 
 ## Likes and dislikes
 
@@ -132,8 +132,8 @@ What do you like doing at the weekend?
 I like hiking in the Chilterns.
 : I enjoy hiking in the Chilterns.
 
-Do you like photography?
-: Do you enjoy photography?
+Do you like loud music?
+: Do you enjoy loud music?
 
 No, I don't.
 : No, I do not like it.
@@ -168,9 +168,9 @@ I like carving small animals.
 :::{admonition} Key points
 :class: note
 
-- Use *love*, *really like*, *like*, *don't like* and *hate* from strong to weak.
+- Use *love*, *really like*, *like*, *don't like* and *hate*, from the best feeling to the worst.
 - Ask *Do you like …?* and answer *Yes, I do.* or *No, I don't.*
-- Say *My favourite … is …* and *I prefer …* to name the best one.
+- Say *My favourite … is …* to name the best one, and *I prefer …* to choose between two.
 :::
 
 :::{admonition} Common mistakes
