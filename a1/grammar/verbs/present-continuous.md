@@ -64,8 +64,8 @@ She's cleaning the floor.
 It's raining.
 : It is raining.
 
-We're working on a Victorian house.
-: We are working on a Victorian house.
+We're working on an old house.
+: We are working on an old house.
 
 You're making tea.
 : You are making tea.
