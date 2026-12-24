@@ -32,6 +32,7 @@ Open Language makes language courses for adults who learn on their own terms: a 
 
 - [Open Language - German](https://german.openlanguage.studio) ([source](https://github.com/OpenLanguageStudio/german))
 - [Open Language - English](https://english.openlanguage.studio) ([source](https://github.com/OpenLanguageStudio/english))
+- [Open Language - Spanish](https://spanish.openlanguage.studio) ([source](https://github.com/OpenLanguageStudio/spanish))
 
 ## Help make it better
 
