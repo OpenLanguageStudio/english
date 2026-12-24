@@ -81,6 +81,9 @@ No, I live in a shared house.
 
 It's small but nice.
 : It is not big, but it is good.
+
+My mum lives in a house in Lewisham.
+: My mother's home is a house in Lewisham.
 :::
 
 ## Rooms
