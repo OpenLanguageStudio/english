@@ -4,7 +4,7 @@ skills: ["a1-nouns-and-determiners", "a1-verbs", "a1-sentences", "a1-small-words
 myst:
   html_meta:
     description: "A1 English grammar: nouns and plurals, articles, the verbs be, have, can and the present simple, questions, word order, prepositions and linking words."
-    keywords: "grammar, nouns, plurals, articles, possessives, verbs, questions, word order, prepositions, adverbs"
+    keywords: "grammar, nouns, plurals, possessives, verbs, questions, word order, prepositions, adverbs"
     "property=og:title": "Grammar"
     "property=og:description": "A1 English grammar: nouns and plurals, articles, the verbs be, have, can and the present simple, questions, word order, prepositions and linking words."
     "property=og:type": "article"
