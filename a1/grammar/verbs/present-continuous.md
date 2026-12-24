@@ -13,9 +13,9 @@ myst:
 (a1-grammar-verbs-present-continuous)=
 # Present continuous
 
-The present continuous is for things that are happening now, at this moment. *I'm working. It's raining.*
+The present continuous is for things that are happening now, at this moment.
 
-It has two parts: *am*, *is* or *are*, and the {term}`verb` with *-ing*. For the forms of *be*, see [*am*, *is* & *are*](#a1-grammar-the-verb-be). Use it for what you can see or hear now. It is *I'm making tea*, not *I make tea*.
+It has two parts: *am*, *is* or *are*, and the {term}`verb` with *-ing*. For the forms of *be*, see [*am*, *is* & *are*](#a1-grammar-the-verb-be). For a habit, use the [present simple](#a1-grammar-present-simple) instead.
 
 :::{ol-examples}
 :presenters: andrei
@@ -35,12 +35,12 @@ It{verb}`'s` {verb}`raining`.
 |---|---|
 | I | I'm working |
 | you | you're working |
-| he/she/it | she's working |
+| he/she/it | he's/she's/it's working |
 | we | we're working |
 | you | you're working |
 | they | they're working |
 
-For most verbs, add *-ing*: *work*, *working*. If the verb ends in *-e*, drop the *-e*: *make*, *making*. If it ends in one short vowel and one consonant, double the consonant: *sit*, *sitting*. For a negative, put *not* after *be*: *I'm not working*.
+For most verbs, add *-ing*: *work*, *working*. If the verb ends in *-e*, drop the *-e*: *make*, *making*. If a short verb ends in one short vowel and one consonant, double the consonant: *sit*, *sitting*. *w*, *x* and *y* never double: *fixing*. For a negative, put *not* after *be*: *I'm not working*.
 
 :::{audio-examples}
 :track: a1/grammar/present-continuous
@@ -100,7 +100,7 @@ The sun is shining.
 
 ## *What are you doing*
 
-For a question, put *am*, *is* or *are* before the {term}`subject`. The {term}`short answer` repeats *be*: *Yes, I am. No, I'm not.* For a habit, use the [present simple](#a1-grammar-present-simple), not the present continuous.
+For a question, put *am*, *is* or *are* before the {term}`subject`. The {term}`short answer` repeats *be*: *Yes, I am. No, I'm not.*
 
 :::{ol-examples}
 :presenters: emeka
@@ -166,8 +166,8 @@ Am I talking too fast? No, you aren't.
 Are you walking home? Yes, I am.
 : Are you walking home? Yes, I am (walking home).
 
-Where are you walking? I'm walking to the shop.
-: Where are you walking? I am walking to the shop.
+Where are you going? I'm going to the shop.
+: Where are you going? I am going to the shop.
 :::
 
 ## Summary
