@@ -22,9 +22,9 @@ Write a card for a friend with *Happy birthday!* Then add one or two lines about
 | Phrase | Notes |
 |---|---|
 | {stack}`Happy birthday! \| I wish you a good birthday!` | the first line; add the name |
-| {stack}`Have a great day! \| I hope your day is very good!` | a fixed wish |
+| {stack}`Have a great day! \| Have a very good day!` | a fixed wish |
 | {stack}`Thanks for … . \| Thank you for … .` | one personal line |
-| {stack}`See you on … . \| I will see you on … .` | a plan to meet |
+| {stack}`See you on … . \| We can meet on … .` | a plan to meet |
 | {stack}`Lots of love, … \| With a lot of love, …` | then your name; or *Best wishes,* |
 
 :::{culture-note}
@@ -37,7 +37,7 @@ Many people in Britain send cards. There are cards for birthdays, for saying tha
 Emeka is 60 today. His friend Sam plays chess with him every Thursday, and he writes a card.
 :::
 
-The wishes come first, then the personal lines. Sam writes about the chess, the coffee and the next Thursday. These lines make the card special, because only Emeka can understand them. The last line gives a plan to meet.
+The wishes come first, then the personal lines. Sam writes about the chess, the coffee and the next Thursday. These lines make the card special, because they are about Emeka and Sam. The last line gives a plan to meet.
 
 :::{audio-examples}
 :track: a1/writing/postcard-2
