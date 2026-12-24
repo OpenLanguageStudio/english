@@ -105,7 +105,7 @@ Please do not park here.
 
 ## Station announcements
 
-Announcements say the same few things. Listen for a name, a number or a time. On the Tube, you hear *Mind the gap.* It means be careful of the space between the train and the platform. You also hear *The next station is …* and *This train is for …*. Listen for the name of a place. These are the announcements on the Tube and at stations.
+Announcements say the same few things. Listen for a name, a number or a time. On the Tube, you hear *Mind the gap.* It means be careful of the space between the train and the platform. You also hear *The next station is …* and *This train is for …*. Listen for the name of a place.
 
 | Phrase | Notes |
 |---|---|

@@ -235,6 +235,5 @@ Thanks a lot.
 
 :::{related-articles}
 a1-how-to-count-and-give-numbers
-a1-how-to-pay-the-bill
 a1-topics-transport-1
 :::

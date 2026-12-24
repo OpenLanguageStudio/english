@@ -96,7 +96,7 @@ People answer with short commands. *Go straight on.* means walk forward. *Turn l
 | {stack}`Go straight on. \| Walk forward.` | do not turn |
 | {stack}`Turn left. \| Go left.` | the answer often adds a place: *at the corner* |
 | {stack}`Turn right. \| Go right.` | listen for *left* or *right* |
-| {stack}`It's on the left. \| It's on the left side.` | say *on the left*, not *in the left* |
+| {stack}`It's on the left. \| It's on the left side.` | *on the right* works the same way |
 | {stack}`It's on the right. \| It's on the right side.` | people also say *on your right* |
 | {stack}`at the end of the street \| where the street stops` | you often hear it after *Turn left* or *Turn right* |
 | {stack}`at the corner \| where two streets meet` | people also say *on the corner* |
@@ -190,16 +190,11 @@ Yes, that's right.
 - Check the way: *So, left, then right?*
 :::
 
-:::{admonition} Common mistakes
-:class: caution
-
-- Say *on the left* or *on the right*, not *in the left*: *The bank is on the left.*
-:::
 
 ## Related articles
 
 :::{related-articles}
-a1-how-to-greetings-and-farewells
+a1-how-to-use-buses-and-the-tube
 a1-topics-in-town-1
 a1-vocabulary-prepositions-prepositions-of-place-1
 :::
