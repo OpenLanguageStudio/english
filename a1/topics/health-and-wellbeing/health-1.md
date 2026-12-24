@@ -133,8 +133,8 @@ She's got a temperature.
 : She has a temperature.
 A nurse checks my temperature.
 : A nurse checks my temperature.
-I haven't got pain.
-: I have not got pain.
+I haven't got any pain.
+: I have not got any pain.
 Pain is not nice.
 : Pain is not nice.
 He has a lot of pain in his back.
@@ -149,10 +149,10 @@ She's ill too.
 : She is ill too.
 My friend is sick. He's in bed.
 : My friend is sick. He is in bed.
-Are you ill?
-: Are you ill?
-No, I'm OK.
-: No, I am OK.
+Is Anjali ill?
+: Is Anjali ill?
+No, she's OK.
+: No, she is OK.
 I feel ill today.
 : I feel ill today.
 I don't feel well.
