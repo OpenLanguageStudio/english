@@ -76,9 +76,9 @@ Thank you very much.
 
 ## Understanding the answer
 
-Use *at* with a time: *at nine*. Use *on* with a day: *on Sunday*. See [prepositions of time](#a1-grammar-small-words-prepositions-of-time). To practise times and days, see [Tell the time and day](#a1-how-to-tell-the-time-and-day).
+Use *at* with a time and *on* with a day. These are [prepositions of time](#a1-grammar-small-words-prepositions-of-time). The answers use the words from [Tell the time and day](#a1-how-to-tell-the-time-and-day).
 
-Opening hours on a door are easy to read. You read *Mon–Fri 9am–5.30pm* as *Monday to Friday, nine a m to half past five.* To learn more about signs, see [Understand signs and announcements](#a1-how-to-understand-signs-and-announcements).
+Opening hours on a door use short forms. They are one of many [signs](#a1-how-to-understand-signs-and-announcements) in a town.
 
 | Phrase | Notes |
 |---|---|
@@ -86,15 +86,15 @@ Opening hours on a door are easy to read. You read *Mon–Fri 9am–5.30pm* as *
 | {stack}`We close at half past five. \| The shop finishes at 5.30.` | *half past five*: 5.30 |
 | {stack}`We're closed on Sunday. \| We are not open on Sunday.` | *on* with a day |
 | {stack}`Monday to Friday, nine to five. \| From Monday until Friday, 9 to 5.` | often said for the working week |
-| {stack}`Mon–Fri 9am–5.30pm \| Monday to Friday, nine a m to half past five.` | on a door; the dash means *to* |
+| {stack}`Mon–Fri 9am–5.30pm \| Monday to Friday, nine in the morning to half past five` | on a door; the dash means *to* |
 
 :::{ol-examples}
 :presenters: emeka
-We open at nine.
-: The shop starts at 9 o'clock.
+We close at six today.
+: The shop finishes at 6 o'clock today.
 
-We're closed on Sunday.
-: We are not open on Sunday.
+Yes, we're open on Saturday.
+: Yes, you can come on Saturday.
 :::
 
 :::{audio-examples}
@@ -126,14 +126,14 @@ Monday to Friday, nine to five.
 On Saturday, nine to one.
 : On Saturday, we open at 9 and close at 1.
 
-Mon–Fri 9am–5.30pm
-: Monday to Friday, nine a m to half past five.
+We're open Monday to Friday, nine to half past five.
+: From Monday until Friday, we open at 9 and close at 5.30.
 
-Sat 9am–1pm
-: Saturday, nine a m to one p m.
+We're open from nine in the morning.
+: We open at 9 o'clock in the morning.
 
-Sun closed
-: On Sunday, we are not open.
+Sorry, we're closed on Sundays.
+: Sorry, we are not open on any Sunday.
 
 Yes, we're open today.
 : Yes, you can come today.
