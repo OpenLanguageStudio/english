@@ -34,7 +34,7 @@ A language partner speaks the language you learn. You help with their language, 
 Ben lives in London and is learning French. He writes to Camille, a French woman in London who wants to practise English.
 :::
 
-Ben says what he likes, and that gives Camille something to answer. He also asks a clear question and suggests a day to meet. The text introduces him in the way of [introducing yourself](#a1-how-to-introducing-yourself).
+Ben says what he likes, and that gives Camille something to answer. He also asks a clear question and suggests a day to meet. He says who he is, as in [introducing yourself](#a1-how-to-introducing-yourself).
 
 :::{audio-examples}
 :track: a1/writing/email-informal-3
