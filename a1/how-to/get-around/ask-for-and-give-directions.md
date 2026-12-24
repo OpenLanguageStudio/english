@@ -15,7 +15,7 @@ myst:
 (a1-how-to-ask-for-and-give-directions)=
 # Ask for and give directions
 
-A few short questions ask for directions in English. Simple answers are easy to follow, and it is short to give directions in English too.
+Ask for directions in English with a few short questions. To give directions in English, use the same short phrases.
 
 Start with *Excuse me*. Then ask the question. At the end, [say thank you](#a1-how-to-say-thank-you-and-sorry). For a longer way, [take a bus or the Tube](#a1-how-to-use-buses-and-the-tube).
 

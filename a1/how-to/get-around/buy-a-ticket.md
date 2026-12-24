@@ -15,7 +15,7 @@ myst:
 (a1-how-to-buy-a-ticket)=
 # Buy a ticket
 
-A few short phrases buy a train ticket in English. The staff are easy to understand too.
+Buy a train ticket in English with a few short phrases. The staff ask short questions too.
 
 London buses and the Tube are different. Most people tap a card there: [use buses and the Tube](#a1-how-to-use-buses-and-the-tube).
 

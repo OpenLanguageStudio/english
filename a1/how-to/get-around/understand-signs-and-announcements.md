@@ -15,7 +15,7 @@ myst:
 (a1-how-to-understand-signs-and-announcements)=
 # Understand signs and announcements
 
-A few short words help with signs in English. The key words in an announcement are easy to catch too.
+Most signs in English use only one or two words. Announcements use a few key words too.
 
 Signs hang on doors, in shops and in stations. Announcements play in stations, on trains and in shops. Many travel announcements come on [buses and the Tube](#a1-how-to-use-buses-and-the-tube). Shop signs often show [opening times](#a1-how-to-ask-about-opening-times).
 
@@ -105,7 +105,7 @@ Please do not park here.
 
 ## Station announcements
 
-Announcements say the same few things. Listen for a name, a number or a time. On the Tube, a voice says *Mind the gap.* It means be careful of the space between the train and the platform. Other words are *The next station is …* and *This train is for …*. Listen for the name of a place.
+Announcements say the same few things. Listen for a name, a number or a time. The announcements on the Tube say *Mind the gap.* It means be careful of the space between the train and the platform. Other words are *The next station is …* and *This train is for …*. Listen for the name of a place.
 
 | Phrase | Notes |
 |---|---|

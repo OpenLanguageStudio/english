@@ -14,7 +14,7 @@ myst:
 (a1-how-to-make-a-phone-call)=
 # Make a phone call
 
-A few short phrases make a phone call in English. Say who is calling, ask for the person, and leave a message if nobody answers.
+Make a phone call in English with a few short phrases. Say who is calling, ask for the person, and leave a message if nobody answers.
 
 ## Starting a call
 

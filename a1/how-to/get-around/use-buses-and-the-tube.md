@@ -15,7 +15,7 @@ myst:
 (a1-how-to-use-buses-and-the-tube)=
 # Use buses and the Tube
 
-A few short questions are enough to use the Tube in English. London buses need the same few questions.
+Use the Tube in English with a few short questions. London buses need the same questions.
 
 *The Tube* is the London Underground. American English says *the subway*. To find a stop, [ask for directions](#a1-how-to-ask-for-and-give-directions). For a train, [buy a ticket](#a1-how-to-buy-a-ticket) first.
 
