@@ -134,8 +134,8 @@ Do you see my keys?
 She sees her friends on Sundays.
 : She sees her friends on Sundays.
 
-We see my son every Sunday.
-: We see my son every Sunday.
+They see their grandmother every Sunday.
+: They see their grandmother every Sunday.
 
 He doesn't see the sign.
 : He does not see the sign.
@@ -194,8 +194,8 @@ He doesn't go out on Mondays.
 Go straight on, please.
 : Go straight on, please.
 
-I take the Tube to the city.
-: I take the Tube to the city.
+I take the Tube into town.
+: I take the Tube into town.
 
 Do you take sugar in your tea?
 : Do you take sugar in your tea?
@@ -203,8 +203,8 @@ Do you take sugar in your tea?
 She takes photos of the garden.
 : She takes photos of the garden.
 
-We take a seat at the back.
-: We take a seat at the back.
+They take a taxi home.
+: They take a taxi home.
 
 He doesn't take the bus.
 : He does not take the bus.
