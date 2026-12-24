@@ -15,9 +15,9 @@ myst:
 (a1-how-to-say-thank-you-and-sorry)=
 # Say thank you and sorry
 
-You say thank you in English all day: in shops, on buses and at work. You also say sorry often, and you reply to both.
+People say thank you in English all day, in shops, on buses and at work. *Sorry* is just as common, and both need a reply.
 
-Three words do most of the work: *thanks*, *sorry* and *excuse me*. For the first hello, see [say hello and goodbye](#a1-how-to-greetings-and-farewells).
+Three words do most of the work: *thanks*, *sorry* and *excuse me*. *Thanks* often comes just before a [goodbye](#a1-how-to-greetings-and-farewells).
 
 ## Thanking & replying
 
@@ -31,10 +31,6 @@ Three words do most of the work: *thanks*, *sorry* and *excuse me*. For the firs
 | {stack}`Cheers. \| Thank you.` | British and casual. American English says *thanks*. |
 | {stack}`You're welcome. \| It is nothing.` | The usual reply to *thank you*. |
 | {stack}`No problem. \| It is no trouble.` | Casual reply. Friends and colleagues. |
-
-:::{culture-note}
-Many British people say *sorry* very often, even for small things. They say it when someone else bumps into them. Do not take it as a real apology. It is a polite habit.
-:::
 
 :::{audio-examples}
 :track: a1/how-to/say-thank-you-and-sorry
@@ -89,7 +85,7 @@ No problem. See you tomorrow.
 
 ## Saying sorry & replying
 
-To say sorry in English, use *Sorry* for a small mistake. Use *I'm sorry* when you feel worse. *I'm really sorry* is for a bigger mistake. The reply is *That's OK* or *Don't worry*.
+To say sorry in English, choose the words by the size of the mistake. The usual reply is *That's OK* or *Don't worry*.
 
 | Phrase | Notes |
 |---|---|
@@ -99,6 +95,10 @@ To say sorry in English, use *Sorry* for a small mistake. Use *I'm sorry* when y
 | {stack}`Sorry I'm late. \| I am sorry that I am late.` | Say it when you arrive. |
 | {stack}`That's OK. \| It is fine.` | The usual reply. |
 | {stack}`Don't worry. \| It is not a problem.` | Warm. Use it to help the other person feel better. |
+
+:::{culture-note}
+Many British people say *sorry* very often, even for small things. They say it when someone else bumps into them. Do not take it as a real apology. It is a polite habit.
+:::
 
 :::{ol-examples}
 :presenters: meera
@@ -162,7 +162,7 @@ That's OK. Thank you.
 
 ## *Excuse me* or *sorry*
 
-Say *Excuse me* before you speak to someone or pass them. Say *Sorry* after a small mistake, such as a bump. You can also say *Sorry?* to ask someone to repeat. For that use, see [say you don't understand](#a1-how-to-say-you-dont-understand).
+Say *Excuse me* before speaking to someone or passing them. Say *Sorry* after a small mistake, such as a bump. *Sorry?* with a rising voice asks someone to repeat. More in [Say you don't understand](#a1-how-to-say-you-dont-understand).
 
 | Phrase | Notes |
 |---|---|
@@ -229,7 +229,7 @@ Excuse me, is that seat free?
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *Excuse me* after you bump into someone: that is a small mistake, so say **Sorry!**
+- Using *Excuse me* after you bump into someone in Britain: British people say sorry for a small accident, so say **Sorry!** American English uses both.
 :::
 
 ## Related articles
