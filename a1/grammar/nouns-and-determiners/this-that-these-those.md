@@ -146,8 +146,8 @@ Those children are in the park.
 Those two shops are new.
 : Those two shops are new.
 
-That chess board is old.
-: That chess board is old.
+That chessboard is old.
+: That chessboard is old.
 :::
 
 ## *this* & *that* on their own
