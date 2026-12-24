@@ -63,7 +63,7 @@ Emily Clarke
 
 : Dear Mr Hughes,
 
-: I live at 14 Roman Road, flat 3. The heating does not work. It is very cold in the flat, and three people live here.
+: I live at 14 Roman Road, flat 3. The heating (it makes the flat warm) does not work. It is very cold in the flat, and three people live here.
 
 : Can you please send someone? I am at home on Thursday from 2 o'clock and on Saturday morning. You can also call me on 07700 900123.
 
