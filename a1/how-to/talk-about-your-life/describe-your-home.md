@@ -15,9 +15,9 @@ myst:
 (a1-how-to-describe-your-home)=
 # Describe your home
 
-You can describe your home in English with a few short sentences. Say what kind of home it is, then name the rooms.
+A few short sentences describe your home in English. Say what kind of home it is, then name the rooms.
 
-*Flat* and *house* are the two main words. Many people say *I live in a flat.* You can give your address when you [give your personal details](#a1-how-to-give-your-personal-details).
+*Flat* and *house* are the two main words. Many people say *I live in a flat.* Give an address with [personal details](#a1-how-to-give-your-personal-details).
 
 ## Flat or house
 

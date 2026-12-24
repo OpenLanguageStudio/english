@@ -15,13 +15,13 @@ myst:
 (a1-how-to-describe-a-daily-routine)=
 # Describe a daily routine
 
-You can describe a daily routine in English with a few short verbs. Say what you do, at what time and how often.
+A few short verbs describe a daily routine in English. Say the action, the time and how often.
 
 A routine uses the [present simple](#a1-grammar-present-simple). Say the time with [Tell the time and day](#a1-how-to-tell-the-time-and-day).
 
 ## The day in order
 
-Say the time with *at*: *I get up at seven.* *Get up* means leave your bed. Join two steps with *then*, as in [linking words](#a1-grammar-small-words-linking-words). Say *in the morning*, but *at night*, as in [prepositions of time](#a1-grammar-small-words-prepositions-of-time). You can name your job in [Talk about work and study](#a1-how-to-talk-about-work-and-study).
+Say the time with *at*: *I get up at seven.* *Get up* means leave the bed. Join two steps with *then*, as in [linking words](#a1-grammar-small-words-linking-words). Say *in the morning*, but *at night*, as in [prepositions of time](#a1-grammar-small-words-prepositions-of-time). Name a job in [Talk about work and study](#a1-how-to-talk-about-work-and-study).
 
 | Phrase | Notes |
 |---|---|
@@ -98,7 +98,7 @@ At night, I talk to my family in Sydney.
 
 ## How often
 
-A frequency word says how often you do a thing. It comes before the main verb: *I always swim.* The words and their place are in [adverbs of frequency](#a1-grammar-small-words-adverbs-of-frequency). Answer *How often …?* with one of these words.
+A frequency word says how often a thing happens. It comes before the main verb: *I always swim.* The words and their place are in [adverbs of frequency](#a1-grammar-small-words-adverbs-of-frequency). Answer *How often …?* with one of these words.
 
 | Phrase | Notes |
 |---|---|

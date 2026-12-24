@@ -15,13 +15,13 @@ myst:
 (a1-how-to-talk-about-work-and-study)=
 # Talk about work and study
 
-You can talk about work and study in English with a few short sentences. Name your job, say where you work, and ask the same questions back.
+A few short sentences talk about work and study in English. Name a job, say where to work, and ask the same questions back.
 
-Use *be* for a job and a student. Use *work* and *study* for what you do each day. You can say your job when you [introduce yourself](#a1-how-to-introducing-yourself).
+Use *be* for a job and a student. Use *work* and *study* for each day. Say a job when [introducing yourself](#a1-how-to-introducing-yourself).
 
 ## Naming a job
 
-A job takes *a* or *an*, as in [articles](#a1-grammar-articles). Use *an* before a vowel sound: *an engineer*. Use *in* for a kind of place, *at* for a named place and *for* for a company. Say when you work with *in the evening* or *at the weekend*. You can also say what you do in a [daily routine](#a1-how-to-describe-a-daily-routine).
+A job takes *a* or *an*, as in [articles](#a1-grammar-articles). Use *an* before a vowel sound: *an engineer*. Use *in* for a kind of place, *at* for a named place and *for* for a company. Say the time of work with *in the evening* or *at the weekend*. The same words fit a [daily routine](#a1-how-to-describe-a-daily-routine).
 
 | Phrase | Notes |
 |---|---|
@@ -156,7 +156,7 @@ I'm a student, not a teacher.
 
 ## Asking about work
 
-*What do you do?* asks about your job. It does not ask about now. Answer with *I'm a …* or *I work in …*. A student answers *I study …*.
+*What do you do?* asks about a job. It does not ask about now. Answer with *I'm a …* or *I work in …*. A student answers *I study …*.
 
 | Phrase | Notes |
 |---|---|

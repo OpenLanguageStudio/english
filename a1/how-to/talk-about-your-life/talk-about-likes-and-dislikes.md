@@ -15,13 +15,13 @@ myst:
 (a1-how-to-talk-about-likes-and-dislikes)=
 # Talk about likes and dislikes
 
-You talk about likes and dislikes in English with one small verb: *like*. Add *love* and *hate* for strong feelings.
+Talk about likes and dislikes in English with one small verb: *like*. Add *love* and *hate* for strong feelings.
 
 Ask the same question back with *Do you like …?* To give an opinion, [say what you think](#a1-how-to-say-what-you-think) with *I think …*.
 
 ## Likes and dislikes
 
-A thing or an activity follows *like*: *I like music.* *I love fishing.* The *-ing* pattern is in [verb patterns](#a1-grammar-verbs-verb-patterns). For *no*, use *don't*, a {term}`contraction` of *do not*: *I don't like waiting.* *I prefer tea* is a fixed phrase. It means you like tea more.
+A thing or an activity follows *like*: *I like music.* *I love fishing.* The *-ing* pattern is in [verb patterns](#a1-grammar-verbs-verb-patterns). For *no*, use *don't*, a {term}`contraction` of *do not*: *I don't like waiting.* *I prefer tea* is a fixed phrase. It means liking tea more.
 
 | Phrase | Notes |
 |---|---|

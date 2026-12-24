@@ -15,13 +15,13 @@ myst:
 (a1-how-to-talk-about-family)=
 # Talk about family
 
-You talk about family in English with a few short sentences. Say who is in the family, then say what each person is like.
+Talk about family in English with a few short sentences. Say who is in the family, then say what each person is like.
 
-Use *have got* for the people in a family. Use *be* for age, job and looks. You can [introduce someone else](#a1-how-to-introduce-someone-else) with the same sentences.
+Use *have got* for the people in a family. Use *be* for age, job and looks. [Introduce someone else](#a1-how-to-introduce-someone-else) with the same sentences.
 
 ## Family members
 
-*I've got* is a {term}`contraction` of *I have got*. It says who is in your family, as in [*have* and *have got*](#a1-grammar-verbs-have-and-have-got). You can say *I've got two brothers* or *I've got a daughter*. With no brothers or sisters, say *I'm an only child*.
+*I've got* is a {term}`contraction` of *I have got*. It says who is in a family, as in [*have* and *have got*](#a1-grammar-verbs-have-and-have-got). Say *I've got two brothers* or *I've got a daughter*. With no brothers or sisters, say *I'm an only child*.
 
 | Phrase | Notes |
 |---|---|
@@ -85,7 +85,7 @@ My parents haven't got a car.
 
 ## Describing someone
 
-You can describe a person in English with *be* and *have got*. Say age with *be*: *She's sixteen*. Say a job with *a* or *an*: *He's a teacher*. Looks use *be* with an {term}`adjective`, or *have got* with hair and eyes. The *'s* in *my sister's name* is a {term}`possessive`, as in [possessives](#a1-grammar-nouns-and-determiners-possessives). More jobs are in [Talk about work and study](#a1-how-to-talk-about-work-and-study).
+Describe a person in English with *be* and *have got*. Say age with *be*: *She's sixteen*. Say a job with *a* or *an*: *He's a teacher*. Looks use *be* with an {term}`adjective`, or *have got* with hair and eyes. The *'s* in *my sister's name* is a {term}`possessive`, as in [possessives](#a1-grammar-nouns-and-determiners-possessives). More jobs are in [Talk about work and study](#a1-how-to-talk-about-work-and-study).
 
 | Phrase | Notes |
 |---|---|
