@@ -164,8 +164,8 @@ Anjali cooks for us.
 Look at it.
 : Look at it.
 
-I play football with them on Sunday.
-: I play football with them on Sunday.
+I go fishing with them on Sunday.
+: I go fishing with them on Sunday.
 
 Can you help me?
 : Can you help me?
