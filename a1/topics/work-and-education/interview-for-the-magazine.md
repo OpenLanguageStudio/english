@@ -28,8 +28,8 @@ Emily does an interview for the magazine she writes for. She talks to Emeka in h
 :presenters: emily, emeka
 :tags: work, personal details, spelling
 
-emily: Good morning, Mr Okafor. Can I ask you some questions?
-: Good morning, Mr Okafor. Can I ask you some questions?
+emily: Good morning. Can I ask you some questions?
+: Good morning. Can I ask you some questions?
 emeka: Yes, of course. Would you like some tea?
 : Yes, of course. Would you like some tea?
 emily: No, thank you. What's your name?
@@ -58,10 +58,10 @@ emily: What do you do?
 : What do you do?
 emeka: I'm a pharmacist. This is my pharmacy.
 : I am a pharmacist. This is my pharmacy.
-emily: Where do you work?
-: Where do you work?
-emeka: I work here, six days a week.
-: I work here, six days a week.
+emily: Do you work here every day?
+: Do you work here every day?
+emeka: Not every day. I work here six days a week.
+: Not every day. I work here six days a week.
 emily: Thank you, Mr Okafor.
 : Thank you, Mr Okafor.
 :::
