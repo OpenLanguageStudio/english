@@ -16,7 +16,7 @@ myst:
 (a1-topics-at-the-pharmacy)=
 # At the pharmacy
 
-It is Saturday afternoon, and Meera has a cold. She is at the pharmacy on Lewisham High Street. Emeka, the pharmacist, helps her. She wants medicine, and she wants to know when the shop is open.
+It is Saturday afternoon, and Meera has a cold, so she is at the pharmacy on Lewisham High Street. She asks Emeka, the pharmacist, for medicine and for the opening times.
 
 :::{audio-examples}
 :track: a1/topics/at-the-pharmacy
