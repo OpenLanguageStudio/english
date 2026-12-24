@@ -16,7 +16,7 @@ myst:
 (a1-topics-way-to-the-station)=
 # Way to the station
 
-Ben is on Lewisham High Street, and he wants to find the way to the station. He stops a woman, Sarah, and asks her. She gives him the directions, and he checks them.
+Ben is on Lewisham High Street, and he wants to find the way to the station. He stops a woman, Sarah, for directions and checks them with her.
 
 :::{audio-examples}
 :track: a1/topics/way-to-the-station
