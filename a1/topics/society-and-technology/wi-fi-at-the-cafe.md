@@ -36,7 +36,7 @@ jordan: Oh, sorry. Brixton twenty-two.
 : Oh, I am sorry. Brixton 22.
 
 emeka: Can you speak slowly, please?
-: Can you speak more slowly, please?
+: Can you speak slowly, please?
 jordan: Sure. Brixton. Twenty-two.
 : Yes. Brixton. 22.
 emeka: Can you spell it?
@@ -57,7 +57,7 @@ jordan: No problem.
 ## What to listen for
 
 - *Sorry? Can you say that again, please?* asks for a repeat in a polite way.
-- *Can you speak slowly, please?* asks Jordan to talk more slowly.
+- *Can you speak slowly, please?* asks Jordan to talk slowly.
 - *Can you spell it?* asks for the letters. Jordan says each letter and each number.
 - *So, B, R, I, X ...?* checks the answer. *Yes, that's right.* says it is correct.
 
