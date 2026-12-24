@@ -148,8 +148,8 @@ My password is long.
 : My password is long.
 Don't tell people your password.
 : Do not tell people your password.
-I haven't got my password.
-: I have not got my password.
+I don't know the Wi-Fi password.
+: I do not know the Wi-Fi password.
 My phone has a small battery.
 : My phone has a small battery.
 The battery in my laptop is new.
