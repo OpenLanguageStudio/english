@@ -6,7 +6,7 @@ tags: ["money", "ordering food"]
 myst:
   html_meta:
     description: "Emily and Ben finish lunch at a café in London. Listen to them ask for the bill, pay separately, and pay by card and in cash."
-    keywords: "english, a1, situations, paying for lunch, can we have the bill please, can we pay separately, keep the change, check or bill"
+    keywords: "english, a1, situations, paying for lunch, can we have the bill please, can we pay separately, keep the change, can we have the check please"
     "property=og:title": "Paying for lunch"
     "property=og:description": "Emily and Ben finish lunch at a café in London. Listen to them ask for the bill, pay separately, and pay by card and in cash."
     "property=og:type": "article"
