@@ -3,8 +3,8 @@ skills: [a1-everyday-words]
 tags: [free time, likes]
 myst:
   html_meta:
-    description: "Nineteen words for free time in English: hobby, party, game, board game, photo, walk, picnic, friend, and the verbs play, meet, relax, go out and take."
-    keywords: "english, a1, vocabulary, free time, hobbies, free time words in english, hobby, party, game, board game, chess, photo, camera, walk, picnic, garden, friend, cooking, drawing, play, meet, relax, go out, take a photo"
+    description: "Eighteen words for free time in English: hobby, party, game, board game, photo, walk, picnic, friend, and the verbs play, meet, relax, go out and take."
+    keywords: "english, a1, vocabulary, free time, hobbies, free time words in english, hobby, party, game, board game, chess, photo, camera, walk, picnic, friend, cooking, drawing, play, meet, relax, go out, take a photo"
     "property=og:type": "article"
     author: "Open Language - English"
 ---
@@ -28,7 +28,6 @@ myst:
 | {stack}`a camera \| you take photos with it` | cameras |
 | {stack}`a walk \| a slow trip on foot` | walks |
 | {stack}`a picnic \| a meal outside, on the grass` | picnics |
-| {stack}`a garden \| the grass and flowers by a house` | gardens |
 | {stack}`a friend \| a person you like and know well` | friends |
 | {stack}`cooking \| making food`¹ | |
 | {stack}`drawing \| making pictures with a pen`¹ | |
@@ -227,11 +226,11 @@ We take food and drink for the picnic.
 A picnic is fun with friends.
 : A picnic is fun with friends.
 
-My friends have a garden.
-: My friends have a garden.
+My friends live near a park.
+: My friends live near a park.
 
-We have a picnic in the garden.
-: We have a picnic in the garden.
+We have a picnic in the park.
+: We have a picnic in the park.
 
 I like a quiet Sunday.
 : I like a quiet Sunday.
