@@ -235,5 +235,6 @@ Excuse me, is that seat free?
 ## Related articles
 
 :::{related-articles}
-a1-grammar-the-verb-be
+a1-how-to-say-you-dont-understand
+a1-how-to-ask-for-and-give-directions
 :::

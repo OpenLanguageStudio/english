@@ -248,5 +248,6 @@ Is that all one word?
 ## Related articles
 
 :::{related-articles}
-a1-grammar-the-verb-be
+a1-how-to-say-you-dont-understand
+a1-topics-phone-and-internet-1
 :::

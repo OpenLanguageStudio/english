@@ -246,5 +246,6 @@ Thanks, I've got it.
 ## Related articles
 
 :::{related-articles}
-a1-grammar-the-verb-be
+a1-how-to-shop-and-pay
+a1-how-to-tell-the-time-and-day
 :::
