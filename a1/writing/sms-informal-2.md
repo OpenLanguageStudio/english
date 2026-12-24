@@ -97,7 +97,7 @@ Sorry, I'm late! I'm on the bus. The traffic is very bad. Please wait for me. I'
 
 ben:
 OK, no problem. I'm on platform 2. I've got the tickets, and I'm buying the coffee.
-: OK, it is not a problem. I am on platform 2. I have got the tickets, and I am buying the coffee.
+: OK, it is not a problem. I am on platform 2 (where the train stops). I have got the tickets, and I am buying the coffee.
 
 emily:
 Thank you so much! You're the best x

@@ -15,13 +15,13 @@ myst:
 
 An email to a landlord tells him or her about a problem in your flat. You say where you live, what is wrong and what you need.
 
-Your landlord is the person who owns your flat. You write to report a problem, such as a broken heater or a lost key. Many landlords have several flats, so the address comes first. Then say the problem with the {term}`present simple`. Then ask for one thing. The [formal email frame](#a1-writing-email-formal-1) is the same as in every formal email.
+Your landlord is the person who owns your flat. You write to report a problem, such as a broken heater or a lost key. Many landlords have several flats, so the address comes first. Then say the problem with the {term}`present simple`. Then ask for one thing. Start and end it with the [formal email frame](#a1-writing-email-formal-1).
 
 ## Building blocks
 
 | Phrase | Notes |
 |---|---|
-| {stack}`I live at …, flat … . \| I live at …, flat … .` | the first line: your address |
+| {stack}`I live at Flat …, … . \| I live at Flat …, … .` | the first line: your address |
 | {stack}`The … does not work. \| The … does not work.` | the problem; or *The … is broken.* |
 | {stack}`Can you please send someone? \| Can you please send someone?` | one clear request |
 | {stack}`I am at home on … from … . \| I am at home on … from … .` | when someone can come |
@@ -51,7 +51,7 @@ Subject: The heating does not work
 
 Dear Mr Hughes,
 
-I live at 14 Roman Road, flat 3. The heating does not work. It is very cold in the flat, and three people live here.
+I live at Flat 3, 14 Roman Road. The heating does not work. It is very cold in the flat, and three people live here.
 
 Can you please send someone? I am at home on Thursday from 2 o'clock and on Saturday morning. You can also call me on 07700 900123.
 
@@ -63,7 +63,7 @@ Emily Clarke
 
 : Dear Mr Hughes,
 
-: I live at 14 Roman Road, flat 3. The heating (it makes the flat warm) does not work. It is very cold in the flat, and three people live here.
+: I live at Flat 3, 14 Roman Road. The heating (it makes the flat warm) does not work. It is very cold in the flat, and three people live here.
 
 : Can you please send someone? I am at home on Thursday from 2 o'clock and on Saturday morning. You can also call me on 07700 900123.
 
@@ -94,7 +94,7 @@ Subject: I cannot find my key
 
 Dear Ms Ahmed,
 
-I live at 27 Mare Street, flat 5. I cannot find my key. It is not in my bag or at work. Tonight I am at a friend's flat.
+I live at Flat 5, 27 Mare Street. I cannot find my key. It is not in my bag or at work. Tonight I am at a friend's flat.
 
 Can you give me a new key, please? How much is a new key? I finish work at 6 o'clock. I can come to your office after that.
 
@@ -106,7 +106,7 @@ Ben Carter
 
 : Dear Ms Ahmed,
 
-: I live at 27 Mare Street, flat 5. I cannot find my key. It is not in my bag or at work. Tonight I am at a friend's flat.
+: I live at Flat 5, 27 Mare Street. I cannot find my key. It is not in my bag or at work. Tonight I am at a friend's flat.
 
 : Can you give me a new key, please? How much is a new key? I finish work at 6 o'clock. I can come to your office after that.
 
