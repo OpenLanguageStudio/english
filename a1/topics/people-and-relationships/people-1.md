@@ -153,8 +153,8 @@ Is Ben short?
 : Is Ben short?
 No, he isn't.
 : No, he is not.
-The old man at the window is a friend of the café.
-: The old man at the window is a friend of the café.
+The old man at the window is my friend.
+: The old man at the window is my friend.
 A young woman is waiting at the door.
 : A young woman is waiting at the door.
 Two girls are looking at the menu board.
