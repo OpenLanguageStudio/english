@@ -111,8 +111,8 @@ They love trains.
 I use the Tube every day.
 : I use the Tube every day.
 
-Do you use this table?
-: Do you use this table?
+Do you use a laptop for work?
+: Do you use a laptop for work?
 
 She uses a notebook and a pen.
 : She uses a notebook and a pen.
