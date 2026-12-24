@@ -14,7 +14,7 @@ myst:
 (a1-how-to-make-a-phone-call)=
 # Make a phone call
 
-You can make a phone call in English with a few short phrases. Say who you are, ask for the person you want, and leave a message if nobody answers.
+A few short phrases make a phone call in English. Say who is calling, ask for the person, and leave a message if nobody answers.
 
 ## Starting a call
 
@@ -91,7 +91,7 @@ Thanks. Bye.
 
 ## Leaving a message
 
-You can leave a voicemail in a few words. Say *This is …* and your name. Then say *My number is …*.
+Leave a voicemail in a few words. Say *This is …* and a name. Then say *My number is …*.
 
 Say the number slowly, in small groups. The page on [counting and giving numbers](#a1-how-to-count-and-give-numbers-phone) shows how.
 

@@ -14,11 +14,11 @@ myst:
 (a1-how-to-get-help-in-an-emergency)=
 # Get help in an emergency
 
-In an emergency, say what is wrong, and say where you are. This page gives you the short phrases to get help in an emergency in English.
+In an emergency, say what is wrong, and say where it is. This page has the short phrases to get help in an emergency in English.
 
 ## Calling for help
 
-Shout *Help!* first. Then say what you need. *Call an ambulance!* is an [imperative](#a1-grammar-sentences-imperative): it gives a short order. Use *Someone is hurt* or *There's a fire* to say what is wrong.
+Shout *Help!* first. Then say what is needed. *Call an ambulance!* is an [imperative](#a1-grammar-sentences-imperative): it gives a short order. Use *Someone is hurt* or *There's a fire* to say what is wrong.
 
 | Phrase | Notes |
 |---|---|
@@ -79,7 +79,7 @@ Stay here, please.
 
 ## Emergency calls
 
-You can call 999 in the UK to call an ambulance, the police or the fire brigade. The operator asks short questions. Listen, then answer slowly. Give your address with *My address is …* The page on [giving your personal details](#a1-how-to-give-your-personal-details) shows how to say an address and a phone number.
+Call 999 in the UK for an ambulance, the police or the fire brigade. The operator asks short questions. Listen, then answer slowly. Give the address with *My address is …* The page on [giving personal details](#a1-how-to-give-your-personal-details) shows how to say an address and a phone number.
 
 | Phrase | Notes |
 |---|---|

@@ -14,11 +14,11 @@ myst:
 (a1-how-to-say-you-dont-understand)=
 # Say you don't understand
 
-Everyone misses a word sometimes. You can say *I don't understand* in English, ask someone to repeat, and check what you heard.
+Everyone misses a word sometimes. Say *I don't understand* in English, ask someone to repeat, and check what you heard.
 
 ## Asking for a repeat
 
-Say *Sorry?* with your voice going up. It means "please say that again". *Pardon?* is a little more formal. The phrases with *please* use the [modal verb *can*](#a1-grammar-verbs-modal-verbs-can).
+Say *Sorry?* with a rising voice. It means "please say that again". *Pardon?* is a little more formal. The phrases with *please* use the [modal verb *can*](#a1-grammar-verbs-modal-verbs-can).
 
 :::{important}
 *What?* sounds rude when you ask for a repeat. Say *Sorry?* or *Pardon?* instead.
@@ -89,7 +89,7 @@ Thanks for your help.
 
 ## Asking about a word
 
-Ask *What does … mean?* when you do not know a word. Ask *How do you say … in English?* when you need a word. You can also ask *How do you spell that?* The page on [spelling names and words](#a1-how-to-spell-names-and-words-aloud) shows how to answer.
+Ask *What does … mean?* for an unknown word. Ask *How do you say … in English?* for a missing word. Ask *How do you spell that?* The page on [spelling names and words](#a1-how-to-spell-names-and-words-aloud) shows how to answer.
 
 | Phrase | Notes |
 |---|---|
@@ -148,7 +148,7 @@ Thank you. Now I know the word.
 
 ## Checking and correcting
 
-Say back what you heard. Start with *So, …?* or ask *Is that right?* You can also repeat the key word with your voice going up, such as *Ten o'clock?* To correct someone, say *No, I said …*
+Say back the words heard. Start with *So, …?* or ask *Is that right?* Repeat the key word with a rising voice, such as *Ten o'clock?* To correct someone, say *No, I said …*
 
 | Phrase | Notes |
 |---|---|

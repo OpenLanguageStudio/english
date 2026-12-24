@@ -14,7 +14,7 @@ myst:
 (a1-how-to-make-and-answer-requests)=
 # Make and answer requests
 
-You can ask someone to do something in English with *Could you …, please?* or *Can you …, please?* You can also ask to do something yourself, and say yes or no to a request.
+Ask someone to do something in English with *Could you …, please?* or *Can you …, please?* Ask to do something with *Can I …?* too, and say yes or no to a request.
 
 ## Asking someone to do something
 
@@ -95,7 +95,7 @@ Thanks, that's great.
 
 ## Asking to do something
 
-Use *Can I …?* to ask if you can do something. *Could I …?* is a little more polite. *Can I use your phone?* is a very useful one. Add *please* when you ask a stranger.
+Use *Can I …?* to ask about doing something. *Could I …?* is a little more polite. *Can I use your phone?* is a very useful one. Add *please* for a stranger.
 
 | Phrase | Notes |
 |---|---|
@@ -165,7 +165,7 @@ Say yes with *Yes, of course.*, *Sure.* or *No problem.* To say no, start with *
 | {stack}`Sorry, I can't. I'm busy. \| No, I cannot. I have no time.` | add a short reason after *Sorry* |
 | {stack}`Sorry, no. \| No, sorry.` | a very short, polite no |
 
-A request can come in writing too. You can [send a text to a neighbour](#a1-writing-sms-informal-1) or [write an email](#a1-writing-email-formal-1).
+A request can come in writing too. [Send a text to a neighbour](#a1-writing-sms-informal-1) or [write an email](#a1-writing-email-formal-1) as a request.
 
 :::{audio-examples}
 :track: a1/how-to/make-and-answer-requests-answers
