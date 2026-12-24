@@ -2,7 +2,7 @@
 myst:
   html_meta:
     description: "A1 English vocabulary in series: common verbs, adjectives and prepositions, each pack with a table and a track."
-    keywords: "english, a1, vocabulary, irregular verbs, regular verbs, adjectives, prepositions, colours"
+    keywords: "a1, vocabulary, irregular verbs, regular verbs, adjectives, prepositions, colours"
 html_theme.sidebar_secondary.remove:
 ---
 

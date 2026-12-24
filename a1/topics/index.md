@@ -2,7 +2,7 @@
 myst:
   html_meta:
     description: "A1 English topics: word packs on one area of life, and short scenes in London where people use the words."
-    keywords: "english, a1, topics, word packs, situations, english words by topic, beginner english"
+    keywords: "a1, topics, word packs, situations"
 html_theme.sidebar_secondary.remove:
 ---
 

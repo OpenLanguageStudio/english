@@ -2,7 +2,7 @@
 myst:
   html_meta:
     description: "A1 English how to: one everyday task per page, from greetings and introductions to shopping, the Tube, the doctor and phone calls."
-    keywords: "english, a1, how to, greetings, introducing yourself, ordering food, asking the way, beginner english"
+    keywords: "english, a1, how to, greetings, asking the way"
 html_theme.sidebar_secondary.remove:
 ---
 (a1-how-to-index)=
