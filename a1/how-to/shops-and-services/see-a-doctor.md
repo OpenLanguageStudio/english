@@ -17,32 +17,32 @@ myst:
 
 At the doctor's, you say what is wrong and the doctor asks questions. You can see a doctor in English with a few short phrases.
 
-To book a visit, see [Make an appointment](#a1-how-to-make-an-appointment). At the desk, you give your name and date of birth: see [Give your personal details](#a1-how-to-give-your-personal-details).
+First you [make an appointment](#a1-how-to-make-an-appointment). At the desk, you [give your personal details](#a1-how-to-give-your-personal-details), like your name and date of birth.
 
 ## Saying what is wrong
 
-Say *I've got …* for an illness or a pain. It uses [*have got*](#a1-grammar-verbs-have-and-have-got). Say *My … hurts* for a part of your body. To say how you feel in general, see [Say how you feel](#a1-how-to-say-how-you-feel).
+Say *I've got …* for an illness or a pain. It uses [*have got*](#a1-grammar-verbs-have-and-have-got). Say *My … hurts* for a part of your body. Words like *tired* or *sad* are on [Say how you feel](#a1-how-to-say-how-you-feel).
 
-To say how long, use one fixed phrase: *I've had it for two days.* Or: *I've had it since Monday.* Say it as it is.
+To say how long, learn one fixed phrase: *I've had it for …* or *I've had it since …*.
 
 | Phrase | Notes |
 |---|---|
 | {stack}`I've got a headache. \| My head hurts.` | *headache*: pain in the head |
-| {stack}`I've got a cold. \| I've got a cough.` | a *cold* is a small illness with a runny nose |
-| {stack}`I've got a temperature. \| My body is too hot.` | *temperature*: your body is hotter than normal |
-| {stack}`My back hurts. \| I have pain in my back.` | use it with any part of the body |
+| {stack}`I've got a cold. \| I have a cold.` | a *cold* is a small illness with a runny nose; also *I've got a cough.* |
+| {stack}`I've got a temperature. \| My body is too hot.` | *temperature*: your body is hotter than normal; also *a fever* |
+| {stack}`My … hurts. \| I have pain in my …` | use it with any part of the body: *back*, *head*, *throat* |
 | {stack}`I feel ill. \| I do not feel well.` | *ill* is the usual British word |
-| {stack}`I feel sick. \| My stomach is bad.` | in British English, *sick* can mean your stomach is bad |
+| {stack}`I feel sick. \| My stomach is bad.` | in British English, *sick* often means your stomach is bad; in American English, *sick* means *ill* |
 | {stack}`I've had it for two days. \| It started two days ago.` | say it as one phrase |
 | {stack}`I've had it since Monday. \| It started on Monday.` | do not say *I've got it since Monday* |
 
 :::{ol-examples}
 :presenters: anna
-I've had it for two days.
-: It started two days ago.
+My throat hurts.
+: I have pain in my throat.
 
-I've had it since Monday.
-: It started on Monday.
+My stomach hurts.
+: I have pain in my stomach.
 :::
 
 :::{audio-examples}
@@ -93,7 +93,7 @@ Is it a cold?
 : Is this a small illness with a runny nose?
 
 What can I do?
-: What do you say I do?
+: What can I do to get better?
 
 Where is the pharmacy?
 : Where is the shop for medicine?
@@ -106,7 +106,7 @@ Thank you, doctor.
 
 The doctor asks short questions. *How long have you had it?* is a hard question. You do not say it. Answer with the fixed phrase from above.
 
-The doctor also gives simple advice. It uses the [imperative](#a1-grammar-sentences-imperative): *Take this twice a day.* *Drink lots of water.*
+The doctor also gives simple advice with the [imperative](#a1-grammar-sentences-imperative).
 
 | Phrase | Notes |
 |---|---|
@@ -189,7 +189,7 @@ Come back next week.
 :class: caution
 
 - Using *I'm* with a time: do not say *I am sick since Monday*. Say *I've had it since Monday.*
-- Mixing *have got* with *since*: *I've got it since Monday* is wrong. Say **I've had it since Monday.**
+- Mixing *have got* with *since*: *I've got it since Monday* is wrong. Say *I've had it since Monday.*
 :::
 
 ## Related articles
