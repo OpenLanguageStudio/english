@@ -14,6 +14,6 @@ Each grammar article covers one topic: its rules, forms, examples and common mis
 :maxdepth: 1
 
 articles
-the-verb-be
-present-simple
+verbs/the-verb-be
+verbs/present-simple
 ```
