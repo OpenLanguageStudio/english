@@ -31,7 +31,7 @@ Numbers from 13 to 19 end in *-teen*. Tens such as 30 and 40 end in *-ty*. Say t
 | {stack}`twenty, thirty … ninety \| twenty, thirty … ninety` | Ends in *-ty*. Stress at the start: THIR-ty. |
 | {stack}`twenty-one, thirty-five \| twenty-one, thirty-five` | Say the tens, then the ones. |
 | {stack}`a hundred \| a hundred` | Also *one hundred*. |
-| {stack}`a hundred and five \| a hundred and five` | Add *and* after *hundred*. British English. |
+| {stack}`a hundred and five \| a hundred and five` | Add *and* after *hundred*. |
 
 :::{important}
 *Thirteen* and *thirty* sound close. Listen for the stress and the final *n* in *-teen*.

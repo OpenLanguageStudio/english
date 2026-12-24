@@ -4,7 +4,7 @@ tags: [sport]
 myst:
   html_meta:
     description: "Learn 19 English words for sport: football, tennis, cricket, swimming, team, match, player, ball, goal, gym, and the verbs play, win, swim and run."
-    keywords: "english, a1, vocabulary, sport, sport words in english, football, soccer, tennis, cricket, team, match, player, goal, gym, play football, go swimming"
+    keywords: "english, a1, vocabulary, sport, sport words in english, football, tennis, cricket, team, match, player, goal, gym, play football, go swimming"
     "property=og:type": "article"
     author: "Open Language - English"
 ---
@@ -33,7 +33,7 @@ myst:
 | {stack}`a gym \| a gym` | gyms |
 | {stack}`a swimming pool \| a swimming pool` | swimming pools |
 
-¹ Only one form. American English: soccer.
+¹ Only one form.
 
 ² Only one form: I like tennis.
 
@@ -218,7 +218,6 @@ My team plays on Sunday.
 
 I like sport, but I love football.
 : I like sport, but I love football.
-
 
 What sport do you like?
 : What sport do you like?

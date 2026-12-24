@@ -21,12 +21,12 @@ London buses and the Tube are different. Most people tap a card there: [use buse
 
 ## Asking for a ticket
 
-Say the ticket and the place: *A return to Oxford, please.* A *single* is one way. A *return* is there and back. A *day return* is a return for one day. American English says *round trip* for *return*. Ask the price with *How much is a return to …?* For an adult and child ticket, say the number: *An adult and a child, please.*
+Say the ticket and the place: *A return to Oxford, please.* A *single* is one way. A *return* is there and back. A *day return* is a return for one day. Ask the price with *How much is a return to …?* For an adult and child ticket, say the number: *An adult and a child, please.*
 
 | Phrase | Notes |
 |---|---|
 | {stack}`A single to …, please. \| A single to …, please.` | *single*: one way only |
-| {stack}`A return to …, please. \| A return to …, please.` | *return*: there and back (American: *round trip*) |
+| {stack}`A return to …, please. \| A return to …, please.` | *return*: there and back |
 | {stack}`A day return to …, please. \| A day return to …, please.` | you come back on the same day |
 | {stack}`How much is a return to …? \| How much is a return to …?` | say *single* for a one-way ticket |
 | {stack}`An adult and a child, please. \| An adult and a child, please.` | change the numbers: *two adults* |

@@ -4,7 +4,7 @@ tags: [people]
 myst:
   html_meta:
     description: "People words in English: man, woman, boy, girl, adult, friend, neighbour, hair, eye, beard, glasses. Adjectives tall, short, young, old and beautiful."
-    keywords: "english, a1, vocabulary, people, people words in english, man, woman, boy, girl, teenager, neighbour, neighbor, hair, beard, glasses, tall, short, young, old"
+    keywords: "english, a1, vocabulary, people, people words in english, man, woman, boy, girl, teenager, neighbour, hair, beard, glasses, tall, short, young, old"
     "property=og:type": "article"
     author: "Open Language - English"
 ---
@@ -25,17 +25,15 @@ myst:
 | {stack}`an adult \| an adult` | adults |
 | {stack}`a teenager \| a teenager` | teenagers |
 | {stack}`a friend \| a friend` | friends |
-| {stack}`a neighbour \| a neighbour` | neighbours¹ |
-| {stack}`hair \| hair`² | |
+| {stack}`a neighbour \| a neighbour` | neighbours |
+| {stack}`hair \| hair`¹ | |
 | {stack}`an eye \| an eye` | eyes |
 | {stack}`a beard \| a beard` | beards |
-| {stack}`glasses \| glasses`³ | |
+| {stack}`glasses \| glasses`² | |
 
-¹ American English: *neighbor*.
+¹ Only one form: my hair is short.
 
-² Only one form: my hair is short.
-
-³ Always *glasses*: my glasses are new.
+² Always *glasses*: my glasses are new.
 
 ### Adjectives
 

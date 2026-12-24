@@ -32,16 +32,14 @@ myst:
 | {stack}`toast \| toast`¹ | |
 | {stack}`cereal \| cereal`¹ | |
 | {stack}`a cake \| a cake` | cakes |
-| {stack}`a biscuit \| a biscuit`⁴ | biscuits |
+| {stack}`a biscuit \| a biscuit` | biscuits |
 | {stack}`a dessert \| a dessert` | desserts |
 
 ¹ Only one form: some soup, some toast.
 
-² Always {term}`plural`. American English: fries.
+² Always {term}`plural`.
 
-³ Always plural. American English: chips.
-
-⁴ American English: cookie.
+³ Always plural.
 
 ### Verbs
 

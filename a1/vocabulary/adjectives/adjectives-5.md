@@ -26,9 +26,7 @@ myst:
 | {stack}`cheap \| cheap` | A banana is {adj}`cheap`. |
 | {stack}`expensive \| expensive` | Gold is {adj}`expensive`. |
 | {stack}`quiet \| quiet` | The street at three in the morning is {adj}`quiet`. |
-| {stack}`favourite \| favourite`¹ | Pizza is my {adj}`favourite` food. |
-
-¹ American English: *favorite*.
+| {stack}`favourite \| favourite` | Pizza is my {adj}`favourite` food. |
 
 :::{audio-examples}
 :track: a1/vocabulary/adjectives-5

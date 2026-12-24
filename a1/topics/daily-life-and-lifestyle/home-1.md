@@ -4,7 +4,7 @@ tags: [home]
 myst:
   html_meta:
     description: "Twenty-one words for the home: flat, house, room, bedroom, kitchen, garden, door, stairs, lift, key, and the verbs live, open, close, clean. With a track."
-    keywords: "english, a1, vocabulary, home, home words in english, flat, apartment, house, room, living room, bedroom, bathroom, kitchen, garden, door, window, floor, stairs, lift, elevator, key, bed, sofa, cupboard, live, open, close, clean"
+    keywords: "english, a1, vocabulary, home, home words in english, flat, house, room, living room, bedroom, bathroom, kitchen, garden, door, window, floor, stairs, lift, key, bed, sofa, cupboard, live, open, close, clean"
     "property=og:type": "article"
     author: "Open Language - English"
 ---
@@ -18,7 +18,7 @@ myst:
 
 | Singular | Plural |
 |---|---|
-| {stack}`a flat \| a flat`¹ | flats |
+| {stack}`a flat \| a flat` | flats |
 | {stack}`a house \| a house` | houses |
 | {stack}`a room \| a room` | rooms |
 | {stack}`a living room \| a living room` | living rooms |
@@ -29,18 +29,14 @@ myst:
 | {stack}`a door \| a door` | doors |
 | {stack}`a window \| a window` | windows |
 | {stack}`a floor \| a floor` | floors |
-| {stack}`stairs \| stairs`² | |
-| {stack}`a lift \| a lift`³ | lifts |
+| {stack}`stairs \| stairs`¹ | |
+| {stack}`a lift \| a lift` | lifts |
 | {stack}`a key \| a key` | keys |
 | {stack}`a bed \| a bed` | beds |
 | {stack}`a sofa \| a sofa` | sofas |
 | {stack}`a cupboard \| a cupboard` | cupboards |
 
-¹ American English: apartment.
-
-² Always {term}`plural`: the stairs are old.
-
-³ American English: elevator.
+¹ Always {term}`plural`: the stairs are old.
 
 ### Verbs
 

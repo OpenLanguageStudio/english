@@ -21,15 +21,15 @@ A few short sentences describe your home in English. Say what kind of home it is
 
 ## Flat or house
 
-Say *I live in a flat.* Say *I live in a house* for one building with one home. A *shared house* has other people in it. In British English, the *ground floor* is at street level. The *first floor* is one floor above.
+Say *I live in a flat.* Say *I live in a house* for one building with one home. A *shared house* has other people in it. The *ground floor* is at street level. The *first floor* is one floor above.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`I live in a flat. \| I live in a flat.` | American English: *apartment* |
+| {stack}`I live in a flat. \| I live in a flat.` | |
 | {stack}`I live in a house. \| I live in a house.` | one building for one home |
 | {stack}`I live in a shared house. \| I live in a shared house.` | each person has a room |
-| {stack}`It's on the ground floor. \| It's on the ground floor.` | American English: *the first floor* |
-| {stack}`It's on the first floor. \| It's on the first floor.` | American English: *the second floor* |
+| {stack}`It's on the ground floor. \| It's on the ground floor.` | |
+| {stack}`It's on the first floor. \| It's on the first floor.` | |
 | {stack}`It's small but nice. \| It's small but nice.` | *but* joins two ideas |
 
 :::{ol-examples}
@@ -215,7 +215,7 @@ There are two bedrooms.
 :class: note
 
 - Say *I live in a flat* or *I live in a house*.
-- In British English the ground floor is at street level, and the first floor is above it.
+- The ground floor is at street level, and the first floor is above it.
 - Use *There's a …* for one thing and *There are …* for more than one.
 :::
 

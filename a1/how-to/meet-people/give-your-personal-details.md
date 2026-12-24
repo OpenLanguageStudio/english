@@ -28,7 +28,7 @@ Staff use the same questions every time. A {term}`short answer` is fine. *Surnam
 | {stack}`Can I have your name, please? \| Can I have your name, please?` | A polite way to ask. *Can I have your …?* works for every detail. |
 | {stack}`What's your surname? \| What's your surname?` | Also *What's your first name?* |
 | {stack}`What's your address? \| What's your address?` | Number first, then the street. |
-| {stack}`What's your postcode? \| What's your postcode?` | A *postcode* is letters and numbers, such as *SE6 2AB*. American English says *zip code*. |
+| {stack}`What's your postcode? \| What's your postcode?` | A *postcode* is letters and numbers, such as *SE6 2AB*. |
 | {stack}`What's your date of birth? \| What's your date of birth?` | You answer with the day, the month and the year. |
 | {stack}`How old are you? \| How old are you?` | Answer with *I'm* and a number. |
 | {stack}`What's your phone number? \| What's your phone number?` | You say it digit by digit. |

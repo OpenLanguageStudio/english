@@ -6,7 +6,7 @@ tags: ["money", "ordering food"]
 myst:
   html_meta:
     description: "Emily and Ben finish lunch at a café in London. Listen to them ask for the bill, pay separately, and pay by card and in cash."
-    keywords: "a1, paying for lunch, can we have the bill please, can we pay separately, keep the change, can we have the check please"
+    keywords: "a1, paying for lunch, can we have the bill please, can we pay separately, keep the change"
     "property=og:title": "Paying for lunch"
     "property=og:description": "Emily and Ben finish lunch at a café in London. Listen to them ask for the bill, pay separately, and pay by card and in cash."
     "property=og:type": "article"
@@ -25,12 +25,10 @@ Emily and Ben are paying for lunch at the café near their office, and Ben's fri
 :presenters: emily, ben, jordan
 :tags: money, ordering food
 
-ben: Good soup, Jordan. Can we have the check, please?
-: Good soup, Jordan. Can we have the check, please?
-emily: The bill, Ben. In London it's the bill.
-: The bill, Ben. In London it's the bill.
-ben: Oh, right. Sorry. Can we have the bill, please?
-: Oh, right. Sorry. Can we have the bill, please?
+ben: Good soup, Jordan. Can we have the bill, please?
+: Good soup, Jordan. Can we have the bill, please?
+emily: Yes, it was a lovely lunch.
+: Yes, it was a lovely lunch.
 
 jordan: Sure. Together or separately?
 : Sure. Together or separately?
@@ -55,7 +53,7 @@ emily: Bye, Jordan!
 
 ## What to listen for
 
-- *The bill, Ben.* In Britain, people say *the bill*. Ben says *the check*, an American word.
+- *Can we have the bill, please?* is a polite way to ask.
 - *Together or separately?* asks if they want one bill or two.
 - *Can I pay by card?* asks about the way to pay. Ben says *in cash* instead.
 - *Keep the change.* means Jordan can keep the extra money.

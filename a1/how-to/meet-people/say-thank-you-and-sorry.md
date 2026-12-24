@@ -28,7 +28,7 @@ Three words do most of the work: *thanks*, *sorry* and *excuse me*. *Thanks* oft
 | {stack}`Thank you. \| Thank you.` | For anyone. |
 | {stack}`Thanks. \| Thanks.` | Casual. Friends and shops. |
 | {stack}`Thank you very much. \| Thank you very much.` | Warm. Use it for a big favour. |
-| {stack}`Cheers. \| Cheers.` | British and casual. American English says *thanks*. |
+| {stack}`Cheers. \| Cheers.` | British and casual |
 | {stack}`You're welcome. \| You're welcome.` | The usual reply to *thank you*. |
 | {stack}`No problem. \| No problem.` | Casual reply. Friends and colleagues. |
 
@@ -229,7 +229,7 @@ Excuse me, is that seat free?
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *Excuse me* after you bump into someone in Britain: British people say sorry for a small accident, so say **Sorry!** American English uses both.
+- Using *Excuse me* after you bump into someone in Britain: people say sorry for a small accident, so say **Sorry!**
 :::
 
 ## Related articles

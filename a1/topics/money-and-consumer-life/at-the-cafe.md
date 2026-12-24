@@ -7,7 +7,7 @@ tags: ["ordering food", "drink"]
 myst:
   html_meta:
     description: "Anjali orders a coffee and a piece of cake at a café in Brixton. Listen to her order, eat in and pay by card."
-    keywords: "a1, at the café, can I have a coffee please, eat in or take away, small medium or large, that's six pounds fifty"
+    keywords: "a1, at the café, could I have a coffee please, eat in or take away, small medium or large, that's six pounds fifty"
     "property=og:title": "At the café"
     "property=og:description": "Anjali orders a coffee and a piece of cake at a café in Brixton. Listen to her order, eat in and pay by card."
     "property=og:type": "article"

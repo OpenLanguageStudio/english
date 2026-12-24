@@ -4,7 +4,7 @@ tags: [weather]
 myst:
   html_meta:
     description: "Learn 22 English words for weather and seasons: sun, rain, snow, wind, umbrella, spring to winter, sunny, rainy, hot, cold, wet and the verbs rain and snow."
-    keywords: "english, a1, vocabulary, weather, weather and seasons words in english, rain, snow, sunny, cloudy, windy, umbrella, autumn, fall, summer, winter"
+    keywords: "english, a1, vocabulary, weather, weather and seasons words in english, rain, snow, sunny, cloudy, windy, umbrella, autumn, summer, winter"
     "property=og:type": "article"
     author: "Open Language - English"
 ---
@@ -25,16 +25,14 @@ myst:
 | {stack}`a cloud \| a cloud` | clouds |
 | {stack}`an umbrella \| an umbrella` | umbrellas |
 | {stack}`a season \| a season` | seasons |
-| {stack}`spring \| spring` | ³ |
-| {stack}`summer \| summer` | ³ |
-| {stack}`autumn \| autumn`² | ³ |
-| {stack}`winter \| winter` | ³ |
+| {stack}`spring \| spring` | ² |
+| {stack}`summer \| summer` | ² |
+| {stack}`autumn \| autumn` | ² |
+| {stack}`winter \| winter` | ² |
 
 ¹ Only one form: some rain, some snow.
 
-² American English: fall.
-
-³ We almost never say *springs* or *winters*.
+² We almost never say *springs* or *winters*.
 
 ### Verbs
 
@@ -177,7 +175,6 @@ I drink a lot of water.
 
 Autumn is wet and windy.
 : Autumn is wet and windy.
-
 
 In autumn the leaves are brown.
 : In autumn the leaves are brown.

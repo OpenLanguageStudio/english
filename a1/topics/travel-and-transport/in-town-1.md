@@ -17,9 +17,9 @@ myst:
 
 | Singular | Plural |
 |---|---|
-| {stack}`a high street \| a high street` | high streets¹ |
+| {stack}`a high street \| a high street` | high streets |
 | {stack}`a bank \| a bank` | banks |
-| {stack}`a chemist \| a chemist` | chemists² |
+| {stack}`a chemist \| a chemist` | chemists |
 | {stack}`a post office \| a post office` | post offices |
 | {stack}`a library \| a library` | libraries |
 | {stack}`a museum \| a museum` | museums |
@@ -33,14 +33,10 @@ myst:
 | {stack}`a road \| a road` | roads |
 | {stack}`a square \| a square` | squares |
 | {stack}`a corner \| a corner` | corners |
-| {stack}`traffic lights \| traffic lights` | ³ |
+| {stack}`traffic lights \| traffic lights` | ¹ |
 | {stack}`a building \| a building` | buildings |
 
-¹ American English: main street.
-
-² American English: pharmacy.
-
-³ Always {term}`plural`: the traffic lights are red.
+¹ Always {term}`plural`: the traffic lights are red.
 
 ### Verbs
 

@@ -20,15 +20,13 @@ myst:
 | {stack}`be \| be` | was / were | been |
 | {stack}`have \| have` | had | had |
 | {stack}`do \| do` | did | done |
-| {stack}`get \| get` | got | got¹ |
+| {stack}`get \| get` | got | got |
 | {stack}`know \| know` | knew | known |
 | {stack}`see \| see` | saw | seen |
 | {stack}`make \| make` | made | made |
 | {stack}`think \| think` | thought | thought |
 | {stack}`go \| go` | went | gone |
 | {stack}`take \| take` | took | taken |
-
-¹ American English often says *gotten*.
 
 :::{audio-examples}
 :track: a1/vocabulary/irregular-verbs-1

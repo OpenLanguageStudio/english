@@ -4,7 +4,7 @@ tags: [holidays]
 myst:
   html_meta:
     description: "Learn 18 English words for holidays: hotel, beach, sea, passport, suitcase, postcard, tourist, and the verbs travel, visit, stay, fly and swim."
-    keywords: "english, a1, vocabulary, holidays, holiday words in english, vacation, hotel, beach, passport, suitcase, postcard, tourist, travel, visit, stay"
+    keywords: "english, a1, vocabulary, holidays, holiday words in english, hotel, beach, passport, suitcase, postcard, tourist, travel, visit, stay"
     "property=og:type": "article"
     author: "Open Language - English"
 ---
@@ -17,7 +17,7 @@ myst:
 
 | Singular | Plural |
 |---|---|
-| {stack}`a holiday \| a holiday` | holidays¹ |
+| {stack}`a holiday \| a holiday` | holidays |
 | {stack}`a trip \| a trip` | trips |
 | {stack}`a hotel \| a hotel` | hotels |
 | {stack}`a beach \| a beach` | beaches |
@@ -31,19 +31,15 @@ myst:
 | {stack}`a map \| a map` | maps |
 | {stack}`a view \| a view` | views |
 
-¹ American English: vacation.
-
 ### Verbs
 
 | Verb | He, she, it | -ing form |
 |---|---|---|
-| {stack}`travel \| travel` | travels | travelling² |
+| {stack}`travel \| travel` | travels | travelling |
 | {stack}`visit \| visit` | visits | visiting |
 | {stack}`stay \| stay` | stays | staying |
 | {stack}`fly \| fly` | flies | flying |
 | {stack}`swim \| swim` | swims | swimming |
-
-² American English: traveling.
 
 :::{audio-examples}
 :track: a1/topics/holidays-1
@@ -91,7 +87,6 @@ On holiday I don't go to work.
 
 I have a holiday in August.
 : I have a holiday in August.
-
 
 In August we visit my uncle by the sea.
 : In August we visit my uncle by the sea.

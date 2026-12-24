@@ -31,13 +31,11 @@ myst:
 | {stack}`a bag \| a bag` | bags |
 | {stack}`a basket \| a basket` | baskets |
 | {stack}`a checkout \| a checkout` | checkouts |
-| {stack}`a queue \| a queue`³ | queues |
+| {stack}`a queue \| a queue` | queues |
 
 ¹ Only one form: some money, some cash.
 
 ² We say 50p: fifty pence or fifty p.
-
-³ American English: line.
 
 ### Verbs
 

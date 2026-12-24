@@ -26,8 +26,8 @@ Ben visits Andrei's flat in Walthamstow for the first time. He wants to see the 
 :presenters: ben, andrei
 :tags: home
 
-ben: Hi, Andrei. Is this your apartment?
-: Hi, Andrei. Is this your apartment?
+ben: Hi, Andrei. Is this your flat?
+: Hi, Andrei. Is this your flat?
 andrei: Yes. We say flat here. Come in.
 : Yes. We say flat here. Come in.
 ben: Thanks. Oh, it's nice!

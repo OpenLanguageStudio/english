@@ -30,7 +30,7 @@ A thing or an activity follows *like*: *I like music.* *I love fishing.* The *-i
 | {stack}`I like … \| I like …` | a thing (*music*) or an activity (*fishing*) |
 | {stack}`I don't like … very much. \| I don't like … very much.` | a soft way to say no |
 | {stack}`I hate … \| I hate …` | very strong; use it for things, not for people |
-| {stack}`My favourite … is … \| My favourite … is …` | American English: *favorite* |
+| {stack}`My favourite … is … \| My favourite … is …` | |
 | {stack}`I prefer … \| I prefer …` | a fixed phrase: *I prefer tea.* |
 
 :::{ol-examples}

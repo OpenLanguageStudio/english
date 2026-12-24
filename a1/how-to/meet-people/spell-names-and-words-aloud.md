@@ -34,7 +34,7 @@ Each letter has a name. Some names are easy to mix up. The table shows the hard 
 | {stack}`H \| H` | It starts with *ai*, not with *h*. |
 | {stack}`W \| W` | Two *u* letters. |
 | {stack}`Y \| Y` | Sounds like the question word *why*. |
-| {stack}`Z \| Z` | British English. American English says *zee*. |
+| {stack}`Z \| Z` | |
 | {stack}`Q \| Q` | Sounds like the word for a line of people. |
 
 Four sets are easy to mix up: *A*, *E* and *I*, then *G* and *J*, then *B*, *P* and *V*, then *M* and *N*. Ask *Is that M or N?* to check.

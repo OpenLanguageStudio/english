@@ -4,7 +4,7 @@ tags: [transport]
 myst:
   html_meta:
     description: "Learn 23 English words for getting around London: bus, train, Tube, ticket, taxi, and the verbs go, take, change, get on and get off."
-    keywords: "english, a1, vocabulary, transport, transport words in english, bus, train, tube, subway, ticket, taxi, get on, get off, change trains"
+    keywords: "english, a1, vocabulary, transport, transport words in english, bus, train, tube, ticket, taxi, get on, get off, change trains"
     "property=og:type": "article"
     author: "Open Language - English"
 ---
@@ -33,7 +33,7 @@ myst:
 | {stack}`a journey \| a journey` | journeys |
 | {stack}`a driver \| a driver` | drivers |
 
-¹ Only one form. American English: the subway.
+¹ Only one form.
 
 ### Verbs
 

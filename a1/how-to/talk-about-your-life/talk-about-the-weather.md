@@ -29,7 +29,7 @@ Weather sentences start with *it*. For rain and snow, the [present continuous](#
 | {stack}`It's cold / hot / warm. \| It's cold / hot / warm.` | *Warm* is between *cold* and *hot*. |
 | {stack}`It's raining. \| It's raining.` | The *-ing* form is about now. |
 | {stack}`It's snowing. \| It's snowing.` | Snow is not common in London, so people talk about it a lot. |
-| {stack}`It's a lovely day. \| It's a lovely day.` | *Lovely* is very common in British English. Use it for good weather. |
+| {stack}`It's a lovely day. \| It's a lovely day.` | *Lovely* is very common. Use it for good weather. |
 | {stack}`It's warm in summer. \| It's warm in summer.` | *In summer* and *in winter* are for the seasons. |
 
 :::{ol-examples}

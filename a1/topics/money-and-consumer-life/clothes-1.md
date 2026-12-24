@@ -21,16 +21,16 @@ myst:
 | {stack}`clothes \| clothes`¹ | |
 | {stack}`a shirt \| a shirt` | shirts |
 | {stack}`a T-shirt \| a T-shirt` | T-shirts |
-| {stack}`a jumper \| a jumper`² | jumpers |
+| {stack}`a jumper \| a jumper` | jumpers |
 | {stack}`a jacket \| a jacket` | jackets |
 | {stack}`a coat \| a coat` | coats |
 | {stack}`a dress \| a dress` | dresses |
 | {stack}`a skirt \| a skirt` | skirts |
-| {stack}`trousers \| trousers`³ | |
+| {stack}`trousers \| trousers`² | |
 | {stack}`jeans \| jeans`¹ | |
 | {stack}`shorts \| shorts`¹ | |
 | {stack}`a shoe \| a shoe` | shoes |
-| {stack}`a trainer \| a trainer`⁴ | trainers |
+| {stack}`a trainer \| a trainer` | trainers |
 | {stack}`a boot \| a boot` | boots |
 | {stack}`a sock \| a sock` | socks |
 | {stack}`a hat \| a hat` | hats |
@@ -39,11 +39,7 @@ myst:
 
 ¹ Always {term}`plural`: my jeans are new.
 
-² American English: sweater.
-
-³ Always plural. American English: pants. In British English, pants are underwear.
-
-⁴ American English: sneaker.
+² Always plural.
 
 ### Verbs
 

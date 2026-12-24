@@ -4,7 +4,7 @@ tags: [personal details]
 myst:
   html_meta:
     description: "Personal details words in English: name, surname, address, postcode, date of birth, form, signature. Verbs live, spell, write and sign."
-    keywords: "english, a1, vocabulary, personal details, personal details words in english, first name, surname, postcode, zip code, date of birth, form, signature, married, single"
+    keywords: "english, a1, vocabulary, personal details, personal details words in english, first name, surname, postcode, date of birth, form, signature, married, single"
     "property=og:type": "article"
     author: "Open Language - English"
 ---
@@ -22,7 +22,7 @@ myst:
 | {stack}`a surname \| a surname` | surnames |
 | {stack}`an address \| an address` | addresses |
 | {stack}`a street \| a street` | streets |
-| {stack}`a postcode \| a postcode` | postcodes¹ |
+| {stack}`a postcode \| a postcode` | postcodes |
 | {stack}`a phone number \| a phone number` | phone numbers |
 | {stack}`an email address \| an email address` | email addresses |
 | {stack}`a date of birth \| a date of birth` | dates of birth |
@@ -33,8 +33,6 @@ myst:
 | {stack}`a city \| a city` | cities |
 | {stack}`a form \| a form` | forms |
 | {stack}`a signature \| a signature` | signatures |
-
-¹ American English: *zip code*.
 
 ### Verbs
 

@@ -30,7 +30,7 @@ A job takes *a* or *an*, as in [articles](#a1-grammar-articles). Use *an* before
 | {stack}`I work in a shop. \| I work in a shop.` | *in* for a kind of place: *a hospital*, *an office* |
 | {stack}`I work at … \| I work at …` | *at* for a named place |
 | {stack}`I work for … \| I work for …` | *for* a company or a boss |
-| {stack}`I work in the evening. \| I work in the evening.` | also *at the weekend* (American English: *on the weekend*) |
+| {stack}`I work in the evening. \| I work in the evening.` | also *at the weekend* |
 | {stack}`I don't work at the moment. \| I don't work at the moment.` | *at the moment*: now |
 | {stack}`I'm looking for a job. \| I'm looking for a job.` | a fixed phrase |
 
@@ -106,7 +106,7 @@ A student *studies* biology or art. Use *at* with *college* and *university*. Do
 | {stack}`I'm a student. \| I'm a student.` | for any school or college |
 | {stack}`I study biology at college. \| I study biology at college.` | *study* and a topic: *biology*, *art* |
 | {stack}`I'm at college. \| I'm at college.` | no *a* or *the* |
-| {stack}`I'm at university. \| I'm at university.` | you study there; American English: *in college* |
+| {stack}`I'm at university. \| I'm at university.` | you study there |
 | {stack}`I go to college on … \| I go to college on …` | *on* and a day: *on Monday* |
 
 :::{audio-examples}

@@ -4,7 +4,7 @@ tags: [signs, transport]
 myst:
   html_meta:
     description: "Learn 21 English words you see and hear in stations and shops: sign, exit, lift, stairs, toilet, delay, open, closed, free, late, push and pull."
-    keywords: "english, a1, vocabulary, signs, signs and announcements words in english, exit, way out, lift, elevator, toilet, restroom, stairs, delay, open, closed"
+    keywords: "english, a1, vocabulary, signs, signs and announcements words in english, exit, way out, lift, toilet, stairs, delay, open, closed"
     "property=og:type": "article"
     author: "Open Language - English"
 ---
@@ -21,20 +21,16 @@ myst:
 | {stack}`an entrance \| an entrance` | entrances |
 | {stack}`an exit \| an exit` | exits |
 | {stack}`a way out \| a way out` | ways out |
-| {stack}`a toilet \| a toilet` | toilets¹ |
-| {stack}`a lift \| a lift` | lifts² |
-| {stack}`stairs \| stairs` | ³ |
+| {stack}`a toilet \| a toilet` | toilets |
+| {stack}`a lift \| a lift` | lifts |
+| {stack}`stairs \| stairs` | ¹ |
 | {stack}`a gate \| a gate` | gates |
 | {stack}`an announcement \| an announcement` | announcements |
 | {stack}`a passenger \| a passenger` | passengers |
 | {stack}`a delay \| a delay` | delays |
 | {stack}`a service \| a service` | services |
 
-¹ American English: restroom.
-
-² American English: elevator.
-
-³ Always {term}`plural`: the stairs are on the right.
+¹ Always {term}`plural`: the stairs are on the right.
 
 ### Verbs
 
@@ -99,7 +95,6 @@ The toilet is closed today.
 In Manchester we say toilet too.
 : In Manchester we say toilet too.
 
-
 There's a lift at this station.
 : There's a lift at this station.
 
@@ -117,7 +112,6 @@ Yes, it's working today.
 
 I have a heavy bag, so I take the lift.
 : I have a heavy bag, so I take the lift.
-
 
 The stairs are long.
 : The stairs are long.

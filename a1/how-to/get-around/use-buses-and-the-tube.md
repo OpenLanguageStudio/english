@@ -17,7 +17,7 @@ myst:
 
 Use the Tube in English with a few short questions. London buses need the same questions.
 
-*The Tube* is the London Underground. American English says *the subway*. To find a stop, [ask for directions](#a1-how-to-ask-for-and-give-directions). For a train, [buy a ticket](#a1-how-to-buy-a-ticket) first.
+*The Tube* is the London Underground. To find a stop, [ask for directions](#a1-how-to-ask-for-and-give-directions). For a train, [buy a ticket](#a1-how-to-buy-a-ticket) first.
 
 ## At the stop and the station
 
@@ -102,7 +102,7 @@ Use *I get the bus* or *I get the Tube* for a trip. Say *I walk* or *I cycle* fo
 | Phrase | Notes |
 |---|---|
 | {stack}`I get the bus to work. \| I get the bus to work.` | also *I get the bus to school* |
-| {stack}`I get the Tube. \| I get the Tube.` | American English: *I take the subway* |
+| {stack}`I get the Tube. \| I get the Tube.` | |
 | {stack}`I walk. \| I walk.` | also *I walk to work.* |
 | {stack}`I cycle. \| I cycle.` | people also say *I go by bike* |
 | {stack}`by bus \| by bus` | also *by train*; no *the* after *by*: not *by the bus* |

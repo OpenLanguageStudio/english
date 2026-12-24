@@ -34,7 +34,7 @@ I ride my bike {prep}`at` the weekend.
 :::
 
 :::{note}
-British English says *at the weekend*. American English says *on the weekend*.
+*At the weekend* means Saturday and Sunday.
 :::
 
 :::{audio-examples}

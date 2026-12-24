@@ -28,7 +28,7 @@ myst:
 | {stack}`share \| share` | shared |
 | {stack}`save \| save` | saved |
 
-¹ British English also says *learnt*.
+¹ Also *learnt*.
 
 :::{audio-examples}
 :track: a1/vocabulary/regular-verbs-3

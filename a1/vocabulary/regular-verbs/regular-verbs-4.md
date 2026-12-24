@@ -23,12 +23,10 @@ myst:
 | {stack}`walk \| walk` | walked |
 | {stack}`listen \| listen` | listened |
 | {stack}`visit \| visit` | visited |
-| {stack}`travel \| travel` | travelled¹ |
+| {stack}`travel \| travel` | travelled |
 | {stack}`clean \| clean` | cleaned |
 | {stack}`dance \| dance` | danced |
 | {stack}`finish \| finish` | finished |
-
-¹ American English: *traveled*.
 
 :::{audio-examples}
 :track: a1/vocabulary/regular-verbs-4

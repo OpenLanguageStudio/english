@@ -27,7 +27,7 @@ A landlord is the person who owns a flat. The email is to report a problem, such
 | {stack}`I am at home on … from … . \| I am at home on … from … .` | when someone can come |
 
 :::{note}
-In British English, a home in a building is a *flat*. Americans say *apartment*.
+A home in a building is a *flat*.
 :::
 
 ## Example: Broken heating

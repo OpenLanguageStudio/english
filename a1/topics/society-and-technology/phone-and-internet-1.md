@@ -4,7 +4,7 @@ tags: [phone, internet]
 myst:
   html_meta:
     description: "Phone and internet words in English: mobile, message, text, email, laptop, website, app, Wi-Fi, password. Verbs call, text, send and check."
-    keywords: "english, a1, vocabulary, phone, internet, phone and internet words in english, mobile, cell phone, text, email, laptop, website, app, wifi, password"
+    keywords: "english, a1, vocabulary, phone, internet, phone and internet words in english, mobile, text, email, laptop, website, app, wifi, password"
     "property=og:type": "article"
     author: "Open Language - English"
 ---
@@ -18,7 +18,7 @@ myst:
 | Singular | Plural |
 |---|---|
 | {stack}`a phone \| a phone` | phones |
-| {stack}`a mobile \| a mobile` | mobiles¹ |
+| {stack}`a mobile \| a mobile` | mobiles |
 | {stack}`a phone number \| a phone number` | phone numbers |
 | {stack}`a call \| a call` | calls |
 | {stack}`a message \| a message` | messages |
@@ -26,16 +26,14 @@ myst:
 | {stack}`an email \| an email` | emails |
 | {stack}`a computer \| a computer` | computers |
 | {stack}`a laptop \| a laptop` | laptops |
-| {stack}`the internet \| the internet`² | |
+| {stack}`the internet \| the internet`¹ | |
 | {stack}`a website \| a website` | websites |
 | {stack}`an app \| an app` | apps |
-| {stack}`Wi-Fi \| Wi-Fi`² | |
+| {stack}`Wi-Fi \| Wi-Fi`¹ | |
 | {stack}`a password \| a password` | passwords |
 | {stack}`a battery \| a battery` | batteries |
 
-¹ American English: *cell phone*.
-
-² Only one form: I have the internet and Wi-Fi at home.
+¹ Only one form: I have the internet and Wi-Fi at home.
 
 ### Verbs
 

@@ -4,7 +4,7 @@ tags: [family]
 myst:
   html_meta:
     description: "Family words in English: mother, father, brother, sister, son, daughter, grandmother, aunt, uncle, cousin. Verbs love, visit and live with."
-    keywords: "english, a1, vocabulary, family, family words in english, mother, mum, mom, father, brother, sister, grandmother, aunt, uncle, cousin"
+    keywords: "english, a1, vocabulary, family, family words in english, mother, mum, father, brother, sister, grandmother, aunt, uncle, cousin"
     "property=og:type": "article"
     author: "Open Language - English"
 ---
@@ -20,7 +20,7 @@ myst:
 | {stack}`a family \| a family` | families |
 | {stack}`a parent \| a parent` | parents |
 | {stack}`a mother \| a mother` | mothers |
-| {stack}`a mum \| a mum` | mums¹ |
+| {stack}`a mum \| a mum` | mums |
 | {stack}`a father \| a father` | fathers |
 | {stack}`a dad \| a dad` | dads |
 | {stack}`a brother \| a brother` | brothers |
@@ -37,8 +37,6 @@ myst:
 | {stack}`an aunt \| an aunt` | aunts |
 | {stack}`an uncle \| an uncle` | uncles |
 | {stack}`a cousin \| a cousin` | cousins |
-
-¹ American English: *mom*.
 
 ### Verbs
 

@@ -32,7 +32,7 @@ To say how long, learn one fixed phrase: *I've had it for …* or *I've had it s
 | {stack}`I've got a temperature. \| I've got a temperature.` | *temperature*: your body is hotter than normal; also *a fever* |
 | {stack}`My … hurts. \| My … hurts.` | use it with any part of the body: *back*, *head*, *throat* |
 | {stack}`I feel ill. \| I feel ill.` | *ill* is the usual British word |
-| {stack}`I feel sick. \| I feel sick.` | in British English, *sick* often means your stomach is bad; in American English, *sick* means *ill* |
+| {stack}`I feel sick. \| I feel sick.` | *sick* often means your stomach is bad |
 | {stack}`I've had it for two days. \| I've had it for two days.` | say it as one phrase |
 | {stack}`I've had it since Monday. \| I've had it since Monday.` | do not say *I've got it since Monday* |
 

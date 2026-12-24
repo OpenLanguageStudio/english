@@ -123,7 +123,7 @@ Ask *What day is it today?* and answer *It's Tuesday.* Use *on* with a day and *
 | {stack}`on Monday \| on Monday` | *on* with a day |
 | {stack}`in May \| in May` | *in* with a month |
 | {stack}`today, tomorrow \| today, tomorrow` | no preposition |
-| {stack}`at the weekend \| at the weekend` | British English; American English says *on the weekend* |
+| {stack}`at the weekend \| at the weekend` | Saturday and Sunday |
 
 :::{audio-examples}
 :track: a1/how-to/tell-the-time-and-day-days
@@ -175,7 +175,7 @@ Come back tomorrow.
 
 To say the date in English, use *the* and *of*: *the third of May*. In writing, a date is *3 May* or *3/5*. Ask *What's the date today?* for the date.
 
-British dates go day first, then month. So *24/12* is 24 December. American English puts the month first.
+British dates go day first, then month. So *24/12* is 24 December.
 
 A date uses *first*, *second*, *third* and so on: *the first of March*. To say a year in English, say it in two parts: *nineteen ninety*. Say *two thousand and five* for the years 2000 to 2009. After that, say *twenty twenty-six*.
 
@@ -184,9 +184,9 @@ A date uses *first*, *second*, *third* and so on: *the first of March*. To say a
 | {stack}`What's the date today? \| What's the date today?` | the question for a date |
 | {stack}`It's the third of May. \| It's the third of May.` | also *the first*, *the second*, *the twenty-first* |
 | {stack}`3 May \| 3 May` | written form; say *the third of May* |
-| {stack}`24/12 \| 24/12` | British order: day, month; American English says 12/24 |
+| {stack}`24/12 \| 24/12` | day first, then month |
 | {stack}`nineteen ninety \| nineteen ninety` | year in two parts |
-| {stack}`two thousand and five \| two thousand and five` | years 2000 to 2009; American English often says *two thousand five* |
+| {stack}`two thousand and five \| two thousand and five` | years 2000 to 2009 |
 | {stack}`twenty twenty-six \| twenty twenty-six` | years from 2010 |
 
 :::{audio-examples}
@@ -245,7 +245,7 @@ Yes, that's right.
 - Ask *What time is it?* Answer *It's half past six* or *It's six thirty.*
 - Use *at* with a time, *on* with a day and *in* with a month.
 - Ask *What's the date today?* Answer *It's the third of May.*
-- In British English, a date goes day first: *24/12* is 24 December.
+- A date goes day first: *24/12* is 24 December.
 :::
 
 :::{admonition} Common mistakes

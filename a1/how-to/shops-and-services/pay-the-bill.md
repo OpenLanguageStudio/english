@@ -28,7 +28,7 @@ With *Can we pay separately?*, each person pays alone. With *Can we pay together
 | Phrase | Notes |
 |---|---|
 | {stack}`Could we have the bill, please? \| Could we have the bill, please?` | the politest way to ask |
-| {stack}`Can I have the bill, please? \| Can I have the bill, please?` | American English: *the check* |
+| {stack}`Can I have the bill, please? \| Can I have the bill, please?` | |
 | {stack}`Can we pay separately? \| Can we pay separately?` | each person pays their own food |
 | {stack}`Can we pay together? \| Can we pay together?` | one bill for the table |
 | {stack}`Can I pay by card? \| Can I pay by card?` | you can also say *Can I pay in cash?* |
@@ -36,8 +36,8 @@ With *Can we pay separately?*, each person pays alone. With *Can we pay together
 
 :::{ol-examples}
 :presenters: ben
-Can we have the check, please?
-: Can we have the check, please?
+Excuse me, can I have the bill?
+: Excuse me, can I have the bill?
 
 Could we have the bill, please?
 : Could we have the bill, please?
@@ -57,8 +57,8 @@ Could we have the bill, please?
 Can I have the bill, please?
 : Can I have the bill, please?
 
-Can we have the check, please?
-: Can we have the check, please?
+Excuse me, can I have the bill?
+: Excuse me, can I have the bill?
 
 Sorry, the bill, please.
 : Sorry, the bill, please.
@@ -217,7 +217,7 @@ Thanks, see you soon.
 - Ask politely: *Could we have the bill, please?*
 - Say how to pay: *Can we pay separately?* *Can I pay by card?*
 - *Is service included?* asks about the tip.
-- In British English, *the bill* is the word. American English says *the check*.
+- Use *the bill* for the paper that shows the price.
 :::
 
 ## Related articles

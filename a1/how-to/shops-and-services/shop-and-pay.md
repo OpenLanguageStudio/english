@@ -29,7 +29,7 @@ Name a thing with *I'm looking for …*. Staff often ask *Can I help you?* Only 
 | {stack}`Can I help you? \| Can I help you?` | staff say this; answer *I'm just looking, thanks.* |
 | {stack}`It's over there. \| It's over there.` | staff also say *It's in aisle 4.* (*aisle*: a path between shelves) |
 
-British English says *shop*. American English says *store*. A British *queue* is an American *line*.
+A *queue* is a line of people who wait.
 
 :::{audio-examples}
 :track: a1/how-to/shop-and-pay

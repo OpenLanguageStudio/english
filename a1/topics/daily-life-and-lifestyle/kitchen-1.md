@@ -31,14 +31,10 @@ myst:
 | {stack}`a pan \| a pan` | pans |
 | {stack}`a kettle \| a kettle` | kettles |
 | {stack}`a fridge \| a fridge` | fridges |
-| {stack}`a cooker \| a cooker`¹ | cookers |
+| {stack}`a cooker \| a cooker` | cookers |
 | {stack}`an oven \| an oven` | ovens |
 | {stack}`a sink \| a sink` | sinks |
-| {stack}`a tap \| a tap`² | taps |
-
-¹ American English: stove.
-
-² American English: faucet.
+| {stack}`a tap \| a tap` | taps |
 
 ### Verbs
 

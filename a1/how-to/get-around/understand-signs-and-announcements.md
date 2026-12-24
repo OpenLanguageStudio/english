@@ -21,7 +21,7 @@ Signs hang on doors, in shops and in stations. Announcements play in stations, o
 
 ## Signs
 
-Signs are short. Many are one word: *Push*, *Pull*, *Open*, *Closed*. Others use an [imperative](#a1-grammar-sentences-imperative), a command: *Keep left.* Some say *Please do not …*, a polite *no*. *Way out* is the British sign for the door to leave. *Exit* is also common. Look for *Toilets* too. American English says *restroom*.
+Signs are short. Many are one word: *Push*, *Pull*, *Open*, *Closed*. Others use an [imperative](#a1-grammar-sentences-imperative), a command: *Keep left.* Some say *Please do not …*, a polite *no*. *Way out* is the British sign for the door to leave. *Exit* is also common. Look for *Toilets* too.
 
 | Phrase | Notes |
 |---|---|
@@ -30,7 +30,7 @@ Signs are short. Many are one word: *Push*, *Pull*, *Open*, *Closed*. Others use
 | {stack}`Open \| Open` | on a shop door |
 | {stack}`Closed \| Closed` | *shut* means the same as *closed* |
 | {stack}`Way out \| Way out` | British; *Exit* means the same and is common too |
-| {stack}`Toilets \| Toilets` | American English: *restroom* |
+| {stack}`Toilets \| Toilets` | |
 | {stack}`No smoking \| No smoking` | you cannot smoke in this place |
 | {stack}`No entry \| No entry` | a door or a road you cannot use |
 | {stack}`Keep left \| Keep left` | stay on the left side; in Britain, cars drive on the left |

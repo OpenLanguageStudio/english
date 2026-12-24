@@ -23,15 +23,13 @@ myst:
 | {stack}`yellow \| yellow` | A lemon is {adj}`yellow`. |
 | {stack}`black \| black` | Coffee with no milk is {adj}`black`. |
 | {stack}`white \| white` | Milk is {adj}`white`. |
-| {stack}`grey \| grey`¹ | An elephant is {adj}`grey`. |
+| {stack}`grey \| grey` | An elephant is {adj}`grey`. |
 | {stack}`brown \| brown` | A potato is {adj}`brown`. |
 | {stack}`orange \| orange` | A carrot is {adj}`orange`. |
 | {stack}`pink \| pink` | A pig is {adj}`pink`. |
 | {stack}`purple \| purple` | Blue and red make {adj}`purple`. |
 | {stack}`light \| light` | A clear summer sky is {adj}`light` blue. |
 | {stack}`dark \| dark` | Police uniforms in London are {adj}`dark` blue. |
-
-¹ American English: *gray*.
 
 :::{audio-examples}
 :track: a1/vocabulary/colours-1

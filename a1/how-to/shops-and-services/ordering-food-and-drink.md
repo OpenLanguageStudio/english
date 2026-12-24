@@ -168,7 +168,7 @@ Staff ask short questions. A few words are enough to answer. *Yes, please* and *
 |---|---|
 | {stack}`What can I get you? \| What can I get you?` | the usual first question; also *Are you ready to order?* |
 | {stack}`Anything else? \| Anything else?` | answer *No, that's all, thanks.* |
-| {stack}`Eat in or take away? \| Eat in or take away?` | American English: *for here or to go* |
+| {stack}`Eat in or take away? \| Eat in or take away?` | |
 | {stack}`Small, medium or large? \| Small, medium or large?` | answer with one word: *Large, please.* |
 | {stack}`Would you like milk? \| Would you like milk?` | answer *Yes, please.* or *No, thanks.* |
 

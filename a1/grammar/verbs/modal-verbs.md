@@ -35,7 +35,7 @@ She {verb}`can` cook.
 *Can* has two main jobs. It says what people are able to do. It also asks for things and offers help.
 
 :::{important}
-*Can* and *can't* sound alike in fast speech. In a sentence, *can* is short and weak, like /kən/: *I can swim*. *Can't* is strong and ends in a *t*: *I can't swim*. In British English it also has a long vowel, /kɑːnt/. In a {term}`short answer`, *can* is strong, /kæn/: *Yes, I can.* Listen to the lines in both tracks.
+*Can* and *can't* sound alike in fast speech. In a sentence, *can* is short and weak, like /kən/: *I can swim*. *Can't* is strong and ends in a *t*: *I can't swim*. It also has a long vowel, /kɑːnt/. In a {term}`short answer`, *can* is strong, /kæn/: *Yes, I can.* Listen to the lines in both tracks.
 :::
 
 ### Ability

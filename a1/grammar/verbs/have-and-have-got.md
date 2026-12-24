@@ -35,7 +35,7 @@ English has two ways to say what someone owns. It also uses them for family and 
 Use it for things people own, and for family and health. For family, see [talk about family](#a1-how-to-talk-about-family). At the surgery, a patient says *I've got a headache*. For more, see [see a doctor](#a1-how-to-see-a-doctor).
 
 :::{note}
-American speakers mostly say *have* and ask *Do you have …?* British speakers say both.
+People say both *have* and *have got*.
 :::
 
 :::{ol-examples}

@@ -4,7 +4,7 @@ tags: [music, film]
 myst:
   html_meta:
     description: "Learn 19 English words for music, film and TV: song, band, concert, film, programme, radio, theatre, picture, and the verbs listen, watch, sing and draw."
-    keywords: "english, a1, vocabulary, music, film, music and film words in english, movie, song, band, concert, programme, radio, theatre, listen to, watch"
+    keywords: "english, a1, vocabulary, music, film, music and film words in english, song, band, concert, programme, radio, theatre, listen to, watch"
     "property=og:type": "article"
     author: "Open Language - English"
 ---
@@ -22,24 +22,18 @@ myst:
 | {stack}`a band \| a band` | bands |
 | {stack}`a singer \| a singer` | singers |
 | {stack}`a concert \| a concert` | concerts |
-| {stack}`a film \| a film` | films² |
+| {stack}`a film \| a film` | films |
 | {stack}`a cinema \| a cinema` | cinemas |
 | {stack}`TV \| TV` | TVs |
-| {stack}`a programme \| a programme` | programmes³ |
+| {stack}`a programme \| a programme` | programmes |
 | {stack}`the radio \| the radio` | radios |
 | {stack}`a newspaper \| a newspaper` | newspapers |
 | {stack}`a magazine \| a magazine` | magazines |
-| {stack}`a theatre \| a theatre` | theatres⁴ |
+| {stack}`a theatre \| a theatre` | theatres |
 | {stack}`a museum \| a museum` | museums |
 | {stack}`a picture \| a picture` | pictures |
 
 ¹ Only one form: some music.
-
-² American English: movie.
-
-³ American English: program.
-
-⁴ American English: theater.
 
 ### Verbs
 
@@ -148,7 +142,6 @@ Do you like films?
 Yes, I do.
 : Yes, I do.
 
-
 Are you watching a film now?
 : Are you watching a film now?
 
@@ -163,7 +156,6 @@ My mum watches a programme on TV in the evening.
 
 She watches the news.
 : She watches the news.
-
 
 My stepdad reads a newspaper.
 : My stepdad reads a newspaper.
@@ -203,7 +195,6 @@ My college has a theatre.
 
 A theatre is a place for a play.
 : A theatre is a place for a play.
-
 
 We go to the theatre in the winter.
 : We go to the theatre in the winter.
