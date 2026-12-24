@@ -203,8 +203,8 @@ It's snowing now.
 The children are happy in the snow.
 : The children are happy in the snow.
 
-My stepdaughter likes the snow.
-: My stepdaughter likes the snow.
+My daughter likes the snow.
+: My daughter likes the snow.
 
 Which season do you like?
 : Which season do you like?
