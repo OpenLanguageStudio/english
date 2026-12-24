@@ -62,8 +62,8 @@ Who do you work for?
 She works for a bank.
 : She works for a bank.
 
-We work for the same team.
-: We work for the same team.
+We work for the same company.
+: We work for the same company.
 
 He doesn't work for a big company.
 : He does not work for a big company.
@@ -77,11 +77,11 @@ What are you looking for?
 She's looking for her phone.
 : She is looking for her phone.
 
-They look for a flat in Stratford.
-: They look for a flat in Stratford.
+They're looking for a flat in Stratford.
+: They are looking for a flat in Stratford.
 
-I don't look for my keys here.
-: I do not look for my keys here.
+I'm not looking for a new job.
+: I am not looking for a new job.
 
 Look at the map.
 : Look at the map.
@@ -155,8 +155,8 @@ We don't pay for the Wi-Fi here.
 We wait for the bus here.
 : We wait for the bus here.
 
-Do you wait for me?
-: Do you wait for me?
+Can you wait for me?
+: Can you wait for me?
 
 She waits for her friend.
 : She waits for her friend.
