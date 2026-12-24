@@ -16,11 +16,11 @@ myst:
 
 Verb patterns show how English verbs combine: some take a second verb, and some always come with a small word.
 
-The first verb decides the form of the second verb. *Like* is followed by *-ing*: *I like swimming.* *Want* is followed by *to* and the base verb: *I want to swim.*
+The first verb decides the form of the second verb. After *like*, the second verb often takes *-ing*. After *want*, it takes *to* and the base verb.
 
 ## *like*, *love* & *hate* + *-ing*
 
-After *like*, *love* and *hate*, the second {term}`verb` ends in *-ing*. *I like to cook* means the same, so both patterns are correct. See how to [talk about likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes).
+After *like*, *love* and *hate*, the second {term}`verb` ends in *-ing*. *I like to cook* means the same, so both patterns are correct. These verbs are the way to [talk about likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes).
 
 :::{ol-examples}
 :presenters: jordan
@@ -74,8 +74,8 @@ I don't like waiting for buses.
 My friends love skating in the park.
 : My friends love skating in the park.
 
-I hate cold coffee.
-: I hate cold coffee.
+I hate cleaning the coffee machine.
+: I hate cleaning the coffee machine.
 
 My nan loves cooking.
 : My nan loves cooking.
@@ -93,8 +93,8 @@ I like cooking.
 
 :::{ol-examples}
 :presenters: sarah
-I {verb}`want to` learn English.
-: I want to learn English.
+I {verb}`want to` swim every day.
+: I want to swim every day.
 :::
 
 :::{audio-examples}
@@ -104,8 +104,8 @@ I {verb}`want to` learn English.
 :title-en: want to
 :tags: present simple
 
-I want to learn English.
-: I want to learn English.
+I want to swim every day.
+: I want to swim every day.
 
 I want to see a film.
 : I want to see a film.
@@ -149,7 +149,7 @@ I want to sleep.
 
 ## *listen to* & *look at*
 
-Some verbs always come with a small word. *Listen to* and *look at* are two of them. More verbs like these are on [Verbs with prepositions: Top 10](#a1-vocabulary-prepositional-verbs-1).
+Some verbs take a small word before a {term}`noun` or a {term}`pronoun`. *Listen to* and *look at* are two of them. More verbs like these are on [Verbs with prepositions: Top 10](#a1-vocabulary-prepositional-verbs-1).
 
 :::{ol-examples}
 :presenters: meera
@@ -221,7 +221,7 @@ Look at my drawing.
 
 - *Like*, *love* and *hate* are followed by *-ing*: *I love cooking.* *I like to cook* means the same.
 - *Want* is followed by *to* and the base verb: *I want to learn English.*
-- *Listen to* and *look at* always keep their small word.
+- *Listen* and *look* take *to* and *at* before a noun or a pronoun: *I listen to music.*
 :::
 
 ## Related articles
@@ -229,5 +229,4 @@ Look at my drawing.
 :::{related-articles}
 a1-how-to-talk-about-likes-and-dislikes
 a1-vocabulary-prepositional-verbs-1
-a1-grammar-verbs-modal-verbs
 :::
