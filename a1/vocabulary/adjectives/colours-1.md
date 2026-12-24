@@ -17,19 +17,19 @@ myst:
 
 | Adjective | Example |
 |---|---|
-| {stack}`red \| the colour of a tomato` | A tomato is {adj}`red`. |
-| {stack}`blue \| the colour of a clear sky` | The sky is {adj}`blue`. |
-| {stack}`green \| the colour of grass` | Grass is {adj}`green`. |
-| {stack}`yellow \| the colour of a banana` | Bananas are {adj}`yellow`. |
-| {stack}`black \| the colour of the night sky` | The night sky is {adj}`black`. |
-| {stack}`white \| the colour of snow` | Snow is {adj}`white`. |
-| {stack}`grey \| the colour of a rain cloud`¹ | Rain clouds are {adj}`grey`. |
-| {stack}`brown \| the colour of chocolate` | Chocolate is {adj}`brown`. |
-| {stack}`orange \| the colour of an orange` | An orange is {adj}`orange`. |
-| {stack}`pink \| the colour of strawberry ice cream` | Strawberry ice cream is {adj}`pink`. |
-| {stack}`purple \| the colour of some grapes` | Some grapes are {adj}`purple`. |
-| {stack}`light \| pale; not strong in colour` | Mint ice cream is {adj}`light` green. |
-| {stack}`dark \| strong and near black` | The sea is {adj}`dark` blue. |
+| {stack}`red \| the colour of a tomato` | Strawberries are {adj}`red`. |
+| {stack}`blue \| the colour of a clear sky` | On a sunny day the sky is {adj}`blue`. |
+| {stack}`green \| the colour of grass` | Leaves in summer are {adj}`green`. |
+| {stack}`yellow \| the colour of a banana` | A lemon is {adj}`yellow`. |
+| {stack}`black \| the colour of the night sky` | Coffee with no milk is {adj}`black`. |
+| {stack}`white \| the colour of snow` | Milk is {adj}`white`. |
+| {stack}`grey \| the colour of a rain cloud`¹ | An elephant is {adj}`grey`. |
+| {stack}`brown \| the colour of chocolate` | A potato is {adj}`brown`. |
+| {stack}`orange \| the colour of an orange` | A carrot is {adj}`orange`. |
+| {stack}`pink \| the colour of strawberry ice cream` | A pig is {adj}`pink`. |
+| {stack}`purple \| the colour of some grapes` | Blue and red make {adj}`purple`. |
+| {stack}`light \| not strong in colour; near white` | A clear summer sky is {adj}`light` blue. |
+| {stack}`dark \| strong and near black` | Police uniforms in London are {adj}`dark` blue. |
 
 ¹ American English: *gray*.
 
@@ -77,8 +77,8 @@ My camera is black.
 Rain clouds are grey.
 : Rain clouds are grey.
 
-I have a grey jumper.
-: I have a grey jumper.
+I've got a grey jumper.
+: I have got a grey jumper.
 
 Chocolate is brown.
 : Chocolate is brown.
@@ -89,20 +89,20 @@ My eyes are brown.
 An orange is orange.
 : An orange is orange.
 
-The Overground line is orange.
-: The Overground line is orange.
+The Overground logo is orange.
+: The Overground logo is orange.
 
 Strawberry ice cream is pink.
 : Strawberry ice cream is pink.
 
-I have a pink pencil.
-: I have a pink pencil.
+I've got a pink pencil.
+: I have got a pink pencil.
 
 Some grapes are purple.
 : Some grapes are purple.
 
-Purple flowers are in the park.
-: Purple flowers are in the park.
+There are purple flowers in the park.
+: There are purple flowers in the park.
 
 Mint ice cream is light green.
 : Mint ice cream is light green.
@@ -125,7 +125,7 @@ The night is dark.
 My favourite colour is green.
 : My favourite colour is green.
 
-What is your favourite colour?
+What's your favourite colour?
 : What is your favourite colour?
 
 In art, red and yellow make orange.
@@ -143,11 +143,11 @@ I like yellow flowers.
 Black and white photos are nice.
 : Black and white photos are nice.
 
-The big red bus is in the street.
-: The big red bus is in the street.
+Look at the big red bus!
+: Look at the big red bus!
 
-A white cat sits on a brown wall.
-: A white cat sits on a brown wall.
+A white cat is sitting on a brown wall.
+: A white cat is sitting on a brown wall.
 
 She has a blue bag.
 : She has a blue bag.
