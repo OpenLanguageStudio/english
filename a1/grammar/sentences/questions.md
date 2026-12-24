@@ -14,17 +14,18 @@ myst:
 (a1-grammar-sentences-questions)=
 # Questions
 
-This page shows how to ask a question in English. One kind asks for yes or no. The other starts with a word like *what* or *where* and asks for information.
+There are two ways to ask a question in English: for yes or no, or for information.
 
-A yes/no question starts with a helper {term}`verb`, like *Are you tired?* or *Can she swim?* A question with a {term}`question word` starts with that word, like *Where do you live?* Both kinds put the helper before the {term}`subject`.
+A yes/no question starts with a helper {term}`verb`. A question with a {term}`question word` starts with that word. Both kinds put the helper before the {term}`subject`.
 
 ## Yes/no questions
 
-The helper goes before the subject. It is *be*, *do* or *can*. Each verb has its own page with its forms and its {term}`short answers <short answer>`:
+The helper goes before the subject. It is *be*, *do*, *can* or *have* (in *have got*). Each verb has its own page with its forms and its {term}`short answers <short answer>`:
 
 - [*am*, *is* & *are*](#a1-grammar-the-verb-be)
 - [present simple](#a1-grammar-present-simple)
 - [*can*](#a1-grammar-verbs-modal-verbs-can)
+- [*have got*](#a1-grammar-verbs-have-and-have-got)
 
 The voice goes up at the end of a yes/no question.
 
@@ -108,7 +109,7 @@ The question word comes first. Then comes the helper, then the subject. The voic
 
 ### *what*, *who*, *where* & *when*
 
-*What* asks about a thing. *Who* asks about a person. *Where* asks about a place and *when* asks about a time. *Why* and *what time* work in the same way.
+*What* asks about a thing. *Who* asks about a person. *Where* asks about a place. *When* asks about a time. *Why* and *what time* work in the same way.
 
 *Why* is answered with [*because*](#a1-grammar-small-words-linking-words).
 
@@ -243,7 +244,7 @@ How is your day?
 
 *How much* goes with an {term}`uncountable noun`, like *water*. *How many* goes with a {term}`plural`, like *tablets*. Read more about [uncountable nouns](#a1-grammar-nouns-and-determiners-nouns-and-plurals).
 
-To ask a price, say *How much is it?* Then you can [shop and pay](#a1-how-to-shop-and-pay).
+*How much is it?* asks for a price. It is the way to [shop and pay](#a1-how-to-shop-and-pay).
 
 :::{ol-examples}
 :presenters: emeka
