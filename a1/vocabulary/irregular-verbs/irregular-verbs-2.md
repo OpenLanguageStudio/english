@@ -80,20 +80,17 @@ I find the cables in the van.
 Can you find my keys?
 : Can you find my keys?
 
-She finds her phone under the bed.
-: She finds her phone under the bed.
+She always finds her phone under the bed.
+: She always finds her phone under the bed.
 
 We find the house on the map.
 : We find the house on the map.
 
-He doesn't find the key.
-: He does not find the key.
+He can't find the key.
+: He cannot find the key.
 
-I'm finding the right key.
-: I am finding the right key.
-
-I give Meera a lift to school.
-: I give Meera a lift to school.
+I give Meera a lift to college.
+: I give Meera a lift to college.
 
 Do you give the dog a biscuit?
 : Do you give the dog a biscuit?
@@ -188,8 +185,8 @@ I read the news every morning.
 Do you read books?
 : Do you read books?
 
-She reads to Meera at night.
-: She reads to Meera at night.
+She reads to her son at night.
+: She reads to her son at night.
 
 We read the sign together.
 : We read the sign together.
@@ -200,8 +197,8 @@ He doesn't read the paper.
 I'm reading a book.
 : I am reading a book.
 
-I tell Meera a story at night.
-: I tell Meera a story at night.
+I tell my wife about my day.
+: I tell my wife about my day.
 
 Can you tell me the time?
 : Can you tell me the time?
