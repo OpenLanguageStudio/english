@@ -52,7 +52,7 @@ Subject: An appointment, please
 
 Dear Sir or Madam,
 
-My name is Mark Taylor and my date of birth is 08/11/1980. I have got a bad back. I have had it for two days. It hurts a lot. I lift heavy things at work, and I stand all day.
+My name is Mark Taylor and my date of birth is 08/11/1981. I have got a bad back. I have had it for two days. It hurts a lot. I lift heavy things at work, and I stand all day.
 
 I would like an appointment, please. I can come on Monday or Tuesday after 4 o'clock. I can also come in the morning before 8 o'clock. My phone number is 07700 900456.
 
@@ -64,7 +64,7 @@ Mark Taylor
 
 : Dear Sir or Madam,
 
-: My name is Mark Taylor and my date of birth is 08/11/1980. I have got a bad back (my back hurts). I have had it for two days. It hurts a lot. I lift heavy things at work, and I stand all day.
+: My name is Mark Taylor and my date of birth is 08/11/1981. I have got a bad back (my back hurts). I have had it for two days. It hurts a lot. I lift heavy things at work, and I stand all day.
 
 : I would like an appointment, please. I can come on Monday or Tuesday after 4 o'clock. I can also come in the morning before 8 o'clock. My phone number is 07700 900456.
 
@@ -95,7 +95,7 @@ Subject: Cancelling my appointment
 
 Dear Sir or Madam,
 
-My name is Sam Hall and my date of birth is 22/09/1989. I have got an appointment with Dr Lewis on Wednesday 14 May at 10.30. I am sorry, but I cannot come. I have an important meeting at work that morning.
+My name is Sam Hall and my date of birth is 22/09/1990. I have got an appointment with Dr Lewis on Wednesday 12 May at 10.30. I am sorry, but I cannot come. I have an important meeting at work that morning.
 
 Can I have a new appointment next week, in the afternoon? Thank you.
 
@@ -105,7 +105,7 @@ Sam Hall
 
 : Dear Sir or Madam,
 
-: My name is Sam Hall and my date of birth is 22/09/1989. I have got an appointment with Dr Lewis on Wednesday 14 May at 10.30. I am sorry, but I cannot come. I have an important meeting at work that morning.
+: My name is Sam Hall and my date of birth is 22/09/1990. I have got an appointment with Dr Lewis on Wednesday 12 May at 10.30. I am sorry, but I cannot come. I have an important meeting at work that morning.
 
 : Can I have a new appointment next week, in the afternoon? Thank you.
 

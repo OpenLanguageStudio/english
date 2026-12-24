@@ -23,7 +23,7 @@ Plans by text need three things: the day, the time and the place. A clear yes en
 |---|---|
 | {stack}`Are you free on …? \| Are you free on …?` | *free* means you have time; a day: *on Saturday* |
 | {stack}`Can we meet at … at …? \| Can we meet at … at …?` | a place, then a time |
-| {stack}`See you there! \| I will see you there!` | a clear yes, the last line |
+| {stack}`See you there! \| See you at that place!` | a clear yes, the last line |
 | {stack}`Sorry, I'm late. \| Sorry, I am late.` | the first line when you are late |
 | {stack}`I'm on the … . / I'm at … . \| I am on the … . / I am at … .` | where you are now: *I'm on the bus.* |
 | {stack}`I'm there in … minutes. \| I am there in … minutes.` | when you arrive |
@@ -62,12 +62,12 @@ Can we meet at Brixton market at 4? I've got football in the morning.
 : Can we meet at Brixton market at 4? I have got football in the morning.
 
 jordan:
-Yes! At the café with the green door? I'm hungry! The food is very good there.
-: Yes! At the café with the green door? I am hungry! The food is very good there.
+Yes! At the café with the green door? The cakes are very good there.
+: Yes! At the café with the green door? The cakes are very good there.
 
 tom:
-Yes, that one. I'm hungry too! Great, see you there!
-: Yes, that one. I am hungry too! Great, I will see you there!
+Yes, that one. I love their cakes! Great, see you there!
+: Yes, that one. I love their cakes! Great, see you there!
 :::
 
 ## Example: Running late

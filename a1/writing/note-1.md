@@ -25,7 +25,7 @@ A note is for people at home: family or flatmates. Very short forms are fine: *B
 | {stack}`Back at … . / I'm back at … . \| I am back at … .` | a time later today |
 | {stack}`Please … . \| Please … .` | one thing to do: *Please buy bread.* |
 | {stack}`Don't forget … . \| Remember … .` | an important thing: *Don't forget my match.* |
-| {stack}`See you later! \| I will see you later!` | the last line, then your name |
+| {stack}`See you later! \| See you later!` | the last line, then your name |
 
 ## Example: Notes on the kitchen table
 
@@ -59,13 +59,13 @@ Meera
 mark:
 Hi Meera, I'm in the shed. Dinner is at 7. Can you make the salad, please?
 Dad
-: Hi Meera, I am in the shed. Dinner is at 7. Can you make the salad, please?
+: Hi Meera, I am in the shed (a small wooden room in the garden). Dinner is at 7. Can you make the salad, please?
 : Dad
 
 anjali:
 Don't worry, Meera! Dad and I are at your match tomorrow. See you later!
 Mum x
-: Do not worry, Meera! Dad and I are at your match tomorrow. I will see you later!
+: Do not worry, Meera! Dad and I are at your match tomorrow. See you later!
 : Mum x
 :::
 

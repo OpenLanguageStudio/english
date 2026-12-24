@@ -83,11 +83,11 @@ Jordan asks first, then gives the reason. He says what he can do instead, so Mr 
 :display: inline
 :tags: email, work, formal
 
-Subject: A day off on Saturday 14 June
+Subject: A day off on Saturday 12 June
 
 Dear Mr Okoro,
 
-Can I have Saturday 14 June off, please? It is my nan's 80th birthday, and the family has a big lunch.
+Can I have Saturday 12 June off, please? It is my nan's 80th birthday, and the family has a big lunch.
 
 I can work on Sunday morning. I can also work on two evenings that week, on Tuesday and on Thursday. Please tell me what is good for you.
 
@@ -95,11 +95,11 @@ Thank you very much.
 
 Kind regards,
 Jordan Campbell
-: Subject: A day off on Saturday 14 June
+: Subject: A day off on Saturday 12 June
 
 : Dear Mr Okoro,
 
-: Can I have Saturday 14 June off, please? It is my grandmother's 80th birthday, and the family has a big lunch.
+: Can I have Saturday 12 June off, please? It is my grandmother's 80th birthday, and the family has a big lunch.
 
 : I can work on Sunday morning. I can also work on two evenings that week, on Tuesday and on Thursday. Please tell me what is good for you.
 

@@ -14,8 +14,14 @@ Model emails, text messages, notes and cards for everyday life in London. Each p
 ```{toctree}
 :maxdepth: 1
 
+postcard-2
 email-informal-1
 email-formal-1
+email-informal-3
+email-formal-3
+email-formal-2
+email-formal-4
+email-informal-2
 note-1
 sms-informal-2
 postcard-1

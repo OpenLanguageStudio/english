@@ -62,7 +62,7 @@ Yes, 7.30 is fine. The parcel is here. It's very heavy!
 
 andrei:
 It's wood for my workshop. Thank you! See you at 7.30.
-: It is wood for my workshop. Thank you! I will see you at 7.30.
+: It is wood for my workshop (a room where I work with wood). Thank you! See you at 7.30.
 :::
 
 ## Summary

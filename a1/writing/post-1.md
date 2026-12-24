@@ -58,7 +58,7 @@ Wow, nice! I'm at home today with my pens and paper. I'm drawing, not skating!
 
 jordan:
 Thanks, Tom! Yes, see you at 7 at the café. Thanks, Ben! Next time, come with us!
-: Thank you, Tom! Yes, I will see you at 7 at the café. Thank you, Ben! Please come with us next time!
+: Thank you, Tom! Yes, see you at 7 at the café. Thank you, Ben! Please come with us next time!
 :::
 
 ## Summary

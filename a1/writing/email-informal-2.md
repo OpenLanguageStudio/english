@@ -49,7 +49,7 @@ Subject: My birthday dinner
 
 Hi Anjali,
 
-It's my birthday on Saturday 21 June! Can you come to dinner at my house in Lewisham? It's at 7 o'clock. Emily and Tom are there too. It's a small party, but there's lots of food: my pierogi and a big cake!
+It's my birthday on Saturday 19 June! Can you come to dinner at my house in Lewisham? It's at 7 o'clock. Emily and Tom are there too. It's a small party, but there's lots of food: my pierogi and a big cake!
 
 Can you come with Mark and Meera? Please tell me by Wednesday.
 
@@ -59,7 +59,7 @@ Anna
 
 : Hi Anjali,
 
-: It is my birthday on Saturday 21 June! Can you come to dinner at my house in Lewisham? It is at 7 o'clock. Emily and Tom are there too. It is a small party, but there is lots of food: my pierogi (Polish dumplings) and a big cake!
+: It is my birthday on Saturday 19 June! Can you come to dinner at my house in Lewisham? It is at 7 o'clock. Emily and Tom are there too. It is a small party, but there is lots of food: my pierogi (Polish dumplings) and a big cake!
 
 : Can you come with Mark and Meera? Please tell me on Wednesday or before.
 

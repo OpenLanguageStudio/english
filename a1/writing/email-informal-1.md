@@ -65,7 +65,7 @@ Andrei
 
 : How are you? How is the family?
 
-: My flat in Walthamstow is small, but it is nice. My workshop is near the station. I work on old windows and doors. Every day I walk to work. There is a big market on Saturdays. London is very loud, but I like it. At the weekend I take photos.
+: My flat in Walthamstow is small, but it is nice. My workshop (a room where I work with wood) is near the station. I work on old windows and doors. Every day I walk to work. There is a big market on Saturdays. London is very loud, but I like it. At the weekend I take photos.
 
 : I am home in August. See you then!
 
