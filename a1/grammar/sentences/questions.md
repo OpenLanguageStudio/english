@@ -4,7 +4,7 @@ tags: ["question word", "word order"]
 myst:
   html_meta:
     description: "English questions at A1: yes/no questions and question words (what, who, where, when, why, how, how much, how many), with rising and falling voice."
-    keywords: "english questions, ask a question in english, question words, how to ask a question in english, what who where when why, how much how many, how old, yes no questions"
+    keywords: "ask a question in english, question words, how much how many, how old"
     "property=og:title": "Questions"
     "property=og:description": "English questions at A1: yes/no questions and question words (what, who, where, when, why, how, how much, how many), with rising and falling voice."
     "property=og:type": "article"
