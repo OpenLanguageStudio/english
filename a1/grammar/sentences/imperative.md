@@ -4,7 +4,7 @@ tags: ["imperative"]
 myst:
   html_meta:
     description: "The English imperative at A1: tell someone what to do with the base verb, add please, and say Don't + verb for a negative, with examples and tracks."
-    keywords: "english imperative, imperative in english, commands in english, don't + verb, sit down please, turn left"
+    keywords: "imperative, sit down please, turn left"
     "property=og:title": "Imperative"
     "property=og:description": "The English imperative at A1: tell someone what to do with the base verb, add please, and say Don't + verb for a negative, with examples and tracks."
     "property=og:type": "article"
