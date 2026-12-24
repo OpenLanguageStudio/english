@@ -17,7 +17,7 @@ myst:
 
 | Verb | Past simple |
 |---|---|
-| {stack}`need \| to have to have something` | needed |
+| {stack}`need \| to feel you must have something` | needed |
 | {stack}`call \| to phone someone` | called |
 | {stack}`turn \| to move round or to a new way` | turned |
 | {stack}`study \| to read and learn about something` | studied |

@@ -18,7 +18,7 @@ myst:
 | Verb | Past simple |
 |---|---|
 | {stack}`like \| to think something is nice` | liked |
-| {stack}`want \| to hope to have or do something` | wanted |
+| {stack}`want \| to wish to have or do something` | wanted |
 | {stack}`work \| to do a job` | worked |
 | {stack}`love \| to like very much` | loved |
 | {stack}`use \| to do something with a thing` | used |

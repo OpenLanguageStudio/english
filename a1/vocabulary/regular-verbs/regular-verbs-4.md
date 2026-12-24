@@ -44,8 +44,8 @@ I hate getting up early.
 Do you hate Mondays?
 : Do you hate Mondays?
 
-My stepdad hates cold tea.
-: My stepdad hates cold tea.
+My dad hates cold tea.
+: My dad hates cold tea.
 
 We hate wet Sundays.
 : We hate wet Sundays.
@@ -62,8 +62,8 @@ I enjoy art class.
 Do you enjoy football?
 : Do you enjoy football?
 
-Mark enjoys fishing.
-: Mark enjoys fishing.
+My dad enjoys fishing.
+: My dad enjoys fishing.
 
 She enjoys cooking.
 : She enjoys cooking.
@@ -98,8 +98,8 @@ I walk to college.
 Do you walk home?
 : Do you walk home?
 
-My stepdad walks to the shop every morning.
-: My stepdad walks to the shop every morning.
+My dad walks to the shop every morning.
+: My dad walks to the shop every morning.
 
 We walk to the park on Sunday.
 : We walk to the park on Sunday.
@@ -152,8 +152,8 @@ I travel to college by bus.
 Do you travel by train?
 : Do you travel by train?
 
-Mark travels to jobs in his van.
-: Mark travels to jobs in his van.
+My dad travels to jobs in his van.
+: My dad travels to jobs in his van.
 
 We travel to the match by bus.
 : We travel to the match by bus.
@@ -170,8 +170,8 @@ I clean my room on Saturday.
 Do you clean your boots?
 : Do you clean your boots?
 
-Mark cleans the car on Sunday.
-: Mark cleans the car on Sunday.
+My dad cleans the car on Sunday.
+: My dad cleans the car on Sunday.
 
 We clean the kitchen after dinner.
 : We clean the kitchen after dinner.
@@ -212,8 +212,8 @@ Her class finishes at three.
 We finish the lesson at one.
 : We finish the lesson at one.
 
-Mark doesn't finish before six.
-: Mark does not finish before six.
+My dad doesn't finish before six.
+: My dad does not finish before six.
 
 Finish your tea, please.
 : Finish your tea, please.
