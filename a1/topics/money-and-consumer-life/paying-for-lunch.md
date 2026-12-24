@@ -15,7 +15,7 @@ myst:
 (a1-topics-paying-for-lunch)=
 # Paying for lunch
 
-Emily and Ben finish lunch at Jordan's café, near their office. Now they are paying for lunch. Ben wants the bill, and he wants to pay his part in cash.
+Emily and Ben finish lunch at Jordan's café near their office, and now they are paying for lunch. Ben wants the bill, and each of them pays a different way.
 
 :::{audio-examples}
 :track: a1/topics/paying-for-lunch
