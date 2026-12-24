@@ -113,17 +113,17 @@ I like Fridays too.
 I don't like Mondays.
 : I do not like Mondays.
 
-What day is it today?
-: What day is it today?
+Tuesday comes after Monday.
+: Tuesday comes after Monday.
 
-It's Tuesday today.
-: It is Tuesday today.
+Wednesday comes after Tuesday.
+: Wednesday comes after Tuesday.
 
-Is it Wednesday?
-: Is it Wednesday?
+Is Wednesday a school day?
+: Is Wednesday a school day?
 
-No, it isn't. It's Thursday.
-: No, it is not. It is Thursday.
+Yes, it is. Thursday is a school day too.
+: Yes, it is. Thursday is a school day too.
 
 What do you do at the weekend?
 : What do you do at the weekend?
@@ -137,8 +137,8 @@ At the weekend I play football.
 There are seven days in a week.
 : There are seven days in a week.
 
-There are four weeks in a month.
-: There are four weeks in a month.
+There are about four weeks in a month.
+: There are about four weeks in a month.
 
 There are twelve months in a year.
 : There are twelve months in a year.
