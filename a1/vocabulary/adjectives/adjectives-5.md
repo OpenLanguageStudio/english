@@ -17,16 +17,16 @@ myst:
 
 | Adjective | Example |
 |---|---|
-| {stack}`clean \| not dirty` | Fresh water is {adj}`clean`. |
-| {stack}`dirty \| not clean` | Mud is {adj}`dirty`. |
-| {stack}`wonderful \| very, very good` | A summer holiday is {adj}`wonderful`. |
-| {stack}`busy \| with a lot to do or a lot of people` | Oxford Street is very {adj}`busy`. |
-| {stack}`lovely \| very nice` | A sunny day is {adj}`lovely`. |
-| {stack}`warm \| a little hot` | A summer evening is {adj}`warm`. |
-| {stack}`cheap \| not costing much` | A paper cup is {adj}`cheap`. |
-| {stack}`expensive \| costing a lot` | A new car is {adj}`expensive`. |
-| {stack}`quiet \| with little noise` | A library is {adj}`quiet`. |
-| {stack}`favourite \| the one you choose first`¹ | Tea is my {adj}`favourite` drink. |
+| {stack}`clean \| not dirty` | A new towel is {adj}`clean`. |
+| {stack}`dirty \| not clean` | After a football match, the players are {adj}`dirty`. |
+| {stack}`wonderful \| very, very good` | A sunny day at the beach is {adj}`wonderful`. |
+| {stack}`busy \| with a lot to do or a lot of people` | Train stations are {adj}`busy` at eight in the morning. |
+| {stack}`lovely \| very nice` | Fresh flowers are {adj}`lovely`. |
+| {stack}`warm \| a little hot` | A wool jumper is {adj}`warm`. |
+| {stack}`cheap \| not costing much` | A banana is {adj}`cheap`. |
+| {stack}`expensive \| costing a lot` | Gold is {adj}`expensive`. |
+| {stack}`quiet \| with little noise` | The street at three in the morning is {adj}`quiet`. |
+| {stack}`favourite \| the one you choose first`¹ | Pizza is my {adj}`favourite` food. |
 
 ¹ American English: *favorite*.
 
@@ -68,7 +68,7 @@ A summer holiday is wonderful.
 The market on Saturday is wonderful.
 : The market on Saturday is wonderful.
 
-That is a wonderful idea.
+That's a wonderful idea.
 : That is a wonderful idea.
 
 The view from the train is wonderful.
@@ -95,7 +95,7 @@ What a lovely day!
 Your coat is lovely.
 : Your coat is lovely.
 
-It is a lovely flat.
+It's a lovely flat.
 : It is a lovely flat.
 
 A summer evening is warm.
@@ -149,7 +149,7 @@ The park is quiet in the morning.
 Tea is my favourite drink.
 : Tea is my favourite drink.
 
-What is your favourite food?
+What's your favourite food?
 : What is your favourite food?
 
 Reading is my favourite hobby.
