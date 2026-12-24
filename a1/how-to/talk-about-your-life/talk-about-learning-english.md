@@ -71,14 +71,14 @@ I go to a class on Thursday evenings too.
 I speak Romanian and English.
 : I speak Romanian and English.
 
-I can speak a little English.
-: I speak some English.
+My English is good now.
+: I speak English well now.
 
 My English is OK.
 : My English is good enough.
 
-My English is not very good.
-: My English is a little weak.
+I practise English every day.
+: I use English every day to learn more.
 
 English is difficult for me.
 : English is hard for me.
