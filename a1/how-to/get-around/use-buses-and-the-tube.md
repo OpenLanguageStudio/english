@@ -15,13 +15,13 @@ myst:
 (a1-how-to-use-buses-and-the-tube)=
 # Use buses and the Tube
 
-You can use the Tube in English with a few short questions. You can use London buses too.
+A few short questions are enough to use the Tube in English. London buses need the same few questions.
 
-*The Tube* is the London Underground. American English says *the subway*. To find a stop, [ask for directions](#a1-how-to-ask-for-and-give-directions). For a train, you [buy a ticket](#a1-how-to-buy-a-ticket) first.
+*The Tube* is the London Underground. American English says *the subway*. To find a stop, [ask for directions](#a1-how-to-ask-for-and-give-directions). For a train, [buy a ticket](#a1-how-to-buy-a-ticket) first.
 
 ## At the stop and the station
 
-Ask the driver or a person at the stop. Start with *Excuse me*. *Does this bus go to …?* asks about a place. *Is this the right stop for …?* asks if you are in the right place. On the Tube, ask *Which line is it?* The lines have names, such as *the Victoria line*. A station also has [signs and announcements](#a1-how-to-understand-signs-and-announcements).
+Ask the driver or a person at the stop. Start with *Excuse me*. *Does this bus go to …?* asks about a place. *Is this the right stop for …?* asks about the right place. On the Tube, ask *Which line is it?* The lines have names, such as *the Victoria line*. A station also has [signs and announcements](#a1-how-to-understand-signs-and-announcements).
 
 | Phrase | Notes |
 |---|---|
@@ -97,7 +97,7 @@ Thank you very much.
 
 ## Ways to travel
 
-Use *I get the bus* or *I get the Tube* for a trip. Say *I walk* or *I cycle* when you go without a bus or a train. After *by*, there is no *the*: *by bus*, *by train*. *On foot* means walking. The words *by* and *on* are [prepositions](#a1-grammar-small-words-prepositions-of-place). Say *I get the bus to work* to give your daily way. To ask, say *How do you get to work?*
+Use *I get the bus* or *I get the Tube* for a trip. Say *I walk* or *I cycle* for a trip without a bus or a train. After *by*, there is no *the*: *by bus*, *by train*. *On foot* means walking. The words *by* and *on* are [prepositions](#a1-grammar-small-words-prepositions-of-place). Say *I get the bus to work* to give a daily way. To ask, say *How do you get to work?*
 
 | Phrase | Notes |
 |---|---|
@@ -156,7 +156,7 @@ It's ten minutes by bus.
 
 ## Paying
 
-On London buses and the Tube, most people pay with a card or a phone. You *touch in* at the start of a trip. On the Tube, you *touch out* at the end too. Tap your card on the yellow reader. An *Oyster card* is a London travel card. *Contactless* means you pay with a bank card or a phone. *Top up* means put money on the card.
+On London buses and the Tube, most people pay with a card or a phone. Passengers *touch in* at the start of a trip. On the Tube, they *touch out* at the end too. Tap the card on the yellow reader. An *Oyster card* is a London travel card. *Contactless* means paying with a bank card or a phone. *Top up* means put money on the card.
 
 | Phrase | Notes |
 |---|---|

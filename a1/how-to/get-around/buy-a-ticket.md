@@ -15,7 +15,7 @@ myst:
 (a1-how-to-buy-a-ticket)=
 # Buy a ticket
 
-You can buy a train ticket in English with a few short phrases. You can understand the staff too.
+A few short phrases buy a train ticket in English. The staff are easy to understand too.
 
 London buses and the Tube are different. Most people tap a card there: [use buses and the Tube](#a1-how-to-use-buses-and-the-tube).
 
@@ -93,7 +93,7 @@ Thanks. Have a good day.
 
 ## Counter staff
 
-Staff ask short questions. *Where to?* means *Where do you want to go?* *Single or return?* asks which ticket you want. Then the staff say the price: *That's thirty-two pounds, please.* Learn more about money in [Shop and pay](#a1-how-to-shop-and-pay).
+Staff ask short questions. *Where to?* means *Where do you want to go?* *Single or return?* asks which ticket is wanted. Then the staff say the price: *That's thirty-two pounds, please.* Learn more about money in [Shop and pay](#a1-how-to-shop-and-pay).
 
 | Phrase | Notes |
 |---|---|
@@ -160,7 +160,7 @@ Thank you. Have a good journey.
 
 ## Times and platforms
 
-Ask *When's the next train to …?* The answer is a [time](#a1-how-to-tell-the-time-and-day): *At ten fifteen.* Then ask *Which platform?* A *platform* is the place where you wait for the train. The answer is a number: *Platform 4.*
+Ask *When's the next train to …?* The answer is a [time](#a1-how-to-tell-the-time-and-day): *At ten fifteen.* Then ask *Which platform?* A *platform* is the place to wait for the train. The answer is a number: *Platform 4.*
 
 | Phrase | Notes |
 |---|---|

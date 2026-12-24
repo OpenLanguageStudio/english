@@ -15,13 +15,13 @@ myst:
 (a1-how-to-ask-for-and-give-directions)=
 # Ask for and give directions
 
-You can ask for directions in English with a few short questions. You can follow simple answers and give directions in English yourself.
+A few short questions ask for directions in English. Simple answers are easy to follow, and it is short to give directions in English too.
 
-Start with *Excuse me*. Then ask your question. At the end, [say thank you](#a1-how-to-say-thank-you-and-sorry). For a longer way, you can [take a bus or the Tube](#a1-how-to-use-buses-and-the-tube).
+Start with *Excuse me*. Then ask the question. At the end, [say thank you](#a1-how-to-say-thank-you-and-sorry). For a longer way, [take a bus or the Tube](#a1-how-to-use-buses-and-the-tube).
 
 ## Asking the way
 
-Ask *Excuse me, where's the station?* when you want one place. Ask *Is there a bank near here?* when you want any bank. *How do I get to …?* is a fixed phrase. Say the place after *to*. *Is there …?* is a form of [*there is*](#a1-grammar-sentences-there-is-there-are).
+Ask *Excuse me, where's the station?* for one place. Ask *Is there a bank near here?* for any bank. *How do I get to …?* is a fixed phrase. Say the place after *to*. *Is there …?* is a form of [*there is*](#a1-grammar-sentences-there-is-there-are).
 
 | Phrase | Notes |
 |---|---|
@@ -89,7 +89,7 @@ Sorry, where's the toilet?
 
 ## Understanding the answer
 
-People answer with short commands. *Go straight on.* means walk forward. *Turn left.* and *Turn right.* mean a change of way. These are [imperative](#a1-grammar-sentences-imperative) sentences. Then you hear where the place is: *It's on the left.* Small words like *next to* and *between* are [prepositions of place](#a1-grammar-small-words-prepositions-of-place). You can check the way: *So, left, then right?*
+People answer with short commands. *Go straight on.* means walk forward. *Turn left.* and *Turn right.* mean a change of way. These are [imperative](#a1-grammar-sentences-imperative) sentences. Then comes the place: *It's on the left.* Small words like *next to* and *between* are [prepositions of place](#a1-grammar-small-words-prepositions-of-place). Check the way: *So, left, then right?*
 
 | Phrase | Notes |
 |---|---|
