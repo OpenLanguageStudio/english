@@ -25,13 +25,15 @@ Signs are short. Many are one word: *Push*, *Pull*, *Open*, *Closed*. Others use
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Push \| Pull` | on a door: *push* away from you, *pull* to you |
-| {stack}`Open \| Closed` | on a shop door: the shop is open or shut |
-| {stack}`Way out \| Exit` | the door to leave; *Way out* is more British |
+| {stack}`Push \| Push the door away from you.` | on a door |
+| {stack}`Pull \| Pull the door to you.` | on a door: the opposite of *Push* |
+| {stack}`Open \| The shop is open.` | on a shop door |
+| {stack}`Closed \| The shop is shut.` | *shut* means the same as *closed* |
+| {stack}`Way out \| This is the door to leave.` | British; *Exit* means the same and is common too |
 | {stack}`Toilets \| the place with a toilet` | American English: *restroom* |
 | {stack}`No smoking \| Do not smoke here.` | you cannot smoke in this place |
 | {stack}`No entry \| Do not go in.` | a door or a road you cannot use |
-| {stack}`Keep left \| Walk on the left.` | people walk or drive on the left in Britain |
+| {stack}`Keep left \| Walk on the left.` | stay on the left side; in Britain, cars drive on the left |
 | {stack}`Stand on the right \| Stay on the right side.` | on Tube escalators: people walk on the left |
 | {stack}`Please do not … \| Please, you must not …` | a polite *no*: *Please do not touch.* |
 
@@ -155,8 +157,8 @@ Please stand clear of the doors.
 Is this the train for Brixton?
 : Does this train go to Brixton?
 
-Which train is this?
-: What is the name of this train?
+Where does this train go?
+: What is the last stop of this train?
 
 Which station is next?
 : What is the next station?
