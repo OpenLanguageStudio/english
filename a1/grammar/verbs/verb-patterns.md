@@ -4,7 +4,7 @@ tags: ["present simple", "likes"]
 myst:
   html_meta:
     description: "English verb patterns at A1: like, love and hate + -ing, want to + verb, and verbs with a fixed small word such as listen to and look at."
-    keywords: "verb patterns, like doing or like to do, want to, listen to, look at, love + ing, english verb patterns"
+    keywords: "verb patterns, want to, listen to, look at"
     "property=og:title": "Verb patterns"
     "property=og:description": "English verb patterns at A1: like, love and hate + -ing, want to + verb, and verbs with a fixed small word such as listen to and look at."
     "property=og:type": "article"
