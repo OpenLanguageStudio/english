@@ -6,17 +6,17 @@ skills: ["a1-shops-and-services"]
 tags: ["ordering food", "drink"]
 myst:
   html_meta:
-    description: "Anjali orders a coffee and a piece of cake at a café in Brixton. Listen to the order, eat in or take away, and paying by card."
+    description: "Anjali orders a coffee and a piece of cake at a café in Brixton. Listen to her order, eat in and pay by card."
     keywords: "a1, at the café, can I have a coffee please, eat in or take away, small medium or large, that's six pounds fifty"
     "property=og:title": "At the café"
-    "property=og:description": "Anjali orders a coffee and a piece of cake at a café in Brixton. Listen to the order, eat in or take away, and paying by card."
+    "property=og:description": "Anjali orders a coffee and a piece of cake at a café in Brixton. Listen to her order, eat in and pay by card."
     "property=og:type": "article"
     author: "Open Language - English"
 ---
 (a1-topics-at-the-cafe)=
 # At the café
 
-It is Saturday, and Anjali is at the café near the market in Brixton. She is new there, so she orders a coffee and a piece of cake from Jordan and pays by card.
+It is Saturday, and Anjali is at the café near the market in Brixton for the first time. She orders a coffee and a piece of cake from Jordan and pays by card.
 
 :::{audio-examples}
 :track: a1/topics/at-the-cafe
@@ -59,7 +59,7 @@ jordan: You're welcome. Enjoy!
 ## What to listen for
 
 - *Could I have a coffee, please?* is a polite way to ask for a drink.
-- *Eat in or take away?* asks if you sit in the café or leave with your food.
+- *Eat in or take away?* asks if Anjali eats in the café or takes her food away.
 - *Oh, sorry, where can I sit?* says sorry and asks a question in one line.
 - *You're welcome.* is the answer to *Thank you very much.*
 
