@@ -19,7 +19,7 @@ myst:
 |---|---|
 | {stack}`an animal \| a cat, a dog, a bird or a fish, for example` | animals |
 | {stack}`a pet \| an animal that lives in your home` | pets |
-| {stack}`a cat \| a small pet with soft fur that says miaow` | cats |
+| {stack}`a cat \| a small pet that says miaow` | cats |
 | {stack}`a dog \| a pet that says woof` | dogs |
 | {stack}`a bird \| it has wings and can fly` | birds |
 | {stack}`a fish \| it lives and swims in water` | fish |
@@ -27,11 +27,11 @@ myst:
 | {stack}`a cow \| a farm animal that gives milk` | cows |
 | {stack}`a sheep \| a farm animal with wool` | sheep |
 | {stack}`a pig \| a pink farm animal` | pigs |
-| {stack}`a chicken \| a farm bird that gives eggs` | chickens |
+| {stack}`a chicken \| a farm bird, and we eat its eggs` | chickens |
 | {stack}`a duck \| a bird that swims on a river` | ducks |
 | {stack}`a mouse \| a very small grey animal` | mice |
 | {stack}`a rabbit \| a small animal with long ears` | rabbits |
-| {stack}`a fox \| a wild animal with red fur and a long tail` | foxes |
+| {stack}`a fox \| a wild red animal, a bit like a dog` | foxes |
 | {stack}`a squirrel \| a small animal that lives in trees` | squirrels |
 | {stack}`a farm \| a place with fields and animals` | farms |
 | {stack}`a zoo \| a place where people look at wild animals` | zoos |
@@ -126,8 +126,8 @@ A fish lives in water.
 A fish can swim, but it can't walk.
 : A fish can swim, but it cannot walk.
 
-Fish are in the river.
-: Fish are in the river.
+There are fish in the river.
+: There are fish in the river.
 
 I don't have a pet.
 : I do not have a pet.
@@ -180,14 +180,14 @@ I feed the cat when my neighbour is away.
 Does the cat like fish?
 : Does the cat like fish?
 
-At my college there's a mouse in the lab.
-: At my college there is a mouse in the lab.
+At my college there's a mouse in the kitchen.
+: At my college there is a mouse in the kitchen.
 
 A mouse is very small.
 : A mouse is very small.
 
-There are two mice in the lab.
-: There are two mice in the lab.
+Now there are two mice in the kitchen.
+: Now there are two mice in the kitchen.
 
 Mice are very small, but I don't like them.
 : Mice are very small, but I do not like them.
@@ -207,8 +207,8 @@ A sheep has wool.
 A pig is pink.
 : A pig is pink.
 
-A chicken gives eggs.
-: A chicken gives eggs.
+We get eggs from chickens.
+: We get eggs from chickens.
 
 There are twenty sheep in the field.
 : There are twenty sheep in the field.
