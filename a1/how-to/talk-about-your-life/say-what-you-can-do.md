@@ -19,7 +19,7 @@ To say what you can do in English, use *can* and an action word. *Can't* says a 
 
 ## Skills with can
 
-*I can swim* names a skill. *I can't drive* names a skill a person does not have. The {term}`verb` after *can* never changes. There is no *to*. The [modal verb *can*](#a1-grammar-verbs-modal-verbs-can) page shows how to hear *can* from *can't*.
+*I can swim* names a skill. *I can't drive* names a skill a person does not have. A skill is not the same as a [like](#a1-how-to-talk-about-likes-and-dislikes): *I can swim* is not *I like swimming*. The {term}`verb` after *can* never changes. There is no *to*. The [modal verb *can*](#a1-grammar-verbs-modal-verbs-can) page shows how to hear *can* from *can't*.
 
 | Phrase | Notes |
 |---|---|
@@ -177,6 +177,5 @@ Can you play the guitar?
 ## Related articles
 
 :::{related-articles}
-a1-how-to-talk-about-likes-and-dislikes
 a1-how-to-say-you-dont-understand
 :::
