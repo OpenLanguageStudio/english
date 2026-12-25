@@ -14,6 +14,25 @@ grammar:
   - indefinite article
   - present tense
   - auxiliary verb
+  - present simple
+  - present continuous
+  - modal verb
+  - imperative
+  - plural
+  - possessive
+  - countable noun
+  - uncountable noun
+  - adjective
+  - pronoun
+  - personal pronoun
+  - preposition
+  - adverb
+  - conjunction
+  - question word
+  - short answer
+  - contraction
+  - word order
+  - negation
 
 themes:
   - greetings
@@ -30,3 +49,45 @@ themes:
   - email
   - postcard
   - holidays
+  - family
+  - people
+  - personal details
+  - spelling
+  - numbers
+  - time
+  - days
+  - daily routine
+  - free time
+  - sport
+  - music
+  - film
+  - likes
+  - opinions
+  - feelings
+  - health
+  - body
+  - weather
+  - animals
+  - countries
+  - work
+  - education
+  - phone
+  - internet
+  - in town
+  - directions
+  - transport
+  - tickets
+  - signs
+  - appointments
+  - invitations
+  - requests
+  - politeness
+  - emergencies
+  - money
+  - neighbours
+  - formal
+  - informal
+  - text message
+  - note
+  - social media
+  - birthday

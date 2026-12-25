@@ -1,0 +1,233 @@
+---
+skills: [a1-everyday-words]
+tags: [holidays]
+myst:
+  html_meta:
+    description: "Learn 18 English words for holidays: hotel, beach, sea, passport, suitcase, postcard, tourist, and the verbs travel, visit, stay, fly and swim."
+    keywords: "english, a1, vocabulary, holidays, holiday words in english, hotel, beach, passport, suitcase, postcard, tourist, travel, visit, stay"
+    "property=og:type": "article"
+    author: "Open Language - English"
+---
+(a1-topics-holidays-1)=
+# Holidays
+
+## The words
+
+### Nouns
+
+| Singular | Plural |
+|---|---|
+| {stack}`a holiday \| a holiday` | holidays |
+| {stack}`a trip \| a trip` | trips |
+| {stack}`a hotel \| a hotel` | hotels |
+| {stack}`a beach \| a beach` | beaches |
+| {stack}`the sea \| the sea` | seas |
+| {stack}`a mountain \| a mountain` | mountains |
+| {stack}`a passport \| a passport` | passports |
+| {stack}`a suitcase \| a suitcase` | suitcases |
+| {stack}`an airport \| an airport` | airports |
+| {stack}`a postcard \| a postcard` | postcards |
+| {stack}`a tourist \| a tourist` | tourists |
+| {stack}`a map \| a map` | maps |
+| {stack}`a view \| a view` | views |
+
+### Verbs
+
+| Verb | He, she, it | -ing form |
+|---|---|---|
+| {stack}`travel \| travel` | travels | travelling |
+| {stack}`visit \| visit` | visits | visiting |
+| {stack}`stay \| stay` | stays | staying |
+| {stack}`fly \| fly` | flies | flying |
+| {stack}`swim \| swim` | swims | swimming |
+
+:::{audio-examples}
+:track: a1/topics/holidays-1
+:presenters: jordan
+:title: Holidays
+:title-en: Holidays
+:display: inline
+:tags: holidays
+
+Tourists come to our café every day.
+: Tourists come to our café every day.
+
+They have a map in their hands.
+: They have a map in their hands.
+
+A tourist is asking me for a coffee.
+: A tourist is asking me for a coffee.
+
+The tourists are happy.
+: The tourists are happy.
+
+Tourists love London.
+: Tourists love London.
+
+They take photos of the bridges.
+: They take photos of the bridges.
+
+Many tourists stay in a hotel near the river.
+: Many tourists stay in a hotel near the river.
+
+The hotel is not cheap.
+: The hotel is not cheap.
+
+Do you stay in a hotel?
+: Do you stay in a hotel?
+
+No, I stay at home. I live in London.
+: No, I stay at home. I live in London.
+
+London is a good place for a holiday.
+: London is a good place for a holiday.
+
+On holiday I don't go to work.
+: On holiday I don't go to work.
+
+I have a holiday in August.
+: I have a holiday in August.
+
+In August we visit my uncle by the sea.
+: In August we visit my uncle by the sea.
+
+We travel by car.
+: We travel by car.
+
+My mum travels with a big suitcase.
+: My mum travels with a big suitcase.
+
+She's looking for her suitcase now.
+: She's looking for her suitcase now.
+
+My suitcase is small.
+: My suitcase is small.
+
+My uncle has a house near the beach.
+: My uncle has a house near the beach.
+
+The beach is next to the sea.
+: The beach is next to the sea.
+
+The sea is cold, but I swim.
+: The sea is cold, but I swim.
+
+I swim every morning on holiday.
+: I swim every morning on holiday.
+
+My cousin swims very well.
+: My cousin swims very well.
+
+She's swimming now.
+: She's swimming now.
+
+Is the sea warm?
+: Is the sea warm?
+
+No, it isn't.
+: No, it isn't.
+
+The view from the house is lovely.
+: The view from the house is lovely.
+
+There's a view of the sea from my window.
+: There's a view of the sea from my window.
+
+I like a quiet beach.
+: I like a quiet beach.
+
+On the beach I read a book.
+: On the beach I read a book.
+
+My nan stays at home.
+: My nan stays at home.
+
+I write a postcard for my nan.
+: I write a postcard for my nan.
+
+A postcard has a picture on one side.
+: A postcard has a picture on one side.
+
+The postcard has a picture of the sea.
+: The postcard has a picture of the sea.
+
+I send two postcards.
+: I send two postcards.
+
+Nan has a lot of postcards on her wall.
+: Nan has a lot of postcards on her wall.
+
+I have my passport in my bag.
+: I have my passport in my bag.
+
+Where is my passport?
+: Where is my passport?
+
+My passport is in my suitcase.
+: My passport is in my suitcase.
+
+Do you need a passport?
+: Do you need a passport?
+
+Yes, I do.
+: Yes, I do.
+
+We go to the airport on Saturday.
+: We go to the airport on Saturday.
+
+The airport is big and busy.
+: The airport is big and busy.
+
+We fly from Heathrow.
+: We fly from Heathrow.
+
+A plane is flying over my house now.
+: A plane is flying over my house now.
+
+My uncle doesn't fly. He likes the train.
+: My uncle doesn't fly. He likes the train.
+
+I visit my uncle every summer.
+: I visit my uncle every summer.
+
+My family visits him too.
+: My family visits him too.
+
+He visits us in London at Christmas.
+: He visits us in London at Christmas.
+
+I'm travelling with my sister now.
+: I'm travelling with my sister now.
+
+We stay for a week.
+: We stay for a week.
+
+She stays in my room.
+: She stays in my room.
+
+We're staying with my uncle.
+: We're staying with my uncle.
+
+A trip to the sea is fun.
+: A trip to the sea is fun.
+
+It's a long trip.
+: It's a long trip.
+
+A mountain is high.
+: A mountain is high.
+
+I don't visit the mountains in winter.
+: I don't visit the mountains in winter.
+
+I love my holiday.
+: I love my holiday.
+
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-writing-postcard-1
+a1-topics-weather-and-seasons-1
+:::

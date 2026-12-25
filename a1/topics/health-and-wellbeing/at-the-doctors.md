@@ -1,0 +1,67 @@
+---
+how-to:
+  - /a1/how-to/shops-and-services/see-a-doctor.md
+  - /a1/how-to/meet-people/give-your-personal-details.md
+skills: ["a1-shops-and-services"]
+tags: ["health", "personal details"]
+myst:
+  html_meta:
+    description: "Anna has a headache and a cough, so she sees the GP in Lewisham. Listen to her give her date of birth and say what the problem is."
+    keywords: "a1, at the doctor's, what's the problem, I've got a headache, I've had it for two days, date of birth"
+    "property=og:title": "At the doctor's"
+    "property=og:description": "Anna has a headache and a cough, so she sees the GP in Lewisham. Listen to her give her date of birth and say what the problem is."
+    "property=og:type": "article"
+    author: "Open Language - English"
+---
+(a1-topics-at-the-doctors)=
+# At the doctor's
+
+Anna has a headache and a cough, so she is at the doctor's, a GP surgery in Lewisham. Dr Neumann asks about her date of birth and the problem, and Anna wants help.
+
+:::{audio-examples}
+:track: a1/topics/at-the-doctors
+:title: At the doctor's
+:title-en: At the doctor's
+:mode: dialogue
+:presenters: anna, sarah
+:tags: health, personal details
+
+sarah: Hello, Mrs Clarke. Come in and sit down. Can I have your date of birth, please?
+: Hello, Mrs Clarke. Come in and sit down. Can I have your date of birth, please?
+anna: Yes. It's the fourth of March, nineteen seventy-two.
+: Yes. It's the fourth of March, nineteen seventy-two.
+sarah: Thank you. What's the problem?
+: Thank you. What's the problem?
+anna: I've got a headache and a cough.
+: I've got a headache and a cough.
+
+sarah: How long?
+: How long?
+anna: I've had it for two days.
+: I've had it for two days.
+sarah: Where does it hurt?
+: Where does it hurt?
+anna: My head hurts, and my throat.
+: My head hurts, and my throat.
+sarah: Have you got a temperature?
+: Have you got a temperature?
+anna: No, I haven't.
+: No, I haven't.
+
+sarah: OK. It's a cold. Drink lots of water, and rest at home.
+: OK. It's a cold. Drink lots of water, and rest at home.
+anna: Thank you, doctor.
+: Thank you, doctor.
+:::
+
+## What to listen for
+
+- *What's the problem?* asks why Anna is here. Anna says *I've got a headache and a cough.*
+- *I've had it for two days.* answers *How long?*
+- *Where does it hurt?* asks about the body. Anna answers *My head hurts.*
+- *Drink lots of water, and rest at home.* tells Anna what to do.
+
+## Related articles
+
+:::{related-articles}
+:::

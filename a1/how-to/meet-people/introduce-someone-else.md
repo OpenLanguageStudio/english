@@ -1,0 +1,171 @@
+---
+target-title: "Introducing someone else"
+skills: ["a1-meet-people"]
+tags: ["introductions", "people"]
+myst:
+  html_meta:
+    description: "How to introduce someone else in English: This is my friend …, He's from …, Have you met …?, and how to reply: Nice to meet you, Pleased to meet you."
+    keywords: "introduce someone in english, introduce a friend, this is my friend, pleased to meet you, have you met, nice to meet you"
+    "property=og:title": "Introduce someone else"
+    "property=og:description": "How to introduce someone else in English: This is my friend …, He's from …, Have you met …?, and how to reply: Nice to meet you, Pleased to meet you."
+    "property=og:type": "article"
+    author: "Open Language - English"
+---
+
+(a1-how-to-introduce-someone-else)=
+# Introduce someone else
+
+To introduce someone in English, start with *This is …*. One short fact then helps the two people talk.
+
+*Pleased to meet you* and *Nice to meet you* are the usual replies. A reply often adds a name, the way people [introduce themselves](#a1-how-to-introducing-yourself).
+
+## Introducing someone
+
+To introduce a friend, use *This is* for a person who is here. Do not say *He is* or *She is* to start. Then add a fact with *He's* or *She's*. *This* is the same word as in [this, that, these and those](#a1-grammar-nouns-and-determiners-this-that-these-those).
+
+| Phrase | Notes |
+|---|---|
+| {stack}`This is … \| This is …` | The usual way. *This is Anjali.* |
+| {stack}`This is my friend … \| This is my friend …` | Say who the person is. *My* is a [possessive](#a1-grammar-nouns-and-determiners-possessives). |
+| {stack}`This is my daughter … \| This is my daughter …` | Also *my son*, *my mother*, *my colleague*. More in [Talk about family](#a1-how-to-talk-about-family). |
+| {stack}`He's from … \| He's from …` | One fact. Use *She's from …* for a woman. |
+| {stack}`She's a teacher. \| She's a teacher.` | A job is a good fact. |
+| {stack}`Have you met …? \| Have you met …?` | Other people may say it to you. A good answer: *No, not yet.* |
+
+:::{ol-examples}
+:presenters: anna
+This is my friend Anjali.
+: This is my friend Anjali.
+
+Anjali, this is Andrei. He's from Romania.
+: Anjali, this is Andrei. He's from Romania.
+:::
+
+:::{audio-examples}
+:track: a1/how-to/introduce-someone-else
+:mode: examples
+:presenters: anna
+:title: Introducing someone
+:title-en: Introducing someone
+:tags: introductions, family
+
+This is my daughter, Emily.
+: This is my daughter, Emily.
+
+She's a journalist.
+: She's a journalist.
+
+This is my son, Tom.
+: This is my son, Tom.
+
+He's a student.
+: He's a student.
+
+This is my friend Anjali.
+: This is my friend Anjali.
+
+She's a nurse.
+: She's a nurse.
+
+Anjali, this is Andrei. He's from Romania.
+: Anjali, this is Andrei. He's from Romania.
+
+He's from Cluj.
+: He's from Cluj.
+
+This is my colleague Sue. She's a teacher.
+: This is my colleague Sue. She's a teacher.
+
+Have you met my son, Tom?
+: Have you met my son, Tom?
+
+No, not yet. Hello!
+: No, not yet. Hello!
+
+This is my friend. She's from India.
+: This is my friend. She's from India.
+
+Where is he from?
+: Where is he from?
+
+Is she a nurse?
+: Is she a nurse?
+:::
+
+## Replying to an introduction
+
+When someone says *This is …*, say hello and a name. A short reply is enough. *Nice to meet you* is friendly. *Pleased to meet you* is a little formal.
+
+| Phrase | Notes |
+|---|---|
+| {stack}`Nice to meet you. \| Nice to meet you.` | The usual reply. |
+| {stack}`Pleased to meet you. \| Pleased to meet you.` | A little formal. Good for work. |
+| {stack}`Hi, I'm … \| Hi, I'm …` | Casual. Say your own name. |
+| {stack}`Nice to meet you too. \| Nice to meet you too.` | Use *too* when the other person speaks first. |
+
+:::{audio-examples}
+:track: a1/how-to/introduce-someone-else-replying
+:mode: examples
+:presenters: sarah
+:title: Replying to an introduction
+:title-en: Replying to an introduction
+:tags: introductions, people
+
+Nice to meet you.
+: Nice to meet you.
+
+Nice to meet you too.
+: Nice to meet you too.
+
+Pleased to meet you.
+: Pleased to meet you.
+
+Pleased to meet you too.
+: Pleased to meet you too.
+
+Hi, I'm Sarah.
+: Hi, I'm Sarah.
+
+Hello, I'm Sarah Neumann.
+: Hello, I'm Sarah Neumann.
+
+Hi, Andrei. Nice to meet you.
+: Hi, Andrei. Nice to meet you.
+
+No, I don't know him. Hello!
+: No, I don't know him. Hello!
+
+Where are you from, Andrei?
+: Where are you from, Andrei?
+
+I'm from Berlin. And you?
+: I'm from Berlin. And you?
+
+Sorry, what's your name?
+: Sorry, what's your name?
+
+Pleased to meet you, Mrs Clarke.
+: Pleased to meet you, Mrs Clarke.
+:::
+
+## Summary
+
+:::{admonition} Key points
+:class: note
+
+- Start with *This is …*. Then add one fact with *He's* or *She's*.
+- Reply with *Nice to meet you* or *Pleased to meet you*.
+- Add *too* when you answer the same words.
+:::
+
+:::{admonition} Common mistakes
+:class: caution
+
+- Starting with *He is …*, as in *He is my friend Tom*: you present a person who is here, so say **This is my friend Tom.**
+:::
+
+## Related articles
+
+:::{related-articles}
+a1-grammar-the-verb-be
+:::

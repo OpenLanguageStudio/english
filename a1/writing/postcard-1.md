@@ -1,63 +1,69 @@
 ---
+skills: [a1-talk-about-life]
+tags: [postcard, holidays, informal]
 myst:
   html_meta:
-    description: "A1 writing: a holiday postcard. A short English postcard from the seaside, with the phrases for the weather, the place and the goodbye."
-    keywords: "english, a1, writing, postcard, holiday postcard, wish you were here, the weather is, on holiday"
-    "property=og:title": "A holiday postcard"
-    "property=og:description": "A1 writing: a holiday postcard. A short English postcard from the seaside, with the phrases for the weather, the place and the goodbye."
+    description: "A1 writing: a postcard from a trip. Say where you are, the weather and what you're doing now, and finish with Wish you were here!"
+    keywords: "postcard from a trip, greetings from, the weather is, right now we're, wish you were here"
+    "property=og:title": "Postcard from a trip"
+    "property=og:description": "A1 writing: a postcard from a trip. Say where you are, the weather and what you're doing now, and finish with Wish you were here!"
     "property=og:type": "article"
     author: "Open Language - English"
 ---
 (a1-writing-postcard-1)=
-# A holiday postcard
+# Postcard from a trip
 
-A holiday postcard in English is short and cheerful. It says where the writer is, what the weather is like and what happens every day, then ends with a warm goodbye.
+A postcard from a trip is very short. It says where the writer is and what is happening now.
 
-A postcard has little space, so every sentence carries one piece of news. The {term}`present tense` does most of the work: *The hotel is lovely*, *We swim every morning*. The greeting is casual, often *Dear* or *Hi* with the first name. The classic last line is *Wish you were here!*, a fixed phrase that every English speaker knows.
+A postcard has only a few lines. Say the place, the [weather](#a1-how-to-talk-about-the-weather) and what the writer is doing now. The {term}`present continuous` says what is happening now. Learn more on the [present continuous](#a1-grammar-verbs-present-continuous) page. *Wish you were here!* is a fixed line, so learn it as it is. The greeting and the goodbye are the same as in an [email to a friend](#a1-writing-email-informal-1). For more words about trips, see [holidays](#a1-topics-holidays-1).
 
 ## Building blocks
 
-The postcard frame, ready for any holiday:
-
 | Phrase | Notes |
 |---|---|
-| {stack}`Greetings from …! \| Hello from …!` | the first line, with the place |
-| {stack}`We are in a … by the sea. \| We are in a … next to the sea.` | where the writer is staying |
-| {stack}`The weather is sunny. \| The weather is sunny.` | also *rainy*, *cold*, *hot* |
-| {stack}`Every morning we … \| We … every morning.` | what happens each day |
-| {stack}`The food is very good. \| The food is very good.` | a short opinion |
-| {stack}`We come home on … \| We come home on …` | the day of return |
-| {stack}`Wish you were here! \| I wish you were here with me!` | fixed last line |
-| {stack}`See you soon, \| I hope to see you soon,` | casual goodbye |
-| {stack}`Love, \| With love (a warm goodbye)` | warm goodbye |
+| {stack}`Greetings from …! \| Greetings from …!` | the first line, with the place |
+| {stack}`We're in a … near … . \| We're in a … near … .` | where you stay |
+| {stack}`The weather is … . \| The weather is … .` | add a word like *cold* or *sunny* |
+| {stack}`Right now we're … . \| Right now we're … .` | an *-ing* word: *sitting*, *eating* |
+| {stack}`Wish you were here! \| Wish you were here!` | a fixed line, said at the end |
 
-## Example: A week in Cornwall
+## Example: A weekend in Edinburgh
 
 :::{scene}
-Maria is on holiday in Cornwall with her husband. She writes a postcard to her colleague Jane at the office.
+Emily is in Edinburgh for the weekend with her friend Priya. She writes a postcard to her mum in London.
 :::
 
-The first line says where the card is from. Then come the place, the weather, the days and the food, one sentence each. *Wish you were here!* closes the card before the goodbye.
+Emily uses one sentence for the place, one for the weather and one for now. The news about the books is a small surprise for her mum. She says when she is back, and ends with *Wish you were here!*
 
 :::{audio-examples}
 :track: a1/writing/postcard-1
-:presenters: amelia
-:title: A holiday postcard
-:title-en: A holiday postcard
+:presenters: emily
+:title: A weekend in Edinburgh
+:title-en: A weekend in Edinburgh
 :mode: passage
 :display: inline
-:tags: postcard, holidays
+:tags: postcard, holidays, informal
 
-Dear Jane,
-Greetings from Cornwall! We are in a small hotel by the sea in St Ives. The weather is sunny and warm, and the sea is beautiful. Every morning we swim, and in the afternoon we walk on the beach. The food is very good, and the fish is fresh every day. We come home on Saturday.
-Wish you were here!
+Hi Mum,
+
+Greetings from Edinburgh! We're in a small hotel near the castle. My friend Priya is with me.
+
+The weather is cold and windy, but it's sunny. Right now we're sitting in a café, and Priya is reading. There's a market with old books, and I've got two books for you.
+
+I'm back on Saturday night. See you on Sunday for lunch! Wish you were here!
+
 Love,
-Maria
-: Dear Jane,
-: Hello from Cornwall! We are in a small hotel next to the sea in St Ives. The weather is sunny and warm, and the sea is beautiful. We swim every morning, and in the afternoon we walk on the beach. The food is very good, and the fish is fresh every day. We come home on Saturday.
-: I wish you were here with me!
-: With love,
-: Maria
+Emily x
+: Hi Mum,
+
+: Greetings from Edinburgh! We're in a small hotel near the castle. My friend Priya is with me.
+
+: The weather is cold and windy, but it's sunny. Right now we're sitting in a café, and Priya is reading. There's a market with old books, and I've got two books for you.
+
+: I'm back on Saturday night. See you on Sunday for lunch! Wish you were here!
+
+: Love,
+: Emily x
 :::
 
 ## Summary
@@ -65,25 +71,24 @@ Maria
 :::{admonition} Key points
 :class: note
 
-- Start with the place: *Greetings from Cornwall!*
-- One sentence each for the place, the weather, the days and the food.
-- The present tense carries the news: *We swim every morning.*
-- Finish with *Wish you were here!* and *Love* or *See you soon*.
+- Start with *Greetings from …!* and the place.
+- One sentence each for the place, the weather and now.
+- Use the present continuous for now: *we're sitting*.
+- Finish with *Wish you were here!*
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*The weather is sun.* → The weather is **sunny**. (the describing word ends in *-y*)
-- *\*We are swimming every morning.* → We **swim** every morning. (a habit uses the present simple)
-- *\*Greetings of Cornwall!* → Greetings **from** Cornwall!
-- *\*Wish you are here!* → Wish you **were** here! (a fixed phrase, learned as it is)
+- A {term}`noun` for the weather: *\*The weather is sun.* → **The weather is sunny.** Use an {term}`adjective` after *is*.
+- Changing the fixed line: *\*Wish you are here!* → **Wish you were here!** Learn it as one phrase.
 :::
 
 ## Related articles
 
 :::{related-articles}
-a1-grammar-present-simple
+a1-grammar-verbs-present-continuous
+a1-how-to-talk-about-the-weather
 a1-writing-email-informal-1
-a1-vocabulary-clothes-and-colours-1
+a1-topics-holidays-1
 :::

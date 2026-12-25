@@ -1,0 +1,70 @@
+---
+how-to:
+  - /a1/how-to/shops-and-services/ordering-food-and-drink.md
+  - /a1/how-to/meet-people/say-thank-you-and-sorry.md
+skills: ["a1-shops-and-services"]
+tags: ["ordering food", "drink"]
+myst:
+  html_meta:
+    description: "Anjali orders a coffee and a piece of cake at a café in Brixton. Listen to her order, eat in and pay by card."
+    keywords: "a1, at the café, could I have a coffee please, eat in or take away, small medium or large, that's six pounds fifty"
+    "property=og:title": "At the café"
+    "property=og:description": "Anjali orders a coffee and a piece of cake at a café in Brixton. Listen to her order, eat in and pay by card."
+    "property=og:type": "article"
+    author: "Open Language - English"
+---
+(a1-topics-at-the-cafe)=
+# At the café
+
+It is Saturday, and Anjali is at the café near the market in Brixton for the first time. She orders a coffee and a piece of cake from Jordan and pays by card.
+
+:::{audio-examples}
+:track: a1/topics/at-the-cafe
+:title: At the café
+:title-en: At the café
+:mode: dialogue
+:presenters: anjali, jordan
+:tags: ordering food, drink
+
+jordan: Hi. What can I get you?
+: Hi. What can I get you?
+anjali: Hello. Could I have a coffee, please?
+: Hello. Could I have a coffee, please?
+jordan: Sure. Small, medium or large?
+: Sure. Small, medium or large?
+anjali: Medium, please.
+: Medium, please.
+
+jordan: OK. Anything else?
+: OK. Anything else?
+anjali: Yes. Can I have a piece of chocolate cake, please?
+: Yes. Can I have a piece of chocolate cake, please?
+jordan: Of course. Eat in or take away?
+: Of course. Eat in or take away?
+anjali: Eat in, please. Oh, sorry, where can I sit?
+: Eat in, please. Oh, sorry, where can I sit?
+
+jordan: Sit anywhere you like. That's six pounds fifty.
+: Sit anywhere you like. That's six pounds fifty.
+anjali: Here you go. Can I pay by card?
+: Here you go. Can I pay by card?
+jordan: Yes, of course. Just touch it here.
+: Yes, of course. Just touch it here.
+anjali: Great. Thank you very much.
+: Great. Thank you very much.
+jordan: You're welcome. Enjoy!
+: You're welcome. Enjoy!
+:::
+
+## What to listen for
+
+- *Could I have a coffee, please?* is a polite way to ask for a drink.
+- *Eat in or take away?* asks if Anjali eats in the café or takes her food away.
+- *Oh, sorry, where can I sit?* says sorry and asks a question in one line.
+- *You're welcome.* is the answer to *Thank you very much.*
+
+## Related articles
+
+:::{related-articles}
+a1-topics-meals-1
+:::
