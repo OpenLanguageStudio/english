@@ -166,7 +166,7 @@ I don't agree. I think it's great.
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *be* with *agree*, as in *I am agree*: *agree* is a {term}`verb` on its own, so say **I agree.**
+- *\*I am agree.* → I **agree**: *agree* is a {term}`verb` on its own.
 :::
 
 ## Related articles

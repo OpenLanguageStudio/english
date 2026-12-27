@@ -89,8 +89,8 @@ Andrei
 :::{admonition} Common mistakes
 :class: caution
 
-- Leaving out *there*: *\*In my flat are two rooms.* → **There are two rooms in my flat.** Learn more about [there is and there are](#a1-grammar-sentences-there-is-there-are).
-- Forgetting the *-s* with *he* or *she*: *\*My friend work in a café.* → **My friend works in a café.** See the [present simple](#a1-grammar-present-simple).
+- *\*In my flat are two rooms.* → **There are** two rooms in my flat: the sentence needs [*there*](#a1-grammar-sentences-there-is-there-are).
+- *\*My friend work in a café.* → My friend work**s** in a café: *he* and *she* take *-s* in the [present simple](#a1-grammar-present-simple).
 :::
 
 ## Related articles

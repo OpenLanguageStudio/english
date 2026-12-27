@@ -2,13 +2,13 @@
 myst:
   html_meta:
     description: "Plain-language meanings of the grammar terms this English course uses, each with one example."
-    keywords: "english, grammar terms, terminology, glossary, what is a noun, what is a verb"
+    keywords: "english, terminology, glossary"
 ---
 
 (terminology-page)=
 # Glossary
 
-Grammar has its own words, and English textbooks and teachers use them all the time. Each entry here gives one term in plain language and one example. Articles in the course link to this page the first time they use a term.
+Grammar has its own words and English textbooks and teachers use them all the time. Each entry here gives one term in plain language and one example. Articles in the course link to this page the first time they use a term.
 
 ## Parts of speech
 

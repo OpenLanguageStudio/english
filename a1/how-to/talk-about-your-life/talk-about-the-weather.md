@@ -21,7 +21,7 @@ To talk about the weather in English, start with *It's* and one word. People oft
 
 Weather sentences start with *it*. For rain and snow, the [present continuous](#a1-grammar-verbs-present-continuous) gives *It's raining* and *It's snowing*: *it's* and a word with *-ing*.
 
-*It's cold* is about the weather. *I'm cold* is about a person, and it has its own page, [say how you feel](#a1-how-to-say-how-you-feel).
+*It's cold* is about the weather. *I'm cold* is about a person and it has its own page, [say how you feel](#a1-how-to-say-how-you-feel).
 
 | Phrase | Notes |
 |---|---|
@@ -166,7 +166,7 @@ Is it windy today?
 :::{admonition} Common mistakes
 :class: caution
 
-- Leaving out *it*, as in *Is raining*: *is* needs *it* before it, so say **It's raining.**
+- *\*Is raining.* → **It's** raining: *is* needs *it* before it.
 :::
 
 ## Related articles

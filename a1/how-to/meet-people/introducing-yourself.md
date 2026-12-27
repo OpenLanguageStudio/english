@@ -172,9 +172,9 @@ Nice to meet you too.
 :::{admonition} Common mistakes
 :class: caution
 
-- Leaving out *from* in the question, as in *Where do you come?*: origin takes *from*, so say **Where are you from?**
-- Breaking the [question](#a1-grammar-sentences-questions) word order, as in *Where you are from?*: keep *are you*, so say **Where are you from?**
-- Using two verbs, as in *I am come from Spain*: use one verb, so say **I'm from Spain.**
+- *\*Where do you come?* → Where are you **from**: origin takes *from*.
+- *\*Where you are from?* → Where **are you** from: keep the [question](#a1-grammar-sentences-questions) word order *are you*.
+- *\*I am come from Spain.* → I'**m** from Spain: use one verb.
 :::
 
 ## Related articles

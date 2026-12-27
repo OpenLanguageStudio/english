@@ -83,7 +83,7 @@ Mum x
 :::{admonition} Common mistakes
 :class: caution
 
-- Wrong word before a clock time: *Back in 6.* The right word is *at*: *Back at 6.* (learn more in [Prepositions of time](#a1-grammar-small-words-prepositions-of-time))
+- *\*Back in 6.* → Back **at** 6: a clock time takes *at*, see [prepositions of time](#a1-grammar-small-words-prepositions-of-time).
 :::
 
 ## Related articles

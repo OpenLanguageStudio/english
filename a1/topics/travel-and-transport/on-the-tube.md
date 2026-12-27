@@ -16,7 +16,7 @@ myst:
 (a1-topics-on-the-tube)=
 # On the Tube
 
-Ben and Andrei are friends, and they are on the Tube to Marylebone for a train to the Chilterns. They take one line and then change to another.
+Ben and Andrei are friends and they are on the Tube to Marylebone for a train to the Chilterns. They take one line and then change to another.
 
 :::{audio-examples}
 :track: a1/topics/on-the-tube

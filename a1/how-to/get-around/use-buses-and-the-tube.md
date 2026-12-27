@@ -229,7 +229,7 @@ Thank you.
 :::{admonition} Common mistakes
 :class: caution
 
-- No *the* after *by*: *I go by bus*, not *by the bus*.
+- *\*I go by the bus.* → I go by bus: *by* takes no *the*.
 :::
 
 ## Related articles

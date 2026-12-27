@@ -15,7 +15,7 @@ myst:
 (a1-topics-paying-for-lunch)=
 # Paying for lunch
 
-Emily and Ben are paying for lunch at the café near their office, and Ben's friend Jordan works there. They ask for the bill, and each of them pays a different way.
+Emily and Ben are paying for lunch at the café near their office and Ben's friend Jordan works there. They ask for the bill and each of them pays a different way.
 
 :::{audio-examples}
 :track: a1/topics/paying-for-lunch

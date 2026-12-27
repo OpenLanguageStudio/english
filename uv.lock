@@ -227,7 +227,7 @@ dependencies = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "open-language", extras = ["render"], git = "https://github.com/OpenLanguageStudio/open-language?rev=v0.40.1" }]
+requires-dist = [{ name = "open-language", extras = ["render"], git = "https://github.com/OpenLanguageStudio/open-language?rev=v0.47.0" }]
 
 [[package]]
 name = "greenlet"
@@ -475,8 +475,8 @@ wheels = [
 
 [[package]]
 name = "open-language"
-version = "0.40.1"
-source = { git = "https://github.com/OpenLanguageStudio/open-language?rev=v0.40.1#68dddb28ee4bce673157a5d836907d5650c88eca" }
+version = "0.47.0"
+source = { git = "https://github.com/OpenLanguageStudio/open-language?rev=v0.47.0#c6d53ae60bec846bed79ec95e3b4e07af7b6751e" }
 dependencies = [
     { name = "markdown-it-py" },
     { name = "mdit-py-plugins" },

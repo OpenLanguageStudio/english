@@ -2,7 +2,7 @@
 myst:
   html_meta:
     description: "How to help improve Open Language - English: report a problem, ask for an article, or change a page."
-    keywords: "english, contributing, open source, coursebook"
+    keywords: "english, contributing"
 ---
 (contributing-page)=
 # Contributing

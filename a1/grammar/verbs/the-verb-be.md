@@ -239,7 +239,7 @@ We're not late.
 
 ## Age, jobs & feelings with *be*
 
-*Be* says who someone is, what job they do and where they are. It also says how someone feels. English uses *be* for age, and for hungry, thirsty and cold. For more, see [introduce yourself](#a1-how-to-introducing-yourself) and [say how you feel](#a1-how-to-say-how-you-feel).
+*Be* says who someone is, what job they do and where they are. It also says how someone feels. English uses *be* for age and for hungry, thirsty and cold. For more, see [introduce yourself](#a1-how-to-introducing-yourself) and [say how you feel](#a1-how-to-say-how-you-feel).
 
 :::{ol-examples}
 :presenters: meera
@@ -256,8 +256,8 @@ We're not late.
 :::{admonition} Common mistakes
 :class: caution
 
-- Leaving out *be*: *\*She very tall.* → She **is** very tall. (Every English sentence needs a {term}`verb`.)
-- Age with *have*: *\*I have 25 years.* → I **am** 25. (English says age with *be*.)
+- *\*She very tall.* → She **is** very tall: every English sentence needs a {term}`verb`.
+- *\*I have 25 years.* → I **am** 25: English says age with *be*.
 :::
 
 :::{audio-examples}

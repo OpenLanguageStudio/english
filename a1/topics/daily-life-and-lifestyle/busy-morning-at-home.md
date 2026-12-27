@@ -17,7 +17,7 @@ myst:
 (a1-topics-busy-morning-at-home)=
 # Busy morning at home
 
-It is a busy morning at home in Brockley, and Sarah and Sam have breakfast. Sarah wants to know the time and what Sam does today.
+It is a busy morning at home in Brockley and Sarah and Sam have breakfast. Sarah wants to know the time and what Sam does today.
 
 :::{audio-examples}
 :track: a1/topics/busy-morning-at-home
@@ -35,8 +35,8 @@ sarah: Oh no! I go to the lido at eight.
 : Oh no! I go to the lido at eight.
 sam: Then you go to work?
 : Then you go to work?
-sarah: Yes. I get up at half past six, and then I swim.
-: Yes. I get up at half past six, and then I swim.
+sarah: Yes. I get up at half past six and then I swim.
+: Yes. I get up at half past six and then I swim.
 
 sarah: What about you? Do you cycle to work?
 : What about you? Do you cycle to work?
@@ -58,7 +58,7 @@ sarah: Yes, please. See you tonight.
 ## What to listen for
 
 - *What time is it?* asks for the time. The answer is *It's half past seven.*
-- *I get up at half past six, and then I swim.* puts two things in order with *then*.
+- *I get up at half past six and then I swim.* puts two things in order with *then*.
 - *What time do you finish today?* asks about the end of the day.
 - *And you?* turns the same question back to the other person.
 

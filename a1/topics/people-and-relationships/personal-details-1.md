@@ -140,8 +140,8 @@ My signature is at the bottom too.
 : My signature is at the bottom too.
 My signature is not easy to read.
 : My signature is not easy to read.
-My landlord signs the form, and I sign it.
-: My landlord signs the form, and I sign it.
+My landlord signs the form and I sign it.
+: My landlord signs the form and I sign it.
 Tom's signing the form at his desk.
 : Tom's signing the form at his desk.
 He's living in Stratford now.

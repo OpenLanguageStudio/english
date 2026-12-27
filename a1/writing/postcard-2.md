@@ -28,13 +28,13 @@ Write a card for a friend with *Happy birthday!* Then add one or two lines about
 | {stack}`Lots of love, … \| Lots of love, …` | then your name; or *Best wishes,* |
 
 :::{culture-note}
-Many people in Britain send cards. There are cards for birthdays, for saying thank you and for saying *Get well soon*. Most cards are short, and people often write one or two lines by hand.
+Many people in Britain send cards. There are cards for birthdays, for saying thank you and for saying *Get well soon*. Most cards are short and people often write one or two lines by hand.
 :::
 
 ## Example: A card for a chess friend
 
 :::{scene}
-Emeka is 60 today. His friend Sam plays chess with him every Thursday, and he writes a card.
+Emeka is 60 today. His friend Sam plays chess with him every Thursday and he writes a card.
 :::
 
 The wishes come first, then the personal lines. Sam writes about the chess, the coffee and the next Thursday. These lines make the card special, because they are about Emeka and Sam. The last line gives a plan to meet.
@@ -52,7 +52,7 @@ Happy 60th birthday, Emeka!
 
 Have a great day with Ngozi and the family. Have a wonderful year!
 
-Thanks for every Thursday. You're a great chess player, and I always lose, but it's fun. Chess on Thursday is a good part of my week. This Thursday is my turn to win! The coffee is on me.
+Thanks for every Thursday. You're a great chess player and I always lose, but it's fun. Chess on Thursday is a good part of my week. This Thursday is my turn to win! The coffee is on me.
 
 See you on Thursday.
 
@@ -62,7 +62,7 @@ Sam
 
 : Have a great day with Ngozi and the family. Have a wonderful year!
 
-: Thanks for every Thursday. You're a great chess player, and I always lose, but it's fun. Chess on Thursday is a good part of my week. This Thursday is my turn to win! The coffee is on me.
+: Thanks for every Thursday. You're a great chess player and I always lose, but it's fun. Chess on Thursday is a good part of my week. This Thursday is my turn to win! The coffee is on me.
 
 : See you on Thursday.
 
@@ -83,7 +83,7 @@ Sam
 :::{admonition} Common mistakes
 :class: caution
 
-- Small letters at the start and for the name: *\*happy birthday, emeka!* → **Happy birthday, Emeka!** Learn more about [capital letters](#a1-grammar-sentences-word-order-capital-letters).
+- *\*happy birthday, emeka!* → **Happy birthday, Emeka!**: the start and the name take capital letters, see [capital letters](#a1-grammar-sentences-word-order-capital-letters).
 :::
 
 ## Related articles

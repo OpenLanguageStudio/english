@@ -93,7 +93,7 @@ My brother is a student at a university in London.
 
 ## *the*
 
-*The* is for a thing that is known. It can be the only one, or the one in the last sentence. First *a*, then *the*.
+*The* is for a thing that is known. It can be the only one or the one in the last sentence. First *a*, then *the*.
 
 :::{ol-examples}
 :presenters: jordan
@@ -262,9 +262,10 @@ Milk is good for you.
 :::{admonition} Common mistakes
 :class: caution
 
-- Leaving out *a* before a job: *\*She is teacher.* → She is **a** teacher.
-- Choosing *a* or *an* by spelling: *\*a apple* → **an** apple. *\*an university* → **a** university.
-- An article for things in general: *\*I like the music.* (all music) → **I like music.**
+- *\*She is teacher.* → She is **a** teacher: a job takes *a* or *an*.
+- *\*a apple* → **an** apple: *an* comes before a vowel sound.
+- *\*an university* → **a** university: *university* starts with a consonant sound, so it takes *a*.
+- *\*I like the music.* → I like **music**: a thing in general takes no article.
 :::
 
 :::{audio-examples}

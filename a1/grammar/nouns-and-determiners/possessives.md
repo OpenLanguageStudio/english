@@ -15,7 +15,7 @@ myst:
 
 English possessives say who something belongs to. The main words are *my*, *your*, *his*, *her*, *its*, *our* and *their*.
 
-A {term}`possessive` goes before a {term}`noun`, and it never changes for the noun. *My book* and *my books* both use *my*.
+A {term}`possessive` goes before a {term}`noun` and it never changes for the noun. *My book* and *my books* both use *my*.
 
 ## *my*, *your* & *their*
 
@@ -246,8 +246,8 @@ The dog is in {adj}`its` bed.
 :::{admonition} Common mistakes
 :class: caution
 
-- Choosing *his* or *her* by the thing: *\*Anna and his son* → Anna and **her** son. The owner decides.
-- Writing *it's* for *its*: *\*The cat likes it's bed.* → The cat likes **its** bed.
+- *\*Anna and his son* → Anna and **her** son: the owner decides and Anna is a woman.
+- *\*The cat likes it's bed.* → The cat likes **its** bed: *it's* means *it is* and *its* shows who owns the bed.
 :::
 
 ## Summary

@@ -14,7 +14,7 @@ myst:
 (a1-grammar-verbs-verb-patterns)=
 # Verb patterns
 
-Verb patterns show how English verbs combine: some take a second verb, and some always come with a small word.
+Verb patterns show how English verbs combine: some take a second verb and some always come with a small word.
 
 The first verb decides the form of the second verb. After *like*, the second verb often takes *-ing*. After *want*, it takes *to* and the base verb.
 
@@ -160,8 +160,8 @@ I {verb}`listen to` music.
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*I want go home.* → I want **to** go home. (*want* needs *to*)
-- *\*I like swim.* → I like **swimming**. (*like* is followed by *-ing*)
+- *\*I want go home.* → I want **to** go home: *want* needs *to*.
+- *\*I like swim.* → I like **swimming**: *like* is followed by *-ing*.
 :::
 
 :::{audio-examples}

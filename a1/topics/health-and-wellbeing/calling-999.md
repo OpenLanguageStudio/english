@@ -17,7 +17,7 @@ myst:
 (a1-topics-calling-999)=
 # Calling an ambulance
 
-An old woman falls in the street in Catford, and Meera is calling 999. This is a phone call and we hear only Meera, so her answers show the operator's questions.
+An old woman falls in the street in Catford and Meera is calling 999. This is a phone call and we hear only Meera, so her answers show the operator's questions.
 
 :::{audio-examples}
 :track: a1/topics/calling-999

@@ -16,7 +16,7 @@ myst:
 (a1-topics-at-the-cafe)=
 # At the café
 
-It is Saturday, and Anjali is at the café near the market in Brixton for the first time. She orders a coffee and a piece of cake from Jordan and pays by card.
+It is Saturday and Anjali is at the café near the market in Brixton for the first time. She orders a coffee and a piece of cake from Jordan and pays by card.
 
 :::{audio-examples}
 :track: a1/topics/at-the-cafe

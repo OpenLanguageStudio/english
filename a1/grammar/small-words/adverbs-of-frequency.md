@@ -109,8 +109,8 @@ The waiting room is {adv}`often` full.
 :::{admonition} Common mistakes
 :class: caution
 
-- The adverb after the main verb: *\*I go always.* → I **always** go.
-- *never* with *don't*: *\*I don't never eat meat.* → I **never** eat meat.
+- *\*I go always.* → I **always** go: the adverb comes before the main verb.
+- *\*I don't never eat meat.* → I **never** eat meat: *never* is already negative, so it needs no *don't*.
 :::
 
 :::{audio-examples}

@@ -159,7 +159,7 @@ Nice to meet you.
 :::{admonition} Common mistakes
 :class: caution
 
-- *was born* is the fixed phrase, with *was*, a form of [*be*](#a1-grammar-the-verb-be). Say *I was born in Kraków*, not *I am born in Kraków*.
+- *\*I am born in Kraków.* → I **was** born in Kraków: *was born* is the fixed phrase, with *was*, a form of [*be*](#a1-grammar-the-verb-be).
 :::
 
 ## Related articles

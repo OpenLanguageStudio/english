@@ -33,7 +33,7 @@ A postcard has only a few lines. Say the place, the [weather](#a1-how-to-talk-ab
 Emily is in Edinburgh for the weekend with her friend Priya. She writes a postcard to her mum in London.
 :::
 
-Emily uses one sentence for the place, one for the weather and one for now. The news about the books is a small surprise for her mum. She says when she is back, and ends with *Wish you were here!*
+Emily uses one sentence for the place, one for the weather and one for now. The news about the books is a small surprise for her mum. She says when she is back and ends with *Wish you were here!*
 
 :::{audio-examples}
 :track: a1/writing/postcard-1
@@ -48,7 +48,7 @@ Hi Mum,
 
 Greetings from Edinburgh! We're in a small hotel near the castle. My friend Priya is with me.
 
-The weather is cold and windy, but it's sunny. Right now we're sitting in a café, and Priya is reading. There's a market with old books, and I've got two books for you.
+The weather is cold and windy, but it's sunny. Right now we're sitting in a café and Priya is reading. There's a market with old books and I've got two books for you.
 
 I'm back on Saturday night. See you on Sunday for lunch! Wish you were here!
 
@@ -58,7 +58,7 @@ Emily x
 
 : Greetings from Edinburgh! We're in a small hotel near the castle. My friend Priya is with me.
 
-: The weather is cold and windy, but it's sunny. Right now we're sitting in a café, and Priya is reading. There's a market with old books, and I've got two books for you.
+: The weather is cold and windy, but it's sunny. Right now we're sitting in a café and Priya is reading. There's a market with old books and I've got two books for you.
 
 : I'm back on Saturday night. See you on Sunday for lunch! Wish you were here!
 
@@ -80,8 +80,8 @@ Emily x
 :::{admonition} Common mistakes
 :class: caution
 
-- A {term}`noun` for the weather: *\*The weather is sun.* → **The weather is sunny.** Use an {term}`adjective` after *is*.
-- Changing the fixed line: *\*Wish you are here!* → **Wish you were here!** Learn it as one phrase.
+- *\*The weather is sun.* → The weather is **sunny**: after *is* use an {term}`adjective`.
+- *\*Wish you are here!* → Wish you **were** here!: learn it as one phrase.
 :::
 
 ## Related articles

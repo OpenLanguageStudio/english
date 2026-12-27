@@ -15,7 +15,7 @@ myst:
 (a1-how-to-shop-and-pay)=
 # Shop and pay
 
-Shopping in English needs three things. Find the thing, ask the price, and pay.
+Shopping in English means finding the thing, asking the price and paying.
 
 ## Finding things
 
@@ -239,7 +239,7 @@ Thank you very much.
 :::{admonition} Common mistakes
 :class: caution
 
-- Leaving out the verb in a [*how much*](#a1-grammar-sentences-questions-how-much-and-how-many) question: say *How much is it?*, not *How much it costs?*
+- *\*How much it costs?* → How much **is** it?: a [*how much*](#a1-grammar-sentences-questions-how-much-and-how-many) question needs *is*.
 :::
 
 ## Related articles

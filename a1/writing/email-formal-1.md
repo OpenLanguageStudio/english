@@ -122,15 +122,15 @@ Meera Menon
 - Name the email in the first line, then write *Dear Mr …*, *Dear Ms …* or *Dear Sir or Madam*.
 - Use full forms: *I am*, *I would like*, *I cannot*.
 - Ask with the [present simple](#a1-grammar-present-simple): *What time does it start?*
-- Ask for something with a [polite request](#a1-how-to-make-and-answer-requests), and say what you cannot do with [*can*](#a1-grammar-verbs-modal-verbs-can).
+- Ask for something with a [polite request](#a1-how-to-make-and-answer-requests) and say what you cannot do with [*can*](#a1-grammar-verbs-modal-verbs-can).
 - End with *Kind regards* and your full name.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- A question without *does*: *How much the class costs?* → *How much does the class cost?* Read about [questions](#a1-grammar-sentences-questions).
-- The first name after *Ms* or *Mr*: *Dear Ms Priya* → *Dear Ms Patel*.
+- *\*How much the class costs?* → How much **does** the class **cost**?: a question needs *does*, see [questions](#a1-grammar-sentences-questions).
+- *\*Dear Ms Priya* → Dear Ms **Patel**: *Ms* and *Mr* take the family name.
 :::
 
 ## Related articles

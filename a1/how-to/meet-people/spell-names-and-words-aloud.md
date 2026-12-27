@@ -219,8 +219,8 @@ How do you spell that?
 Sorry, can you say that again?
 : Sorry, can you say that again?
 
-Is that at, or a?
-: Is that at, or a?
+Is that at or a?
+: Is that at or a?
 
 At. A-T.
 : At. A-T.

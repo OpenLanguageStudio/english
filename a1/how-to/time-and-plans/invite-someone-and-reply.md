@@ -15,7 +15,7 @@ myst:
 (a1-how-to-invite-someone-and-reply)=
 # Invite someone and reply
 
-Invite someone in English with *Are you free on …?* Reply with a yes, or say no and give a reason.
+Invite someone in English with *Are you free on …?* Reply with a yes or say no and give a reason.
 
 ## Inviting
 
@@ -169,7 +169,7 @@ Thanks for asking.
 :::{admonition} Common mistakes
 :class: caution
 
-- *want* takes *to* before another verb, as in [verb patterns](#a1-grammar-verbs-verb-patterns). Say *Do you want **to** come?*, not *Do you want come?*
+- *\*Do you want come?* → Do you want **to** come: *want* takes *to* before another verb, as in [verb patterns](#a1-grammar-verbs-verb-patterns).
 :::
 
 ## Related articles

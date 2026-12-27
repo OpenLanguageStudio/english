@@ -96,8 +96,8 @@ Sorry, I'm late! I'm on the bus. The traffic is very bad. Please wait for me. I'
 : Sorry, I am late! I am on the bus. The traffic is very bad. Please wait for me. I am there in ten minutes.
 
 ben:
-OK, no problem. I'm on platform 2. I've got the tickets, and I'm buying the coffee.
-: OK, it is not a problem. I am on platform 2 (where the train stops). I have got the tickets, and I am buying the coffee.
+OK, no problem. I'm on platform 2. I've got the tickets and I'm buying the coffee.
+: OK, it is not a problem. I am on platform 2 (where the train stops). I have got the tickets and I am buying the coffee.
 
 emily:
 Thank you so much! You're the best x
@@ -118,7 +118,7 @@ Thank you so much! You're the best x
 :::{admonition} Common mistakes
 :class: caution
 
-- The present simple for now: *I sit on the bus now.* Use the present continuous: *I'm on the bus.* or *I'm sitting on the bus.* (learn more in [Present continuous](#a1-grammar-verbs-present-continuous))
+- *\*I sit on the bus now.* → **I'm sitting** on the bus now: *now* takes the [present continuous](#a1-grammar-verbs-present-continuous).
 :::
 
 ## Related articles

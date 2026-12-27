@@ -3,7 +3,7 @@ html_theme.sidebar_secondary.remove:
 myst:
   html_meta:
     description: "Open Language - English: a free, open coursebook of English grammar, how-to guides, writing and vocabulary, with listening examples."
-    keywords: "english, english learning, learn english, english grammar, a1, beginner english"
+    keywords: "english, a1"
 ---
 (index-page)=
 # Introduction
@@ -64,14 +64,14 @@ Word packs in series: common verbs, adjectives and prepositions.
 :link: a1/topics/index
 :link-type: doc
 
-Word packs on one field of life, and Situations: short scenes in London.
+Word packs on one field of life and Situations: short scenes in London.
 :::
 ::::
 
 ## Where to start
 
 - New to English: begin with the [A1 level](a1/index.md).
-- One specific problem: find its page in [Grammar](a1/grammar/index.md), or search the site.
+- One specific problem: find its page in [Grammar](a1/grammar/index.md) or search the site.
 - An unfamiliar term, such as *preposition*: look it up in [the glossary](glossary.md).
 
 ```{toctree}

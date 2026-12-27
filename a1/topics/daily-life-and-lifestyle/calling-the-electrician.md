@@ -16,7 +16,7 @@ myst:
 (a1-topics-calling-the-electrician)=
 # Calling the electrician
 
-The lights in Sam's kitchen don't work, so he is calling the electrician, Mark, from his house in Brockley. He wants Mark to come to the house, and they make an appointment.
+The lights in Sam's kitchen don't work, so he is calling the electrician, Mark, from his house in Brockley. He wants Mark to come to the house and they make an appointment.
 
 :::{audio-examples}
 :track: a1/topics/calling-the-electrician
