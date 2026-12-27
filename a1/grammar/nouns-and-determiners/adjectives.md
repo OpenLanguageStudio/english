@@ -19,7 +19,7 @@ An {term}`adjective` describes a {term}`noun`. The word *big* is the same for on
 
 ## Before a noun & after *be*
 
-An adjective comes before the noun, or alone after *be*.
+An adjective comes before the noun or alone after *be*.
 
 :::{ol-examples}
 :presenters: andrei
@@ -126,8 +126,8 @@ The film is {adv}`really` good.
 :::{admonition} Common mistakes
 :class: caution
 
-- *-s* on an adjective: *\*two bigs cars* → two **big** cars.
-- An adjective after the noun: *\*a car red* → a **red** car.
+- *\*two bigs cars* → two **big** cars: an adjective never takes *-s*.
+- *\*a car red* → a **red** car: an adjective comes before the noun.
 :::
 
 :::{audio-examples}

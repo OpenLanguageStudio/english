@@ -32,7 +32,7 @@ English has two ways to say what someone owns. It also uses them for family and 
 
 *Have got* is the {term}`verb` *have* with *got*. The short form is very common: *I've got*, *she's got*. For a question, *have* goes before the {term}`subject`: *Have you got a pen?* The {term}`short answer` repeats *have*: *Yes, I have. No, I haven't.* For a negative, add *not*: *haven't got* or *hasn't got*.
 
-Use it for things people own, and for family and health. For family, see [talk about family](#a1-how-to-talk-about-family). At the surgery, a patient says *I've got a headache*. For more, see [see a doctor](#a1-how-to-see-a-doctor).
+Use it for things people own and for family and health. For family, see [talk about family](#a1-how-to-talk-about-family). At the surgery, a patient says *I've got a headache*. For more, see [see a doctor](#a1-how-to-see-a-doctor).
 
 :::{note}
 People say both *have* and *have got*.
@@ -195,8 +195,8 @@ She{verb}`'s` got a headache.
 :::{admonition} Common mistakes
 :class: caution
 
-- Mixing the two forms: *\*Do you have got a pen?* → **Have** you got a pen? Or: **Do** you have a pen? (Use *have got* or *have*, not both.)
-- *Have* with *he*, *she* or *it*: *\*He have got a cat.* → He**'s** got a cat. (Use *he's got* or *he has*.)
+- *\*Do you have got a pen?* → **Have** you got a pen? Or: **Do** you have a pen?: use *have got* or *have*, not both.
+- *\*He have got a cat.* → He**'s** got a cat: use *he's got* or *he has*.
 :::
 
 :::{audio-examples}

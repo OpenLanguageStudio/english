@@ -188,8 +188,8 @@ Come back next week.
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *I'm* with a time: do not say *I am sick since Monday*. Say *I've had it since Monday.*
-- Mixing *have got* with *since*: *I've got it since Monday* is wrong. Say *I've had it since Monday.*
+- *\*I am sick since Monday.* → **I've had it** since Monday: *since* takes the present perfect, not *be*.
+- *\*I've got it since Monday.* → I've **had** it since Monday: *since* does not go with *have got*.
 :::
 
 ## Related articles

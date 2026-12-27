@@ -117,7 +117,7 @@ What {verb}`are` you doing? I{verb}`'m` checking the stock.
 :::{admonition} Common mistakes
 :class: caution
 
-- The continuous for a habit: *\*I am working every day.* → I **work** every day. (For things you do again and again, use the present simple.)
+- *\*I am working every day.* → I **work** every day: things you do again and again take the present simple.
 :::
 
 :::{audio-examples}

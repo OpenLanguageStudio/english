@@ -107,7 +107,7 @@ For a negative imperative, put *don't* before the verb. *Don't* is short for *do
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Not touch.* → **Don't** touch. (a negative imperative needs *don't*)
+- *\*Not touch.* → **Don't** touch: a negative imperative needs *don't*.
 :::
 
 :::{audio-examples}

@@ -17,7 +17,7 @@ myst:
 (a1-topics-broken-bike)=
 # Broken bike
 
-It is Saturday at home in Catford, and Meera has a broken bike. She wants to ride to football on Sunday, so she asks her stepdad Mark for help.
+It is Saturday at home in Catford and Meera has a broken bike. She wants to ride to football on Sunday, so she asks her stepdad Mark for help.
 
 :::{audio-examples}
 :track: a1/topics/broken-bike

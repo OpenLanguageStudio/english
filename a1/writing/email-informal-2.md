@@ -123,7 +123,8 @@ Anjali
 :::{admonition} Common mistakes
 :class: caution
 
-- Wrong small word for time: *\*on 7 o'clock* and *\*at Saturday* → **on Saturday at 7 o'clock**. Learn more about [prepositions of time](#a1-grammar-small-words-prepositions-of-time).
+- *\*on 7 o'clock* → **at** 7 o'clock: a clock time takes *at*, see [prepositions of time](#a1-grammar-small-words-prepositions-of-time).
+- *\*at Saturday* → **on** Saturday: a day takes *on*.
 :::
 
 ## Related articles

@@ -16,7 +16,7 @@ myst:
 (a1-topics-at-marylebone-station)=
 # At Marylebone station
 
-Emily and Andrei are at Marylebone station, and they want to go on a hike near Wendover. They buy two tickets at a machine, then find the platform and hear an announcement.
+Emily and Andrei are at Marylebone station and they want to go on a hike near Wendover. They buy two tickets at a machine, then find the platform and hear an announcement.
 
 :::{audio-examples}
 :track: a1/topics/at-marylebone-station

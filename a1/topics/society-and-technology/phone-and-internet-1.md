@@ -68,8 +68,8 @@ The app is for football.
 : The app is for football.
 People book a pitch on the app.
 : People book a pitch on the app.
-An app is small, and it's on your phone.
-: An app is small, and it's on your phone.
+An app is small and it's on your phone.
+: An app is small and it's on your phone.
 I make apps for a company called Kickabout.
 : I make apps for a company called Kickabout.
 The website has a page for every pitch.

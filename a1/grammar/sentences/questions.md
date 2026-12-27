@@ -14,7 +14,7 @@ myst:
 (a1-grammar-sentences-questions)=
 # Questions
 
-There are two ways to ask a question in English: for yes or no, or for information.
+There are two ways to ask a question in English: for yes or no or for information.
 
 A yes/no question starts with a helper {term}`verb`. A question with a {term}`question word` starts with that word. Both kinds put the helper before the {term}`subject`.
 
@@ -126,7 +126,7 @@ The question word comes first. Then comes the helper, then the subject. The voic
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*What time it is?* → What time **is it**? (the helper comes before the subject)
+- *\*What time it is?* → What time **is it**: the helper comes before the subject.
 :::
 
 :::{audio-examples}

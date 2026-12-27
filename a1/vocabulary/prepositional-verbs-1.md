@@ -28,7 +28,7 @@ myst:
 | {stack}`ask for \| ask for` | Can I ask {prep}`for` some water? |
 | {stack}`listen to \| listen to` | We listen {prep}`to` music in the kitchen. |
 
-¹ *To* names the person, and *about* names the topic.
+¹ *To* names the person and *about* names the topic.
 
 :::{audio-examples}
 :track: a1/vocabulary/prepositional-verbs-1

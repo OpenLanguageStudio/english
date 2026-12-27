@@ -15,7 +15,7 @@ myst:
 (a1-how-to-say-thank-you-and-sorry)=
 # Say thank you and sorry
 
-People say thank you in English all day, in shops, on buses and at work. *Sorry* is just as common, and both need a reply.
+People say thank you in English all day, in shops, on buses and at work. *Sorry* is just as common and both need a reply.
 
 Three words do most of the work: *thanks*, *sorry* and *excuse me*. *Thanks* often comes just before a [goodbye](#a1-how-to-greetings-and-farewells).
 
@@ -229,7 +229,7 @@ Excuse me, is that seat free?
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *Excuse me* after you bump into someone in Britain: people say sorry for a small accident, so say **Sorry!**
+- *\*Excuse me!* → **Sorry!**: people say sorry for a small accident in Britain.
 :::
 
 ## Related articles

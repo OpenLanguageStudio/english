@@ -34,7 +34,7 @@ A language partner speaks the language a learner studies. Each helps with the ot
 Ben lives in London and is learning French. He writes to Camille, a French woman in London who wants to practise English.
 :::
 
-Ben says what he likes, and that gives Camille something to answer. He also asks a clear question and suggests a day to meet. He says who he is, as in [introducing yourself](#a1-how-to-introducing-yourself).
+Ben says what he likes and that gives Camille something to answer. He also asks a clear question and suggests a day to meet. He says who he is, as in [introducing yourself](#a1-how-to-introducing-yourself).
 
 :::{audio-examples}
 :track: a1/writing/email-informal-3
@@ -85,8 +85,8 @@ Ben
 :::{admonition} Common mistakes
 :class: caution
 
-- A small letter for *I*: *\*i like board games.* → **I like board games.** Learn more about [capital letters](#a1-grammar-sentences-word-order-capital-letters).
-- Leaving out *am*: *\*I from Chicago.* → **I'm from Chicago.** See [the verb be](#a1-grammar-the-verb-be).
+- *\*i like board games.* → **I** like board games: *I* takes a capital letter, see [capital letters](#a1-grammar-sentences-word-order-capital-letters).
+- *\*I from Chicago.* → **I'm** from Chicago: the sentence needs [*be*](#a1-grammar-the-verb-be).
 :::
 
 ## Related articles

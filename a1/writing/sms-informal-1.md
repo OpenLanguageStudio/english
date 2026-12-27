@@ -30,7 +30,7 @@ A neighbour may not know the sender well. They may not have the number, so say w
 ## Example: A parcel
 
 :::{scene}
-Andrei is at work, and a parcel arrives today. He writes to Emeka, a neighbour in his building.
+Andrei is at work and a parcel arrives today. He writes to Emeka, a neighbour in his building.
 :::
 
 Andrei says who he is, then he asks. Emeka says yes and says when he is out. Then they fix a time with a short question. A *parcel* is a box that comes in the post.
@@ -79,7 +79,7 @@ It's wood for my workshop. Thank you! See you at 7.30.
 :::{admonition} Common mistakes
 :class: caution
 
-- Wrong word before a clock time: *See you in 7.30.* The right word is *at*: *See you at 7.30.* (learn more in [Prepositions of time](#a1-grammar-small-words-prepositions-of-time))
+- *\*See you in 7.30.* → See you **at** 7.30: a clock time takes *at*, see [prepositions of time](#a1-grammar-small-words-prepositions-of-time).
 :::
 
 ## Related articles

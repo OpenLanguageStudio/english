@@ -162,7 +162,7 @@ Come back on Monday.
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *in* with a day: the right word is *on*, as in [prepositions of time](#a1-grammar-small-words-prepositions-of-time). Say *Are you open **on** Sunday?*
+- *\*Are you open in Sunday?* → Are you open **on** Sunday: a day takes *on*, as in [prepositions of time](#a1-grammar-small-words-prepositions-of-time).
 :::
 
 ## Related articles

@@ -13,7 +13,7 @@ myst:
 (a1-grammar-nouns-and-determiners-this-that-these-those)=
 # *This*, *that*, *these* & *those*
 
-The words *this*, *that*, *these* and *those* point to things. They say if a thing is near or far, and if it is one or more.
+The words *this*, *that*, *these* and *those* point to things. They say if a thing is near or far and if it is one or more.
 
 Near things use *this* and *these*. Far things use *that* and *those*.
 
@@ -166,7 +166,7 @@ What's {pronoun}`that`?
 :::{admonition} Common mistakes
 :class: caution
 
-- *This* with more than one thing: *\*this shoes* → **these** shoes.
+- *\*this shoes* → **these** shoes: more than one thing takes *these*.
 :::
 
 :::{audio-examples}

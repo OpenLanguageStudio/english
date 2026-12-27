@@ -119,8 +119,8 @@ I haven't got a stomach ache.
 : I haven't got a stomach ache.
 Stomach aches are not nice.
 : Stomach aches are not nice.
-It's winter, and I've got a cold.
-: It's winter, and I've got a cold.
+It's winter and I've got a cold.
+: It's winter and I've got a cold.
 Colds come in the winter.
 : Colds come in the winter.
 A cold is not a big illness.

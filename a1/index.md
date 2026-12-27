@@ -100,7 +100,7 @@ Word packs in series: common verbs, adjectives and prepositions.
 :link: topics/index
 :link-type: doc
 
-Word packs on one field of life, and Situations: short scenes in London.
+Word packs on one field of life and Situations: short scenes in London.
 :::
 ::::
 

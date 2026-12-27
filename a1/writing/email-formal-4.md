@@ -13,7 +13,7 @@ myst:
 (a1-writing-email-formal-4)=
 # Emailing your manager
 
-An email to your manager says the writer is ill today, or asks for a day off. It is short and polite.
+An email to your manager says the writer is ill today or asks for a day off. It is short and polite.
 
 A manager is the person who gives the work. To a manager, an email is formal but short. Say what is wrong and when the writer is back. Start with *Dear Ms …* or *Dear Mr …*. Start and end it with the [formal email frame](#a1-writing-email-formal-1). For more words about being ill, read [how to say how you feel](#a1-how-to-say-how-you-feel). To talk about jobs, read [work and study](#a1-how-to-talk-about-work-and-study).
 
@@ -33,7 +33,7 @@ A manager is the person who gives the work. To a manager, an email is formal but
 Tom works part-time as a developer. He is ill today, so he writes to his manager, Ms Shah.
 :::
 
-Tom says the problem in the first two sentences. Then he says what happens next: his work is ready, and he can answer emails. Ms Shah knows what to do.
+Tom says the problem in the first two sentences. Then he says what happens next: his work is ready and he can answer emails. Ms Shah knows what to do.
 
 :::{audio-examples}
 :track: a1/writing/email-formal-4
@@ -87,7 +87,7 @@ Subject: A day off on Saturday 12 June
 
 Dear Mr Okoro,
 
-Can I have Saturday 12 June off, please? It is my nan's 80th birthday, and the family has a big lunch.
+Can I have Saturday 12 June off, please? It is my nan's 80th birthday and the family has a big lunch.
 
 I can work on Sunday morning. I can also work on two evenings that week, on Tuesday and on Thursday. Please tell me what is good for you.
 
@@ -99,7 +99,7 @@ Jordan Campbell
 
 : Dear Mr Okoro,
 
-: Can I have Saturday 12 June off, please? It is my nan's 80th birthday, and the family has a big lunch.
+: Can I have Saturday 12 June off, please? It is my nan's 80th birthday and the family has a big lunch.
 
 : I can work on Sunday morning. I can also work on two evenings that week, on Tuesday and on Thursday. Please tell me what is good for you.
 
@@ -115,7 +115,7 @@ Jordan Campbell
 :class: note
 
 - Say you are sorry, then say what is wrong.
-- Say when you are back, or what you can do instead.
+- Say when you are back or what you can do instead.
 - Use full forms: *I am*, *I cannot*.
 - Use [*can*](#a1-grammar-verbs-modal-verbs-can) to ask for a day off: *Can I have … off, please?*
 :::
@@ -123,8 +123,8 @@ Jordan Campbell
 :::{admonition} Common mistakes
 :class: caution
 
-- *Be* with *can*: *I am not can come.* → *I cannot come.*
-- The wrong word for how you feel: *I have ill.* → *I am ill.*
+- *\*I am not can come.* → I **cannot** come: *can* takes no *be*.
+- *\*I have ill.* → I **am** ill: how you feel takes *be*.
 :::
 
 ## Related articles

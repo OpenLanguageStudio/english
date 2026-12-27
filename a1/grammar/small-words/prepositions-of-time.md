@@ -246,8 +246,8 @@ I play football every Sunday.
 :::{admonition} Common mistakes
 :class: caution
 
-- *in* with a day: *\*in Monday* → **on** Monday.
-- *at* with a part of the day: *\*at the morning* → **in** the morning.
+- *\*in Monday* → **on** Monday: a day takes *on*.
+- *\*at the morning* → **in** the morning: a part of the day takes *in*.
 :::
 
 :::{audio-examples}

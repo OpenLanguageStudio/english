@@ -103,8 +103,8 @@ A knee is in the middle of your leg.
 : A knee is in the middle of your leg.
 Food goes to your stomach.
 : Food goes to your stomach.
-I eat a big lunch, and my stomach is full.
-: I eat a big lunch, and my stomach is full.
+I eat a big lunch and my stomach is full.
+: I eat a big lunch and my stomach is full.
 I draw with my hand.
 : I draw with my hand.
 My fingers are cold in the morning.

@@ -215,14 +215,14 @@ There are two bedrooms.
 :class: note
 
 - Say *I live in a flat* or *I live in a house*.
-- The ground floor is at street level, and the first floor is above it.
+- The ground floor is at street level and the first floor is above it.
 - Use *There's a …* for one thing and *There are …* for more than one.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- Starting with the room: use [*There are …*](#a1-grammar-sentences-there-is-there-are) first, so it is **There are two bedrooms in my flat**.
+- *\*In my flat are two bedrooms.* → **There are** two bedrooms in my flat: start with [*There are …*](#a1-grammar-sentences-there-is-there-are).
 :::
 
 ## Related articles

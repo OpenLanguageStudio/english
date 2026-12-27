@@ -226,8 +226,8 @@ Thank you. I understand now.
 :::{admonition} Common mistakes
 :class: caution
 
-- Asking *What?* for a repeat: it sounds rude. Say **Sorry?** or **Pardon?**
-- Leaving out *do* in the negative: the [present simple](#a1-grammar-present-simple) needs *don't* before the verb. Say **I don't understand**, not *\*I not understand.*
+- *\*What?* → **Sorry?** or **Pardon?**: *What?* sounds rude.
+- *\*I not understand.* → I **don't** understand: the [present simple](#a1-grammar-present-simple) needs *don't* before the verb.
 :::
 
 ## Related articles

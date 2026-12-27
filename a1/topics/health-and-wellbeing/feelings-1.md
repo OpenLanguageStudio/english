@@ -41,8 +41,8 @@ myst:
 :display: inline
 :tags: feelings
 
-It's Monday morning, and I'm tired.
-: It's Monday morning, and I'm tired.
+It's Monday morning and I'm tired.
+: It's Monday morning and I'm tired.
 The train is late again.
 : The train is late again.
 Late trains make me angry.
@@ -121,16 +121,16 @@ I'm not bored with a book.
 : I'm not bored with a book.
 My housemate is ill today.
 : My housemate is ill today.
-She's ill, and she's in bed.
-: She's ill, and she's in bed.
+She's ill and she's in bed.
+: She's ill and she's in bed.
 Are you ill?
 : Are you ill?
 No, I'm well.
 : No, I'm well.
 Mum is well.
 : Mum is well.
-She's well, and she's busy.
-: She's well, and she's busy.
+She's well and she's busy.
+: She's well and she's busy.
 Is Tom excited about the exam?
 : Is Tom excited about the exam?
 No, he isn't. He's nervous.

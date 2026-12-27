@@ -209,8 +209,8 @@ A statement ends with a full stop. A question ends with a question mark.
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*Is very nice.* → **It's** very nice. (every sentence needs a subject)
-- *\*i like tea.* → **I** like tea. (*I* always has a capital letter)
+- *\*Is very nice.* → **It's** very nice: every sentence needs a subject.
+- *\*i like tea.* → **I** like tea: *I* always has a capital letter.
 :::
 
 ## Summary

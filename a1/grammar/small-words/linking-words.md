@@ -19,7 +19,7 @@ Linking words join words and short sentences. The A1 ones are *and*, *or*, *but*
 
 ## *and* & *or*
 
-*And* adds one thing to another. *Or* gives a choice. Both join words, and both join short sentences. In speech, *and* is very short, as in *fish and chips*.
+*And* adds one thing to another. *Or* gives a choice. Both join words and both join short sentences. In speech, *and* is very short, as in *fish and chips*.
 
 :::{ol-examples}
 :presenters: jordan

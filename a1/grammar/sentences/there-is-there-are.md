@@ -16,7 +16,7 @@ myst:
 
 *There is* and *there are* say that something is in a place. Use *there is* for one thing and *there are* for more than one.
 
-English needs a {term}`subject` in every sentence. So *there* takes the subject's place before the {term}`verb`, and the thing comes after it. *In my flat are three rooms* is wrong. Say *There are three rooms in my flat.*
+English needs a {term}`subject` in every sentence. So *there* takes the subject's place before the {term}`verb` and the thing comes after it. *In my flat are three rooms* is wrong. Say *There are three rooms in my flat.*
 
 ## One thing or more
 
@@ -162,8 +162,8 @@ For a negative, put *not* after *is* or *are*. Speech uses the short forms *ther
 :::{admonition} Common mistakes
 :class: caution
 
-- *\*In my home are three bedrooms.* → **There are** three bedrooms in my home. (the sentence needs *there*)
-- *\*There is two banks.* → There **are** two banks. (more than one thing takes *are*)
+- *\*In my home are three bedrooms.* → **There are** three bedrooms in my home: the sentence needs *there*.
+- *\*There is two banks.* → There **are** two banks: more than one thing takes *are*.
 :::
 
 :::{audio-examples}

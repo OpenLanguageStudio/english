@@ -251,9 +251,9 @@ Yes, that's right.
 :::{admonition} Common mistakes
 :class: caution
 
-- A day takes *on*, not *in*, as in [prepositions of time](#a1-grammar-small-words-prepositions-of-time). Say **on** Monday.
-- *at the morning* breaks the rule for parts of the day. Say *in the morning* and *at nine o'clock*.
-- A date like *05/03* is 5 March in Britain, not 3 May.
+- *\*in Monday* → **on** Monday: a day takes *on*, as in [prepositions of time](#a1-grammar-small-words-prepositions-of-time).
+- *\*at the morning* → **in** the morning: a part of the day takes *in*, but a clock time takes *at*, as in *at nine o'clock*.
+- *\*05/03* for 3 May → **5 March**: a British date goes day first.
 :::
 
 ## Related articles
