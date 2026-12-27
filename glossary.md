@@ -2,7 +2,7 @@
 myst:
   html_meta:
     description: "Plain-language meanings of the grammar terms this English course uses, each with one example."
-    keywords: "english, grammar terms, terminology, glossary, what is a noun, what is a verb"
+    keywords: "english, terminology, glossary"
 ---
 
 (terminology-page)=

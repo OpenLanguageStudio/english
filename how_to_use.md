@@ -2,7 +2,7 @@
 myst:
   html_meta:
     description: "How the articles of Open Language - English are laid out, and how to read and hear them."
-    keywords: "english, how to use, coursebook, audio, english grammar"
+    keywords: "english, how to use, coursebook, audio"
 ---
 (how-to-use-page)=
 # How to use

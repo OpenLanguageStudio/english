@@ -3,7 +3,7 @@ html_theme.sidebar_secondary.remove:
 myst:
   html_meta:
     description: "Open Language - English: a free, open coursebook of English grammar, how-to guides, writing and vocabulary, with listening examples."
-    keywords: "english, english learning, learn english, english grammar, a1, beginner english"
+    keywords: "english, a1"
 ---
 (index-page)=
 # Introduction
