@@ -16,7 +16,7 @@ myst:
 (a1-topics-wi-fi-at-the-cafe)=
 # Wi-Fi at the café
 
-Emeka is at a café in Brixton, and he wants the Wi-Fi password to look at something on his phone. Jordan speaks fast, so Emeka asks him for help.
+Emeka is at a café in Brixton and he wants the Wi-Fi password to look at something on his phone. Jordan speaks fast, so Emeka asks him for help.
 
 :::{audio-examples}
 :track: a1/topics/wi-fi-at-the-cafe

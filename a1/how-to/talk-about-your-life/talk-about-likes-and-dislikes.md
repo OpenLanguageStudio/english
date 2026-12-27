@@ -170,15 +170,15 @@ I like carving small animals.
 
 - Use *love*, *really like*, *like*, *don't like* and *hate*, from the best feeling to the worst.
 - Ask *Do you like …?* and answer *Yes, I do.* or *No, I don't.*
-- Say *My favourite … is …* to name the best one, and *I prefer …* to choose between two.
+- Say *My favourite … is …* to name the best one and *I prefer …* to choose between two.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- Leaving out *don't*: a negative needs *don't*, so it is **I don't like fish** (not *I not like fish*).
-- Leaving out *Do* in a question: a question starts with *Do*, so it is **Do you like coffee?** (not *You like coffee?*).
-- Putting *very much* before the thing: [word order](#a1-grammar-sentences-word-order) puts it last, so it is **I like football very much**.
+- *\*I not like fish.* → I **don't** like fish: a negative needs *don't*.
+- *\*You like coffee?* → **Do** you like coffee?: a question starts with *Do*.
+- *\*I like very much football.* → I like football **very much**: [word order](#a1-grammar-sentences-word-order) puts it last.
 :::
 
 ## Related articles

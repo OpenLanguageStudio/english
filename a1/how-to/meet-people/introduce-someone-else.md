@@ -161,7 +161,7 @@ Pleased to meet you, Mrs Clarke.
 :::{admonition} Common mistakes
 :class: caution
 
-- Starting with *He is …*, as in *He is my friend Tom*: you present a person who is here, so say **This is my friend Tom.**
+- *\*He is my friend Tom.* → **This is** my friend Tom: you present a person who is here.
 :::
 
 ## Related articles

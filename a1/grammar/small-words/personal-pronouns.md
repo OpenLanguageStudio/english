@@ -200,8 +200,8 @@ I teach young children. {pronoun}`It`'s a good job.
 :::{admonition} Common mistakes
 :class: caution
 
-- Mixing *he* and *she*: *\*Emily is my daughter. He is a journalist.* → Emily is my daughter. **She** is a journalist.
-- A subject pronoun after a verb: *\*I like she.* → I like **her**.
+- *\*Emily is my daughter. He is a journalist.* → Emily is my daughter. **She** is a journalist: Emily is a woman, so the pronoun is *she*.
+- *\*I like she.* → I like **her**: after a verb the pronoun is the object form.
 :::
 
 :::{audio-examples}

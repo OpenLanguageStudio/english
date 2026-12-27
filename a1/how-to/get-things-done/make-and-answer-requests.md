@@ -18,7 +18,7 @@ Ask someone to do something in English with *Could you …, please?* or *Can you
 
 ## Asking someone to do something
 
-*Please* makes any request polite, and polite requests in English sound friendly. *Could you …?* is the most polite form. *Can you …?* is fine every day. Both use the [modal verb *can*](#a1-grammar-verbs-modal-verbs-can), so the next verb has no *to*.
+*Please* makes any request polite and polite requests in English sound friendly. *Could you …?* is the most polite form. *Can you …?* is fine every day. Both use the [modal verb *can*](#a1-grammar-verbs-modal-verbs-can), so the next verb has no *to*.
 
 | Phrase | Notes |
 |---|---|
@@ -226,8 +226,8 @@ Sorry, no. It's for customers.
 :::{admonition} Common mistakes
 :class: caution
 
-- Leaving out *please* when you ask someone to do something: *Help me.* can sound rude to a stranger. Say **Can you help me, please?**
-- Adding *to* after a [modal verb](#a1-grammar-verbs-modal-verbs-can): *can* takes the plain verb. Say **Can you help me?**, not *\*Can you to help me?*
+- *\*Help me.* → **Can you help me, please?**: a request to a stranger needs *please* to sound polite.
+- *\*Can you to help me?* → Can you help me: a [modal verb](#a1-grammar-verbs-modal-verbs-can) takes the plain verb.
 :::
 
 ## Related articles

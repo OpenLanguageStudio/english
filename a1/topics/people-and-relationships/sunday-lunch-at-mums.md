@@ -18,7 +18,7 @@ myst:
 (a1-topics-sunday-lunch-at-mums)=
 # Sunday lunch at Mum's
 
-Emily brings her friend Andrei to Sunday lunch at her mum's house in Lewisham. She introduces him to her mum Anna, and Andrei says what he thinks of the food.
+Emily brings her friend Andrei to Sunday lunch at her mum's house in Lewisham. She introduces him to her mum Anna and Andrei says what he thinks of the food.
 
 :::{audio-examples}
 :track: a1/topics/sunday-lunch-at-mums

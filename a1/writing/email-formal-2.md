@@ -51,7 +51,7 @@ Subject: The heating does not work
 
 Dear Mr Hughes,
 
-I live at Flat 3, 14 Roman Road. The heating does not work. It is very cold in the flat, and three people live here.
+I live at Flat 3, 14 Roman Road. The heating does not work. It is very cold in the flat and three people live here.
 
 Can you please send someone? I am at home on Thursday from 2 o'clock and on Saturday morning. You can also call me on 07700 900123.
 
@@ -63,7 +63,7 @@ Emily Clarke
 
 : Dear Mr Hughes,
 
-: I live at Flat 3, 14 Roman Road. The heating does not work. It is very cold in the flat, and three people live here.
+: I live at Flat 3, 14 Roman Road. The heating does not work. It is very cold in the flat and three people live here.
 
 : Can you please send someone? I am at home on Thursday from 2 o'clock and on Saturday morning. You can also call me on 07700 900123.
 
@@ -130,8 +130,8 @@ Ben Carter
 :::{admonition} Common mistakes
 :class: caution
 
-- A sentence that starts with *is*: *Is very cold.* → *It is very cold.*
-- An *-s* after *does not*: *The heating does not works.* → *The heating does not work.*
+- *\*Is very cold.* → **It is** very cold: every sentence needs a {term}`subject`.
+- *\*The heating does not works.* → The heating does not **work**: *does not* already carries the *-s*.
 :::
 
 ## Related articles

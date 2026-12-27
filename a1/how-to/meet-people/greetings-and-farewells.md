@@ -190,9 +190,9 @@ Thanks, you too. Bye!
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *Good night* to say hello in the evening: *Good night* is only goodbye, so say **Good evening.**
-- Giving a long answer to *How are you?*: it is a greeting, so say **Fine, thanks.**
-- Stopping after *Fine, thanks.*: return the question and say **Fine, thanks. And you?**
+- *\*Good night.* → **Good evening.**: *Good night* is only goodbye.
+- *\*a long answer to How are you?* → **Fine, thanks.**: *How are you?* is a greeting.
+- *\*Fine, thanks.* → Fine, thanks. **And you?**: return the question.
 :::
 
 ## Related articles

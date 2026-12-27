@@ -164,8 +164,8 @@ No, I don't. I speak Polish.
 :::{admonition} Common mistakes
 :class: caution
 
-- Using the present simple for now, as in *I learn English now*: it is about this time, so say **I'm learning English.**
-- Leaving out *am*, as in *I learning English*: the *-ing* form needs *be*, so say **I'm learning English.**
+- *\*I learn English now.* → **I'm learning** English: it is about this time.
+- *\*I learning English.* → I**'m** learning English: the *-ing* form needs *be*.
 :::
 
 ## Related articles

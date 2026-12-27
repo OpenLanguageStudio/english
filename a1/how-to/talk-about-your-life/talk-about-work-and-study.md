@@ -221,14 +221,14 @@ Yes, I do.
 
 - A job takes *a* or *an*: *I'm a pharmacist.*
 - Use *in* for a kind of place, *at* for a named place and *for* for a company.
-- Ask *What do you do?* about a job, and *What do you study?* about college or university.
+- Ask *What do you do?* about a job and *What do you study?* about college or university.
 :::
 
 :::{admonition} Common mistakes
 :class: caution
 
-- Leaving out *a* or *an*: a job takes [*a* or *an*](#a1-grammar-articles), so it is **I'm a nurse** (not *I am nurse*).
-- Asking *What are you doing?* about a job: that is the [present continuous](#a1-grammar-verbs-present-continuous) for right now, so ask **What do you do?**
+- *\*I am nurse.* → I'm **a** nurse: a job takes [*a* or *an*](#a1-grammar-articles).
+- *\*What are you doing?* about a job → **What do you do?**: *What are you doing?* is the [present continuous](#a1-grammar-verbs-present-continuous) for right now.
 :::
 
 ## Related articles

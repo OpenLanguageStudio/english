@@ -166,7 +166,7 @@ I drink {adj}`a lot of` coffee.
 :::{admonition} Common mistakes
 :class: caution
 
-- *Some* in a negative: *\*I haven't got some milk.* → I haven't got **any** milk.
+- *\*I haven't got some milk.* → I haven't got **any** milk: a negative takes *any*.
 :::
 
 :::{audio-examples}

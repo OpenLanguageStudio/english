@@ -170,8 +170,8 @@ Can you play the guitar?
 :::{admonition} Common mistakes
 :class: caution
 
-- Adding *to* after *can*, as in *I can to swim*: the verb after *can* is plain, so say **I can swim.**
-- Adding *-s* to the verb after *can*, as in *She can swims*: the verb never changes, so say **She can swim.**
+- *\*I can to swim.* → I can swim: the verb after *can* is plain.
+- *\*She can swims.* → She can **swim**: the verb after *can* never changes.
 :::
 
 ## Related articles

@@ -16,7 +16,7 @@ myst:
 (a1-topics-at-the-doctors)=
 # At the doctor's
 
-Anna has a headache and a cough, so she is at the doctor's, a GP surgery in Lewisham. Dr Neumann asks about her date of birth and the problem, and Anna wants help.
+Anna has a headache and a cough, so she is at the doctor's, a GP surgery in Lewisham. Dr Neumann asks about her date of birth and the problem and Anna wants help.
 
 :::{audio-examples}
 :track: a1/topics/at-the-doctors
@@ -41,15 +41,15 @@ anna: I've had it for two days.
 : I've had it for two days.
 sarah: Where does it hurt?
 : Where does it hurt?
-anna: My head hurts, and my throat.
-: My head hurts, and my throat.
+anna: My head hurts and my throat.
+: My head hurts and my throat.
 sarah: Have you got a temperature?
 : Have you got a temperature?
 anna: No, I haven't.
 : No, I haven't.
 
-sarah: OK. It's a cold. Drink lots of water, and rest at home.
-: OK. It's a cold. Drink lots of water, and rest at home.
+sarah: OK. It's a cold. Drink lots of water and rest at home.
+: OK. It's a cold. Drink lots of water and rest at home.
 anna: Thank you, doctor.
 : Thank you, doctor.
 :::
@@ -59,7 +59,7 @@ anna: Thank you, doctor.
 - *What's the problem?* asks why Anna is here. Anna says *I've got a headache and a cough.*
 - *I've had it for two days.* answers *How long?*
 - *Where does it hurt?* asks about the body. Anna answers *My head hurts.*
-- *Drink lots of water, and rest at home.* tells Anna what to do.
+- *Drink lots of water and rest at home.* tells Anna what to do.
 
 ## Related articles
 

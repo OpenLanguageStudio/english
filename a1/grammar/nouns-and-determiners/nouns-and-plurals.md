@@ -13,7 +13,7 @@ myst:
 (a1-grammar-nouns-and-determiners-nouns-and-plurals)=
 # Nouns & plurals
 
-Most English plural nouns end in *-s*. A few plurals are irregular, and some nouns have no plural at all.
+Most English plural nouns end in *-s*. A few plurals are irregular and some nouns have no plural at all.
 
 A {term}`noun` names a person, a thing or a place. One is {term}`singular`. More than one is {term}`plural`.
 
@@ -361,8 +361,10 @@ My laptop bag is in the car.
 :::{admonition} Common mistakes
 :class: caution
 
-- *-s* on an uncountable noun: *\*informations* → **information**, *\*breads* → **bread**.
-- *-s* on an irregular plural: *\*two mans* → **two men**, *\*childrens* → **children**.
+- *\*informations* → **information**: an uncountable noun takes no *-s*.
+- *\*breads* → **bread**: an uncountable noun takes no *-s*.
+- *\*two mans* → two **men**: an irregular plural takes no *-s*.
+- *\*childrens* → **children**: an irregular plural takes no *-s*.
 :::
 
 ## Related articles

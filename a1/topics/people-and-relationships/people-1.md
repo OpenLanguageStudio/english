@@ -55,8 +55,8 @@ myst:
 
 A man comes to the café every morning.
 : A man comes to the café every morning.
-He's tall, and he's got a beard.
-: He's tall, and he's got a beard.
+He's tall and he's got a beard.
+: He's tall and he's got a beard.
 The man with the beard has a black coffee.
 : The man with the beard has a black coffee.
 A woman with glasses sits by the window.
@@ -127,8 +127,8 @@ My neighbours are nice.
 : My neighbours are nice.
 My nan is short, but she's strong.
 : My nan is short, but she's strong.
-My nan is old, and she's beautiful.
-: My nan is old, and she's beautiful.
+My nan is old and she's beautiful.
+: My nan is old and she's beautiful.
 The market is beautiful in the morning.
 : The market is beautiful in the morning.
 A giraffe is very tall.
@@ -157,8 +157,8 @@ A young woman is waiting at the door.
 : A young woman is waiting at the door.
 Two girls are looking at the menu board.
 : Two girls are looking at the menu board.
-Her hair is long, and her eyes are green.
-: Her hair is long, and her eyes are green.
+Her hair is long and her eyes are green.
+: Her hair is long and her eyes are green.
 The man at the counter is a very tall person.
 : The man at the counter is a very tall person.
 :::

@@ -13,9 +13,9 @@ myst:
 (a1-writing-post-1)=
 # Social media post
 
-A social media post is a short message with a photo. It says where the writer is and what the writer loves, and friends answer in the comments.
+A social media post is a short message with a photo. It says where the writer is and what the writer loves and friends answer in the comments.
 
-A post with a photo says where the writer is and what the writer is doing now. Friends write comments, and the writer answers them. Everything is short. Use the [present continuous](#a1-grammar-verbs-present-continuous) for now: *We're skating.* *I love …!* says what the writer likes. The page on [likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes) gives more ways.
+A post with a photo says where the writer is and what the writer is doing now. Friends write comments and the writer answers them. Everything is short. Use the [present continuous](#a1-grammar-verbs-present-continuous) for now: *We're skating.* *I love …!* says what the writer likes. The page on [likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes) gives more ways.
 
 ## Building blocks
 
@@ -30,7 +30,7 @@ A post with a photo says where the writer is and what the writer is doing now. F
 ## Example: Saturday on the South Bank
 
 :::{scene}
-Jordan skates by the river in London on Saturday. He posts a photo, and his friends Tom and Ben write comments.
+Jordan skates by the river in London on Saturday. He posts a photo and his friends Tom and Ben write comments.
 :::
 
 The post is about now, so it uses the present continuous. Tom and Ben answer in short sentences. Jordan replies to each friend. He says thanks and asks Ben to come next time.
@@ -75,7 +75,7 @@ Thanks, Tom! Yes, see you at 7 at the café. Thanks, Ben! Next time, come with u
 :::{admonition} Common mistakes
 :class: caution
 
-- Spelling before *-ing*: *We're skateing.* Drop the *e*: *We're skating.*
+- *\*We're skateing.* → We're **skating**: drop the *e* before *-ing*.
 :::
 
 ## Related articles

@@ -85,7 +85,7 @@ My parents haven't got a car.
 
 ## Describing someone
 
-Describe a person in English with *be* and *have got*. Say age with *be*: *She's sixteen*. Say a job with *a* or *an*: *He's a teacher*. Looks use *be* with an {term}`adjective`, or *have got* with hair and eyes. The *'s* in *my sister's name* is a {term}`possessive`, as in [possessives](#a1-grammar-nouns-and-determiners-possessives). More jobs are in [Talk about work and study](#a1-how-to-talk-about-work-and-study).
+Describe a person in English with *be* and *have got*. Say age with *be*: *She's sixteen*. Say a job with *a* or *an*: *He's a teacher*. Looks use *be* with an {term}`adjective` or *have got* with hair and eyes. The *'s* in *my sister's name* is a {term}`possessive`, as in [possessives](#a1-grammar-nouns-and-determiners-possessives). More jobs are in [Talk about work and study](#a1-how-to-talk-about-work-and-study).
 
 | Phrase | Notes |
 |---|---|
@@ -232,8 +232,8 @@ Where do they live?
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *have* for age: age takes *be*, so it is **She's sixteen** (not *She has sixteen years*).
-- Leaving out *a* before a job: a job takes [*a* or *an*](#a1-grammar-articles), so it is **He's a teacher**.
+- *\*She has sixteen years.* → She**'s** sixteen: age takes *be*.
+- *\*He's teacher.* → He's **a** teacher: a job takes [*a* or *an*](#a1-grammar-articles).
 :::
 
 ## Related articles

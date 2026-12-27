@@ -197,7 +197,8 @@ I{verb}`'d` like to pay, please.
 :::{admonition} Common mistakes
 :class: caution
 
-- *-s* or *to* after *can*: *\*She cans swim.* → She **can** swim. *\*I can to swim.* → I can swim. (*Can* never changes, and the next verb has no *to*.)
+- *\*She cans swim.* → She **can** swim: *can* never changes.
+- *\*I can to swim.* → I can swim: the next verb has no *to*.
 :::
 
 :::{audio-examples}

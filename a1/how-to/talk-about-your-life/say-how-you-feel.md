@@ -176,8 +176,8 @@ Are you happy?
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *have* for a feeling, as in *I have hunger*: feelings use *be*, so say **I'm hungry.**
-- Using *have* for the temperature of a person, as in *I have cold*: use *be*, so say **I'm cold.**
+- *\*I have hunger.* → **I'm hungry**: feelings use *be*.
+- *\*I have cold.* → **I'm** cold: the temperature of a person uses *be*.
 :::
 
 ## Related articles

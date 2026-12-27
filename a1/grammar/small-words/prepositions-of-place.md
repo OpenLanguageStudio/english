@@ -15,11 +15,11 @@ myst:
 
 Prepositions of place are small words like *in*, *on* and *at*. They say where something is and where someone goes.
 
-A {term}`preposition` of place says where something is, or where it goes. The word comes before a {term}`noun` or a {term}`pronoun`. [Prepositions of place](#a1-vocabulary-prepositions-prepositions-of-place-1) has the full list of place words.
+A {term}`preposition` of place says where something is or where it goes. The word comes before a {term}`noun` or a {term}`pronoun`. [Prepositions of place](#a1-vocabulary-prepositions-prepositions-of-place-1) has the full list of place words.
 
 ## *in*, *on*, *under*, *next to* & *between*
 
-*In* means inside. *On* means on top of something, or on a wall. *Under* is below something. *Next to* is beside something. *Between* is in the middle of two things.
+*In* means inside. *On* means on top of something or on a wall. *Under* is below something. *Next to* is beside something. *Between* is in the middle of two things.
 
 :::{ol-examples}
 :presenters: andrei
@@ -160,7 +160,7 @@ Is Tom at home?
 
 ## *to* & *from*
 
-*To* shows the place we go towards. *From* shows where we start, or where we are from.
+*To* shows the place we go towards. *From* shows where we start or where we are from.
 
 :::{ol-examples}
 :presenters: anjali
@@ -240,7 +240,7 @@ I go to work {prep}`on foot`.
 :::{admonition} Common mistakes
 :class: caution
 
-- *to* before *home*: *\*I go to home.* → I go **home**.
+- *\*I go to home.* → I go **home**: *home* takes no *to*.
 :::
 
 :::{audio-examples}

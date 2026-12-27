@@ -226,8 +226,8 @@ I usually go to bed at eleven.
 :::{admonition} Common mistakes
 :class: caution
 
-- Using the present continuous for a habit: a habit takes the [present simple](#a1-grammar-present-simple), so say **I work every day**, not *I am working every day*.
-- Leaving out *-s* after *he* or *she*: it is **He works** (not *He work*).
+- *\*I am working every day.* → I **work** every day: a habit takes the [present simple](#a1-grammar-present-simple).
+- *\*He work.* → He work**s**: *he* and *she* take *-s*.
 :::
 
 ## Related articles

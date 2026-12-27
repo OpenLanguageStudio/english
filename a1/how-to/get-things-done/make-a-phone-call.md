@@ -168,7 +168,7 @@ Thanks. Bye.
 :::{admonition} Common mistakes
 :class: caution
 
-- Starting with *I am …* when the other person knows you: on the phone, say who is calling with *It's …*. Say **Hi, Mum, it's Emily**, not *\*Hi, Mum, I am Emily.*
+- *\*Hi, Mum, I am Emily.* → Hi, Mum, **it's** Emily: on the phone, say who is calling with *It's …*.
 :::
 
 ## Related articles

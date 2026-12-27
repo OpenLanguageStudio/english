@@ -334,10 +334,10 @@ Water {verb}`freezes` at zero.
 :::{admonition} Common mistakes
 :class: caution
 
-- No *-s* after *he*, *she* or *it*: *\*She work in a bank.* → She **works** in a bank.
-- *-s* after *does*: *\*Does she works?* → Does she **work**? (*Does* already carries the *-s*.)
-- *Don't* with *he*, *she* or *it*: *\*He don't like fish.* → He **doesn't** like fish.
-- A question with no *do*: *\*Where you live?* → Where **do** you live?
+- *\*She work in a bank.* → She **works** in a bank: *he*, *she* and *it* take *-s*.
+- *\*Does she works?* → Does she **work**: *does* already carries the *-s*.
+- *\*He don't like fish.* → He **doesn't** like fish: *he*, *she* and *it* take *doesn't*.
+- *\*Where you live?* → Where **do** you live: a question needs *do* before the subject.
 :::
 
 :::{audio-examples}

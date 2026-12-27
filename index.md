@@ -64,14 +64,14 @@ Word packs in series: common verbs, adjectives and prepositions.
 :link: a1/topics/index
 :link-type: doc
 
-Word packs on one field of life, and Situations: short scenes in London.
+Word packs on one field of life and Situations: short scenes in London.
 :::
 ::::
 
 ## Where to start
 
 - New to English: begin with the [A1 level](a1/index.md).
-- One specific problem: find its page in [Grammar](a1/grammar/index.md), or search the site.
+- One specific problem: find its page in [Grammar](a1/grammar/index.md) or search the site.
 - An unfamiliar term, such as *preposition*: look it up in [the glossary](glossary.md).
 
 ```{toctree}

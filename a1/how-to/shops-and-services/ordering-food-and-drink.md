@@ -259,8 +259,8 @@ Enjoy!
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *I want* to order: it sounds rude. Say *Could I have a coffee, please?*
-- Leaving out *a* with one drink: one cup takes the [indefinite article](#a1-grammar-articles). Say *Can I have **a** coffee?*
+- *\*I want a coffee.* → **Could I have** a coffee, please?: *I want* sounds rude.
+- *\*Can I have coffee?* → Can I have **a** coffee: one cup takes the [indefinite article](#a1-grammar-articles).
 :::
 
 ## Related articles

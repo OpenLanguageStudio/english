@@ -15,7 +15,7 @@ myst:
 (a1-how-to-give-your-personal-details)=
 # Give your personal details
 
-People give personal details in English at a GP surgery, a college or a new job. Staff ask short questions, and short answers are enough.
+People give personal details in English at a GP surgery, a college or a new job. Staff ask short questions and short answers are enough.
 
 People often fill in a form with the same details. [Introduce yourself](#a1-how-to-introducing-yourself) covers name and home in a first chat.
 
@@ -202,8 +202,8 @@ What's your title? Mr, Mrs or Ms?
 What's your date of birth? Day, month, year.
 : What's your date of birth? Day, month, year.
 
-Write your address here, and your postcode here.
-: Write your address here, and your postcode here.
+Write your address here and your postcode here.
+: Write your address here and your postcode here.
 
 Is this your phone number?
 : Is this your phone number?
@@ -236,8 +236,8 @@ Thank you. That's everything.
 :::{admonition} Common mistakes
 :class: caution
 
-- Using *have* for age, as in *I have 30 years*: age uses *be*, so say **I'm 30.**
-- Mixing up the date order, as in *03/05* for 5 March: a British date goes day first, so write **05/03.**
+- *\*I have 30 years.* → I **'m** 30: age uses *be*.
+- *\*03/05* for 5 March → **05/03**: a British date goes day first.
 :::
 
 ## Related articles

@@ -173,7 +173,7 @@ Goodbye.
 :::{admonition} Common mistakes
 :class: caution
 
-- A time takes *at*, as in [prepositions of time](#a1-grammar-small-words-prepositions-of-time). Say *at ten o'clock*, not *on ten o'clock*.
+- *\*on ten o'clock* → **at** ten o'clock: a time takes *at*, as in [prepositions of time](#a1-grammar-small-words-prepositions-of-time).
 :::
 
 ## Related articles

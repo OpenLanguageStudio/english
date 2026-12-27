@@ -15,7 +15,7 @@ myst:
 (a1-how-to-count-and-give-numbers)=
 # Count and give numbers
 
-To count to 100 in English, a small set of words is enough. Numbers in English follow a pattern, and the stress shows which number it is.
+To count to 100 in English, a small set of words is enough. Numbers in English follow a pattern and the stress shows which number it is.
 
 Prices have their own page: [shop and pay](#a1-how-to-shop-and-pay). Times and dates are on [tell the time and day](#a1-how-to-tell-the-time-and-day).
 
@@ -239,8 +239,8 @@ Thanks, I've got it.
 :::{admonition} Common mistakes
 :class: caution
 
-- Mixing up the stress, as in *thirty* for *thirteen*: *-teen* takes the stress at the end, so say **thir-TEEN.**
-- Saying a phone number as one big number: say it digit by digit, so it is **oh seven seven double oh …**
+- *\*THIR-teen* → **thir-TEEN**: *-teen* takes the stress at the end.
+- *\*oh seven seven double oh …* as one big number → **oh seven seven double oh …** digit by digit: a phone number is said digit by digit.
 :::
 
 ## Related articles

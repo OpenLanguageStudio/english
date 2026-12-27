@@ -52,7 +52,7 @@ Subject: An appointment, please
 
 Dear Sir or Madam,
 
-My name is Mark Taylor and my date of birth is 08/11/1981. I have got a bad back. I have had it for two days. It hurts a lot. I lift heavy things at work, and I stand all day.
+My name is Mark Taylor and my date of birth is 08/11/1981. I have got a bad back. I have had it for two days. It hurts a lot. I lift heavy things at work and I stand all day.
 
 I would like an appointment, please. I can come on Monday or Tuesday after 4 o'clock. I can also come in the morning before 8 o'clock. My phone number is 07700 900456.
 
@@ -64,7 +64,7 @@ Mark Taylor
 
 : Dear Sir or Madam,
 
-: My name is Mark Taylor and my date of birth is 08/11/1981. I have got a bad back. I have had it for two days. It hurts a lot. I lift heavy things at work, and I stand all day.
+: My name is Mark Taylor and my date of birth is 08/11/1981. I have got a bad back. I have had it for two days. It hurts a lot. I lift heavy things at work and I stand all day.
 
 : I would like an appointment, please. I can come on Monday or Tuesday after 4 o'clock. I can also come in the morning before 8 o'clock. My phone number is 07700 900456.
 
@@ -127,7 +127,7 @@ Sam Hall
 :::{admonition} Common mistakes
 :class: caution
 
-- The wrong small word before a day or a time: *on Wednesday on 10.30* → *on Wednesday at 10.30*. Read about [*on* and *at*](#a1-grammar-small-words-prepositions-of-time).
+- *\*on Wednesday on 10.30* → on Wednesday **at** 10.30: a clock time takes *at*, see [*on* and *at*](#a1-grammar-small-words-prepositions-of-time).
 :::
 
 ## Related articles
