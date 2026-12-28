@@ -31,7 +31,7 @@ Ask *Excuse me, where's the station?* for one place. Ask *Is there a bank near h
 | {stack}`Is it far? \| Is it far?` | You can also ask *How far is it?* |
 
 :::{culture-note}
-In London, people say *Sorry* or *Excuse me* to stop a stranger and ask the way. Most people are happy to help, and a short *Thank you* ends it well.
+In London, people say *Sorry* or *Excuse me* to stop a stranger and ask the way. Most people are happy to help. A short *Thank you* ends it well.
 :::
 
 :::{audio-examples}
