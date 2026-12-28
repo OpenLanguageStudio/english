@@ -3,8 +3,8 @@ skills: [a1-everyday-words, a1-get-around]
 tags: [transport]
 myst:
   html_meta:
-    description: "Learn 23 English words for getting around London: bus, train, Tube, ticket, taxi, and the verbs go, take, change, get on and get off."
-    keywords: "english, a1, vocabulary, transport, transport words in english, bus, train, tube, ticket, taxi, get on, get off, change trains"
+    description: "Learn 23 English words for getting around: bus, train, underground, ticket, taxi, and the verbs go, take, change, get on and get off."
+    keywords: "english, a1, vocabulary, transport, transport words in english, bus, train, underground, ticket, taxi, get on, get off, change trains"
     "property=og:type": "article"
     author: "Open Language - English"
 ---
@@ -21,7 +21,7 @@ myst:
 | {stack}`a bus stop \| a bus stop` | bus stops |
 | {stack}`a train \| a train` | trains |
 | {stack}`a station \| a station` | stations |
-| {stack}`the Tube \| the Tube` | ¹ |
+| {stack}`the underground \| the underground` | ¹ |
 | {stack}`a line \| a line` | lines |
 | {stack}`a platform \| a platform` | platforms |
 | {stack}`a ticket \| a ticket` | tickets |
@@ -62,11 +62,11 @@ I live in Bethnal Green.
 My office is near Brixton market.
 : My office is near Brixton market.
 
-Every morning I go to work by Tube.
-: Every morning I go to work by Tube.
+Every morning I go to work on the underground.
+: Every morning I go to work on the underground.
 
-The Tube is the London underground.
-: The Tube is the London underground.
+The underground's quicker than the bus.
+: The underground's quicker than the bus.
 
 The station is near my flat.
 : The station is near my flat.
@@ -92,8 +92,8 @@ I take the Victoria line to Brixton.
 It's a long journey.
 : It's a long journey.
 
-The journey is not boring.
-: The journey is not boring.
+The journey isn't boring.
+: The journey isn't boring.
 
 The train is full in the morning.
 : The train is full in the morning.
@@ -107,8 +107,8 @@ Then I get off at Brixton.
 I'm getting off here.
 : I'm getting off here.
 
-Do you take the Tube to work?
-: Do you take the Tube to work?
+Do you take the underground to work?
+: Do you take the underground to work?
 
 Yes, I do.
 : Yes, I do.
@@ -116,8 +116,8 @@ Yes, I do.
 No, I don't. I walk.
 : No, I don't. I walk.
 
-Does Tom go to work by Tube?
-: Does Tom go to work by Tube?
+Does Tom go to work on the underground?
+: Does Tom go to work on the underground?
 
 No, he doesn't. He cycles.
 : No, he doesn't. He cycles.
@@ -164,8 +164,8 @@ Do you get on at the front?
 Yes, I get on at the front.
 : Yes, I get on at the front.
 
-A taxi is not cheap.
-: A taxi is not cheap.
+A taxi isn't cheap.
+: A taxi isn't cheap.
 
 I take a taxi when it rains.
 : I take a taxi when it rains.
@@ -182,14 +182,14 @@ Yes, he's waiting at the station.
 I have a ticket for the train.
 : I have a ticket for the train.
 
-Where is my ticket?
-: Where is my ticket?
+Where's my ticket?
+: Where's my ticket?
 
 My ticket is in my bag.
 : My ticket is in my bag.
 
-Many people take the Tube to the airport.
-: Many people take the Tube to the airport.
+Many people take the underground to the airport.
+: Many people take the underground to the airport.
 
 The Piccadilly line goes to the airport.
 : The Piccadilly line goes to the airport.
@@ -203,8 +203,8 @@ Heathrow is a big airport.
 My cousin takes a plane to Spain.
 : My cousin takes a plane to Spain.
 
-She goes by plane because it is fast.
-: She goes by plane because it is fast.
+She goes by plane because it's fast.
+: She goes by plane because it's fast.
 
 I like a train journey.
 : I like a train journey.

@@ -78,8 +78,8 @@ We play in a small hall.
 We have a ball and two goals.
 : We have a ball and two goals.
 
-A goal is a point.
-: A goal is a point.
+What a goal!
+: What a goal!
 
 Sam is in my team.
 : Sam is in my team.
@@ -108,8 +108,8 @@ No, I don't.
 I watch a match on TV with Sam.
 : I watch a match on TV with Sam.
 
-A match is a game between two teams.
-: A match is a game between two teams.
+The match is on Saturday.
+: The match is on Saturday.
 
 There's a football match on TV now.
 : There's a football match on TV now.
@@ -141,8 +141,8 @@ We don't always win.
 Good game yesterday!
 : Good game yesterday!
 
-My team wins and I am happy.
-: My team wins and I am happy.
+My team wins and I'm happy.
+: My team wins and I'm happy.
 
 My housemate plays tennis on Saturday.
 : My housemate plays tennis on Saturday.

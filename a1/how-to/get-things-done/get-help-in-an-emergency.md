@@ -101,10 +101,6 @@ The postcode is SE6 1AB.
 : The postcode is SE6 1AB.
 :::
 
-:::{culture-note}
-In the UK, 999 is for emergencies. For urgent help that is not an emergency, people often call the NHS on 111. Services and numbers can change, so check the official NHS website. The page on [seeing a doctor](#a1-how-to-see-a-doctor) has more.
-:::
-
 :::{audio-examples}
 :track: a1/how-to/get-help-in-an-emergency-999
 :mode: examples

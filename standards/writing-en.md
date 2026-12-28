@@ -26,6 +26,8 @@ never assumes the reader speaks German or anything else.
 
 **EN-W5. Grammar file names are in English**, as the language taught.
 
+**EN-W6. Contractions.** Examples, tracks and table phrases use the contracted form people say (*I'm*, *isn't*, *don't*) unless the full form is the point of the line (a grammar page showing *I am*, emphasis, a short answer such as *Yes, I am.*, a formal letter or a sign).
+
 ## Notes
 
 - Model articles. Grammar: `a1/grammar/verbs/the-verb-be.md`. How to: `a1/how-to/meet-people/introducing-yourself.md`.

@@ -23,7 +23,7 @@ The pages are not a sequence. Each one stands on its own, so any page can be rea
 :link: a1/index
 :link-type: doc
 
-The first weeks in London: greetings, personal details, shops, buses and the basic sentence.
+The first weeks of everyday English: greetings, personal details, shops, buses and the basic sentence.
 :::
 ::::
 
@@ -64,7 +64,7 @@ Word packs in series: common verbs, adjectives and prepositions.
 :link: a1/topics/index
 :link-type: doc
 
-Word packs on one field of life and Situations: short scenes in London.
+Word packs on one field of life and Situations: short everyday scenes.
 :::
 ::::
 

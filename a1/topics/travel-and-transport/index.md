@@ -5,7 +5,7 @@ html_theme.sidebar_secondary.remove:
 (a1-topics-travel-and-transport-index)=
 # Travel and transport
 
-Buses, the Tube, trains, finding the way and holidays.
+Buses, trains, finding the way and holidays.
 
 ```{toctree}
 :maxdepth: 1

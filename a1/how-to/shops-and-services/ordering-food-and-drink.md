@@ -187,10 +187,6 @@ Take away, please.
 : Take away, please.
 :::
 
-:::{culture-note}
-In most British pubs, you order and pay at the bar. Many cafés work the same way: you order at the counter, then sit down.
-:::
-
 :::{audio-examples}
 :track: a1/how-to/ordering-food-and-drink-staff
 :mode: examples

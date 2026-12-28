@@ -5,7 +5,7 @@ tags: ["health", "body"]
 myst:
   html_meta:
     description: "How to see a doctor in English: say I've got a headache or My back hurts, answer What's the problem? and Where does it hurt? and say how long."
-    keywords: "see a doctor in english, i've got a headache, my back hurts, i feel ill, i feel sick, what's the problem, gp surgery"
+    keywords: "see a doctor in english, i've got a headache, my back hurts, i feel ill, i feel sick, what's the problem"
     "property=og:title": "See a doctor"
     "property=og:description": "How to see a doctor in English: say I've got a headache or My back hurts, answer What's the problem? and Where does it hurt? and say how long."
     "property=og:type": "article"
@@ -95,8 +95,8 @@ Is it a cold?
 What can I do?
 : What can I do?
 
-Where is the pharmacy?
-: Where is the pharmacy?
+Where's the pharmacy?
+: Where's the pharmacy?
 
 Thank you, doctor.
 : Thank you, doctor.
@@ -116,10 +116,6 @@ The doctor also gives simple advice with the [imperative](#a1-grammar-sentences-
 | {stack}`Have you got a temperature? \| Have you got a temperature?` | Answer *Yes, I have.* or *No, I haven't.* |
 | {stack}`Take this twice a day. \| Take this twice a day.` | *Twice* means two times. |
 | {stack}`Drink lots of water. \| Drink lots of water.` | This is simple advice from the doctor. |
-
-:::{culture-note}
-In Britain, your family doctor is a *GP*. A GP works at a local *surgery*. That place is the GP surgery. The *NHS* is the public health service. You often register with a GP first.
-:::
 
 :::{audio-examples}
 :track: a1/how-to/see-a-doctor-questions

@@ -68,8 +68,8 @@ Mark is my stepdad, but I call him Dad.
 : Mark is my stepdad, but I call him Dad.
 My parents are Mum and Dad.
 : My parents are Mum and Dad.
-A parent is a mum or a dad.
-: A parent is a mum or a dad.
+My parents live in Leeds.
+: My parents live in Leeds.
 I haven't got a brother.
 : I haven't got a brother.
 I haven't got a sister.
@@ -80,10 +80,10 @@ Priya's brothers play football on Sunday.
 : Priya's brothers play football on Sunday.
 Priya's sister is a baby.
 : Priya's sister is a baby.
-A son is a boy in a family.
-: A son is a boy in a family.
-A daughter is a girl in a family.
-: A daughter is a girl in a family.
+My son is eight.
+: My son is eight.
+My daughter is six.
+: My daughter is six.
 I'm my mum's daughter.
 : I'm my mum's daughter.
 Mum has one daughter.
@@ -102,10 +102,10 @@ Wives and husbands come to the party.
 : Wives and husbands come to the party.
 My grandmother lives in Kochi.
 : My grandmother lives in Kochi.
-A grandmother is the mum of your mum or dad.
-: A grandmother is the mum of your mum or dad.
-A grandfather is the dad of your mum or dad.
-: A grandfather is the dad of your mum or dad.
+My grandmother lives in Wales.
+: My grandmother lives in Wales.
+My grandfather likes football.
+: My grandfather likes football.
 My friend's grandparents live in Leeds.
 : My friend's grandparents live in Leeds.
 Her grandfather lives with her family.
@@ -148,8 +148,8 @@ I'm visiting Priya today.
 : I'm visiting Priya today.
 Priya's family lives in Lewisham.
 : Priya's family lives in Lewisham.
-A child is a young boy or girl.
-: A child is a young boy or girl.
+We have one child.
+: We have one child.
 Children play in the park near my house.
 : Children play in the park near my house.
 I'm not a child now.
@@ -158,8 +158,8 @@ My cousin has a baby.
 : My cousin has a baby.
 Babies sleep a lot.
 : Babies sleep a lot.
-A baby is a very young child.
-: A baby is a very young child.
+The baby is very small.
+: The baby is very small.
 Mum sees a lot of children at work.
 : Mum sees a lot of children at work.
 Is your family big?

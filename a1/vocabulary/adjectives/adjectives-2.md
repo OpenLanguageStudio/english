@@ -87,8 +87,8 @@ Look at the big bus!
 A mouse is very small.
 : A mouse is very small.
 
-There is a small garden at school.
-: There is a small garden at school.
+There's a small garden at school.
+: There's a small garden at school.
 
 A baby has small hands.
 : A baby has small hands.

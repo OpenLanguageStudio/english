@@ -169,8 +169,8 @@ Yes, there is. There are clothes in it.
 I work in a lot of flats in London.
 : I work in a lot of flats in London.
 
-A flat is on one floor.
-: A flat is on one floor.
+I live in a flat with two friends.
+: I live in a flat with two friends.
 
 This flat is on the third floor.
 : This flat is on the third floor.

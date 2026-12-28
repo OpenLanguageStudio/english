@@ -46,11 +46,11 @@ Andrei says who he is, then he asks. Emeka says yes and says when he is out. The
 
 andrei:
 Hi, it's Andrei from flat 4. A parcel arrives today, between 10 and 2. I'm at work. Could you take it, please?
-: Hi, it is Andrei from flat 4. A parcel arrives today, between 10 and 2. I am at work. Could you take it, please?
+: Hi, it's Andrei from flat 4. A parcel arrives today, between 10 and 2. I'm at work. Could you take it, please?
 
 emeka:
 Hello Andrei. No problem, I'm at home today. I'm out from 6 to 7 for my walk.
-: Hello Andrei. It is not a problem, I am at home today. I am out from 6 to 7 for my walk.
+: Hello Andrei. It isn't a problem, I'm at home today. I'm out from 6 to 7 for my walk.
 
 andrei:
 Thanks so much! Is 7.30 OK for the parcel?
@@ -58,11 +58,11 @@ Thanks so much! Is 7.30 OK for the parcel?
 
 emeka:
 Yes, 7.30 is fine. The parcel is here. It's very heavy!
-: Yes, 7.30 is fine. The parcel is here. It is very heavy!
+: Yes, 7.30 is fine. The parcel is here. It's very heavy!
 
 andrei:
 It's wood for my workshop. Thank you! See you at 7.30.
-: It is wood for my workshop (a room where I work with wood). Thank you! See you at 7.30.
+: It's wood for my workshop (a room where I work with wood). Thank you! See you at 7.30.
 :::
 
 ## Summary

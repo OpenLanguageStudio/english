@@ -83,24 +83,24 @@ My mum cuts hair in her salon.
 : My mum cuts hair in her salon.
 Men and women come to Mum's salon.
 : Men and women come to Mum's salon.
-A person is a man, a woman, a boy or a girl.
-: A person is a man, a woman, a boy or a girl.
+One person is at the door.
+: One person is at the door.
 People come to the café all day.
 : People come to the café all day.
 A lot of people are at the market.
 : A lot of people are at the market.
-An adult is a man or a woman.
-: An adult is a man or a woman.
-A teenager is not a child and not an adult.
-: A teenager is not a child and not an adult.
+Two adults and one child, please.
+: Two adults and one child, please.
+My brother is a teenager.
+: My brother is a teenager.
 The teenagers come after school.
 : The teenagers come after school.
 My friend Tom is tall.
 : My friend Tom is tall.
 Tom has a small beard.
 : Tom has a small beard.
-A beard is hair on a man's face.
-: A beard is hair on a man's face.
+My dad has a beard.
+: My dad has a beard.
 My friend Ben has glasses.
 : My friend Ben has glasses.
 His glasses are on his head.

@@ -70,8 +70,8 @@ They take photos of the bridges.
 Many tourists stay in a hotel near the river.
 : Many tourists stay in a hotel near the river.
 
-The hotel is not cheap.
-: The hotel is not cheap.
+The hotel isn't cheap.
+: The hotel isn't cheap.
 
 Do you stay in a hotel?
 : Do you stay in a hotel?
@@ -160,8 +160,8 @@ Nan has a lot of postcards on her wall.
 I have my passport in my bag.
 : I have my passport in my bag.
 
-Where is my passport?
-: Where is my passport?
+Where's my passport?
+: Where's my passport?
 
 My passport is in my suitcase.
 : My passport is in my suitcase.

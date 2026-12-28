@@ -39,7 +39,7 @@ Use *Hello* or *Hi* to say hello. Use *Bye* or *See you later* to say goodbye in
 | {stack}`You all right? \| You all right?` | British and casual. It means hello. Answer *Yes, fine, thanks.* |
 
 :::{culture-note}
-In a British shop, people often say *How are you?* as a hello. They do not want a long answer. *Fine, thanks* is right, even on a bad day. *You all right?* is the same: it is a greeting, so people usually answer *Yes, fine, thanks* or ask it back.
+In English, people often say *How are you?* as a hello, for example in a shop. They do not want a long answer. *Fine, thanks* is right, even on a bad day. *You all right?* is the same: it is a greeting, so people usually answer *Yes, fine, thanks* or ask it back.
 :::
 
 :::{audio-examples}

@@ -4,10 +4,10 @@ skills: ["a1-get-around"]
 tags: ["signs", "transport"]
 myst:
   html_meta:
-    description: "How to understand signs in English: Push, Way out, Keep left, No entry. Catch announcements: Mind the gap and The next station is …"
-    keywords: "signs in english, way out, mind the gap, keep left, no entry, stand on the right, announcements on the tube, the next station is"
+    description: "How to understand signs in English: Push, Way out, Keep left, No entry. Catch announcements: Please take all your belongings and The next station is …"
+    keywords: "signs in english, way out, take all your belongings, keep left, no entry, stand on the right, announcements on trains, the next station is"
     "property=og:title": "Understand signs and announcements"
-    "property=og:description": "How to understand signs in English: Push, Way out, Keep left, No entry. Catch announcements: Mind the gap and The next station is …"
+    "property=og:description": "How to understand signs in English: Push, Way out, Keep left, No entry. Catch announcements: Please take all your belongings and The next station is …"
     "property=og:type": "article"
     author: "Open Language - English"
 ---
@@ -17,7 +17,7 @@ myst:
 
 Signs in English use only one or two words and announcements repeat the same few key words. Once you know them, you can follow most of what you see and hear.
 
-Signs hang on doors, in shops and in stations. Announcements play in stations, on trains and in shops. Many travel announcements come on [buses and the Tube](#a1-how-to-use-buses-and-the-tube). Shop signs often show [opening times](#a1-how-to-ask-about-opening-times).
+Signs hang on doors, in shops and in stations. Announcements play in stations, on trains and in shops. Many travel announcements come on [public transport](#a1-how-to-use-buses-and-the-tube). Shop signs often show [opening times](#a1-how-to-ask-about-opening-times).
 
 ## Signs
 
@@ -33,8 +33,8 @@ Signs are short. Many are one word: *Push*, *Pull*, *Open*, *Closed*. Others use
 | {stack}`Toilets \| Toilets` | Look for it in stations and shops. |
 | {stack}`No smoking \| No smoking` | You cannot smoke in this place. |
 | {stack}`No entry \| No entry` | You cannot use this door or road. |
-| {stack}`Keep left \| Keep left` | Stay on the left side. In Britain, cars drive on the left. |
-| {stack}`Stand on the right \| Stand on the right` | You see it on Tube escalators. People walk on the left. |
+| {stack}`Keep left \| Keep left` | Stay on the left side. Cars drive on the left in Britain and on the right in the USA. |
+| {stack}`Stand on the right \| Stand on the right` | You see it on escalators in stations. People walk on the left. |
 | {stack}`Please do not … \| Please do not …` | It is a polite *no*: *Please do not touch.* |
 
 :::{ol-examples}
@@ -105,11 +105,11 @@ Please do not park here.
 
 ## Station announcements
 
-Announcements say the same few things. Listen for a name, a number or a time. The announcements on the Tube say *Mind the gap.* It means be careful of the space between the train and the platform. Other words are *The next station is …* and *This train is for …*. Listen for the name of a place.
+Announcements say the same few things. Listen for a name, a number or a time. In announcements on trains you often hear *Please take all your belongings with you.* It means don't leave anything on the train. Other words are *The next station is …* and *This train is for …*. Listen for the name of a place.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Mind the gap. \| Mind the gap.` | You hear it on the Tube. A *gap* is an empty space. |
+| {stack}`Please take all your belongings with you. \| Please take all your belongings with you.` | You hear it before a station. *Belongings* are your things. |
 | {stack}`The next station is … \| The next station is …` | Listen for the name of the station. |
 | {stack}`This train is for … \| This train is for …` | Listen for the last stop. |
 | {stack}`Change here for … \| Change here for …` | *Change* means get off one train and get on another. |
@@ -124,8 +124,8 @@ Announcements say the same few things. Listen for a name, a number or a time. Th
 :title-en: Station announcements
 :tags: signs, transport
 
-Mind the gap.
-: Mind the gap.
+Please take all your belongings with you.
+: Please take all your belongings with you.
 
 The next station is Oxford Circus.
 : The next station is Oxford Circus.
@@ -233,7 +233,7 @@ Thank you very much.
 
 - Signs are short: *Push*, *Pull*, *Way out*, *No entry*, *Keep left*.
 - *Please do not …* is a polite *no*.
-- On the Tube, listen for the name of the next station.
+- On a train, listen for the name of the next station.
 - In a shop, *Attention, please.* starts an announcement.
 :::
 

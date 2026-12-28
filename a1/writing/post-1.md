@@ -46,15 +46,15 @@ The post is about now, so it uses the present continuous. Tom and Ben answer in 
 
 jordan:
 I'm on the South Bank with my friends. The sun is out! We're skating by the river. I love Saturdays here!
-: I am on the South Bank with my friends. The sun is out! We are skating by the river. I like Saturdays here very much!
+: I'm on the South Bank with my friends. The sun is out! We're skating by the river. I like Saturdays here very much!
 
 tom:
 Great photo, Jordan! I'm at football now. See you later?
-: Great photo, Jordan! I am at football now. Are we meeting later?
+: Great photo, Jordan! I'm at football now. Are we meeting later?
 
 ben:
 Wow, nice! I'm at home today with my pens and paper. I'm drawing, not skating!
-: Wow, nice! I am at home today with my pens and paper. I am drawing, not skating!
+: Wow, nice! I'm at home today with my pens and paper. I'm drawing, not skating!
 
 jordan:
 Thanks, Tom! Yes, see you at 7 at the café. Thanks, Ben! Next time, come with us!

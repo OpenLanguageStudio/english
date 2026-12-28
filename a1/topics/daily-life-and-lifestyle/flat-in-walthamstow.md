@@ -46,8 +46,8 @@ ben: Is there a garden?
 andrei: No, but there's a park near here.
 : No, but there's a park near here.
 
-ben: Where is your workshop?
-: Where is your workshop?
+ben: Where's your workshop?
+: Where's your workshop?
 andrei: It's in the railway arches, five minutes from here.
 : It's in the railway arches, five minutes from here.
 ben: Can I see it?
@@ -59,7 +59,7 @@ andrei: Yes, of course. Let's go.
 ## What to listen for
 
 - *It's small but nice.* says two things about the flat with *but*.
-- *We say flat here.* tells Ben the word people use in London.
+- *We say flat here.* tells Ben the word people use in Britain.
 - *There's a bedroom, a small kitchen and a bathroom.* lists the rooms.
 - *Is there a garden?* asks about one thing in the home. The answer is *No, but ...*.
 

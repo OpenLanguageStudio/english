@@ -64,11 +64,11 @@ myst:
 I live in a shared flat in Bethnal Green.
 : I live in a shared flat in Bethnal Green.
 
-There is a small supermarket near my flat.
-: There is a small supermarket near my flat.
+There's a small supermarket near my flat.
+: There's a small supermarket near my flat.
 
-It is a shop for food and other things.
-: It is a shop for food and other things.
+It's a shop for food and other things.
+: It's a shop for food and other things.
 
 I go there on Monday evening.
 : I go there on Monday evening.
@@ -76,8 +76,8 @@ I go there on Monday evening.
 I take a basket at the door.
 : I take a basket at the door.
 
-A basket is easy to carry.
-: A basket is easy to carry.
+I put the bread in the basket.
+: I put the bread in the basket.
 
 Then I put my shopping in it.
 : Then I put my shopping in it.
@@ -145,8 +145,8 @@ That bag costs a pound.
 It costs fifty pence.
 : It costs fifty pence.
 
-A penny is a very small coin.
-: A penny is a very small coin.
+It's only one penny.
+: It's only one penny.
 
 One pound is a hundred pence.
 : One pound is a hundred pence.
@@ -220,8 +220,8 @@ There are a lot of shops on my street.
 Is there a market near your home?
 : Is there a market near your home?
 
-Yes, there is a market on Saturday.
-: Yes, there is a market on Saturday.
+Yes, there's a market on Saturday.
+: Yes, there's a market on Saturday.
 
 What does he sell?
 : What does he sell?

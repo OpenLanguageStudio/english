@@ -138,8 +138,8 @@ I sign the form at the bottom.
 : I sign the form at the bottom.
 My signature is at the bottom too.
 : My signature is at the bottom too.
-My signature is not easy to read.
-: My signature is not easy to read.
+My signature isn't easy to read.
+: My signature isn't easy to read.
 My landlord signs the form and I sign it.
 : My landlord signs the form and I sign it.
 Tom's signing the form at his desk.
@@ -166,8 +166,8 @@ Is this your new address?
 : Is this your new address?
 This is my new address.
 : This is my new address.
-A birthday is a happy day.
-: A birthday is a happy day.
+My birthday is in May.
+: My birthday is in May.
 Tom's birthday is in the summer.
 : Tom's birthday is in the summer.
 We write our names on his birthday card.

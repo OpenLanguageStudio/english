@@ -118,8 +118,8 @@ People order soup in the winter.
 People order salads in the summer.
 : People order salads in the summer.
 
-A salad is cold.
-: A salad is cold.
+I have a salad for lunch.
+: I have a salad for lunch.
 
 A salad has tomatoes and cheese.
 : A salad has tomatoes and cheese.
@@ -142,8 +142,8 @@ She's ordering a cake now.
 He orders a biscuit with his tea.
 : He orders a biscuit with his tea.
 
-A biscuit is small and sweet.
-: A biscuit is small and sweet.
+I have a biscuit with my tea.
+: I have a biscuit with my tea.
 
 Cake is good with coffee.
 : Cake is good with coffee.
@@ -151,8 +151,8 @@ Cake is good with coffee.
 Do you want a dessert?
 : Do you want a dessert?
 
-A dessert is sweet.
-: A dessert is sweet.
+We have dessert after dinner.
+: We have dessert after dinner.
 
 Cake is a dessert.
 : Cake is a dessert.
@@ -184,8 +184,8 @@ I like pizza.
 We have pizza on Friday.
 : We have pizza on Friday.
 
-A pizza is hot and round.
-: A pizza is hot and round.
+We order a pizza on Friday.
+: We order a pizza on Friday.
 
 Chips are good with fish.
 : Chips are good with fish.

@@ -56,8 +56,8 @@ I've got a new phone.
 : I've got a new phone.
 My mobile is in my pocket.
 : My mobile is in my pocket.
-A mobile is a phone you carry with you.
-: A mobile is a phone you carry with you.
+My mobile is in my bag.
+: My mobile is in my bag.
 I've got Jordan's phone number in my phone.
 : I've got Jordan's phone number in my phone.
 Phone numbers are in my phone.
@@ -68,18 +68,18 @@ The app is for football.
 : The app is for football.
 People book a pitch on the app.
 : People book a pitch on the app.
-An app is small and it's on your phone.
-: An app is small and it's on your phone.
+I use an app on my phone.
+: I use an app on my phone.
 I make apps for a company called Kickabout.
 : I make apps for a company called Kickabout.
 The website has a page for every pitch.
 : The website has a page for every pitch.
-A website is on the internet.
-: A website is on the internet.
+The website is easy to use.
+: The website is easy to use.
 I work on my laptop at home.
 : I work on my laptop at home.
-A laptop is a small computer.
-: A laptop is a small computer.
+I work on my laptop.
+: I work on my laptop.
 Sam has a computer at the next desk.
 : Sam has a computer at the next desk.
 I use the computer at work every day.
@@ -92,8 +92,8 @@ She checks her phone on the train.
 : She checks her phone on the train.
 I'm checking the website now.
 : I'm checking the website now.
-An email is a message on a computer.
-: An email is a message on a computer.
+I send an email to my teacher.
+: I send an email to my teacher.
 I send an email to Sam.
 : I send an email to Sam.
 Sam sends a message to me.
@@ -106,8 +106,8 @@ Jordan texts me on Saturday.
 : Jordan texts me on Saturday.
 I text Jordan after work.
 : I text Jordan after work.
-A text is a short message on a phone.
-: A text is a short message on a phone.
+I send a text to my friend.
+: I send a text to my friend.
 I'm texting Jordan now.
 : I'm texting Jordan now.
 She's texting a friend.
@@ -116,8 +116,8 @@ Jordan's text is very short.
 : Jordan's text is very short.
 I call my mum on Sunday.
 : I call my mum on Sunday.
-A call is a talk on the phone.
-: A call is a talk on the phone.
+I get a call from my mum.
+: I get a call from my mum.
 My calls with Mum are long.
 : My calls with Mum are long.
 She calls Emily too.
@@ -138,8 +138,8 @@ Is there Wi-Fi here?
 : Is there Wi-Fi here?
 Yes, there is.
 : Yes, there is.
-The Wi-Fi is not good in my room.
-: The Wi-Fi is not good in my room.
+The Wi-Fi isn't good in my room.
+: The Wi-Fi isn't good in my room.
 The password is on a card.
 : The password is on a card.
 My password is long.

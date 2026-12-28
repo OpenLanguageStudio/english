@@ -49,7 +49,7 @@ Subject: News from London
 
 Hi Mihai,
 
-How are you? How is the family?
+How are you? How's the family?
 
 My flat in Walthamstow is small, but it's nice. My workshop is near the station. I work on old windows and doors. Every day I walk to work. There's a big market on Saturdays. London is very loud, but I like it. At the weekend I take photos.
 
@@ -63,7 +63,7 @@ Andrei
 
 : Hi Mihai,
 
-: How are you? How is the family?
+: How are you? How's the family?
 
 : My flat in Walthamstow is small, but it's nice. My workshop is near the station. I work on old windows and doors. Every day I walk to work. There's a big market on Saturdays. London is very loud, but I like it. At the weekend I take photos.
 

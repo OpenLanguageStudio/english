@@ -1,7 +1,7 @@
 ---
 myst:
   html_meta:
-    description: "A1 English topics: word packs on one area of life, and short scenes in London where people use the words."
+    description: "A1 English topics: word packs on one area of life, and short everyday scenes where people use the words."
     keywords: "a1, topics, word packs, situations"
 html_theme.sidebar_secondary.remove:
 ---
@@ -9,7 +9,7 @@ html_theme.sidebar_secondary.remove:
 (a1-topics-index)=
 # Topics
 
-Word packs on one area of life, with the nouns and verbs that go together. Situations are short scenes in London. People use the words there to get something done.
+Word packs on one area of life, with the nouns and verbs that go together. Situations are short everyday scenes. People use the words there to get something done.
 
 ```{toctree}
 :maxdepth: 1
@@ -82,7 +82,7 @@ Phones, messages and the internet.
 :link: travel-and-transport/index
 :link-type: doc
 
-Buses, the Tube, trains, finding the way and holidays.
+Buses, trains, finding the way and holidays.
 :::
 
 :::{grid-item-card} Work and education

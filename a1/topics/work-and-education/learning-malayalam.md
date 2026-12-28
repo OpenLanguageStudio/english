@@ -32,8 +32,8 @@ meera: Dad, when is your class?
 : Dad, when is your class?
 mark: On Tuesday evening. I'm learning Malayalam.
 : On Tuesday evening. I'm learning Malayalam.
-meera: How is it going?
-: How is it going?
+meera: How's it going?
+: How's it going?
 mark: It's difficult for me. I can say a little.
 : It's difficult for me. I can say a little.
 

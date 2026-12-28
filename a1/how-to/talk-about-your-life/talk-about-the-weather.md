@@ -28,7 +28,7 @@ Weather sentences start with *it*. For rain and snow, the [present continuous](#
 | {stack}`It's sunny / cloudy / windy. \| It's sunny / cloudy / windy.` | One word for the sky or the air. |
 | {stack}`It's cold / hot / warm. \| It's cold / hot / warm.` | *Warm* is between *cold* and *hot*. |
 | {stack}`It's raining. \| It's raining.` | The *-ing* form is about now. |
-| {stack}`It's snowing. \| It's snowing.` | Snow is not common in London, so people talk about it a lot. |
+| {stack}`It's snowing. \| It's snowing.` | Snow is special in many places, so people often talk about it. |
 | {stack}`It's a lovely day. \| It's a lovely day.` | *Lovely* is very common. Use it for good weather. |
 | {stack}`It's warm in summer. \| It's warm in summer.` | *In summer* and *in winter* are for the seasons. |
 
@@ -101,10 +101,10 @@ Weather talk often comes just after a [greeting](#a1-how-to-greetings-and-farewe
 | {stack}`What's the weather like? \| What's the weather like?` | The usual question. Answer with *It's …*. |
 | {stack}`Lovely day, isn't it? \| Lovely day, isn't it?` | Small talk. The other person wants a short, friendly answer: *Yes, lovely!* |
 | {stack}`Cold today, isn't it? \| Cold today, isn't it?` | The same idea. Answer *Yes, very cold.* |
-| {stack}`It's always raining! \| It's always raining!` | A joke about London. Answer with a smile. |
+| {stack}`It's always raining! \| It's always raining!` | A joke about bad weather. Answer with a smile. |
 
 :::{culture-note}
-In Britain, weather talk often opens a chat with a stranger, for example at a bus stop or in a queue. People do not ask a real question. They want a friendly sound. An answer such as *Yes, lovely!* is usually enough.
+In English, weather talk often opens a chat with a stranger, for example at a bus stop or in a queue. People do not ask a real question. They want a friendly sound. An answer such as *Yes, lovely!* is usually enough.
 :::
 
 :::{audio-examples}

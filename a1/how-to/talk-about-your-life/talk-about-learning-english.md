@@ -29,7 +29,7 @@ When you talk about learning English, say *I'm learning English* and name your c
 | {stack}`My English class is on … at … \| My English class is on … at …` | A day, then a time: *on Tuesday at seven*. |
 | {stack}`I go to a class on Tuesday evenings. \| I go to a class on Tuesday evenings.` | *Evenings* with *-s* means every week. |
 | {stack}`My English is OK. \| My English is OK.` | A friendly answer. It does not say too much. |
-| {stack}`My English is not very good. \| My English is not very good.` | *Not very good* is polite, not rude. |
+| {stack}`My English isn't very good. \| My English isn't very good.` | *Not very good* is polite, not rude. |
 | {stack}`English is difficult / easy for me. \| English is difficult / easy for me.` | Say what is hard: *Speaking is difficult for me.* |
 | {stack}`I can speak a little English. \| I can speak a little English.` | *A little* shows a small skill. |
 
@@ -101,7 +101,7 @@ My teacher is nice.
 |---|---|
 | {stack}`Are you learning English? \| Are you learning English?` | Answer *Yes, I am.* or *No, I'm not.* |
 | {stack}`When is your class? \| When is your class?` | Answer with *on* and a day: *It's on Tuesday.* |
-| {stack}`Where is your class? \| Where is your class?` | Answer with *at* and a place: *It's at the college.* |
+| {stack}`Where's your class? \| Where's your class?` | Answer with *at* and a place: *It's at the college.* |
 | {stack}`Is it difficult? \| Is it difficult?` | Answer *Yes, it is.* or *No, it isn't.* |
 | {stack}`Your English is very good! \| Your English is very good!` | Kind words. Answer *Thank you.* or *Thanks, it's OK.* |
 
@@ -125,8 +125,8 @@ When is your class?
 It's on Tuesday at seven.
 : It's on Tuesday at seven.
 
-Where is your class?
-: Where is your class?
+Where's your class?
+: Where's your class?
 
 It's at the college.
 : It's at the college.

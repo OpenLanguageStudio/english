@@ -5,7 +5,7 @@ html_theme.sidebar_secondary.remove:
 (a1-how-to-get-around-index)=
 # Get around
 
-The way, buses and the Tube, tickets, signs and announcements.
+The way, public transport, tickets, signs and announcements.
 
 ```{toctree}
 :maxdepth: 1

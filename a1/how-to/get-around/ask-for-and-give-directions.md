@@ -17,7 +17,7 @@ myst:
 
 When you ask for directions in English, a few short questions are enough. To give directions in English, you use the same short phrases.
 
-Start with *Excuse me*. Then ask the question. At the end, [say thank you](#a1-how-to-say-thank-you-and-sorry). For a longer way, [take a bus or the Tube](#a1-how-to-use-buses-and-the-tube).
+Start with *Excuse me*. Then ask the question. At the end, [say thank you](#a1-how-to-say-thank-you-and-sorry). For a longer way, [use public transport](#a1-how-to-use-buses-and-the-tube).
 
 ## Asking the way
 
@@ -29,6 +29,10 @@ Ask *Excuse me, where's the station?* for one place. Ask *Is there a bank near h
 | {stack}`Is there a … near here? \| Is there a … near here?` | *Near here* means not far from you. |
 | {stack}`How do I get to …? \| How do I get to …?` | Say the place after *to*: *How do I get to the park?* |
 | {stack}`Is it far? \| Is it far?` | You can also ask *How far is it?* |
+
+:::{culture-note}
+To stop a stranger and ask the way, people in Britain often say *Sorry* or *Excuse me*. In the USA, *Excuse me* is the usual choice. In both places, most people are happy to help, and a short *Thank you* ends it well.
+:::
 
 :::{audio-examples}
 :track: a1/how-to/ask-for-and-give-directions

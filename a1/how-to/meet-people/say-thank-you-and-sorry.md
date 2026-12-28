@@ -97,7 +97,7 @@ Say sorry in English with words that fit the size of your mistake. The usual rep
 | {stack}`Don't worry. \| Don't worry.` | Warm. Use it to help the other person feel better. |
 
 :::{culture-note}
-Many British people say *sorry* very often, even for small things. They say it when someone else bumps into them. Do not take it as a real apology. It is a polite habit.
+In English, *sorry* is often a polite habit, not a real apology. People say it for small things, even when someone else bumps into them.
 :::
 
 :::{ol-examples}
@@ -181,8 +181,8 @@ Say *Excuse me* before speaking to someone or passing them. Say *Sorry* after a 
 Excuse me.
 : Excuse me.
 
-Excuse me, where is the station?
-: Excuse me, where is the station?
+Excuse me, where's the station?
+: Excuse me, where's the station?
 
 Excuse me, can I get past?
 : Excuse me, can I get past?

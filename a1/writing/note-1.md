@@ -47,7 +47,7 @@ Each note says where the writer is and when they're back. The next note answers 
 anjali:
 Good morning, Meera! I'm at the park. I'm back at 10. Please buy bread and milk.
 Mum x
-: Good morning, Meera! I am at the park. I am back at 10. Please buy bread and milk.
+: Good morning, Meera! I'm at the park. I'm back at 10. Please buy bread and milk.
 : Mum x
 
 meera:
@@ -59,7 +59,7 @@ Meera
 mark:
 Hi Meera, I'm in the shed. Dinner is at 7. Can you make the salad, please?
 Dad
-: Hi Meera, I am in the shed (a small wooden room in the garden). Dinner is at 7. Can you make the salad, please?
+: Hi Meera, I'm in the shed (a small wooden room in the garden). Dinner is at 7. Can you make the salad, please?
 : Dad
 
 anjali:

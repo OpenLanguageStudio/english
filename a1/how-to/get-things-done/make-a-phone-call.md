@@ -31,10 +31,6 @@ Then ask for the person with *Can I speak to …, please?* The question uses the
 | {stack}`Just a moment, please. \| Just a moment, please.` | You hear it before someone comes to the phone. |
 | {stack}`Sorry, wrong number. \| Sorry, wrong number.` | Say it when you called the wrong person. |
 
-:::{culture-note}
-Many people in Britain send a text before they call. A call at work often starts with the name of the company. Phone habits change, so a short text first is a safe choice.
-:::
-
 :::{audio-examples}
 :track: a1/how-to/make-a-phone-call
 :mode: examples

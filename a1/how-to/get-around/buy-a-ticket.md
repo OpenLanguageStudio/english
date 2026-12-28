@@ -17,7 +17,7 @@ myst:
 
 When you buy a train ticket in English, a few short phrases are enough. The staff ask you short questions too.
 
-London buses and the Tube are different. You tap a card there: [use buses and the Tube](#a1-how-to-use-buses-and-the-tube).
+On many buses and city trains you tap a card instead: [use public transport](#a1-how-to-use-buses-and-the-tube).
 
 ## Asking for a ticket
 

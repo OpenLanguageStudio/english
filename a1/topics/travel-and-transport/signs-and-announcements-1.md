@@ -128,8 +128,8 @@ The entrance is on a busy street.
 The exit is on the other side.
 : The exit is on the other side.
 
-Where is the way out?
-: Where is the way out?
+Where's the way out?
+: Where's the way out?
 
 The way out is here.
 : The way out is here.
@@ -212,8 +212,8 @@ Listen to the announcement.
 I hear the announcement, but I don't understand it.
 : I hear the announcement, but I don't understand it.
 
-The announcement is not clear.
-: The announcement is not clear.
+The announcement isn't clear.
+: The announcement isn't clear.
 
 A lot of passengers are standing on the platform.
 : A lot of passengers are standing on the platform.

@@ -3,7 +3,7 @@ skills: [a1-everyday-words]
 tags: [days, time]
 myst:
   html_meta:
-    description: "Twenty-four words for time in English: the days, the months, and day, week, month, year and weekend. With a track by a sixteen-year-old in London."
+    description: "Twenty-four words for time in English: the days, the months, and day, week, month, year and weekend. With a track by a sixteen-year-old."
     keywords: "english, a1, vocabulary, days, months, days of the week in english, months in english, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday, January, February, March, April, May, June, July, August, September, October, November, December, week, weekend, year"
     "property=og:type": "article"
     author: "Open Language - English"

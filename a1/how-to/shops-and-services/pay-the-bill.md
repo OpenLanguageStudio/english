@@ -104,10 +104,6 @@ Here *service* means a tip on the bill. Ask *Is service included?* before paying
 | {stack}`Keep the change. \| Keep the change.` | Say it when you give more money than the price. |
 | {stack}`That's for you. \| That's for you.` | A kind way to give a tip. |
 
-:::{culture-note}
-In restaurants, a tip of about 10 to 12.5 percent is often usual. Check the bill first: service is sometimes already on it. In pubs and at counters, people usually do not tip.
-:::
-
 :::{audio-examples}
 :track: a1/how-to/pay-the-bill-tips
 :mode: examples
