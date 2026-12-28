@@ -15,7 +15,7 @@ myst:
 (a1-how-to-say-where-you-were-born)=
 # Say where you were born
 
-Say where you were born with *I was born in …* Ask *Where were you born?* to ask a new friend.
+Say where you were born with *I was born in …* Ask a new friend *Where were you born?*
 
 ## Birthplace and arrival
 
@@ -27,11 +27,11 @@ Two more fixed phrases help: *I grew up in …* means a childhood there. *I came
 
 | Phrase | Notes |
 |---|---|
-| {stack}`I was born in Kraków. \| I was born in Kraków.` | a place; *in* + town or country |
-| {stack}`I was born in 1972. \| I was born in 1972.` | a year; say *nineteen seventy-two* |
-| {stack}`I was born in Poland, in Kraków. \| I was born in Poland, in Kraków.` | country first, then town |
-| {stack}`I grew up in Kraków. \| I grew up in Kraków.` | fixed phrase |
-| {stack}`I came to London in 1993. \| I came to London in 1993.` | fixed phrase; say *nineteen ninety-three* |
+| {stack}`I was born in Kraków. \| I was born in Kraków.` | Use *in* and a town or country. |
+| {stack}`I was born in 1972. \| I was born in 1972.` | Say a year: *nineteen seventy-two*. |
+| {stack}`I was born in Poland, in Kraków. \| I was born in Poland, in Kraków.` | Say the country first, then the town. |
+| {stack}`I grew up in Kraków. \| I grew up in Kraków.` | A fixed phrase. |
+| {stack}`I came to London in 1993. \| I came to London in 1993.` | A fixed phrase. Say *nineteen ninety-three*. |
 
 :::{ol-examples}
 :presenters: anna
@@ -95,10 +95,10 @@ Other phrases are *Where did you grow up?* and *When did you come to London?* Un
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Where were you born? \| Where were you born?` | a place |
-| {stack}`When were you born? \| When were you born?` | a year |
-| {stack}`Where did you grow up? \| Where did you grow up?` | you understand it; answer *I grew up in …* |
-| {stack}`When did you come to London? \| When did you come to London?` | you understand it; answer *In twenty fourteen.* |
+| {stack}`Where were you born? \| Where were you born?` | Ask for a place. |
+| {stack}`When were you born? \| When were you born?` | Ask for a year. |
+| {stack}`Where did you grow up? \| Where did you grow up?` | You only need to understand it. Answer *I grew up in …* |
+| {stack}`When did you come to London? \| When did you come to London?` | You only need to understand it. Answer *In twenty fourteen.* |
 
 :::{audio-examples}
 :track: a1/how-to/say-where-you-were-born-asking

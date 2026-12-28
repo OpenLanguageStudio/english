@@ -15,7 +15,7 @@ myst:
 (a1-how-to-see-a-doctor)=
 # See a doctor
 
-At the doctor's, the patient says what is wrong and the doctor asks questions. A few short phrases help to see a doctor in English.
+At the doctor's, you say what is wrong and the doctor asks you questions. A few short phrases help you see a doctor in English.
 
 First [make an appointment](#a1-how-to-make-an-appointment). At the desk, [give personal details](#a1-how-to-give-your-personal-details), like a name and date of birth.
 
@@ -27,14 +27,14 @@ To say how long, learn one fixed phrase: *I've had it for …* or *I've had it s
 
 | Phrase | Notes |
 |---|---|
-| {stack}`I've got a headache. \| I've got a headache.` | *headache*: pain in the head |
-| {stack}`I've got a cold. \| I've got a cold.` | a *cold* is a small illness with a runny nose; also *I've got a cough.* |
-| {stack}`I've got a temperature. \| I've got a temperature.` | *temperature*: your body is hotter than normal; also *a fever* |
-| {stack}`My … hurts. \| My … hurts.` | use it with any part of the body: *back*, *head*, *throat* |
-| {stack}`I feel ill. \| I feel ill.` | *ill* is the usual British word |
-| {stack}`I feel sick. \| I feel sick.` | *sick* often means your stomach is bad |
-| {stack}`I've had it for two days. \| I've had it for two days.` | say it as one phrase |
-| {stack}`I've had it since Monday. \| I've had it since Monday.` | do not say *I've got it since Monday* |
+| {stack}`I've got a headache. \| I've got a headache.` | *Headache* means pain in the head. |
+| {stack}`I've got a cold. \| I've got a cold.` | A *cold* is a small illness with a runny nose. You can also say *I've got a cough.* |
+| {stack}`I've got a temperature. \| I've got a temperature.` | *Temperature* means your body is hotter than normal. You can also say *a fever*. |
+| {stack}`My … hurts. \| My … hurts.` | Use it with any part of the body: *back*, *head*, *throat*. |
+| {stack}`I feel ill. \| I feel ill.` | *Ill* is the usual British word. |
+| {stack}`I feel sick. \| I feel sick.` | *Sick* often means your stomach is bad. |
+| {stack}`I've had it for two days. \| I've had it for two days.` | Say it as one phrase. |
+| {stack}`I've had it since Monday. \| I've had it since Monday.` | Do not say *I've got it since Monday*. |
 
 :::{ol-examples}
 :presenters: anna
@@ -104,18 +104,18 @@ Thank you, doctor.
 
 ## Doctor's questions
 
-The doctor asks short questions. *How long have you had it?* is a hard question. Do not say it. Answer with the fixed phrase from above.
+The doctor asks short questions. *How long have you had it?* is a hard question to say. You only need to understand it. Answer with the fixed phrase from above.
 
 The doctor also gives simple advice with the [imperative](#a1-grammar-sentences-imperative).
 
 | Phrase | Notes |
 |---|---|
-| {stack}`What's the problem? \| What's the problem?` | also *How can I help?* |
-| {stack}`Where does it hurt? \| Where does it hurt?` | point and say *My back hurts.* |
-| {stack}`How long have you had it? \| How long have you had it?` | answer *I've had it for two days.* |
-| {stack}`Have you got a temperature? \| Have you got a temperature?` | answer *Yes, I have.* or *No, I haven't.* |
-| {stack}`Take this twice a day. \| Take this twice a day.` | *twice*: two times |
-| {stack}`Drink lots of water. \| Drink lots of water.` | simple advice |
+| {stack}`What's the problem? \| What's the problem?` | You may also hear *How can I help?* |
+| {stack}`Where does it hurt? \| Where does it hurt?` | Point and say *My back hurts.* |
+| {stack}`How long have you had it? \| How long have you had it?` | Answer *I've had it for two days.* |
+| {stack}`Have you got a temperature? \| Have you got a temperature?` | Answer *Yes, I have.* or *No, I haven't.* |
+| {stack}`Take this twice a day. \| Take this twice a day.` | *Twice* means two times. |
+| {stack}`Drink lots of water. \| Drink lots of water.` | This is simple advice from the doctor. |
 
 :::{culture-note}
 In Britain, your family doctor is a *GP*. A GP works at a local *surgery*. That place is the GP surgery. The *NHS* is the public health service. You often register with a GP first.

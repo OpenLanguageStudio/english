@@ -15,7 +15,7 @@ myst:
 (a1-how-to-talk-about-family)=
 # Talk about family
 
-Talk about family in English with a few short sentences. Say who is in the family, then say what each person is like.
+When you talk about family in English, a few short sentences are enough. Say who is in your family, then say what each person is like.
 
 Use *have got* for the people in a family. Use *be* for age, job and looks. [Introduce someone else](#a1-how-to-introduce-someone-else) with the same sentences.
 
@@ -25,12 +25,12 @@ Use *have got* for the people in a family. Use *be* for age, job and looks. [Int
 
 | Phrase | Notes |
 |---|---|
-| {stack}`I've got two brothers. \| I've got two brothers.` | a number and a group of people |
-| {stack}`I've got a daughter. \| I've got a daughter.` | *a* for one person |
-| {stack}`I haven't got any children. \| I haven't got any children.` | *any* in a negative sentence |
-| {stack}`I'm an only child. \| I'm an only child.` | you are the only child in the family |
-| {stack}`My parents live in … \| My parents live in …` | *parents*: mother and father |
-| {stack}`My husband is … \| My husband is …` | also *My wife is …* |
+| {stack}`I've got two brothers. \| I've got two brothers.` | Use a number and a group of people. |
+| {stack}`I've got a daughter. \| I've got a daughter.` | Use *a* for one person. |
+| {stack}`I haven't got any children. \| I haven't got any children.` | Use *any* in a negative sentence. |
+| {stack}`I'm an only child. \| I'm an only child.` | It means you are the only child in the family. |
+| {stack}`My parents live in … \| My parents live in …` | *Parents* means mother and father. |
+| {stack}`My husband is … \| My husband is …` | You can also say *My wife is …* |
 
 :::{audio-examples}
 :track: a1/how-to/talk-about-family
@@ -89,11 +89,11 @@ Describe a person in English with *be* and *have got*. Say age with *be*: *She's
 
 | Phrase | Notes |
 |---|---|
-| {stack}`He's tall. \| He's tall.` | *be* and an adjective |
-| {stack}`She's got long hair. \| She's got long hair.` | *have got* for hair and eyes |
-| {stack}`She's sixteen. \| She's sixteen.` | age with *be*; *years old* is not needed |
-| {stack}`He's a teacher. \| He's a teacher.` | a job takes *a* or *an* |
-| {stack}`My sister's name is … \| My sister's name is …` | *'s* shows who has the name |
+| {stack}`He's tall. \| He's tall.` | Use *be* and an adjective. |
+| {stack}`She's got long hair. \| She's got long hair.` | Use *have got* for hair and eyes. |
+| {stack}`She's sixteen. \| She's sixteen.` | Use *be* for age. You do not need *years old*. |
+| {stack}`He's a teacher. \| He's a teacher.` | A job takes *a* or *an*. |
+| {stack}`My sister's name is … \| My sister's name is …` | The *'s* shows who has the name. |
 
 :::{ol-examples}
 :presenters: anjali
@@ -164,11 +164,11 @@ Use *any* in questions: *Have you got any children?* Ask *How old is she?* for a
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Have you got any brothers or sisters? \| Have you got any brothers or sisters?` | the answer can be *No, I haven't.* |
-| {stack}`Have you got any children? \| Have you got any children?` | a friendly question; answer *Yes, I have.* or *No, I haven't.* |
-| {stack}`What's his name? \| What's his name?` | *her* for a woman |
-| {stack}`How old is she? \| How old is she?` | ask for a person's age with *be* |
-| {stack}`Where do they live? \| Where do they live?` | *they*: two or more people |
+| {stack}`Have you got any brothers or sisters? \| Have you got any brothers or sisters?` | A possible answer is *No, I haven't.* |
+| {stack}`Have you got any children? \| Have you got any children?` | A friendly question. Answer *Yes, I have.* or *No, I haven't.* |
+| {stack}`What's his name? \| What's his name?` | Say *her* for a woman. |
+| {stack}`How old is she? \| How old is she?` | Ask for a person's age with *be*. |
+| {stack}`Where do they live? \| Where do they live?` | *They* means two or more people. |
 
 :::{audio-examples}
 :track: a1/how-to/talk-about-family-asking

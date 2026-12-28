@@ -15,9 +15,9 @@ myst:
 (a1-how-to-give-your-personal-details)=
 # Give your personal details
 
-People give personal details in English at a GP surgery, a college or a new job. Staff ask short questions and short answers are enough.
+You give personal details in English at a GP surgery, at a college or in a new job. Staff ask short questions and short answers are enough.
 
-People often fill in a form with the same details. [Introduce yourself](#a1-how-to-introducing-yourself) covers name and home in a first chat.
+You often fill in a form with the same details. [Introduce yourself](#a1-how-to-introducing-yourself) covers name and home in a first chat.
 
 ## Desk questions
 

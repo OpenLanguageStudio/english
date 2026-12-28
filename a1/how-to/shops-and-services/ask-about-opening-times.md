@@ -15,7 +15,7 @@ myst:
 (a1-how-to-ask-about-opening-times)=
 # Ask about opening times
 
-Shops, surgeries and offices open and close at set times. Ask about opening times in English with two short questions.
+Shops, surgeries and offices open and close at set times. You can ask about opening times in English with two short questions.
 
 ## Asking about opening times
 
@@ -23,11 +23,11 @@ Use *What time …?* for a time. Use *Are you open …?* for a day. Ask *Are you
 
 | Phrase | Notes |
 |---|---|
-| {stack}`What time do you open? \| What time do you open?` | the question for the opening time |
-| {stack}`What time do you close? \| What time do you close?` | the question for the closing time |
-| {stack}`Are you open on Sunday? \| Are you open on Sunday?` | use any day of the week |
-| {stack}`When are you open? \| When are you open?` | a general question |
-| {stack}`Is the surgery open today? \| Is the surgery open today?` | use *the shop*, *the bank* or *the pharmacy* in the same way |
+| {stack}`What time do you open? \| What time do you open?` | Ask it for the opening time. |
+| {stack}`What time do you close? \| What time do you close?` | Ask it for the closing time. |
+| {stack}`Are you open on Sunday? \| Are you open on Sunday?` | Use any day of the week. |
+| {stack}`When are you open? \| When are you open?` | A general question. |
+| {stack}`Is the surgery open today? \| Is the surgery open today?` | Use *the shop*, *the bank* or *the pharmacy* in the same way. |
 
 :::{audio-examples}
 :track: a1/how-to/ask-about-opening-times
@@ -82,11 +82,11 @@ Opening hours on a door use short forms. They are one of many [signs](#a1-how-to
 
 | Phrase | Notes |
 |---|---|
-| {stack}`We open at nine. \| We open at nine.` | *at* with a time |
-| {stack}`We close at half past five. \| We close at half past five.` | *half past five*: 5.30 |
-| {stack}`We're closed on Sunday. \| We're closed on Sunday.` | *on* with a day |
-| {stack}`Monday to Friday, nine to five. \| Monday to Friday, nine to five.` | often said for the working week |
-| {stack}`Mon–Fri 9am–5.30pm \| Mon–Fri 9am–5.30pm` | on a door; the dash means *to* |
+| {stack}`We open at nine. \| We open at nine.` | Use *at* with a time. |
+| {stack}`We close at half past five. \| We close at half past five.` | *Half past five* is 5.30. |
+| {stack}`We're closed on Sunday. \| We're closed on Sunday.` | Use *on* with a day. |
+| {stack}`Monday to Friday, nine to five. \| Monday to Friday, nine to five.` | You often hear it for the working week. |
+| {stack}`Mon–Fri 9am–5.30pm \| Mon–Fri 9am–5.30pm` | You see it on a door. The dash means *to*. |
 
 :::{ol-examples}
 :presenters: emeka

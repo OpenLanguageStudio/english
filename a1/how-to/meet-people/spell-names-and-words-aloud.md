@@ -15,9 +15,9 @@ myst:
 (a1-how-to-spell-names-and-words-aloud)=
 # Spell names and words aloud
 
-People often hear *How do you spell that?* on the phone or at a desk. The answer is the letters, one by one, slowly.
+On the phone or at a desk, people often ask you *How do you spell that?* Your answer is the letters, one by one, slowly.
 
-A letter that is hard to catch can be asked again. More in [Say you don't understand](#a1-how-to-say-you-dont-understand).
+Ask again when a letter is hard to catch. More in [Say you don't understand](#a1-how-to-say-you-dont-understand).
 
 ## Letter names
 
@@ -34,7 +34,7 @@ Each letter has a name. Some names are easy to mix up. The table shows the hard 
 | {stack}`H \| H` | It starts with *ai*, not with *h*. |
 | {stack}`W \| W` | Two *u* letters. |
 | {stack}`Y \| Y` | Sounds like the question word *why*. |
-| {stack}`Z \| Z` | |
+| {stack}`Z \| Z` | British English says *zed*. |
 | {stack}`Q \| Q` | Sounds like the word for a line of people. |
 
 Four sets are easy to mix up: *A*, *E* and *I*, then *G* and *J*, then *B*, *P* and *V*, then *M* and *N*. Ask *Is that M or N?* to check.
@@ -177,7 +177,7 @@ Thank you.
 
 ## Email addresses
 
-To say an email address, use a few short words for its symbols.
+Say an email address with a few short words for its symbols.
 
 | Phrase | Notes |
 |---|---|

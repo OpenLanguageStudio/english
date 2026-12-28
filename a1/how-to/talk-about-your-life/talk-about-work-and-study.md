@@ -15,7 +15,7 @@ myst:
 (a1-how-to-talk-about-work-and-study)=
 # Talk about work and study
 
-A few short sentences talk about work and study in English. Name a job, say where to work, and ask the same questions back.
+You can talk about work and study in English with a few short sentences. Name your job, say where you work and ask the same questions back.
 
 Use *be* for a job and a student. Use *work* and *study* for each day. Say a job when [introducing yourself](#a1-how-to-introducing-yourself).
 
@@ -25,14 +25,14 @@ A job takes *a* or *an*, as in [articles](#a1-grammar-articles). Use *an* before
 
 | Phrase | Notes |
 |---|---|
-| {stack}`I'm a pharmacist. \| I'm a pharmacist.` | a job takes *a* |
-| {stack}`I'm an engineer. \| I'm an engineer.` | *an* before a vowel sound |
-| {stack}`I work in a shop. \| I work in a shop.` | *in* for a kind of place: *a hospital*, *an office* |
-| {stack}`I work at … \| I work at …` | *at* for a named place |
-| {stack}`I work for … \| I work for …` | *for* a company or a boss |
-| {stack}`I work in the evening. \| I work in the evening.` | also *at the weekend* |
-| {stack}`I don't work at the moment. \| I don't work at the moment.` | *at the moment*: now |
-| {stack}`I'm looking for a job. \| I'm looking for a job.` | a fixed phrase |
+| {stack}`I'm a pharmacist. \| I'm a pharmacist.` | A job takes *a*. |
+| {stack}`I'm an engineer. \| I'm an engineer.` | Use *an* before a vowel sound. |
+| {stack}`I work in a shop. \| I work in a shop.` | Use *in* for a kind of place: *a hospital*, *an office*. |
+| {stack}`I work at … \| I work at …` | Use *at* for a named place. |
+| {stack}`I work for … \| I work for …` | Use *for* with a company or a boss. |
+| {stack}`I work in the evening. \| I work in the evening.` | You can also say *at the weekend*. |
+| {stack}`I don't work at the moment. \| I don't work at the moment.` | *At the moment* means now. |
+| {stack}`I'm looking for a job. \| I'm looking for a job.` | A fixed phrase. |
 
 :::{ol-examples}
 :presenters: emeka
@@ -103,11 +103,11 @@ A student *studies* biology or art. Use *at* with *college* and *university*. Do
 
 | Phrase | Notes |
 |---|---|
-| {stack}`I'm a student. \| I'm a student.` | for any school or college |
-| {stack}`I study biology at college. \| I study biology at college.` | *study* and a topic: *biology*, *art* |
-| {stack}`I'm at college. \| I'm at college.` | no *a* or *the* |
-| {stack}`I'm at university. \| I'm at university.` | you study there |
-| {stack}`I go to college on … \| I go to college on …` | *on* and a day: *on Monday* |
+| {stack}`I'm a student. \| I'm a student.` | Use it for any school or college. |
+| {stack}`I study biology at college. \| I study biology at college.` | Use *study* and a topic: *biology*, *art*. |
+| {stack}`I'm at college. \| I'm at college.` | Use no *a* or *the*. |
+| {stack}`I'm at university. \| I'm at university.` | You study there. |
+| {stack}`I go to college on … \| I go to college on …` | Use *on* and a day: *on Monday*. |
 
 :::{audio-examples}
 :track: a1/how-to/talk-about-work-and-study-studying
@@ -160,11 +160,11 @@ I'm a student, not a teacher.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`What do you do? \| What do you do?` | a common question when people meet |
-| {stack}`What's your job? \| What's your job?` | the same question, a little more direct |
-| {stack}`Where do you work? \| Where do you work?` | answer with *in*, *at* or *for* |
-| {stack}`Do you like your job? \| Do you like your job?` | answer *Yes, I do.* or *No, I don't.* |
-| {stack}`What do you study? \| What do you study?` | answer *I study …* |
+| {stack}`What do you do? \| What do you do?` | A common question when people meet. |
+| {stack}`What's your job? \| What's your job?` | The same question, a little more direct. |
+| {stack}`Where do you work? \| Where do you work?` | Answer with *in*, *at* or *for*. |
+| {stack}`Do you like your job? \| Do you like your job?` | Answer *Yes, I do.* or *No, I don't.* |
+| {stack}`What do you study? \| What do you study?` | Answer *I study …* |
 
 :::{audio-examples}
 :track: a1/how-to/talk-about-work-and-study-asking

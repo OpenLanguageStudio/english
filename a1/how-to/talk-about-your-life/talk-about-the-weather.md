@@ -15,7 +15,7 @@ myst:
 (a1-how-to-talk-about-the-weather)=
 # Talk about the weather
 
-To talk about the weather in English, start with *It's* and one word. People often talk about the weather with a stranger.
+When you talk about the weather in English, start with *It's* and one word. People often talk about the weather with a stranger, so you can start there too.
 
 ## Describing the weather
 
@@ -99,7 +99,7 @@ Weather talk often comes just after a [greeting](#a1-how-to-greetings-and-farewe
 | Phrase | Notes |
 |---|---|
 | {stack}`What's the weather like? \| What's the weather like?` | The usual question. Answer with *It's …*. |
-| {stack}`Lovely day, isn't it? \| Lovely day, isn't it?` | Small talk. The speaker wants a short, friendly answer: *Yes, lovely!* |
+| {stack}`Lovely day, isn't it? \| Lovely day, isn't it?` | Small talk. The other person wants a short, friendly answer: *Yes, lovely!* |
 | {stack}`Cold today, isn't it? \| Cold today, isn't it?` | The same idea. Answer *Yes, very cold.* |
 | {stack}`It's always raining! \| It's always raining!` | A joke about London. Answer with a smile. |
 

@@ -26,12 +26,12 @@ Say *Sorry?* with a rising voice. It means "please say that again". *Pardon?* is
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Sorry? \| Sorry?` | voice goes up; the most common way |
-| {stack}`Pardon? \| Pardon?` | a little formal; voice goes up |
-| {stack}`I don't understand. \| I don't understand.` | clear and polite on its own |
-| {stack}`Can you say that again, please? \| Can you say that again, please?` | polite and clear |
-| {stack}`Can you repeat that, please? \| Can you repeat that, please?` | the same meaning, a little more formal |
-| {stack}`Can you speak slowly, please? \| Can you speak slowly, please?` | useful on the phone, or when people talk fast |
+| {stack}`Sorry? \| Sorry?` | Let your voice go up. It is the most common way. |
+| {stack}`Pardon? \| Pardon?` | A little formal. Let your voice go up. |
+| {stack}`I don't understand. \| I don't understand.` | Clear and polite on its own. |
+| {stack}`Can you say that again, please? \| Can you say that again, please?` | Polite and clear. |
+| {stack}`Can you repeat that, please? \| Can you repeat that, please?` | The same meaning, a little more formal. |
+| {stack}`Can you speak slowly, please? \| Can you speak slowly, please?` | Useful on the phone or when people talk fast. |
 
 :::{audio-examples}
 :track: a1/how-to/say-you-dont-understand
@@ -93,10 +93,10 @@ Ask *What does … mean?* for an unknown word. Ask *How do you say … in Englis
 
 | Phrase | Notes |
 |---|---|
-| {stack}`What does … mean? \| What does … mean?` | for a word you hear or read |
-| {stack}`How do you say … in English? \| How do you say … in English?` | for a word you need |
-| {stack}`How do you spell that? \| How do you spell that?` | after a new word or name |
-| {stack}`What's this in English? \| What's this in English?` | you point at something |
+| {stack}`What does … mean? \| What does … mean?` | Ask it about a word you hear or read. |
+| {stack}`How do you say … in English? \| How do you say … in English?` | Ask it when you need a word. |
+| {stack}`How do you spell that? \| How do you spell that?` | Ask it after a new word or name. |
+| {stack}`What's this in English? \| What's this in English?` | Point at something and ask. |
 
 :::{audio-examples}
 :track: a1/how-to/say-you-dont-understand-words
@@ -148,15 +148,15 @@ Thank you. Now I know the word.
 
 ## Checking and correcting
 
-Say back the words heard. Start with *So, …?* or ask *Is that right?* Repeat the key word with a rising voice, such as *Ten o'clock?* To correct someone, say *No, I said …*
+Say back the words you heard. Start with *So, …?* or ask *Is that right?* Repeat the key word with a rising voice, such as *Ten o'clock?* To correct someone, say *No, I said …*
 
 | Phrase | Notes |
 |---|---|
-| {stack}`So, … ? \| So, … ?` | say back what you heard |
-| {stack}`Is that right? \| Is that right?` | ask after you check |
-| {stack}`Ten o'clock? \| Ten o'clock?` | one key word, voice goes up |
-| {stack}`Yes, that's right. \| Yes, that's right.` | the answer when it is right |
-| {stack}`No, I said … \| No, I said …` | gently correct the other person |
+| {stack}`So, … ? \| So, … ?` | Say back what you heard. |
+| {stack}`Is that right? \| Is that right?` | Ask it after you check. |
+| {stack}`Ten o'clock? \| Ten o'clock?` | Say one key word with your voice going up. |
+| {stack}`Yes, that's right. \| Yes, that's right.` | Your answer when it is right. |
+| {stack}`No, I said … \| No, I said …` | Gently correct the other person. |
 
 :::{ol-examples}
 :presenters: emeka

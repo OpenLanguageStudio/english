@@ -15,7 +15,7 @@ myst:
 (a1-how-to-describe-your-home)=
 # Describe your home
 
-A few short sentences describe your home in English. Say what kind of home it is, then name the rooms.
+You can describe your home in English with a few short sentences. Say what kind of home it is, then name the rooms.
 
 *Flat* and *house* are the two main words. Many people say *I live in a flat.* Give an address with [personal details](#a1-how-to-give-your-personal-details).
 
@@ -25,12 +25,12 @@ Say *I live in a flat.* Say *I live in a house* for one building with one home. 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`I live in a flat. \| I live in a flat.` | |
-| {stack}`I live in a house. \| I live in a house.` | one building for one home |
-| {stack}`I live in a shared house. \| I live in a shared house.` | each person has a room |
-| {stack}`It's on the ground floor. \| It's on the ground floor.` | |
-| {stack}`It's on the first floor. \| It's on the first floor.` | |
-| {stack}`It's small but nice. \| It's small but nice.` | *but* joins two ideas |
+| {stack}`I live in a flat. \| I live in a flat.` | Use it for a home in a bigger building. |
+| {stack}`I live in a house. \| I live in a house.` | It is one building for one home. |
+| {stack}`I live in a shared house. \| I live in a shared house.` | Each person has a room. |
+| {stack}`It's on the ground floor. \| It's on the ground floor.` | The ground floor is at street level. |
+| {stack}`It's on the first floor. \| It's on the first floor.` | The first floor is one floor above street level. |
+| {stack}`It's small but nice. \| It's small but nice.` | *But* joins two ideas. |
 
 :::{ol-examples}
 :presenters: tom
@@ -92,11 +92,11 @@ My mum lives in a house in Lewisham.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`There's a kitchen. \| There's a kitchen.` | *there is* for one thing |
-| {stack}`There are two bedrooms. \| There are two bedrooms.` | *there are* for more than one |
-| {stack}`There isn't a garden. \| There isn't a garden.` | the negative of *there is* |
-| {stack}`It's got a big window. \| It's got a big window.` | an adjective comes before the noun |
-| {stack}`The bathroom is next to the kitchen. \| The bathroom is next to the kitchen.` | *next to* says where |
+| {stack}`There's a kitchen. \| There's a kitchen.` | Use *there is* for one thing. |
+| {stack}`There are two bedrooms. \| There are two bedrooms.` | Use *there are* for more than one. |
+| {stack}`There isn't a garden. \| There isn't a garden.` | This is the negative of *there is*. |
+| {stack}`It's got a big window. \| It's got a big window.` | An adjective comes before the noun. |
+| {stack}`The bathroom is next to the kitchen. \| The bathroom is next to the kitchen.` | *Next to* says where. |
 
 :::{audio-examples}
 :track: a1/how-to/describe-your-home-rooms
@@ -158,11 +158,11 @@ Ask about a home with *Do you live in …?* or *Is there …?* Answer *Is there 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Do you live in a flat or a house? \| Do you live in a flat or a house?` | *or* gives two choices |
-| {stack}`How many bedrooms are there? \| How many bedrooms are there?` | answer *There are two.* |
-| {stack}`Is there a garden? \| Is there a garden?` | *Yes, there is.* or *No, there isn't.* |
-| {stack}`Have you got a garden? \| Have you got a garden?` | the same question, about the person |
-| {stack}`Where do you live? \| Where do you live?` | answer with a town or an area |
+| {stack}`Do you live in a flat or a house? \| Do you live in a flat or a house?` | *Or* gives two choices. |
+| {stack}`How many bedrooms are there? \| How many bedrooms are there?` | Answer *There are two.* |
+| {stack}`Is there a garden? \| Is there a garden?` | Answer *Yes, there is.* or *No, there isn't.* |
+| {stack}`Have you got a garden? \| Have you got a garden?` | The same question, about the person. |
+| {stack}`Where do you live? \| Where do you live?` | Answer with a town or an area. |
 
 :::{audio-examples}
 :track: a1/how-to/describe-your-home-asking

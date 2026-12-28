@@ -15,7 +15,7 @@ myst:
 (a1-how-to-talk-about-learning-english)=
 # Talk about learning English
 
-To talk about learning English, say *I'm learning English* and name the class. Then say how it is going.
+When you talk about learning English, say *I'm learning English* and name your class. Then say how it is going.
 
 ## Learning & classes
 

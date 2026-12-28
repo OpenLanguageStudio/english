@@ -5,7 +5,7 @@ tags: ["money", "ordering food", "politeness"]
 myst:
   html_meta:
     description: "How to pay the bill in English: ask Could we have the bill, please? and Can we pay separately? Say Keep the change and understand the staff."
-    keywords: "pay the bill in english, ask for the bill in english, can we pay separately, is service included, keep the change, tip in a restaurant, pay by card in english"
+    keywords: "pay the bill in english, ask for the bill, can we pay separately, is service included, keep the change, tip in a restaurant, pay by card in english"
     "property=og:title": "Pay the bill"
     "property=og:description": "How to pay the bill in English: ask Could we have the bill, please? and Can we pay separately? Say Keep the change and understand the staff."
     "property=og:type": "article"
@@ -15,24 +15,24 @@ myst:
 (a1-how-to-pay-the-bill)=
 # Pay the bill
 
-Ask for the bill in English with one short question. Then say how to pay.
+When you pay the bill in English, ask for it with one short question. Then say how you want to pay.
 
-These phrases pay the bill in English at a café or a restaurant. First [order food and drink](#a1-how-to-ordering-food-and-drink).
+These phrases work at a café or a restaurant. First [order food and drink](#a1-how-to-ordering-food-and-drink).
 
 ## Asking for the bill
 
-Ask for the bill with *Could we have …?* or *Can I have …?*. *Can* is a [modal verb](#a1-grammar-verbs-modal-verbs-can). It also asks for permission. To pay by card in English, say *Can I pay by card?*
+Ask for the bill with *Could we have …?* or *Can I have …?*. *Can* is a [modal verb](#a1-grammar-verbs-modal-verbs-can). It also asks for permission. Say *Can I pay by card?* to pay by card in English.
 
-With *Can we pay separately?*, each person pays alone. With *Can we pay together?*, one person pays for all.
+Say *Can we pay separately?* and each person pays alone. Say *Can we pay together?* and one person pays for everyone.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Could we have the bill, please? \| Could we have the bill, please?` | the politest way to ask |
-| {stack}`Can I have the bill, please? \| Can I have the bill, please?` | |
-| {stack}`Can we pay separately? \| Can we pay separately?` | each person pays their own food |
-| {stack}`Can we pay together? \| Can we pay together?` | one bill for the table |
-| {stack}`Can I pay by card? \| Can I pay by card?` | you can also say *Can I pay in cash?* |
-| {stack}`Can I pay at the bar? \| Can I pay at the bar?` | in many pubs you pay at the bar |
+| {stack}`Could we have the bill, please? \| Could we have the bill, please?` | The politest way to ask. |
+| {stack}`Can I have the bill, please? \| Can I have the bill, please?` | Friendly and common. |
+| {stack}`Can we pay separately? \| Can we pay separately?` | Each person pays for their own food. |
+| {stack}`Can we pay together? \| Can we pay together?` | You get one bill for the table. |
+| {stack}`Can I pay by card? \| Can I pay by card?` | You can also say *Can I pay in cash?* |
+| {stack}`Can I pay at the bar? \| Can I pay at the bar?` | In many pubs you pay at the bar. |
 
 :::{ol-examples}
 :presenters: ben
@@ -100,9 +100,9 @@ Here *service* means a tip on the bill. Ask *Is service included?* before paying
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Is service included? \| Is service included?` | *service*: a tip on the bill |
-| {stack}`Keep the change. \| Keep the change.` | say it when you give more money than the price |
-| {stack}`That's for you. \| That's for you.` | a kind way to give a tip |
+| {stack}`Is service included? \| Is service included?` | *Service* means a tip on the bill. |
+| {stack}`Keep the change. \| Keep the change.` | Say it when you give more money than the price. |
+| {stack}`That's for you. \| That's for you.` | A kind way to give a tip. |
 
 :::{culture-note}
 In restaurants, a tip of about 10 to 12.5 percent is often usual. Check the bill first: service is sometimes already on it. In pubs and at counters, people usually do not tip.
@@ -155,14 +155,14 @@ Have a nice day.
 
 ## Staff questions
 
-Staff ask about the way to pay. Answer with *Card, please.* or *Cash, please.* The staff say the price aloud: *That's twelve pounds fifty.* Learn more about prices in [Shop and pay](#a1-how-to-shop-and-pay).
+Staff ask how you want to pay. Answer with *Card, please.* or *Cash, please.* The staff say the price aloud: *That's twelve pounds fifty.* Learn more about prices in [Shop and pay](#a1-how-to-shop-and-pay).
 
 | Phrase | Notes |
 |---|---|
-| {stack}`How would you like to pay? \| How would you like to pay?` | answer *Card, please.* |
-| {stack}`Card or cash? \| Card or cash?` | *cash*: notes and coins |
-| {stack}`Tap your card here. \| Tap your card here.` | this is contactless payment |
-| {stack}`Would you like a receipt? \| Would you like a receipt?` | a *receipt* shows what you paid |
+| {stack}`How would you like to pay? \| How would you like to pay?` | Answer *Card, please.* |
+| {stack}`Card or cash? \| Card or cash?` | *Cash* means notes and coins. |
+| {stack}`Tap your card here. \| Tap your card here.` | This is contactless payment. |
+| {stack}`Would you like a receipt? \| Would you like a receipt?` | A *receipt* shows what you paid. |
 
 :::{audio-examples}
 :track: a1/how-to/pay-the-bill-staff

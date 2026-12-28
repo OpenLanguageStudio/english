@@ -15,7 +15,7 @@ myst:
 (a1-how-to-greetings-and-farewells)=
 # Say hello and goodbye
 
-To say hello in English, one short word is enough. Goodbye is short too.
+When you say hello in English, one short word is enough. Goodbye is short too.
 
 Use *Hello* or *Hi* to say hello. Use *Bye* or *See you later* to say goodbye in English. One short question sits between them: *How are you?* It needs a {term}`short answer`. At a first meeting, the next step is to [introduce yourself](#a1-how-to-introducing-yourself).
 

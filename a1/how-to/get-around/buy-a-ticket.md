@@ -15,9 +15,9 @@ myst:
 (a1-how-to-buy-a-ticket)=
 # Buy a ticket
 
-Buy a train ticket in English with a few short phrases. The staff ask short questions too.
+When you buy a train ticket in English, a few short phrases are enough. The staff ask you short questions too.
 
-London buses and the Tube are different. Most people tap a card there: [use buses and the Tube](#a1-how-to-use-buses-and-the-tube).
+London buses and the Tube are different. You tap a card there: [use buses and the Tube](#a1-how-to-use-buses-and-the-tube).
 
 ## Asking for a ticket
 
@@ -25,11 +25,11 @@ Say the ticket and the place: *A return to Oxford, please.* A *single* is one wa
 
 | Phrase | Notes |
 |---|---|
-| {stack}`A single to …, please. \| A single to …, please.` | *single*: one way only |
-| {stack}`A return to …, please. \| A return to …, please.` | *return*: there and back |
-| {stack}`A day return to …, please. \| A day return to …, please.` | you come back on the same day |
-| {stack}`How much is a return to …? \| How much is a return to …?` | say *single* for a one-way ticket |
-| {stack}`An adult and a child, please. \| An adult and a child, please.` | change the numbers: *two adults* |
+| {stack}`A single to …, please. \| A single to …, please.` | *Single* means one way only. |
+| {stack}`A return to …, please. \| A return to …, please.` | *Return* means there and back. |
+| {stack}`A day return to …, please. \| A day return to …, please.` | You come back on the same day. |
+| {stack}`How much is a return to …? \| How much is a return to …?` | Say *single* for a one-way ticket. |
+| {stack}`An adult and a child, please. \| An adult and a child, please.` | Change the numbers: *two adults*. |
 
 :::{ol-examples}
 :presenters: andrei
@@ -93,16 +93,16 @@ Thanks. Have a good day.
 
 ## Counter staff
 
-Staff ask short questions. *Where to?* means *Where do you want to go?* *Single or return?* asks which ticket is wanted. Then the staff say the price: *That's thirty-two pounds, please.* Learn more about money in [Shop and pay](#a1-how-to-shop-and-pay).
+Staff ask short questions. *Where to?* means *Where do you want to go?* *Single or return?* asks which ticket you want. Then the staff say the price: *That's thirty-two pounds, please.* Learn more about money in [Shop and pay](#a1-how-to-shop-and-pay).
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Where to? \| Where to?` | answer with a place: *Oxford, please.* |
-| {stack}`Single or return? \| Single or return?` | answer *A return, please.* |
-| {stack}`Day return or open return? \| Day return or open return?` | *open return*: you can come back on any day |
-| {stack}`That's … , please. \| That's … , please.` | the staff say the price in pounds |
-| {stack}`Do you have a railcard? \| Do you have a railcard?` | answer *Yes, I do.* or *No, I don't.* |
-| {stack}`Card or cash? \| Card or cash?` | answer *Card, please.* |
+| {stack}`Where to? \| Where to?` | Answer with a place: *Oxford, please.* |
+| {stack}`Single or return? \| Single or return?` | Answer *A return, please.* |
+| {stack}`Day return or open return? \| Day return or open return?` | An *open return* means you can come back on any day. |
+| {stack}`That's … , please. \| That's … , please.` | The staff tell you the price in pounds. |
+| {stack}`Do you have a railcard? \| Do you have a railcard?` | Answer *Yes, I do.* or *No, I don't.* |
+| {stack}`Card or cash? \| Card or cash?` | Answer *Card, please.* |
 
 :::{audio-examples}
 :track: a1/how-to/buy-a-ticket-staff
@@ -164,10 +164,10 @@ Ask *When's the next train to …?* The answer is a [time](#a1-how-to-tell-the-t
 
 | Phrase | Notes |
 |---|---|
-| {stack}`When's the next train to …? \| When's the next train to …?` | the answer is a time: *At ten fifteen.* |
-| {stack}`Which platform? \| Which platform?` | *platform*: the place where you wait for the train |
-| {stack}`Platform four. \| Platform four.` | on a sign: *Platform 4* |
-| {stack}`Is this the right platform for …? \| Is this the right platform for …?` | ask when you are not sure |
+| {stack}`When's the next train to …? \| When's the next train to …?` | The answer is a time: *At ten fifteen.* |
+| {stack}`Which platform? \| Which platform?` | A *platform* is the place where you wait for the train. |
+| {stack}`Platform four. \| Platform four.` | On a sign you see *Platform 4*. |
+| {stack}`Is this the right platform for …? \| Is this the right platform for …?` | Ask it when you are not sure. |
 
 :::{audio-examples}
 :track: a1/how-to/buy-a-ticket-times

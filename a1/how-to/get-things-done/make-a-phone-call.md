@@ -14,22 +14,22 @@ myst:
 (a1-how-to-make-a-phone-call)=
 # Make a phone call
 
-Make a phone call in English with a few short phrases. Say who is calling, ask for the person, and leave a message if nobody answers.
+When you make a phone call in English, a few short phrases are enough. Say who you are, ask for the person and leave a message if nobody answers.
 
 ## Starting a call
 
-On the phone, people say who they are with *It's …*. Start with *Hello, it's …* for a formal call. Use *Hi, it's … here* with a friend.
+On the phone, say who you are with *It's …*. Start with *Hello, it's …* for a formal call. Use *Hi, it's … here* with a friend.
 
 Then ask for the person with *Can I speak to …, please?* The question uses the [modal verb *can*](#a1-grammar-verbs-modal-verbs-can). To answer the phone in English as that person, say *Speaking.*
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Hello, it's … from … \| Hello, it's … from …` | formal, for example *Hello, it's Emily Clarke from the magazine.* |
-| {stack}`Hi, it's … here. \| Hi, it's … here.` | casual, with a friend or family |
-| {stack}`Can I speak to …, please? \| Can I speak to …, please?` | the polite way to ask for someone |
-| {stack}`Speaking. \| Speaking.` | the answer when you are the person |
-| {stack}`Just a moment, please. \| Just a moment, please.` | you hear it before someone comes to the phone |
-| {stack}`Sorry, wrong number. \| Sorry, wrong number.` | for a call to the wrong person |
+| {stack}`Hello, it's … from … \| Hello, it's … from …` | Use it for a formal call, for example *Hello, it's Emily Clarke from the magazine.* |
+| {stack}`Hi, it's … here. \| Hi, it's … here.` | Use it with a friend or family. |
+| {stack}`Can I speak to …, please? \| Can I speak to …, please?` | This is the polite way to ask for someone. |
+| {stack}`Speaking. \| Speaking.` | Say it when you are the person they want. |
+| {stack}`Just a moment, please. \| Just a moment, please.` | You hear it before someone comes to the phone. |
+| {stack}`Sorry, wrong number. \| Sorry, wrong number.` | Say it when you called the wrong person. |
 
 :::{culture-note}
 Many people in Britain send a text before they call. A call at work often starts with the name of the company. Phone habits change, so a short text first is a safe choice.
@@ -97,9 +97,9 @@ Say the number slowly, in small groups. The page on [counting and giving numbers
 
 | Phrase | Notes |
 |---|---|
-| {stack}`This is … My number is … \| This is … My number is …` | the voicemail opening; say the number slowly |
-| {stack}`Can you call me back, please? \| Can you call me back, please?` | a fixed phrase, useful at the end of a message |
-| {stack}`Thanks. Bye. \| Thanks. Bye.` | a short, friendly end |
+| {stack}`This is … My number is … \| This is … My number is …` | Open your message with it. Say the number slowly. |
+| {stack}`Can you call me back, please? \| Can you call me back, please?` | A fixed phrase, useful at the end of a message. |
+| {stack}`Thanks. Bye. \| Thanks. Bye.` | A short, friendly end. |
 
 :::{ol-examples}
 :presenters: sam

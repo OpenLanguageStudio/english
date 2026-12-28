@@ -15,7 +15,7 @@ myst:
 (a1-how-to-say-how-you-feel)=
 # Say how you feel
 
-To say how you feel in English, use *I'm* and one word. Two questions ask about it: *Are you OK?* and *What's wrong?*
+When you say how you feel in English, use *I'm* and one word. Two questions ask about it: *Are you OK?* and *What's wrong?*
 
 ## Naming a feeling
 
@@ -106,7 +106,7 @@ A question with *Are you …?* takes a {term}`short answer` with *am*.
 | {stack}`What's wrong? \| What's wrong?` | Ask it when something is not good. Answer with *I'm …*. |
 | {stack}`Are you tired? \| Are you tired?` | Answer *Yes, I am.* or *No, I'm not.* |
 | {stack}`How do you feel? \| How do you feel?` | Answer with *I feel …* or *I'm …*. |
-| {stack}`Are you hungry? \| Are you hungry?` | Answer *Yes, I am.* Then someone can give food. |
+| {stack}`Are you hungry? \| Are you hungry?` | Answer *Yes, I am.* Then you can give them food. |
 
 :::{ol-examples}
 :presenters: anna

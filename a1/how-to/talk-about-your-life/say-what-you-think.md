@@ -15,11 +15,11 @@ myst:
 (a1-how-to-say-what-you-think)=
 # Say what you think
 
-To say what you think in English, start with *I think it's …* and add one word. Then ask *What do you think?* and agree or disagree.
+When you say what you think in English, start with *I think it's …* and add one word. Then ask *What do you think?* and agree or disagree.
 
 ## Giving an opinion
 
-*I think it's good* gives a simple opinion. An opinion is what a person thinks about a film, a place or a plan. *Think* is in the [present simple](#a1-grammar-present-simple).
+*I think it's good* gives a simple opinion. An opinion is what you think about a film, a place or a plan. *Think* is in the [present simple](#a1-grammar-present-simple).
 
 *Really* makes the word stronger. *I don't like it* is also on the [likes and dislikes](#a1-how-to-talk-about-likes-and-dislikes) page.
 

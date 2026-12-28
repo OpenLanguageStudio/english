@@ -5,7 +5,7 @@ tags: ["numbers", "phone"]
 myst:
   html_meta:
     description: "How to count and give numbers in English: 0 to 100, thirteen or thirty, How many …?, a hundred and five, and a phone number with oh and double four."
-    keywords: "numbers in english, count to 100 in english, thirteen or thirty, how many, phone number in english, double four"
+    keywords: "count to 100 in english, thirteen or thirty, how many, phone number in english, double four"
     "property=og:title": "Count and give numbers"
     "property=og:description": "How to count and give numbers in English: 0 to 100, thirteen or thirty, How many …?, a hundred and five, and a phone number with oh and double four."
     "property=og:type": "article"
@@ -15,7 +15,7 @@ myst:
 (a1-how-to-count-and-give-numbers)=
 # Count and give numbers
 
-To count to 100 in English, a small set of words is enough. Numbers in English follow a pattern and the stress shows which number it is.
+When you count to 100 in English, a small set of words is enough and the stress shows which number you mean.
 
 Prices have their own page: [shop and pay](#a1-how-to-shop-and-pay). Times and dates are on [tell the time and day](#a1-how-to-tell-the-time-and-day).
 
