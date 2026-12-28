@@ -4,10 +4,10 @@ skills: ["a1-get-around"]
 tags: ["signs", "transport"]
 myst:
   html_meta:
-    description: "How to understand signs in English: Push, Way out, Keep left, No entry. Catch announcements: Please stand clear of the doors and The next station is …"
-    keywords: "signs in english, way out, stand clear of the doors, keep left, no entry, stand on the right, announcements on trains, the next station is"
+    description: "How to understand signs in English: Push, Way out, Keep left, No entry. Catch announcements: Please take all your belongings and The next station is …"
+    keywords: "signs in english, way out, take all your belongings, keep left, no entry, stand on the right, announcements on trains, the next station is"
     "property=og:title": "Understand signs and announcements"
-    "property=og:description": "How to understand signs in English: Push, Way out, Keep left, No entry. Catch announcements: Please stand clear of the doors and The next station is …"
+    "property=og:description": "How to understand signs in English: Push, Way out, Keep left, No entry. Catch announcements: Please take all your belongings and The next station is …"
     "property=og:type": "article"
     author: "Open Language - English"
 ---
@@ -105,11 +105,11 @@ Please do not park here.
 
 ## Station announcements
 
-Announcements say the same few things. Listen for a name, a number or a time. On trains you often hear *Please stand clear of the doors.* It means step back, the doors are closing. Other words are *The next station is …* and *This train is for …*. Listen for the name of a place.
+Announcements say the same few things. Listen for a name, a number or a time. In announcements on trains you often hear *Please take all your belongings with you.* It means don't leave anything on the train. Other words are *The next station is …* and *This train is for …*. Listen for the name of a place.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Please stand clear of the doors. \| Please stand clear of the doors.` | You hear it before the doors close. Step back. |
+| {stack}`Please take all your belongings with you. \| Please take all your belongings with you.` | You hear it before a station. *Belongings* are your things. |
 | {stack}`The next station is … \| The next station is …` | Listen for the name of the station. |
 | {stack}`This train is for … \| This train is for …` | Listen for the last stop. |
 | {stack}`Change here for … \| Change here for …` | *Change* means get off one train and get on another. |
@@ -124,8 +124,8 @@ Announcements say the same few things. Listen for a name, a number or a time. On
 :title-en: Station announcements
 :tags: signs, transport
 
-Please stand clear of the doors.
-: Please stand clear of the doors.
+Please take all your belongings with you.
+: Please take all your belongings with you.
 
 The next station is Oxford Circus.
 : The next station is Oxford Circus.
