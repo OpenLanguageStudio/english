@@ -1,24 +1,27 @@
 # Word lists
 
-`a1.txt` to `b2.txt` are the words a learner at each level is expected to know, one per line. The engine's check `OL-A26` counts the words of a page's tracks against the list for the page's level and the levels below it.
+`a1.txt` to `b2.txt` are the words a learner at each level is expected to know, one lemma per line with all its forms. The engine's check `OL-A26` counts the words of a page's tracks against the list for the page's level and the levels below it.
 
 ## Source
 
-The CEFR-J Wordlist Version 1.5 (A1 to B2). Compiled by Yukio Tono, Tokyo University of Foreign Studies, http://www.cefr-j.org/download.html (read from https://github.com/openlanguageprofiles/olp-en-cefrj). Its copyright belongs to Tono Laboratory, TUFS; it may be used for research and commercial purposes at no charge if it is cited. That citation is this file's attribution.
+Built by Open Language from its own English lexicon. These are **frequency bands, not official CEFR lists**: no official list carries a licence that lets us publish it, so none is used.
 
-Each headword is on the level CEFR-J gives it (the lowest, where a word has several). The engine does not reduce words to a dictionary form, so every inflected form is listed too: noun plurals, verb forms, comparatives and superlatives, generated with [lemminflect](https://github.com/bjascob/LemmInflect) (MIT licence, Brian Jascob). Contractions (*don't*, *it's*) are on A1. Words of a multi-word headword are listed on its level. British and American spellings are both listed.
+- Lemmas and every inflected form: English Wiktionary (English entries), extracted by kaikki.org (https://kaikki.org/dictionary/English/), licence CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), the licence of this coursebook.
+- How often each word occurs: the wordfreq package (Robyn Speer, https://github.com/rspeer/wordfreq, version 3.1.1). Its code is Apache-2.0; its data files are redistributable under CC BY-SA 4.0. The data combines Wikipedia, subtitles, news, books, web text and social media (details in the package).
 
-A1 also lists the letters of the alphabet (the course spells words aloud), the numbers to a hundred and the names, places, nationalities and days its tracks use, kept in `names.txt` (a source file for the build; the engine reads the level files only).
+Method: every lemma is ranked by the summed frequency of all its forms. Level A1 takes the first 600 lemmas, and each next level the lemmas up to its cut-off (A1 to 600, A2 to 1200, B1 to 2400, B2 to 4800), each with every form Wiktionary lists for it.
+
+Each level's file also holds every word that level's own pages teach: `{stack}` phrases (the first column of pack tables) and `ol-examples` boxes. A1 also lists the letters of the alphabet (the course spells words aloud), the numbers to a hundred and the names, places, nationalities and days its tracks use, kept in `names.txt` (a source file for the build; the engine reads the level files only).
 
 ## Size
 
-| Level | Words listed on the level |
-|---|---|
-| A1 | 3598 |
-| A2 | 3954 |
-| B1 | 6826 |
-| B2 | 7684 |
+| Level | Lemmas up to | Words listed on the level |
+|---|---|---|
+| A1 | 600 | 3381 |
+| A2 | 1200 | 2493 |
+| B1 | 2400 | 4705 |
+| B2 | 4800 | 8886 |
 
 ## Rebuild
 
-`lexctl wordlist build --language en --out wordlists` (Lex's tools).
+`lexctl wordlist build --language en --band a1=600,a2=1200,b1=2400,b2=4800 --out wordlists` (Lex's tools).

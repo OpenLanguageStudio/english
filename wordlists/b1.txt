@@ -1,6828 +1,1168 @@
-# B1 words. CEFR-J Wordlist 1.5 (Tono, TUFS, http://www.cefr-j.org/download.html) with inflected forms (lemminflect, MIT).
-# Built by `lexctl wordlist build`; one word per line.
-abandon
-abandoned
-abandoning
-abandons
-able
-abler
-ablest
-abnormal
-aboard
-aborigine
-absence
-absence's
-absences
-absences's
-absent
-absolute
-absolutely
-absorb
-absorbed
-absorbing
-absorbs
-abstract
-abundance
-abundance's
-abundances
-abundances's
-abundant
-academic
-academies
-academies's
-academy
-academy's
-accent
-accent's
-accents
-accents's
-acceptance
-acceptance's
-acceptances
-acceptances's
-access
-access's
-accesses
-accesses's
-accessible
-accessory
-accidental
-accidentally
-accompanied
-accompanies
-accompany
-accompanying
-accomplish
-accomplished
-accomplishes
-accomplishing
-according
-accountant
-accountant's
-accountants
-accountants's
-accounted
-accounting
-accuracies
-accuracies's
-accuracy
-accuracy's
-accurate
-accurately
-accuse
-accused
-accuses
-accusing
-accustom
-accustomed
-accustoming
-accustoms
-ache
-ache's
-aches
-aches's
-achievement
-achievement's
-achievements
-achievements's
-acknowledge
-acknowledged
-acknowledgement
-acknowledgement's
-acknowledgements
-acknowledgements's
-acknowledges
-acknowledging
-acknowledgment
-acknowledgment's
-acknowledgments
-acknowledgments's
-acquaintance
-acquaintance's
-acquaintances
-acquaintances's
-acquire
-acquired
-acquires
-acquiring
-acted
-acting
-active
-actress
-actress's
-actresses
-actresses's
-acts
-ad
-adapt
-adapted
-adapting
-adapts
-addressed
-addressee
-addressee's
-addressees
-addressees's
-addressing
-administration
-administration's
-administrations
-administrations's
-admiration
-admiration's
-admission
-admission's
-admissions
-admissions's
-adopt
-adopted
-adopting
-adopts
-adorable
-advance
-advances
-advancing
-adverb
-adverb's
-adverbial
-adverbs
-adverbs's
-advert
-advertise
-advertised
-advertises
-adviser
-adviser's
-advisers
-advisers's
-advisor
-advisor's
-advisors
-advisors's
-aerobics
-aerobics's
-affect
-affected
-affecting
-affection
-affection's
-affections
-affections's
-affects
-afford
-afforded
-affording
-affords
-afterward
-afterwards
-agenda
-agenda's
-agendas
-agendas's
-aggressive
-agreement
-agreement's
-agreements
-agreements's
-agricultural
-agriculture
-agriculture's
-aid
-aid's
-aided
-aiding
-aids
-aids's
-aim
-aim's
-aims
-aims's
-airline
-airline's
-airlines
-airlines's
-alarmed
-alarming
-alcohol
-alcohol's
-alcoholic
-alcohols
-alcohols's
-alike
-allergic
-allowance
-allowance's
-allowances
-allowances's
-aloud
-alphabet
-alphabet's
-alphabets
-alphabets's
-alternative
-alternative's
-alternatives
-alternatives's
-altogether
-amazed
-amazing
-ambitious
-ambulance
-ambulance's
-ambulances
-ambulances's
-amount
-amount's
-amounts
-amounts's
-amusing
-analyse
-analysed
-analyses
-analyses's
-analysing
-analysis
-analysis's
-analyze
-analyzed
-analyzes
-analyzing
-anger
-anger's
-angle
-angle's
-angles
-angles's
-animated
-animation
-animation's
-animations
-animations's
-announce
-announced
-announcement
-announcement's
-announcements
-announcements's
-announces
-announcing
-annoyance
-annoyance's
-annoyances
-annoyances's
-annual
-annually
-ant
-ant's
-anti
-antique
-antique's
-antiques
-antiques's
-antonym
-antonym's
-antonyms
-antonyms's
-ants
-ants's
-anxieties
-anxieties's
-anxiety
-anxiety's
-anxiously
-anyhow
-ape
-ape's
-apes
-apes's
-apologies
-apologies's
-apology
-apology's
-apparent
-appeal
-appeal's
-appeals
-appeals's
-appetite
-appetite's
-appetites
-appetites's
-applaud
-applauded
-applauding
-applauds
-applause
-applause's
-application
-application's
-applications
-applications's
-appoint
-appointed
-appointing
-appoints
-appreciation
-appreciation's
-appreciations
-appreciations's
-approach
-approach's
-approaches
-approaches's
-approval
-approval's
-approvals
-approvals's
-approve
-approved
-approves
-approving
-approximately
-architect
-architect's
-architects
-architects's
-arise
-arisen
-arises
-arising
-arithmetic
-arithmetic's
-arithmetics
-arithmetics's
-armies
-armies's
-arming
-army
-army's
-arose
-arrange
-arranged
-arrangement
-arrangement's
-arrangements
-arrangements's
-arranges
-arranging
-arrest
-arrest's
-arrested
-arresting
-arrests
-arrests's
-arrival
-arrival's
-arrivals
-arrivals's
-arrow
-arrow's
-arrows
-arrows's
-artist
-artist's
-artistic
-artists
-artists's
-ashamed
-aside
-aspect
-aspect's
-aspects
-aspects's
-aspirin
-aspirin's
-aspirins
-aspirins's
-assign
-assigned
-assigning
-assignment
-assignment's
-assignments
-assignments's
-assigns
-assist
-assistance
-assistance's
-assistant's
-assistants
-assistants's
-assisted
-assisting
-assists
-associate
-associated
-associates
-associating
-assume
-assumed
-assumes
-assuming
-astronomer
-astronomer's
-astronomers
-astronomers's
-athletic
-atlantic
-atmosphere
-atmosphere's
-atmospheres
-atmospheres's
-atomic
-attach
-attached
-attaches
-attaching
-attachment
-attachment's
-attachments
-attachments's
-attain
-attained
-attaining
-attains
-attempted
-attempting
-attend
-attended
-attending
-attends
-attract
-attracted
-attracting
-attraction
-attraction's
-attractions
-attractions's
-attracts
-authorities
-authorities's
-authority
-authority's
-auxiliary
-available
-avenue
-avenue's
-avenues
-avenues's
-awarded
-awarding
-aware
-awareness
-awareness's
-awarenesses
-awarenesses's
-awesome
-awkward
-baby-sat
-baby-sits
-baby-sitting
-babysat
-babysit
-babysits
-babysitter
-babysitter's
-babysitters
-babysitters's
-babysitting
-backache
-backache's
-backaches
-backaches's
-backed
-backing
-backpack
-backpack's
-backpacker
-backpacker's
-backpackers
-backpackers's
-backpacking
-backpacking's
-backpacks
-backpacks's
-bacon
-bacon's
-baggage
-baggage's
-baker
-baker's
-bakeries
-bakeries's
-bakers
-bakers's
-bakery
-bakery's
-balance
-balance's
-balances
-balances's
-bald
-balder
-baldest
-bandage
-bandage's
-bandages
-bandages's
-bang
-bang's
-banged
-banging
-bangs
-bangs's
-barbecued
-barbecuing
-bare
-barely
-barer
-barest
-bark
-bark's
-barks
-barks's
-barman
-barman's
-barmen
-barmen's
-barred
-barrel
-barrel's
-barrels
-barrels's
-barring
-bars
-based
-basement
-basement's
-basements
-basements's
-basin
-basin's
-basing
-basins
-basins's
-basis
-basis's
-bathe
-bathed
-bathes
-bathing
-batted
-batting
-battle
-battle's
-battles
-battles's
-beard
-beard's
-beards
-beards's
-beast
-beast's
-beasts
-beasts's
-beat
-beaten
-beating
-beats
-beautifully
-beaver
-beaver's
-beavers
-beavers's
-bedside
-bedside's
-bedsides
-bedsides's
-behalf
-behalf's
-behave
-behaved
-behaves
-behaving
-belief
-belief's
-beliefs
-beliefs's
-beloved
-beneath
-benefit
-benefit's
-benefits
-benefits's
-bet
-bets
-betted
-betting
-bilingual
-billed
-billing
-bin
-bin's
-bins
-bins's
-biochemistries
-biochemistries's
-biochemistry
-biochemistry's
-biographies
-biographies's
-biography
-biography's
-biologies
-biologies's
-biology
-biology's
-bishop
-bishop's
-bishops
-bishops's
-biting
-bitten
-bitter
-bitterer
-bitterest
-blame's
-bled
-bleed
-bleeding
-bleeds
-blend
-blended
-blending
-blends
-blent
-bless
-blessed
-blesses
-blessing
-blessing's
-blessings
-blessings's
-blest
-blind
-blinder
-blindest
-blocked
-blocking
-blog
-blogger
-blush
-blush's
-boarded
-boarding
-boast
-boasted
-boasting
-boasts
-bold
-bolder
-boldest
-boldly
-bomb
-bomb's
-bombed
-bombing
-bombs
-bombs's
-bond
-bond's
-bonds
-bonds's
-booked
-booking
-booking's
-bookings
-bookings's
-boom
-boom's
-booms
-booms's
-boot
-boot's
-boots
-boots's
-border
-border's
-borders
-borders's
-boredom
-boredom's
-bores
-bother's
-bothers's
-bounce
-bounced
-bounces
-bouncing
-bound
-bow
-bow's
-bowled
-bowling
-bows
-bows's
-boxing
-bracelet
-bracelet's
-bracelets
-bracelets's
-brainstorming
-brainstorming's
-branched
-branching
-brand-new
-brass
-brass's
-brasses
-brasses's
-bravely
-breakthrough
-breakthrough's
-breakthroughs
-breakthroughs's
-breast
-breast's
-breasts
-breasts's
-breath
-breath's
-breathless
-breaths
-breaths's
-bred
-breed
-breeding
-breeding's
-breedings
-breedings's
-breeds
-brick
-brick's
-bricks
-bricks's
-brief
-briefer
-briefest
-briefly
-brightly
-broad
-broadcast
-broadcast's
-broadcasts
-broadcasts's
-broader
-broadest
-broccoli
-broccoli's
-bronze
-bronze's
-bronzes
-bronzes's
-brotherhood
-brotherhood's
-brotherhoods
-brotherhoods's
-bubble
-bubble's
-bubbles
-bubbles's
-buddies
-buddies's
-buddy
-buddy's
-builder
-builder's
-builders
-builders's
-bull
-bull's
-bullet
-bullet's
-bulletin
-bulletin's
-bulletins
-bulletins's
-bullets
-bullets's
-bulls
-bulls's
-bump
-bumped
-bumping
-bumps
-bunch
-bunch's
-bunches
-bunches's
-burden
-burden's
-burdens
-burdens's
-bureau
-bureau's
-bureaus
-bureaus's
-bureaux
-bureaux's
-burglar
-burglar's
-burglars
-burglars's
-burned
-burning
-burnt
-burst
-bursting
-bursts
-bust
-busted
-busting
-busts
-butcher
-butcher's
-butchers
-butchers's
-buyer
-buyer's
-buyers
-buyers's
-cabbage
-cabbage's
-cabbages
-cabbages's
-cabin
-cabin's
-cabins
-cabins's
-cage
-cage's
-cages
-cages's
-calculate
-calculated
-calculates
-calculating
-calculation
-calculation's
-calculations
-calculations's
-calculator
-calculator's
-calculators
-calculators's
-calf
-calf's
-caller
-caller's
-callers
-callers's
-calm
-calmer
-calmest
-calmness
-calmness's
-calves
-calves's
-camel
-camel's
-camels
-camels's
-campsite
-canal
-canal's
-canals
-canals's
-cancel
-canceled
-canceling
-cancelled
-cancelling
-cancels
-cancer
-cancer's
-cancers
-cancers's
-candle
-candle's
-candles
-candles's
-canned
-canteen
-canteen's
-canteens
-canteens's
-capable
-capacities
-capacities's
-capacity
-capacity's
-capsule
-capsule's
-capsules
-capsules's
-capture
-capture's
-captured
-captures
-captures's
-capturing
-cared
-career
-career's
-careers
-careers's
-careless
-carelessly
-carelessness
-carelessness's
-caring
-carpet
-carpet's
-carpets
-carpets's
-carriage
-carriage's
-carriages
-carriages's
-carton
-carton's
-cartons
-cartons's
-cashpoint
-casual
-categories
-categories's
-categorise
-categorised
-categorises
-categorising
-categorize
-categorized
-categorizes
-categorizing
-category
-category's
-cattle
-cattle's
-caution
-caution's
-cautions
-cautions's
-cautious
-cave
-cave's
-caves
-caves's
-cd-rom
-celebrities
-celebrities's
-celebrity
-celebrity's
-cell
-cell's
-cells
-cells's
-central
-ceremonies
-ceremonies's
-ceremony
-ceremony's
-certainties
-certainties's
-certainty
-certainty's
-challenging
-champion
-champion's
-champions
-champions's
-channel
-channel's
-channels
-channels's
-chaos
-chaos's
-characterise
-characterised
-characterises
-characterising
-characteristic
-characteristic's
-characteristics
-characteristics's
-characterize
-characterized
-characterizes
-characterizing
-charge
-charge's
-charged
-charges
-charges's
-charging
-chariot
-chariot's
-chariots
-chariots's
-charities
-charities's
-charity
-charity's
-charm
-charm's
-charms
-charms's
-chase
-chase's
-chases
-chases's
-chat's
-chats's
-check-in
-checkout
-checkout's
-checkouts
-checkouts's
-cheerful
-chemical's
-chemicals
-chemicals's
-chemist
-chemist's
-chemistries
-chemistries's
-chemistry
-chemistry's
-chemists
-chemists's
-cherish
-cherished
-cherishes
-cherishing
-chewing
-chief
-choir
-choir's
-choirs
-choirs's
-choke
-choked
-chokes
-choking
-christian
-chronological
-chuckle
-chuckle's
-chuckles
-chuckles's
-circled
-circling
-circular
-circus
-circus's
-circuses
-circuses's
-citizenship
-citizenship's
-civil
-civilisation
-civilisation's
-civilisations
-civilisations's
-civilization
-civilization's
-civilizations
-civilizations's
-civiller
-civillest
-claim's
-claims's
-classified
-classifies
-classify
-classifying
-cleared
-clearing
-clears
-click's
-clicks's
-cliff
-cliff's
-cliffs
-cliffs's
-climate
-climate's
-climates
-climates's
-climber
-climber's
-climbers
-climbers's
-clinic
-clinic's
-clinics
-clinics's
-clip
-clip's
-clips
-clips's
-closely
-coal
-coal's
-coals
-coals's
-coastal
-coasted
-coasting
-cod
-cod's
-cods
-cods's
-coffin
-coffin's
-coffins
-coffins's
-collapse
-collapse's
-collapses
-collapses's
-collar
-collar's
-collars
-collars's
-columnist
-columnist's
-columnists
-columnists's
-combination
-combination's
-combinations
-combinations's
-combine
-combined
-combines
-combining
-comedian
-comedian's
-comedians
-comedians's
-comedies
-comedies's
-comedy
-comedy's
-comet
-comet's
-comets
-comets's
-comfort
-comfort's
-comforts
-comforts's
-comma
-comma's
-command
-command's
-commands
-commands's
-commas
-commas's
-comment
-comment's
-comments
-comments's
-commercial
-commit
-commits
-committed
-committing
-commonly
-companion
-companion's
-companions
-companions's
-comparison
-comparison's
-comparisons
-comparisons's
-compete
-competed
-competes
-competing
-competitive
-competitor
-competitor's
-competitors
-competitors's
-complement
-complement's
-complements
-complements's
-completed
-completely
-completes
-completing
-complex
-complicate
-complicated
-complicates
-complicating
-compliment
-compliment's
-compliments
-compliments's
-compose
-composed
-composes
-composing
-composition
-composition's
-compositions
-compositions's
-compound
-compound's
-compounds
-compounds's
-compromise
-compromise's
-compromises
-compromises's
-concentration
-concentration's
-concentrations
-concentrations's
-concept
-concept's
-concepts
-concepts's
-concerned
-conclude
-concluded
-concludes
-concluding
-conclusion
-conclusion's
-conclusions
-conclusions's
-conditioning
-conduct
-conduct's
-confidence
-confidence's
-confidences
-confidences's
-confirm
-confirmation
-confirmation's
-confirmations
-confirmations's
-confirmed
-confirming
-confirms
-conflict
-conflict's
-conflicts
-conflicts's
-confusion
-confusion's
-confusions
-confusions's
-congratulate
-congratulated
-congratulates
-congratulating
-connect
-connected
-connecting
-connection
-connection's
-connections
-connections's
-connects
-connexion
-connexion's
-connexions
-connexions's
-conquer
-conquered
-conquering
-conquers
-conscious
-consequently
-conservation
-conservation's
-conservations
-conservations's
-conservative
-considerable
-consideration
-consideration's
-considerations
-considerations's
-consonant
-consonant's
-consonants
-consonants's
-constantly
-constitute
-constituted
-constitutes
-constituting
-constitution
-constitution's
-constitutions
-constitutions's
-construct
-constructed
-constructing
-construction
-construction's
-constructions
-constructions's
-constructs
-consume
-consumed
-consumer
-consumer's
-consumers
-consumers's
-consumes
-consuming
-consumption
-consumption's
-consumptions
-consumptions's
-contain
-contained
-containing
-contains
-content
-content's
-contents
-contents's
-continual
-continually
-continuous
-continuously
-contrary
-contribute
-contributed
-contributes
-contributing
-contribution
-contribution's
-contributions
-contributions's
-controled
-controling
-controlled
-controlling
-controversial
-convey
-conveyed
-conveying
-conveys
-convince
-convinced
-convinces
-convincing
-copyright
-copyright's
-copyrights
-copyrights's
-correction
-correction's
-corrections
-corrections's
-cotton
-cotton's
-cottons
-cottons's
-cough
-coughed
-coughing
-coughs
-council
-council's
-councils
-councils's
-counseling
-counseling's
-counselling
-counselling's
-count's
-counter
-countered
-countering
-counters
-countless
-counts's
-county
-courage
-courage's
-courageous
-courgette
-craft
-craft's
-crafts
-crafts's
-crash
-crash's
-crashed
-crashes
-crashes's
-crashing
-creator
-creator's
-creators
-creators's
-criminal
-criminal's
-criminals
-criminals's
-crises
-crises's
-crisis
-crisis's
-critic
-critic's
-critical
-critics
-critics's
-crop
-crop's
-crops
-crops's
-crossing's
-crossings
-crossings's
-crossroads
-crossroads's
-crow
-crow's
-crows
-crows's
-cruel
-crueler
-cruelest
-crueller
-cruellest
-crush
-crush's
-crushes
-crushes's
-cucumber
-cucumber's
-cucumbers
-cucumbers's
-cultivate
-cultivated
-cultivates
-cultivating
-cultural
-cure
-cure's
-cures
-cures's
-curiosities
-curiosities's
-curiosity
-curiosity's
-curious
-curiously
-curlier
-curliest
-curly
-currencies
-currencies's
-currency
-currency's
-current
-currently
-curricula
-curricula's
-curriculum
-curriculum's
-curriculums
-curriculums's
-curtain
-curtain's
-curtains
-curtains's
-curve
-curve's
-curves
-curves's
-cushion
-cushion's
-cushions
-cushions's
-cut's
-cuts's
-cv
-cycle
-cycle's
-cycled
-cycles
-cycles's
-daisies
-daisies's
-daisy
-daisy's
-damage
-damage's
-damaged
-damages
-damages's
-damaging
-damp
-damper
-dampest
-dangerously
-dare
-darkness
-darkness's
-dated
-dating
-daze
-daze's
-dazzle
-dazzle's
-deadlier
-deadliest
-deadline
-deadline's
-deadlines
-deadlines's
-deadly
-deaf
-deafer
-deafest
-dealer
-dealer's
-dealers
-dealers's
-dealing
-dealt
-debris
-debris's
-debt
-debt's
-debts
-debts's
-decision
-decision's
-decisions
-decisions's
-declaration
-declaration's
-declarations
-declarations's
-declare
-declared
-declares
-declaring
-decline
-decline's
-declines
-declines's
-decrease
-decrease's
-decreased
-decreases
-decreases's
-decreasing
-dedicate
-dedicated
-dedicates
-dedicating
-deed
-deed's
-deeds
-deeds's
-defeat
-defeated
-defeating
-defeats
-defence
-defence's
-defences
-defences's
-defend
-defended
-defender
-defender's
-defenders
-defenders's
-defending
-defends
-defense
-defense's
-defenses
-defenses's
-deficiencies
-deficiencies's
-deficiency
-deficiency's
-define
-defined
-defines
-defining
-definite
-definitely
-definition
-definition's
-definitions
-definitions's
-delayed
-delaying
-delete
-deleted
-deletes
-deleting
-delicate
-delight
-delight's
-delighted
-delightful
-delights
-delights's
-deliver
-delivered
-deliveries
-deliveries's
-delivering
-delivers
-delivery
-delivery's
-demand
-demand's
-demanded
-demanding
-demands
-demands's
-democracies
-democracies's
-democracy
-democracy's
-democratic
-demonstrate
-demonstrated
-demonstrates
-demonstrating
-demonstration
-demonstration's
-demonstrations
-demonstrations's
-denied
-denies
-deny
-denying
-depart
-departed
-departing
-department's
-departments
-departments's
-departs
-departure
-departure's
-departures
-departures's
-dependent
-deposit
-deposit's
-deposits
-deposits's
-depressed
-depressing
-depression
-depression's
-depressions
-depressions's
-deprive
-deprived
-deprives
-depriving
-depth
-depth's
-depths
-depths's
-derive
-derived
-derives
-deriving
-deserve
-deserved
-deserves
-deserving
-designed
-designer
-designer's
-designers
-designers's
-designing
-desire
-desire's
-desires
-desires's
-despair
-despair's
-desperate
-despite
-destination
-destination's
-destinations
-destinations's
-destruction
-destruction's
-destructions
-destructions's
-destructive
-detective
-detective's
-detectives
-detectives's
-determination
-determination's
-determinations
-determinations's
-determine
-determined
-determines
-determining
-devastate
-devastated
-devastates
-devastating
-development
-development's
-developments
-developments's
-device
-device's
-devices
-devices's
-devotion
-devotion's
-devotions
-devotions's
-diagram
-diagram's
-diagrams
-diagrams's
-dial
-dial's
-dialed
-dialing
-dialled
-dialling
-dialog
-dialog's
-dialogs
-dialogs's
-dialogue
-dialogue's
-dialogues
-dialogues's
-dials
-dials's
-diameter
-diameter's
-diameters
-diameters's
-diaper
-diaper's
-diapers
-diapers's
-differ
-differed
-differing
-differs
-digging
-diligence
-diligence's
-diligences
-diligences's
-diligent
-dioxide
-dioxide's
-dioxides
-dioxides's
-directed
-directing
-directly
-directs
-dirt
-dirt's
-disabilities
-disabilities's
-disability
-disability's
-disable
-disabled
-disables
-disabling
-disagreement
-disagreement's
-disagreements
-disagreements's
-disappoint
-disappointment
-disappointment's
-disappointments
-disappointments's
-disappoints
-disaster
-disaster's
-disasters
-disasters's
-disastrous
-disc
-disc's
-discomfort
-discomfort's
-discomforts
-discomforts's
-discount
-discount's
-discounts
-discounts's
-discourage
-discouraged
-discourages
-discouraging
-discoveries
-discoveries's
-discovery
-discovery's
-discrimination
-discrimination's
-discriminations
-discriminations's
-discs
-discs's
-disease
-disease's
-diseases
-diseases's
-disgusting
-dishwasher
-dishwasher's
-dishwashers
-dishwashers's
-disk
-disk's
-disks
-disks's
-disliked
-disliking
-displayed
-displaying
-dissolve
-dissolved
-dissolves
-dissolving
-distance
-distance's
-distances
-distances's
-distant
-distinction
-distinction's
-distinctions
-distinctions's
-distinctly
-distinguish
-distinguished
-distinguishes
-distinguishing
-distribute
-distributed
-distributes
-distributing
-distribution
-distribution's
-distributions
-distributions's
-district
-district's
-districts
-districts's
-disturbance
-disturbance's
-disturbances
-disturbances's
-dive
-dive's
-dived
-diver
-diver's
-divers
-divers's
-diverse
-dives
-dives's
-divine
-diving
-divorced
-dj
-doc
-document
-document's
-documentaries
-documentaries's
-documentary
-documentary's
-documents
-documents's
-dolphin
-dolphin's
-dolphins
-dolphins's
-dot
-dot's
-dots
-dots's
-dove
-downward
-doze
-doze's
-dozen
-dozen's
-dozens
-dozens's
-drag
-dragged
-dragging
-drags
-dramatic
-drown
-drowned
-drowning
-drowns
-drunker
-drunkest
-dude
-dude's
-dudes
-dudes's
-dug
-dull
-duller
-dullest
-dump
-dump's
-dumped
-dumping
-dumps
-dumps's
-dustbin
-dustbin's
-dustbins
-dustbins's
-dustier
-dustiest
-dusty
-duties
-duties's
-duty
-duty's
-duty-free
-duvet
-dynasties
-dynasties's
-dynasty
-dynasty's
-eager
-eagerness
-eagerness's
-earache
-earache's
-earaches
-earaches's
-earnest
-eastern
-easy-going
-easygoing
-eco
-ecological
-ecologies
-ecologies's
-ecology
-ecology's
-economic
-economics
-economics's
-economies
-economies's
-economy
-economy's
-ecosystem
-ecosystem's
-ecosystems
-ecosystems's
-ecstasies
-ecstasies's
-ecstasy
-ecstasy's
-edge
-edge's
-edges
-edges's
-edition
-edition's
-editions
-editions's
-educate
-educated
-educates
-educating
-effective
-efficiencies
-efficiencies's
-efficiency
-efficiency's
-efficient
-elbow
-elbow's
-elbows
-elbows's
-election
-election's
-elections
-elections's
-electrical
-electricity
-electricity's
-electron
-electron's
-electronic
-electrons
-electrons's
-element
-element's
-elements
-elements's
-eliminate
-eliminated
-eliminates
-eliminating
-embarrass
-embarrassed
-embarrasses
-embarrassment
-embarrassment's
-embarrassments
-embarrassments's
-emerge
-emerged
-emerges
-emerging
-emotion
-emotion's
-emotional
-emotionally
-emotions
-emotions's
-emperor
-emperor's
-emperors
-emperors's
-emphases
-emphases's
-emphasis
-emphasis's
-emphasize
-emphasized
-emphasizes
-emphasizing
-empire
-employment
-employment's
-employments
-employments's
-enable
-enabled
-enables
-enabling
-enclose
-enclosed
-encloses
-enclosing
-encounter
-encounter's
-encounters
-encounters's
-encouragement
-encouragement's
-encouragements
-encouragements's
-encyclopaedia
-encyclopaedia's
-encyclopaedias
-encyclopaedias's
-encyclopedia
-encyclopedia's
-encyclopedias
-encyclopedias's
-endanger
-endangering
-endangers
-endless
-endure
-endured
-endures
-enduring
-enemies
-enemies's
-enemy
-enemy's
-engage
-engaged
-engages
-engaging
-engine
-engine's
-engineering
-engineering's
-engines
-engines's
-englishman
-enjoyable
-enjoyment
-enjoyment's
-enjoyments
-enjoyments's
-enquiries
-enquiries's
-enquiry
-enquiry's
-enrich
-enriched
-enriches
-enriching
-ensure
-ensured
-ensures
-ensuring
-entertain
-entertained
-entertainer
-entertainer's
-entertainers
-entertainers's
-entertaining
-entertains
-enthusiasm
-enthusiasm's
-enthusiasms
-enthusiasms's
-enthusiast
-enthusiast's
-enthusiastic
-enthusiasts
-enthusiasts's
-entire
-entirely
-entries
-entries's
-entry
-entry's
-environmental
-environmentalist
-environmentalist's
-environmentalists
-environmentalists's
-equal
-equalities
-equalities's
-equality
-equality's
-equally
-equipment
-equipment's
-equipments
-equipments's
-era
-era's
-eras
-eras's
-escaped
-escaping
-essence
-essence's
-essences
-essences's
-essential
-establishment
-establishment's
-establishments
-establishments's
-estimate
-estimated
-estimates
-estimating
-eternal
-eternities
-eternities's
-eternity
-eternity's
-evenly
-eventually
-evident
-exact
-exacter
-exactest
-examination
-examination's
-examinations
-examinations's
-examine
-examined
-examiner
-examiner's
-examiners
-examiners's
-examines
-examining
-excellence
-excellence's
-excellences
-excellences's
-excess
-excess's
-excesses
-excesses's
-exchanged
-exchanging
-excitedly
-excitement
-excitement's
-excitements
-excitements's
-exclusive
-excused
-excusing
-exhausted
-existence
-existence's
-existences
-existences's
-exit
-exit's
-exited
-exiting
-exits
-exits's
-expand
-expanded
-expanding
-expands
-expense
-expense's
-expenses
-expenses's
-experienced
-experiencing
-experiment
-experiment's
-experiments
-experiments's
-exploration
-exploration's
-explorations
-explorations's
-explosion
-explosion's
-explosions
-explosions's
-expose
-exposed
-exposes
-exposing
-expressed
-expressing
-extend
-extended
-extending
-extends
-extensively
-extent
-extent's
-extents
-extents's
-extinct
-extinction
-extinction's
-extinctions
-extinctions's
-extra's
-extraordinary
-extras
-extras's
-extreme
-eyesight
-eyesight's
-face-to-face
-facilities
-facilities's
-facility
-facility's
-fade
-faded
-fades
-fading
-failure
-failure's
-failures
-failures's
-faint
-fainter
-faintest
-fair's
-fairs
-fairs's
-faithful
-fake
-fall's
-falls's
-fancied
-fancies
-fancies's
-fancy's
-fancying
-fantasies
-fantasies's
-fantasy
-fantasy's
-faraway
-farewell
-farewell's
-farewells
-farewells's
-farming
-farmland
-farmland's
-farmlands
-farmlands's
-fascinate
-fascinated
-fascinates
-fashionable
-fasten
-fastened
-fastening
-fastens
-favorable
-favourable
-fax
-fax's
-faxed
-faxes
-faxes's
-faxing
-feast
-feast's
-feasts
-feasts's
-fed
-feeding
-feet
-feet's
-fellow
-fellow's
-fellows
-fellows's
-ferries
-ferries's
-ferry
-ferry's
-festive
-fetch
-fetched
-fetches
-fetching
-feverishly
-fifth
-fifth's
-fifths
-fifths's
-fighting
-filling's
-fillings
-fillings's
-film-maker
-filmed
-filming
-filter
-filter's
-filters
-filters's
-finance
-financed
-finances
-financial
-financing
-finding's
-findings
-findings's
-fine's
-fines
-fines's
-finger
-finger's
-fingers
-fingers's
-firefighter
-firefighter's
-firefighters
-firefighters's
-firework
-firework's
-fireworks
-fireworks's
-firm
-firm's
-firmer
-firmest
-firmly
-firms
-firms's
-first-floor
-fished
-fitness
-fitness's
-fitnesses
-fitnesses's
-fits
-fitted
-fitting
-fixed
-fixing
-flash
-flatter
-flattest
-flavor
-flavor's
-flavors
-flavors's
-flavour
-flavour's
-flavours
-flavours's
-floated
-floating
-flock
-flock's
-flocks
-flocks's
-flooded
-flooding
-flow
-flow's
-flowed
-flowing
-flows
-flows's
-flu
-flu's
-fluent
-fluently
-flunk
-flunked
-flunking
-flunks
-flute
-flute's
-flutes
-flutes's
-fold
-fold's
-folded
-folding
-folds
-folds's
-folk
-folk's
-folks
-folks's
-fond
-fonder
-fondest
-fondness
-fondness's
-fooled
-fooling
-foolish
-foot
-foot's
-forecast
-forecast's
-forecasts
-forecasts's
-forehead
-forehead's
-foreheads
-foreheads's
-forgave
-forgive
-forgiven
-forgives
-forgiving
-formal
-formally
-format
-format's
-formats
-formats's
-formatted
-formatting
-formed
-former
-forming
-formula
-formula's
-formulae
-formulae's
-formulas
-formulas's
-formulæ
-formulæ's
-forth
-fortnight
-fortnight's
-fortnights
-fortnights's
-fortunate
-fought
-foundation
-foundation's
-foundations
-foundations's
-fountain
-fountain's
-fountains
-fountains's
-fragment
-fragment's
-fragments
-fragments's
-freely
-freezer
-freezer's
-freezers
-freezers's
-frequencies
-frequencies's
-frequency
-frequency's
-frequent
-frequently
-freshman
-freshman's
-freshmen
-freshmen's
-friendliness
-friendliness's
-fright
-fright's
-frights
-frights's
-frost
-frost's
-frosts
-frosts's
-frustrated
-frustration
-frustration's
-frustrations
-frustrations's
-frying
-fuel
-fuel's
-fuels
-fuels's
-full-time
-function's
-functions's
-fund
-fund's
-funded
-funding
-funds
-funds's
-funeral
-funeral's
-funerals
-funerals's
-fur
-fur's
-furnish
-furnished
-furnishes
-furnishing
-furs
-furs's
-furthermore
-fuss
-fuss's
-gain
-gain's
-gained
-gaining
-gains
-gains's
-gall
-gall's
-gallon
-gallon's
-gallons
-gallons's
-galls
-galls's
-gaol
-gaol's
-gaols
-gaols's
-gap
-gap's
-gaps
-gaps's
-gardening
-garment
-garment's
-garments
-garments's
-gay
-gayer
-gayest
-gee
-gene
-gene's
-general
-general's
-generally
-generals
-generals's
-generate
-generated
-generates
-generating
-generous
-genes
-genes's
-genetic
-genetically
-genetics
-genetics's
-gentleman
-gentleman's
-gentlemen
-gentlemen's
-geographical
-geographies
-geographies's
-geography
-geography's
-geologies
-geologies's
-geology
-geology's
-gesture
-gesture's
-gestures
-gestures's
-giant
-gifted
-giggle
-giggle's
-giggles
-giggles's
-ginger
-ginger's
-giraffe
-giraffe's
-giraffes
-giraffes's
-glance
-glance's
-glanced
-glances
-glances's
-glancing
-glide
-glide's
-glides
-glides's
-glimpse
-glimpse's
-glimpses
-glimpses's
-glint
-glint's
-glints
-glints's
-global
-glories
-glories's
-glorious
-glory
-glory's
-go's
-goalkeeper
-goalkeeper's
-goalkeepers
-goalkeepers's
-goddess
-goddess's
-goddesses
-goddesses's
-goes's
-golfer
-golfer's
-golfers
-golfers's
-goodness
-goods
-goods's
-gorgeous
-gorilla
-gorilla's
-gorillas
-gorillas's
-gossip
-gossip's
-gossips
-gossips's
-govern
-governed
-governing
-governor
-governor's
-governors
-governors's
-governs
-gown
-gown's
-gowns
-gowns's
-grab
-grabbed
-grabbing
-grabs
-graceful
-graduate's
-graduates's
-graduation
-graduation's
-graduations
-graduations's
-grant
-grant's
-granted
-granting
-grants
-grants's
-graph
-graph's
-graphic
-graphics
-graphs
-graphs's
-gratitude
-gratitude's
-grave
-grave's
-graves
-graves's
-gravies
-gravies's
-gravy
-gravy's
-greenhouse
-greenhouse's
-greenhouses
-greenhouses's
-greeting's
-greetings
-greetings's
-grill
-grill's
-grilling
-grills
-grills's
-groom
-groom's
-grooms
-grooms's
-grouped
-grouping
-grouping's
-groupings
-groupings's
-growth
-growth's
-growths
-growths's
-guarantee
-guarantee's
-guarantees
-guarantees's
-guess's
-guesses's
-guidance
-guidance's
-guidances
-guidances's
-guide's
-guided
-guides
-guides's
-guiding
-guilt
-guilt's
-guiltier
-guiltiest
-guilts
-guilts's
-guilty
-guitarist
-guitarist's
-guitarists
-guitarists's
-gum
-gym
-gym's
-gymnastics
-gymnastics's
-gyms
-gyms's
-habitat
-habitat's
-habitats
-habitats's
-hairdresser
-hairdresser's
-hairdressers
-hairdressers's
-hairdryer
-hammer
-hammer's
-hammers
-hammers's
-hand-held
-handball
-handball's
-handier
-handiest
-handkerchief
-handkerchief's
-handkerchiefs
-handkerchiefs's
-handkerchieves
-handkerchieves's
-handled
-handling
-handshake
-handshake's
-handshakes
-handshakes's
-handwriting
-handwriting's
-handwritings
-handwritings's
-handy
-hang
-hanged
-hanging
-hangs
-harbor
-harbor's
-harbors
-harbors's
-harbour
-harbour's
-harbours
-harbours's
-hard-working
-hardship
-hardship's
-hardships
-hardships's
-harness
-harness's
-harnesses
-harnesses's
-hastier
-hastiest
-hasty
-hatch
-hatch's
-hatches
-hatches's
-hate's
-hatred
-hatred's
-hatreds
-hatreds's
-haunt
-haunt's
-haunts
-haunts's
-haven
-haven's
-havens
-havens's
-hazard
-hazard's
-hazards
-hazards's
-headline
-headline's
-headlines
-headlines's
-heal
-healed
-healing
-heals
-hearing's
-hearings
-hearings's
-hearted
-heartier
-heartiest
-hearty
-heated
-heater
-heater's
-heaters
-heaters's
-heats
-heaven
-heaven's
-heavenly
-heavens
-heavens's
-heel
-heel's
-heels
-heels's
-height
-height's
-heights
-heights's
-helmet
-helmet's
-helmets
-helmets's
-helpless
-herd
-herd's
-herds
-herds's
-hesitate
-hesitated
-hesitates
-hesitating
-highlight
-highlighted
-highlighting
-highlights
-highly
-hip's
-hips
-hips's
-hire
-hired
-hires
-hiring
-historian
-historian's
-historians
-historians's
-historic
-historical
-hit's
-hits's
-hiv
-holier
-holiest
-holy
-homeless
-honest
-honestly
-honesty
-honesty's
-honeymoon
-honeymoon's
-honeymoons
-honeymoons's
-hop's
-hoped
-hopeful
-hopefully
-hopeless
-hoping
-hops
-hops's
-horizon
-horizon's
-horizons
-horizons's
-horn
-horn's
-horns
-horns's
-horrible
-horrified
-horrifies
-horrify
-horrifying
-hostel
-hostel's
-hostels
-hostels's
-household
-household's
-households
-households's
-housework
-housework's
-huge
-huger
-hugest
-human's
-humanity
-humanity's
-humans
-humans's
-humid
-humor
-humor's
-humorous
-humors
-humors's
-humour
-humour's
-humours
-humours's
-hung
-hunger
-hunger's
-hunt
-hunt's
-hunted
-hunting
-hunts
-hunts's
-hurriedly
-hut
-hut's
-huts
-huts's
-identities
-identities's
-identity
-identity's
-idiom
-idiom's
-idioms
-idioms's
-idol
-idol's
-idols
-idols's
-ignore
-ignored
-ignores
-ignoring
-illegally
-illness
-illness's
-illnesses
-illnesses's
-illuminate
-illuminated
-illuminates
-illuminating
-imaginary
-imitate
-imitated
-imitates
-imitating
-immediate
-immediately
-immigrate
-immigrated
-immigrates
-immigrating
-immigration
-immigration's
-immigrations
-immigrations's
-impair
-impaired
-impairing
-impairs
-impression
-impression's
-impressions
-impressions's
-impressive
-improper
-improvement
-improvement's
-improvements
-improvements's
-incident
-incident's
-incidents
-incidents's
-income
-income's
-incomes
-incomes's
-inconvenient
-incorrect
-increase's
-increases's
-increasingly
-incredible
-incredibly
-indefinite
-independent
-indirect
-indirectly
-individual
-indoors
-industrial
-industries
-industries's
-industry
-industry's
-inevitable
-infection
-infection's
-infections
-infections's
-infinitive
-infinitive's
-infinitives
-infinitives's
-inform
-informative
-informed
-informing
-informs
-ingredient
-ingredient's
-ingredients
-ingredients's
-inhabitant
-inhabitant's
-inhabitants
-inhabitants's
-inhale
-inhaled
-inhales
-inhaling
-initial
-initial's
-initially
-initials
-initials's
-inject
-injected
-injecting
-injects
-injuries
-injuries's
-injury
-injury's
-ink
-ink's
-innermost
-innocent
-innovator
-innovator's
-innovators
-innovators's
-inquiries
-inquiries's
-inquiry
-inquiry's
-insane
-inscribe
-inscribed
-inscribes
-inscribing
-inscription
-inscription's
-inscriptions
-inscriptions's
-insight
-insight's
-insights
-insights's
-insist
-insisted
-insisting
-insists
-inspection
-inspection's
-inspections
-inspections's
-inspire
-inspired
-inspires
-inspiring
-instal
-install
-installed
-installing
-installs
-instals
-instance
-instance's
-instances
-instances's
-institute
-institute's
-institutes
-institutes's
-instruction
-instruction's
-instructions
-instructions's
-instructor
-instructor's
-instructors
-instructors's
-insurance
-insurance's
-insurances
-insurances's
-intend
-intended
-intending
-intends
-intense
-intenser
-intensest
-intensive
-intention
-intention's
-intentionally
-intentions
-intentions's
-interact
-interacted
-interacting
-interaction
-interaction's
-interactions
-interactions's
-interacts
-intermediate
-intermission
-intermission's
-intermissions
-intermissions's
-internal
-internationally
-interrupt
-interrupted
-interrupting
-interrupts
-interval
-interval's
-intervals
-intervals's
-interviewed
-interviewee
-interviewee's
-interviewees
-interviewees's
-interviewing
-introduction
-introduction's
-introductions
-introductions's
-invasion
-invasion's
-invasions
-invasions's
-invest
-invested
-investigation
-investigation's
-investigations
-investigations's
-investing
-invests
-invitation
-invitation's
-invitations
-invitations's
-involuntarily
-involve
-involved
-involves
-involving
-iron
-iron's
-ironed
-ironing
-irons
-irons's
-irregular
-irritate
-irritated
-irritates
-irritating
-isle
-isle's
-isles
-isles's
-isolation
-isolation's
-isolations
-isolations's
-ivories
-ivories's
-ivory
-ivory's
-jade
-jade's
-jail
-jail's
-jails
-jails's
-jar
-jar's
-jars
-jars's
-jazz
-jazz's
-jealous
-jewel
-jewel's
-jewels
-jewels's
-jockey
-jog
-jogged
-jogging
-jogging's
-joggings
-joggings's
-jogs
-joint
-joked
-joking
-journal
-journal's
-journalist
-journalist's
-journalists
-journalists's
-journals
-journals's
-judge's
-judgement
-judgement's
-judgements
-judgements's
-judges's
-judgment
-judgment's
-judgments
-judgments's
-jug
-jug's
-jugs
-jugs's
-juicier
-juiciest
-juicy
-jumper
-jumper's
-jumpers
-jumpers's
-jungle
-jungle's
-jungles
-jungles's
-justice
-justice's
-justices
-justices's
-kettle
-kettle's
-kettles
-kettles's
-keyboard
-keyboard's
-keyboards
-keyboards's
-kidded
-kidding
-killing's
-killings
-killings's
-kindness
-kindness's
-kindnesses
-kindnesses's
-kissed
-kissing
-kitten
-kitten's
-kittens
-kittens's
-knit
-knits
-knitting
-knocked
-knocking
-lab
-laboratories
-laboratories's
-laboratory
-laboratory's
-ladder
-ladder's
-ladders
-ladders's
-laid
-lamb
-lamb's
-lambs
-lambs's
-land's
-landlord
-landlord's
-landlords
-landlords's
-lands's
-largely
-lasted
-lasting
-lasts
-latecomer
-latecomer's
-latecomers
-latecomers's
-lately
-laugh's
-laughs's
-laughter
-laughter's
-laughters
-laughters's
-launch
-launched
-launches
-launching
-lawful
-layer
-layer's
-layers
-layers's
-laying
-lays
-leadership
-leadership's
-leaderships
-leaderships's
-leading
-league
-league's
-leagues
-leagues's
-lean
-leaner
-leanest
-leap
-leaping
-leaps
-leapt
-leave's
-lecture
-lecture's
-lectures
-lectures's
-led
-legal
-legally
-length
-length's
-lengths
-lengths's
-lessen
-lessened
-lessening
-lessens
-lettuce
-lettuce's
-lettuces
-lettuces's
-liar
-liar's
-liars
-liars's
-liberate
-liberated
-liberates
-liberating
-liberation
-liberation's
-liberations
-liberations's
-librarian
-librarian's
-librarians
-librarians's
-lie's
-lies's
-lifeguard
-lifeguard's
-lifeguards
-lifeguards's
-lifelong
-lift
-lift's
-lifted
-lifting
-lifts
-lifts's
-lighted
-lighter's
-lighters
-lighters's
-lighting
-lightly
-lightning
-lightning's
-lightnings
-lightnings's
-likeness
-likeness's
-likenesses
-likenesses's
-limit
-limit's
-limitation
-limitation's
-limitations
-limitations's
-limited
-limiting
-limits
-limits's
-limp
-limped
-limping
-limps
-link
-link's
-linked
-linking
-links
-links's
-liquid
-liquid's
-liquids
-liquids's
-lit
-literary
-literature
-literature's
-literatures
-literatures's
-liver
-liver's
-livers
-livers's
-loaf
-loaf's
-loaves
-loaves's
-locate
-located
-locates
-locating
-location
-location's
-locations
-locations's
-locked
-locking
-lodge
-lodge's
-lodges
-lodges's
-log
-logic
-logic's
-logics
-logics's
-logo
-logo's
-logos
-logos's
-lorries
-lorries's
-lorry
-lorry's
-loss
-loss's
-losses
-losses's
-lotteries
-lotteries's
-lottery
-lottery's
-loud
-louder
-loudest
-loudspeaker
-loudspeaker's
-loudspeakers
-loudspeakers's
-lovingly
-loyal
-loyaller
-loyallest
-loyalties
-loyalties's
-loyalty
-loyalty's
-luggage
-luggage's
-lung
-lung's
-lungs
-lungs's
-luxuries
-luxuries's
-luxury
-luxury's
-magical
-magician
-magician's
-magicians
-magicians's
-magnificent
-mailbox
-mailbox's
-mailboxes
-mailboxes's
-mailed
-mailing
-maintain
-maintained
-maintaining
-maintains
-maintenance
-maintenance's
-majorities
-majorities's
-majority
-majority's
-management
-management's
-managements
-managements's
-mankind
-mankind's
-maple
-maple's
-maples
-maples's
-marble
-marble's
-marbles
-marbles's
-marched
-marching
-marine
-marketed
-marketing
-marriage
-marriage's
-marriages
-marriages's
-mash
-mashed
-mashes
-mashing
-mass
-massive
-matched
-matching
-mathematician
-mathematician's
-mathematicians
-mathematicians's
-mathematics
-mathematics's
-maxima
-maxima's
-maximum
-maximum's
-maximums
-maximums's
-mayor
-mayor's
-mayors
-mayors's
-meaningful
-meanwhile
-measure
-measure's
-measured
-measurement
-measurement's
-measurements
-measurements's
-measures
-measures's
-measuring
-mechanic
-mechanic's
-mechanical
-mechanics
-mechanics's
-media
-media's
-meditate
-meditated
-meditates
-meditating
-meditation
-meditation's
-meditations
-meditations's
-mediterranean
-medium
-medium's
-mediums
-mediums's
-melt
-melted
-melting
-melts
-membership
-membership's
-memberships
-memberships's
-memorable
-memorise
-memorised
-memorises
-memorising
-memorize
-memorized
-memorizes
-memorizing
-mend
-mended
-mending
-mends
-mental
-mentally
-mentioned
-mentioning
-merchant
-merchant's
-merchants
-merchants's
-mere
-merely
-merer
-merest
-mess
-mess's
-messes
-messes's
-messier
-messiest
-messy
-middle-aged
-mild
-milder
-mildest
-mile
-mile's
-miles
-miles's
-mineral's
-minerals
-minerals's
-minima
-minima's
-minimise
-minimised
-minimises
-minimising
-minimize
-minimized
-minimizes
-minimizing
-minimum
-minimum's
-minimums
-minimums's
-minor
-minorities
-minorities's
-minority
-minority's
-minus
-miracle
-miracle's
-miracles
-miracles's
-mischief
-mischief's
-miserable
-miseries
-miseries's
-misery
-misery's
-mislead
-misleading
-misleads
-misled
-mission
-mission's
-missions
-missions's
-mistier
-mistiest
-misty
-misunderstanding
-misunderstanding's
-misunderstandings
-misunderstandings's
-modal
-modal's
-modals
-modals's
-modeled
-modeling
-modelled
-modelling
-modem
-modem's
-modems
-modems's
-moderate
-modified
-modifies
-modify
-modifying
-moisture
-moisture's
-moistures
-moistures's
-molecule
-molecule's
-molecules
-molecules's
-monitor
-monitor's
-monitored
-monitoring
-monitors
-monitors's
-monk
-monk's
-monks
-monks's
-monster
-monster's
-monsters
-monsters's
-monthly
-monument
-monument's
-monuments
-monuments's
-moral
-moral's
-morals
-morals's
-moreover
-mosquito
-mosquito's
-mosquitoes
-mosquitoes's
-mosquitos
-mosquitos's
-moss
-moss's
-mosses
-mosses's
-motherland
-motherland's
-motherlands
-motherlands's
-motionless
-motivate
-motivated
-motivates
-motivating
-motivation
-motivation's
-motivations
-motivations's
-motive
-motive's
-motives
-motives's
-motor
-motor's
-motorcycle
-motorcycle's
-motorcycles
-motorcycles's
-motors
-motors's
-motto
-motto's
-mottoes
-mottoes's
-mottos
-mottos's
-mount
-mount's
-mountaintop
-mounts
-mounts's
-mourn
-mourned
-mourning
-mourns
-movement
-movement's
-movements
-movements's
-mud
-mud's
-mule
-mule's
-mules
-mules's
-murdered
-murderer
-murderer's
-murderers
-murderers's
-murdering
-muscle
-muscle's
-muscles
-muscles's
-mustard
-mustard's
-mustards
-mustards's
-mutual
-myth
-myth's
-myths
-myths's
-nail
-nail's
-nails
-nails's
-naked
-named
-naming
-nap
-nap's
-naps
-naps's
-narrate
-narrated
-narrates
-narrating
-narrative
-narrow
-narrower
-narrowest
-nastier
-nastiest
-nasty
-nationalist
-nationalist's
-nationalists
-nationalists's
-naturally
-navy
-nearby
-nearer
-nearest
-necklace
-necklace's
-necklaces
-necklaces's
-nectar
-nectar's
-nectars
-nectars's
-needle
-needle's
-needles
-needles's
-negotiate
-negotiated
-negotiates
-negotiating
-negotiation
-negotiation's
-negotiations
-negotiations's
-neighborhood
-neighborhood's
-neighborhoods
-neighborhoods's
-neighbourhood
-neighbourhood's
-neighbourhoods
-neighbourhoods's
-nephew
-nephew's
-nephews
-nephews's
-nervousness
-nervousness's
-ness
-net's
-nets
-nets's
-network
-network's
-networking
-networks
-networks's
-neutral
-nevertheless
-newborn
-newcomer
-newcomer's
-newcomers
-newcomers's
-newly
-next-door
-nickname
-nickname's
-nicknames
-nicknames's
-niece
-niece's
-nieces
-nieces's
-nightlife
-nightlife's
-nod
-noisily
-none
-nonetheless
-nonsense
-nonsense's
-nor
-normally
-northeast
-northeast's
-northeastern
-northern
-northwest
-northwest's
-northwestern
-noticeable
-noticeboard
-noticed
-noticing
-notion
-notion's
-notions
-notions's
-notorious
-novelist
-novelist's
-novelists
-novelists's
-nowhere
-nuclear
-nuclei
-nuclei's
-nucleus
-nucleus's
-nucleuses
-nucleuses's
-numerous
-nursed
-nursing
-nutrient
-nutrient's
-nutrients
-nutrients's
-nutrition
-nutrition's
-nutritious
-object
-object's
-objection
-objection's
-objections
-objections's
-objective
-objective's
-objectives
-objectives's
-objects
-objects's
-observation
-observation's
-observations
-observations's
-observe
-observed
-observes
-observing
-obstacle
-obstacle's
-obstacles
-obstacles's
-obtain
-obtained
-obtaining
-obtains
-obvious
-obviously
-occasion
-occasion's
-occasional
-occasionally
-occasioned
-occasioning
-occasions
-occasions's
-occupied
-occupies
-occupy
-occupying
-occur
-occured
-occuring
-occurred
-occurring
-occurs
-ocean
-ocean's
-oceans
-oceans's
-offensive
-officially
-oilier
-oiliest
-oily
-old-fashioned
-oneself
-onstage
-onto
-opening's
-openings
-openings's
-operation
-operation's
-operations
-operations's
-opposite's
-opposites
-opposites's
-opposition
-opposition's
-oppositions
-oppositions's
-oppress
-oppressed
-oppresses
-oppressing
-oppression
-oppression's
-oppressions
-oppressions's
-option
-option's
-options
-options's
-oral
-oral's
-orals
-orals's
-orbit
-orbit's
-orbits
-orbits's
-orchestra
-orchestra's
-orchestras
-orchestras's
-orderly
-ordinary
-organ
-organ's
-organic
-organisation
-organisation's
-organisations
-organisations's
-organism
-organism's
-organisms
-organisms's
-organization
-organization's
-organizations
-organizations's
-organs
-organs's
-origin
-origin's
-origins
-origins's
-otherwise
-ought
-oughtn't
-out-of-date
-outdoor
-outdoors
-outer
-outlaw
-outlaw's
-outlaws
-outlaws's
-outline
-outlined
-outlines
-outlining
-outstanding
-outward
-outweigh
-outweighed
-outweighing
-outweighs
-over-came
-over-comes
-over-coming
-overcame
-overcome
-overcomes
-overcoming
-overjoyed
-overnight
-overwhelm
-overwhelmed
-overwhelming
-overwhelms
-overwork
-overwork's
-owe
-owed
-owes
-owing
-owned
-owning
-owns
-oxygen
-oxygen's
-oxygens
-oxygens's
-pace
-pace's
-paces
-paces's
-package
-package's
-packages
-packages's
-packing's
-packings
-packings's
-paddle
-paddle's
-paddles
-paddles's
-pain
-pain's
-painful
-pains
-pains's
-pale
-paler
-palest
-palm
-palm's
-palms
-palms's
-parachute
-parachute's
-parachutes
-parachutes's
-paradise
-paradise's
-paradises
-paradises's
-paralyse
-paralysed
-paralyses
-paralysing
-paralyze
-paralyzed
-paralyzes
-paralyzing
-parcel
-parcel's
-parcels
-parcels's
-pardoned
-pardoning
-parental
-parrot
-parrot's
-parrots
-parrots's
-part-time
-partial
-participant
-participant's
-participants
-participants's
-participate
-participated
-participates
-participating
-participle
-participle's
-participles
-participles's
-particularly
-passion
-passion's
-passions
-passions's
-passive
-passport
-passport's
-passports
-passports's
-password
-password's
-passwords
-passwords's
-patience
-patience's
-patrol
-patrol's
-patrols
-patrols's
-pattern
-pattern's
-patterns
-patterns's
-pause
-pause's
-paused
-pauses
-pauses's
-pausing
-peanut
-peanut's
-peanuts
-peanuts's
-peculiar
-pence's
-pennies
-pennies's
-penniless
-penny
-penny's
-per
-percent
-percent's
-percents
-percents's
-performer
-performer's
-performers
-performers's
-permanent
-permanently
-permit
-permits
-permitted
-permitting
-personally
-persuade
-persuaded
-persuades
-persuading
-persuasive
-phantom
-pharmacies
-pharmacies's
-pharmacy
-pharmacy's
-phenomena
-phenomena's
-phenomenon
-phenomenon's
-phenomenons
-phenomenons's
-philosopher
-philosopher's
-philosophers
-philosophers's
-philosophies
-philosophies's
-philosophy
-philosophy's
-phoenix
-photocopies
-photocopies's
-photocopy
-photocopy's
-phrasal
-phrase
-phrase's
-phrases
-phrases's
-physics
-physics's
-pick's
-picks's
-pie
-pie's
-pies
-pies's
-pieties
-pieties's
-piety
-piety's
-pillow
-pillow's
-pillows
-pillows's
-pin
-pineapple
-pineapple's
-pineapples
-pineapples's
-pinned
-pinning
-pins
-pipe
-pipe's
-pipes
-pipes's
-pit
-pit's
-pits
-pits's
-placed
-placing
-plain
-plainer
-plainest
-planned
-planning
-planted
-planting
-plastic's
-plastics
-plastics's
-platform
-platform's
-platforms
-platforms's
-pleasantly
-pleases
-plug
-plug's
-plugs
-plugs's
-poet
-poet's
-poetry
-poetry's
-poets
-poets's
-poison
-poison's
-poisonous
-poisons
-poisons's
-pole
-pole's
-poles
-poles's
-policies
-policies's
-policy
-policy's
-politely
-politician
-politician's
-politicians
-politicians's
-politics
-politics's
-pollutant
-pollutant's
-pollutants
-pollutants's
-pond
-pond's
-ponds
-ponds's
-popcorn
-popcorn's
-pork
-pork's
-port
-port's
-ports
-ports's
-positive
-positively
-possess
-possessed
-possesses
-possessing
-possession
-possession's
-possessions
-possessions's
-possessive
-possibilities
-possibilities's
-possibility
-possibility's
-postcard
-postcard's
-postcards
-postcards's
-postman
-postman's
-postmen
-postmen's
-pot
-pot's
-potential
-potential's
-potentials
-potentials's
-pots
-pots's
-potteries
-potteries's
-pottery
-pottery's
-pound
-pound's
-pounds
-pounds's
-poverty
-poverty's
-powder
-powder's
-powders
-powders's
-practical
-praise
-praise's
-prayer
-prayer's
-prayers
-prayers's
-precious
-preference
-preference's
-preferences
-preferences's
-prefix
-prefix's
-prefixes
-prefixes's
-pregnant
-prejudice
-prejudice's
-prejudices
-prejudices's
-preparation
-preparation's
-preparations
-preparations's
-preposition
-preposition's
-prepositions
-prepositions's
-preschool
-prescription
-prescription's
-prescriptions
-prescriptions's
-presence
-presence's
-presences
-presences's
-presentation
-presentation's
-presentations
-presentations's
-preservation
-preservation's
-preservations
-preservations's
-preserve
-preserved
-preserves
-preserving
-president
-president's
-presidents
-presidents's
-press
-press's
-pressed
-presses
-presses's
-pressing
-previous
-priest
-priest's
-priests
-priests's
-primarily
-primary
-primitive
-principle
-principle's
-principles
-principles's
-print's
-prints's
-prison
-prison's
-prisoner
-prisoner's
-prisoners
-prisoners's
-prisons
-prisons's
-privacy
-privacy's
-prize
-prize's
-prizes
-prizes's
-probabilities
-probabilities's
-probability
-probability's
-proceed
-proceeded
-proceeding
-proceeds
-process
-process's
-processes
-processes's
-proclaim
-proclaimed
-proclaiming
-proclaims
-procrastination
-procrastination's
-producer
-producer's
-producers
-producers's
-productive
-profession
-profession's
-professions
-professions's
-professor
-professor's
-professors
-professors's
-programed
-programing
-programmed
-programming
-progress
-progress's
-prohibition
-prohibition's
-prohibitions
-prohibitions's
-prominent
-promised
-promising
-promote
-promoted
-promotes
-promoting
-promotion
-promotion's
-promotions
-promotions's
-pronoun
-pronoun's
-pronouns
-pronouns's
-proof
-proof's
-proofs
-proofs's
-properly
-properties
-properties's
-property
-property's
-proportion
-proportion's
-proportions
-proportions's
-proposal
-proposal's
-proposals
-proposals's
-propose
-proposed
-proposes
-proposing
-prosperity
-prosperity's
-prosperous
-protect
-protected
-protecting
-protection
-protection's
-protections
-protections's
-protective
-protects
-protest
-protest's
-protests
-protests's
-proud
-prouder
-proudest
-prove
-proved
-proverb
-proverb's
-proverbs
-proverbs's
-proves
-proving
-psychological
-pub
-publicly
-publisher
-publisher's
-publishers
-publishers's
-pullover
-pullover's
-pullovers
-pullovers's
-pump
-pump's
-pumps
-pumps's
-punish
-punished
-punishes
-punishing
-punishment
-punishment's
-punishments
-punishments's
-pupil
-pupil's
-pupils
-pupils's
-puppies
-puppies's
-puppy
-puppy's
-pure
-purer
-purest
-purified
-purifies
-purify
-purifying
-purse
-purse's
-purses
-purses's
-push's
-pushes's
-puzzle
-puzzle's
-puzzles
-puzzles's
-quake
-quake's
-quakes
-quakes's
-qualified
-qualifies
-qualify
-qualifying
-quantities
-quantities's
-quantity
-quantity's
-questionnaire
-queue
-queue's
-queues
-queues's
-race
-race's
-raced
-races
-races's
-racial
-racing
-radiation
-radiation's
-radiations
-radiations's
-rage
-rage's
-rages
-rages's
-rail
-rail's
-railroad
-railroad's
-railroads
-railroads's
-rails
-rails's
-railway
-railway's
-railways
-railways's
-rainfall
-rainfall's
-rainfalls
-rainfalls's
-rainforest
-rainforest's
-rainforests
-rainforests's
-rank
-rank's
-ranks
-ranks's
-rapid
-rapider
-rapidest
-rapidly
-rapped
-rapping
-rare
-rarely
-rarer
-rarest
-raspberries
-raspberries's
-raspberry
-raspberry's
-ration
-ration's
-rational
-rations
-rations's
-razor
-razor's
-razors
-razors's
-re-building
-re-builds
-re-built
-re-writes
-re-writing
-re-written
-re-wrote
-reach's
-reaches's
-react
-reacted
-reacting
-reacts
-realistic
-realities
-realities's
-reality
-reality's
-rearrange
-rearranged
-rearranges
-rearranging
-reasonable
-rebuild
-rebuilding
-rebuilds
-rebuilt
-recall
-recalled
-recalling
-recalls
-reception
-reception's
-receptions
-receptions's
-recite
-recited
-recites
-reciting
-reclaim
-reclaimed
-reclaiming
-reclaims
-recognise
-recognised
-recognises
-recognising
-recognize
-recognized
-recognizes
-recognizing
-recommend
-recommended
-recommending
-recommends
-record's
-recording's
-recordings
-recordings's
-records's
-recover
-recovered
-recoveries
-recoveries's
-recovering
-recovers
-recovery
-recovery's
-recycling's
-recyclings
-recyclings's
-reduce
-reduced
-reduces
-reducing
-reduction
-reduction's
-reductions
-reductions's
-reef
-reef's
-reefs
-reefs's
-referee
-referee's
-referees
-referees's
-reflection
-refreshments
-refund
-refund's
-refunds
-refunds's
-refusal
-refusal's
-refusals
-refusals's
-refuse
-refuse's
-refused
-refuses
-refusing
-regain
-regained
-regaining
-regains
-regard
-regarded
-regarding
-regards
-region
-region's
-regional
-regions
-regions's
-register
-register's
-registered
-registering
-registers
-registers's
-registration
-registration's
-registrations
-registrations's
-regulation
-regulation's
-regulations
-regulations's
-reject
-rejected
-rejecting
-rejects
-relate
-related
-relates
-relating
-relation
-relation's
-relations
-relations's
-relationship
-relationship's
-relationships
-relationships's
-relative
-relative's
-relatively
-relatives
-relatives's
-released
-releasing
-reliable
-relied
-relies
-religion
-religion's
-religions
-religions's
-religious
-rely
-relying
-remainder
-remainder's
-remainders
-remainders's
-remark
-remarkable
-remarked
-remarking
-remarks
-remedies
-remedies's
-remedy
-remedy's
-remembrance
-remembrance's
-remembrances
-remembrances's
-remove
-removed
-removes
-removing
-renew
-renewed
-renewing
-renews
-repaid
-repay
-repaying
-repays
-repeatedly
-replied
-replying
-reported
-reporting
-representative
-representative's
-representatives
-representatives's
-reproduce
-reproduced
-reproduces
-reproducing
-republic
-republic's
-republics
-republics's
-reputation
-reputation's
-reputations
-reputations's
-requested
-requesting
-require
-required
-requirement
-requirement's
-requirements
-requirements's
-requires
-requiring
-rescue
-rescue's
-rescued
-rescues
-rescues's
-rescuing
-researcher
-researcher's
-researchers
-researchers's
-resemble
-resembled
-resembles
-resembling
-reservation
-reservation's
-reservations
-reservations's
-reserve
-reserve's
-reserved
-reserves
-reserves's
-reserving
-resident
-residential
-resist
-resisted
-resisting
-resists
-resolve
-resolved
-resolves
-resolving
-resort
-resort's
-resorts
-resorts's
-resource
-resource's
-resources
-resources's
-respect
-respect's
-respectable
-respected
-respecting
-respects
-respects's
-respond
-responded
-responding
-responds
-responsibilities
-responsibilities's
-responsibility
-responsibility's
-responsible
-rest
-rest's
-rested
-resting
-restore
-restored
-restores
-restoring
-restrict
-restricted
-restricting
-restricts
-rests
-rests's
-resulted
-resulting
-retail
-retail's
-retain
-retained
-retaining
-retains
-retell
-retelling
-retells
-retold
-retrospect
-retrospect's
-reunification
-reunification's
-reunified
-reunifies
-reunify
-reunifying
-revise
-revised
-revises
-revising
-revision
-revision's
-revisions
-revisions's
-reward
-reward's
-rewards
-rewards's
-rewrite
-rewrites
-rewriting
-rewritten
-rewrote
-rid
-ridded
-ridding
-riddle
-riddled
-riddles
-riddling
-ridiculous
-rids
-ripe
-riper
-ripest
-rise
-rise's
-risen
-rises
-rises's
-rising
-risk
-risk's
-risks
-risks's
-roadside
-roadside's
-roadsides
-roadsides's
-robot
-robot's
-robots
-robots's
-rolling
-roomed
-rooming
-rotten
-rough
-rougher
-roughest
-round's
-rounder
-roundest
-rounds
-rounds's
-routine
-routine's
-routines
-routines's
-rubber
-rubber's
-rubbers
-rubbers's
-rubbish
-rubbish's
-rudely
-ruin's
-ruins's
-runaway
-runaway's
-runaways
-runaways's
-runway
-runway's
-runways
-runways's
-rushed
-rushing
-sacred
-sadness
-sadness's
-safari
-safari's
-safaris
-safaris's
-safeguard
-safeguard's
-safeguards
-safeguards's
-safely
-safeties
-safeties's
-safety
-safety's
-salesman
-salesman's
-salesmen
-salesmen's
-salmon
-salmon's
-salmons
-salmons's
-sand
-sand's
-sandal
-sandal's
-sandals
-sandals's
-sank
-satellite
-satellite's
-satellites
-satellites's
-satisfaction
-satisfaction's
-satisfactions
-satisfactions's
-saucepan
-saucepan's
-saucepans
-saucepans's
-saucer
-saucer's
-saucers
-saucers's
-scan
-scan's
-scans
-scans's
-scare
-scared
-scares
-scarier
-scariest
-scaring
-scary
-scatter
-scattered
-scattering
-scatters
-scenic
-scholar
-scholar's
-scholars
-scholars's
-scholarship
-scholarship's
-scholarships
-scholarships's
-schoolmate
-schoolmate's
-schoolmates
-schoolmates's
-schoolteacher
-schoolteacher's
-schoolteachers
-schoolteachers's
-scold
-scolded
-scolding
-scolds
-scope
-scope's
-scopes
-scopes's
-score
-score's
-scored
-scores
-scores's
-scoring
-scratch
-scratch's
-scratches
-scratches's
-screamed
-screaming
-sculpture
-sculpture's
-sculptures
-sculptures's
-searched
-searching
-season
-season's
-seasons
-seasons's
-seawater
-seaweed
-seaweed's
-seaweeds
-seaweeds's
-second-hand
-secondary
-secretly
-secure
-securer
-securest
-securities
-securities's
-security
-security's
-seize
-seized
-seizes
-seizing
-select
-selection
-selection's
-selections
-selections's
-self-service
-selfish
-sensation
-sensation's
-sensations
-sensations's
-separation
-separation's
-separations
-separations's
-sequence
-sequence's
-sequences
-sequences's
-series
-series's
-serious
-server
-server's
-servers
-servers's
-service
-service's
-serviced
-services
-services's
-servicing
-session
-session's
-sessions
-sessions's
-setting's
-settings
-settings's
-settle
-settled
-settlement
-settlement's
-settlements
-settlements's
-settler
-settler's
-settlers
-settlers's
-settles
-settling
-severe
-severely
-severer
-severest
-sex
-sex's
-sexes
-sexes's
-shadowed
-shadowing
-shadowy
-shaken
-shaking
-shallow
-shallower
-shallowest
-shame
-shame's
-shameful
-shaped
-shaping
-sharp
-sharper
-sharpest
-shave
-shaved
-shaves
-shaving
-sheer
-sheerer
-sheerest
-sheet
-sheet's
-sheets
-sheets's
-shelter
-shelter's
-shelters
-shelters's
-sheriff
-sheriff's
-sheriffs
-sheriffs's
-shift
-shifted
-shifting
-shifts
-shinier
-shiniest
-shiny
-shipped
-shipping
-shiver
-shivered
-shivering
-shivers
-shocked
-shocking
-shook
-shopped
-shopper
-shopper's
-shoppers
-shoppers's
-shortage
-shortage's
-shortages
-shortages's
-shortly
-shouted
-shouting
-shrimp
-shrimp's
-shrimps
-shrimps's
-sickness
-sickness's
-sicknesses
-sicknesses's
-sidewalk
-sidewalk's
-sidewalks
-sidewalks's
-sigh
-sigh's
-sighs
-sighs's
-signal
-signal's
-signals
-signals's
-signature
-signature's
-signatures
-signatures's
-signed
-significance
-significance's
-significances
-significances's
-signing
-signpost
-signpost's
-signposts
-signposts's
-silent
-silk
-silk's
-silks
-silks's
-similarities
-similarities's
-similarity
-similarity's
-similarly
-simplified
-simplifies
-simplify
-simplifying
-simultaneously
-single's
-singles
-singles's
-sinking
-skated
-skeleton
-skeleton's
-skeletons
-skeletons's
-ski'd
-skied
-skin
-skin's
-skins
-skins's
-skyscraper
-skyscraper's
-skyscrapers
-skyscrapers's
-slavery
-slavery's
-sleep's
-sleeve
-sleeve's
-sleeves
-sleeves's
-slight
-slight's
-slightly
-slights
-slights's
-slip
-slip's
-slipped
-slipping
-slips
-slips's
-slogan
-slogan's
-slogans
-slogans's
-slope
-slope's
-slopes
-slopes's
-slot
-slot's
-slots
-slots's
-slowed
-slowing
-slows
-smelled
-smelling
-smelt
-smiled
-smiling
-smoker
-smoker's
-smokers
-smokers's
-sneeze
-sneeze's
-sneezes
-sneezes's
-snowboard
-snowboard's
-snowboards
-snowboards's
-snowstorm
-snowstorm's
-snowstorms
-snowstorms's
-socially
-soil
-soiled
-soiling
-soils
-solid
-somehow
-someplace
-sometime
-sometimes
-soothe
-soothed
-soothes
-soothing
-sophomore
-sophomore's
-sophomores
-sophomores's
-sore
-sorer
-sorest
-sorrow
-sorrow's
-sorrows
-sorrows's
-sort
-sort's
-sorts
-sorts's
-soul
-soul's
-souls
-souls's
-sour
-sourer
-sourest
-southeast
-southeast's
-southern
-southwest
-southwest's
-souvenir
-souvenir's
-souvenirs
-souvenirs's
-sparkle
-sparkle's
-sparkles
-sparkles's
-specialise
-specialised
-specialises
-specialising
-specialist
-specialist's
-specialists
-specialists's
-specialize
-specialized
-specializes
-specializing
-specially
-spectacular
-spectator
-spectator's
-spectators
-spectators's
-sped
-speeded
-speeding
-spelling's
-spellings
-spellings's
-sphere
-sphere's
-spheres
-spheres's
-spice
-spice's
-spices
-spices's
-spicier
-spiciest
-spicy
-spider
-spider's
-spiders
-spiders's
-spinach
-spinach's
-spiral
-spirit
-spirit's
-spirits
-spirits's
-spiritual
-split's
-splits
-splits's
-spoil
-spoiled
-spoiling
-spoils
-spoilt
-sponge
-sponge's
-sponges
-sponges's
-sponsor
-sponsor's
-sponsors
-sponsors's
-sportsmanship
-sportsmanship's
-stable
-stabler
-stablest
-stall
-stall's
-stalls
-stalls's
-standard
-standard's
-standards
-standards's
-stare
-stared
-stares
-staring
-starred
-starring
-status
-status's
-statuses
-statuses's
-stay's
-stays's
-steadier
-steadiest
-steadily
-steady
-steam
-steam's
-steel
-steel's
-steep
-steeper
-steepest
-stem
-stemmed
-stemming
-stems
-stick
-sticker
-sticker's
-stickers
-stickers's
-stickier
-stickiest
-sticking
-sticks
-sticky
-stir
-stirred
-stirring
-stirs
-storage
-storage's
-storages
-storages's
-stormier
-stormiest
-stormy
-storyteller
-storyteller's
-storytellers
-storytellers's
-strain
-strain's
-strains
-strains's
-strangely
-strategic
-straw
-straw's
-strawberries
-strawberries's
-strawberry
-strawberry's
-straws
-straws's
-stream
-stream's
-streamed
-streaming
-streams
-streams's
-strengthen
-strengthened
-strengthening
-strengthens
-stress
-stress's
-stressed
-stresses
-stresses's
-stressful
-stretch
-stretched
-stretches
-stretching
-stricken
-striking
-strip
-strip's
-stripe
-stripe's
-stripes
-stripes's
-strips
-strips's
-struck
-struggle
-struggle's
-struggles
-struggles's
-stubborn
-stuck
-studio
-studio's
-studios
-studios's
-stuffed
-stumble
-stumbled
-stumbles
-stumbling
-stun
-stunned
-stunning
-stuns
-stupid
-stupider
-stupidest
-stylish
-subconscious
-submarine
-submarine's
-submarines
-submarines's
-substantial
-substitute
-substitute's
-substitutes
-substitutes's
-suddenly
-suffer
-suffered
-suffering
-suffers
-sufficient
-suffix
-suffix's
-suffixes
-suffixes's
-suicide
-suicide's
-suicides
-suicides's
-summarise
-summarised
-summarises
-summarising
-summarize
-summarized
-summarizes
-summarizing
-summit
-summit's
-summits
-summits's
-sunbathe
-sunbathed
-sunbathes
-sunbathing
-sundial
-sundial's
-sundials
-sundials's
-sunk
-sunrise
-sunrise's
-sunrises
-sunrises's
-sunset
-sunset's
-sunsets
-sunsets's
-superior
-superstition
-superstition's
-superstitions
-superstitions's
-supplies
-supplies's
-supply
-supply's
-supported
-supporter
-supporter's
-supporters
-supporters's
-supporting
-supportive
-suppose
-supposed
-supposedly
-supposes
-supposing
-surely
-surface
-surface's
-surfaces
-surfaces's
-surgeon
-surgeon's
-surgeons
-surgeons's
-surgeries
-surgeries's
-surgery
-surgery's
-surprisingly
-surround
-surrounded
-surrounding
-surrounds
-survival
-survival's
-survivals
-survivals's
-survivor
-suspect
-suspect's
-suspects
-suspects's
-suspicion
-suspicion's
-suspicions
-suspicions's
-swarm
-swarm's
-swarms
-swarms's
-swear
-swearing
-swears
-sweat's
-sweats's
-sweatshirt
-sweatshirt's
-sweatshirts
-sweatshirts's
-swell
-swelled
-swelling
-swells
-swimmer
-swimmer's
-swimmers
-swimmers's
-switch
-switch's
-switched
-switches
-switches's
-switching
-swollen
-sword
-sword's
-swords
-swords's
-swore
-sworn
-sympathies
-sympathies's
-sympathy
-sympathy's
-symptom
-symptom's
-symptoms
-symptoms's
-syndrome
-syndrome's
-syndromes
-syndromes's
-systematic
-tablet
-tablet's
-tablets
-tablets's
-take's
-take-off
-take-off's
-take-offs
-take-offs's
-takeaway
-takeoff
-takeoff's
-takeoffs
-takeoffs's
-takes's
-tale
-tale's
-talented
-tales
-tales's
-talk's
-talkative
-talks's
-tank
-tank's
-tanks
-tanks's
-taped
-taping
-taste
-taste's
-tasted
-tasteless
-tastes
-tastes's
-tastier
-tastiest
-tasting
-tasty
-tax
-tax's
-taxes
-taxes's
-teaching's
-teachings
-teachings's
-teammate
-teammate's
-teammates
-teammates's
-teamwork
-teamwork's
-teared
-tearing
-tease
-technique
-technique's
-techniques
-techniques's
-technological
-teen
-teen's
-teens
-teens's
-telecommunications
-telecommunications's
-telegram
-telegram's
-telegrams
-telegrams's
-teller
-teller's
-tellers
-tellers's
-temper
-temper's
-tempers
-tempers's
-temporary
-tempt
-tempted
-tempting
-tempts
-tend
-tended
-tendencies
-tendencies's
-tendency
-tendency's
-tending
-tends
-tense
-tense's
-tenser
-tenses
-tenses's
-tensest
-tension
-tension's
-tensions
-tensions's
-tent
-tent's
-tents
-tents's
-term
-term's
-terminal
-terminal's
-terminals
-terminals's
-terms
-terms's
-terribly
-terrific
-terror
-terror's
-terrorism
-terrorism's
-terrorist's
-terrorists
-terrorists's
-terrors
-terrors's
-thankful
-theft
-theft's
-thefts
-thefts's
-theories
-theories's
-theory
-theory's
-thirst
-thirsted
-thirsting
-thirsts
-thorough
-threat
-threat's
-threatening
-threats
-threats's
-thriller
-throughout
-thumb
-thumb's
-thumbs
-thumbs's
-thump
-thumped
-thumping
-thumps
-thunder
-thunder's
-thunderous
-thunders
-thunders's
+# B1 words. Open Language lexicon (Wiktionary via kaikki.org, CC BY-SA 4.0; frequencies from wordfreq), frequency band, not a CEFR list.
+# Built by `lexctl wordlist build`; one lemma with its forms per line.
+reference, reference's, referenced, references, referencing
+married's, marrieds
+competition, competition's, competitions
+document, document's, documented, documenting, documents
+majority, majorities, majority's
+investment, investment's, investments
+professor, professor's, professors
+exchange, exchange's, exchanged, exchanges, exchanging
+annual, annual's, annuals
+independent, independent's, independents
+insurance, insurance's, insurances
+analysis, analyses, analysis's
+physical, physical's, physicals
+administration, administration's, administrations
+authority, authorities, authority's
+cat's, catted, catting
+successful
+seriously
+grade, grade's, graded, grades, grading
+libraries, library's
+hill, hill's, hilled, hilling, hills
+determine, determined, determines, determining
+cash's, cashed, cashes, cashing
+device, device's, devices
+generation, generation's, generations
+active, active's, actives
+advance, advance's, advanced, advances, advancing
+stone, stone's, stoned, stones, stoning
+sales's
+none, none's, nones
+weekend's, weekended, weekending, weekends
+civil, civiler, civilest, civiller, civillest
+wake's, waked, wakes, waking, woke, woken
+wood, wood's, wooded, wooder, woodest, wooding, woods
+gay, gay's, gayed, gayer, gayest, gaying, gays
+executive, executive's, executives
+division, division's, divisions
+conduct, conduct's, conducted, conducting, conducts
+mix, mix's, mixed, mixes, mixing
+mistake, mistake's, mistaken, mistakes, mistaking, mistook
+farm's, farmed, farming, farms
+environment, environment's, environments
+multiple, multiple's, multiples
+scale, scale's, scaled, scales, scaling
+writer, writer's, writers
+deliver, delivered, delivering, delivers
+locate, located, locates, locating
+spread, spread's, spreading, spreads
+basic, basic's, basics
+maintain, maintained, maintaining, maintains
+involve, involves, involving
+writing's, writings
+fed, feed's, feedeth, feeding, feeds
+queen, queen's, queened, queening, queens
+shape, shape's, shaped, shapes, shaping
+firm, firm's, firmed, firmer, firmest, firming, firms
+mass, mass's, massed, masser, massers, masses, massest, massing
+awesome, awesome's, awesomer, awesomes, awesomest
+horse's, horsed, horses, horsing
+sunday's, sundayed, sundaying
+latest's, latests
+clearly
+click, click's, clicked, clicking, clicks
+grand, grand's, grander, grandest, grands
+bird's, birded, birdier, birdiest, birding, birds
+loan, loan's, loaned, loaning, loans
+captain, captain's, captained, captaining, captains
+leg's, legged, legging, legs
+session, session's, sessioned, sessioning, sessions
+injury, injuried, injuries, injury's, injurying
+engineer's, engineered, engineering, engineers
+balance, balance's, balanced, balances, balancing
+trouble, trouble's, troubled, troubles, troubling
+reality, realities, reality's
+pack, pack's, packed, packing, packs
+cry, cried, cries, cry's, crying
+candidate, candidate's, candidated, candidates, candidating
+economy, economies, economy's
+luck, luck's, lucked, lucking, lucks
+garden's, gardened, gardening, gardens
+guide, guide's, guided, guides, guiding
+yesterday, yesterday's, yesterdays
+surface, surface's, surfaced, surfaces, surfacing
+christmas, christmas's, christmased, christmases, christmasing, christmassed, christmasses, christmassing
+lake, lake's, laked, lakes, laking
+necessary, necessarier, necessaries, necessariest, necessary's, necessarys
+anyway
 thus
-tick
-tick's
-ticked
-ticking
-ticks
-ticks's
-tide
-tide's
-tides
-tides's
-tied
-tieing
-tighten
-tightened
-tightening
-tightens
-tightly
-tile
-tile's
-tiles
-tiles's
-timelier
-timeliest
-timely
-tin
-tinier
-tiniest
-tiny
-tire
-tires
-tiring
-tissue
-tissue's
-tissues
-tissues's
-tobacco
-tobacco's
-tobaccoes
-tobaccoes's
-tobaccos
-tobaccos's
-tongue
-tongue's
-tongues
-tongues's
-toothpaste
-toothpaste's
-toothpastes
-toothpastes's
-tore
-torn
-tornado
-tornado's
-tornadoes
-tornadoes's
-tornados
-tornados's
-toss
-tossed
-tosses
-tossing
-total
-total's
+speaking's, speakings
+literally
+easily, easilier, easiliest
+peter, peter's, petered, petering, peters
+soul, soul's, souled, souling, souls
+village, village's, villages
+hall's, halls
+affect, affect's, affected, affecting, affects
+congress, congress's, congressed, congresses, congressing
+overall, overall's, overalls
+living's, livingest, livings
+trying's, tryings
+print, print's, printed, printing, prints
+aid, aid's, aided, aiding, aids
+smart, smart's, smarted, smarter, smartest, smarting, smarts, smorten
+distance, distance's, distanced, distances, distancing
+suffer, suffered, suffering, suffers
+facebook, facebook's, facebooked, facebooking, facebooks
+bus's, bused, busing, bussed, busses, bussing
+glad, glad's, gladded, gladder, gladdered, gladdest, gladding, glads
+refuse, refuse's, refused, refuses, refusing
+traffic's, trafficked, trafficking, traffics
+guard, guard's, guarded, guarding, guards
+directly
+smith, smith's, smithed, smithing, smiths
+speech, speech's, speeched, speeches, speeching
+soldier, soldier's, soldiered, soldiering, soldiers
+struggle, struggle's, struggled, struggles, struggling
+prepare, prepare's, prepared, prepares, preparing
+primary, primaried, primaries, primary's, primarying
+spirit, spirit's, spirited, spiriting, spirits
+appeal, appeal's, appealed, appealing, appeals
+hang, hang's, hanged, hanghang, hanging, hangs, hung
+ad, ad's, ads
+winter's, wintered, wintering, winters
+cast, cast's, casting, casts
+dry, dried, drier, driers, dries, driest, dry's, dryed, dryer, dryest, drying, drys
+bet, bet's, bets, betted, betting
+japan, japan's, japaned, japaning, japanned, japanning, japans
+airport's, airports
+mrs, mesdames, mmes, mrs's
+effective, effective's, effectives
+crime, crime's, crimed, crimes, criming
+we'll
+worse's, worsed, worses, worsing
+highly, highlier, highliest
+fully, fullied, fullier, fullies, fullying
+texas, texas's, texases
+suit, suit's, suited, suiting, suits
+square's, squared, squarer, squares, squarest, squaring
+coast, coast's, coasted, coasting, coasts
+concept, concept's, concepted, concepting, concepts
+weather's, weathered, weathering, weathers
+profile, profile's, profiled, profiles, profiling
+citizen, citisens, citizen's, citizens
+holy, holier, holies, holiest, holy's
+lower's, lowered, lowering, lowers
+equipment, equipment's, equipments
+freedom, freedom's, freedoms
+connection, connection's, connections
+smoke, smoke's, smoked, smokes
+advice, advice's, advices
+sick's, sicka, sicked, sicker, sickest, sicking, sicks
+tool, tool's, tooled, tooling
+fat, fat's, fats, fatted, fatter, fattest, fatting
+conversation, conversation's, conversationed, conversationing, conversations
+royal, royal's, royaler, royalest, royaller, royallest, royals
+announced
+responsible, responsible's, responsibles
+payment, payment's, payments
+eventually
+otherwise
+william, william's
+lots's
+ain't
+complex, complex's, complexed, complexer, complexes, complexest, complexing
+sang, sing's, singing, sings, sung
+promote, promoted, promotes, promoting
+attend, attended, attending, attends
+paint, paint's, painted, painting, paints
+fashion, fashion's, fashioned, fashioning, fashions
+champion, champion's, championed, championing, champions
+argue, argued, argues, arguing
+enemy, enemied, enemies, enemy's, enemying
+protection, protection's, protections
+google, google's, google-ing, googled, googleing, googles, googling
+taste, taste's, tasted, tastes, tasting
+tip, tip's, tipped, tipping, tips
+working's, workings
+status, stati, status's, statuses
+nine's, nines
+metal, metal's, metaled, metaling, metalled, metalling, metals
+mouth's, mouthed, mouthing, mouths
+profit, profit's, profited, profiting, profits
+cook's, cooked
+correct, correct's, corrected, correctest, correcting, corrects
+strategy, strategies, strategy's
+budget, budget's, budgeted, budgeting, budgets
+muslim, muslim's, muslims
+earn, earned, earning, earns, earnt
+pair, pair's, paired, pairing, pairs
+saturday's, saturdayed, saturdaying, saturdays
+therefore
+truly, trulier, truliest
+established
+stress, stress's, stressed, stresses, stressing
+indicate, indicated, indicates, indicating
+politics, politics's, politicses
+foundation, foundation's, foundations
+associate, associate's, associated, associates, associating
+deserve, deserved, deserves, deserving
+bridge's, bridged, bridges, bridging
+wave, wave's, waved, waves, waving
+flower, flower's, flowered, flowering, flowers
+estate, estate's, estated, estates, estating
+rank, rank's, ranked, ranker, rankest, ranking, ranks
+bottom, bottom's, bottomed, bottoming, bottoms
+cheap's, cheaped, cheaper, cheapest, cheaping, cheaps
+operate, operated, operates, operating
+coffee's, coffee-ed, coffee-ing, coffeed, coffeeing, coffees
+everybody
+schedule, schedule's, scheduled, schedules, scheduling
+advantage, advantage's, advantaged, advantages, advantaging
+volume, volume's, volumed, volumes, voluming
+flow, flow's, flowed, flowing, flows
+steal, steal's, stealing, steals, stole, stolen
+fell's, felled, feller, fellest, felling, fells
+republican, republican's, republicans
+warm's, warmed, warmer, warmest, warming, warms
+object, object's, objected, objecting, objects
+dude, dude's, duded, dudeing, dudes, duding
+victim, victim's, victimed, victiming, victims
+mountain's, mountains
+admit, admits, admitted, admitting
+investigation, investigation's, investigations
+duty, duties, duty's
+border, border's, bordered, bordering, borders
+hide, hid, hidden, hide's, hided, hides, hiding, hids
+register, register's, registered, registering, registers
+african, african's, africans
+mobile's, mobiles
+institute, institute's, instituted, institutes, instituting
+honor, honor's, honored, honoring, honors
+sadded, sadder, saddest, sadding, sads
+joke, joke's, joked, jokes, joking
+lawyer, lawyer's, lawyered, lawyering, lawyers
+quote, quote's, quoted, quotes, quoting
+northern, northern's, northernmost, northerns
+jack, jack's, jacked, jacking, jacks
+edge, edge's, edged, edges, edging
+command, command's, commanded, commanding, commands
+boat, boat's, boated, boating, boats
+prior, prior's, priors
+decade, decade's, decades
+reaction, reaction's, reactions
+species, specie, species's
+minutes's
+hero, hero's, heroed, heroes, heroing, heros
+reading's, readings
+actual, actual's, actuals
+aim, aim's, aimed, aiming, aims
+powerful, powerfuler, powerfulest, powerfuller, powerfullest
+religious, religious's, religiouses
+wonderfuler, wonderfulest, wonderfuller, wonderfullest
+vs, vs's
+wedding, wedding's, weddinged, weddinging, weddings
+destroy, destroyed, destroying, destroys
+healthy, healthier, healthiest
+fee, fee's, feeing, fees
+prime, prime's, primed, primer, primes, primest, priming
+progress, progress's, progressed, progresses, progressing
+discussion, discussion's, discussions
+zone, zone's, zoned, zones, zoning
+representative, representative's, representatives
+criminal, criminal's, criminals
+responsibility, responsibilities, responsibility's
+reserve, reserve's, reserved, reserves, reserving
+edition, edition's, editions
+reveal, reveal's, revealed, revealing, reveals
+smile, smile's, smiled, smiles, smiling
+switch, switch's, switched, switches, switching
+prison, prison's, prisoned, prisoning, prisons
+strength, strength's, strengthed, strengthing, strengths
+southern, southern's, southernmost, southerns
+tie, tie's, tied, tieing, ties, tying
+actor, actor's, actors
+restaurant's, restaurants
+arrest, arrest's, arrested, arresting, arrests
+email's, emailed, emailing, emails
+corner's, cornered, cornering, corners
+signal, signal's, signaled, signaling, signalled, signalling, signals
+achieve, achieved, achieves, achieving
+expert, expert's, experted, expertest, experting, experts
+hole, hole's, holed, holes, holing
+bomb, bomb's, bombed, bombing, bombs
+thomas, thomas's, thomases
+traditional, traditional's, traditionals
+fresh's, freshed, fresher, freshes, freshest, freshing
+famous, famoused, famouser, famouses, famousing
+ticket's, ticketed, ticketing, tickets
+display, display's, displayed, displaying, displays
+secure, secured, securer, secures, securest, securing
+tom's, tommed, tomming, toms
+richard, richard's, richards
+finance, finance's, financed, finances, financing
+wild, wild's, wilded, wilder, wildest, wilding, wilds
+appreciate, appreciated, appreciates, appreciating
+shut, shut's, shuts, shutting
+respond, respond's, responded, responding, responds
+quarter's, quartered, quartering, quarters
+fourth, fourth's, fourthed, fourthing, fourthings, fourths
+ban, ban's, bani, banned, banning, bans
+blog, blog's, blogged, blogging, blogs
+weird, weird's, weirded, weirder, weirdest, weirding, weirds
+plane's, planed, planer, planes, planest, planing
+twitter, twitter's, twittered, twittering, twitters
+stream, stream's, streamed, streaming, streams
+resident, resident's, residents
+tough, tough's, toughed, tougher, toughest, toughing, toughs
+faith, faith's, faiths
+crowd, crowd's, crowded, crowding, crowds
+digital, digital's, digitals
+mental, mental's, mentals
+critical, critical's, criticals
+journal, journal's, journaled, journaling, journalled, journalling, journals, journaux
+communication, communication's, communications
+mostly
+chicago, chicago's
+previously
 totally
-totals
-totals's
-touched
-touching
-toured
-touring
-tourism
-tourism's
-tournament
-tournament's
-tournaments
-tournaments's
-trace
-trace's
-traces
-traces's
-tracksuit
-traditionally
-tragedies
-tragedies's
-tragedy
-tragedy's
-tragic
-trail
-trail's
-trails
-trails's
-transfer
-transferred
-transferring
-transfers
-transform
-transformation
-transformation's
-transformations
-transformations's
-transformed
-transforming
-transforms
-transitional
-translate
-translated
-translates
-translating
-transport
-transport's
-transportation
-transportation's
-transportations
-transportations's
-trash
-trash's
-treat
-treat's
-treatment
-treatment's
-treatments
-treatments's
-treats
-treats's
-tremble
-trembled
-trembles
-trembling
-tremendous
-trend
-trend's
-trends
-trends's
-trigger
-trigger's
-triggers
-triggers's
-trim
-trim's
-trims
-trims's
-triumph
-triumph's
-triumphs
-triumphs's
-tropical
-troubled
-troubling
-trumpet
-trumpet's
-trumpets
-trumpets's
-trustworthy
-tumble
-tumbled
-tumbles
-tumbling
-tuna
-tuna's
-tunas
-tunas's
-turbulence
-turbulence's
-turbulences
-turbulences's
-turning's
-turnings
-turnings's
-turtle
-turtle's
-turtles
-turtles's
-twin
-twin's
-twins
-twins's
-twist
-twist's
-twisted
-twisting
-twists
-twists's
-tying
-typed
-typical
-typically
-typing
-unable
-unafraid
-unbelievable
-uncertainties
-uncertainties's
-uncertainty
-uncertainty's
-unclear
-uncontrollable
-uncover
-uncovered
-uncovering
-uncovers
-under goes
-under going
-under gone
-under went
-under-goes
-under-going
-under-gone
-under-went
-underage
-undergo
-undergoes
-undergoing
-undergone
-underlined
-underlining
-underneath
-underpants
-underpants's
-underwent
-undid
-undo
-undoes
-undoing
-undone
-undress
-undressed
-undresses
-undressing
-unemployed
-unemployment
-unemployment's
-unexpected
-unexpectedly
-unfairly
-unfit
-unfold
-unfolded
-unfolding
-unfolds
-unfortunate
-unfriendlier
-unfriendliest
-unfriendly
-unheard
-unified
-unifies
-unify
-unifying
-uninterested
-uninteresting
-union
-union's
-unions
-unions's
-unique
-unite
-united
-unites
-uniting
-universe
-universe's
-universes
-universes's
-unless
-unlikelier
-unlikeliest
-unlikely
-unlucky
-unpack
-unpacked
-unpacking
-unpacks
-unpredictable
-unrelated
-untidier
-untidiest
-untidy
-unusually
-unwanted
-unwell
-up-to-date
-update
-updated
-updates
-updating
-uplifted
-upload
-uploaded
-uploading
-uploads
-upper
-upstairs's
-upward
-urge
-urge's
-urgent
-urges
-urges's
-usage
-usage's
-usages
-usages's
-useless
-vacancies
-vacancies's
-vacancy
-vacancy's
-vague
-vaguer
-vaguest
-vain
-vainer
-vainest
-valuable
-van
-van's
-vans
-vans's
-varied
-varies
-varieties
-varieties's
-variety
-variety's
-various
-vary
-varying
-vast
-vaster
-vastest
-vegetarian
-vegetarian's
-vegetarians
-vegetarians's
-vehicle
-vehicle's
-vehicles
-vehicles's
-vein
-vein's
-veins
-veins's
-vessel
-vessel's
-vessels
-vessels's
-vet
-via
-vice
-victim
-victim's
-victims
-victims's
-victories
-victories's
-victory
-victory's
-viewed
-viewing
-viewpoint
-viewpoint's
-viewpoints
-viewpoints's
-violence
-violence's
-violently
-virtual
-virus
-virus's
-viruses
-viruses's
-visa
-visa's
-visas
-visas's
-visible
-vision
-vision's
-visions
-visions's
-visual
-visually
-vivid
-vividly
-volcano
-volcano's
-volcanoes
-volcanoes's
-volcanos
-volcanos's
-volume
-volume's
-volumes
-volumes's
-volunteer
-volunteered
-volunteering
-volunteers
-voted
-voting
-vowel
-vowel's
-vowels
-vowels's
-voyage
-voyage's
-voyages
-voyages's
-wagon
-wagon's
-wagons
-wagons's
-waked
-waking
-ward
-ward's
-wardrobe
-wardrobe's
-wardrobes
-wardrobes's
-wards
-wards's
-warmed
-warming
-warmly
-warms
-warmth
-warmth's
-warn
-warned
-warning
-warning's
-warnings
-warnings's
-warns
-warranties
-warranties's
-warranty
-warranty's
-warrior
-warrior's
-warriors
-warriors's
-washbowl
-waste
-waste's
-wasted
-wasteful
-wastes
-wastes's
-wasting
-waterfall
-waterfall's
-waterfalls
-waterfalls's
-waved
-waving
-wax
-wax's
-waxed
-waxes
-waxes's
-waxing
-weakness
-weakness's
-weaknesses
-weaknesses's
-weapon
-weapon's
-weapons
-weapons's
-webcam
-weird
-weirder
-weirdest
-well-dressed
-westward
-wetland
-wetland's
-wetlands
-wetlands's
-whale
-whale's
-whales
-whales's
+ensure, ensured, ensures, ensuring
+sentence, sentence's, sentenced, sentences, sentencing
+ed, ed's, eds
+recognize, recognized, recognizes, recognizing
+exercise, exercise's, exercised, exercises, exercising
+length, length's, lengthed, lengthing, lengths
+relation, relation's, relations
+route, route's, routed, routeing, routes, routing
+port, port's, ported, porting, ports
+affair, affair's, affairs
+witness, unwitnessed, witness's, witnessed, witnesses, witnessing
+escape, escape's, escaped, escapes, escaping
+wing, wing's, winged, winging, wings
+magazine's, magazines, magazining
+net, net's, nets, netted, netting
+mid, mid's, midmost, mids
+saving's, savings
+survive, survived, survives, surviving
+apple's, appled, apples, appling
+bitch, bitch's, bitched, bitches, bitching
+sexual, sexual's, sexuals
+louis, louis's, louises
+shouldn't, shouldn't's
+shift, shift's, shifted, shifting, shifts
+boss, boss's, bossed, bosser, bosses, bossest, bossing
+basis, basis's
+accident, accident's, accidents
+survey, survey's, surveyed, surveying, surveys
+ex, ex's, exed, exes, exing
+fuel, fuel's, fueled, fueling, fuelled, fuelling, fuels
+task, task's, tasked, tasking, tasks
+obtain, obtained, obtaining, obtains
+theme, theme's, themed, themes, theming
+billion, billions
+grant, grant's, granted, granting, grants
+silver, silver's, silvered, silverest, silvering, silvers
+yard, yard's, yarded, yarding, yards
+hire, hire's, hired, hirer, hires, hiring
+background, background's, backgrounded, backgrounding, backgrounds
+variety, varieties, variety's
+argument, argument's, argumented, argumenting, arguments
+temperature's, temperatures
+medium's, mediums
+assume, assumed, assumes, assuming
+birth's, birthed, birthing, births
+japanese, japanese's, japaneses
+rain's, rained, rains
+shod, shoe's, shoed, shoeing, shoes
+chairman, chairman's, chairmaned, chairmaning, chairmanned, chairmanning, chairmans, chairmen
+guest, guest's, guested, guesting, guests
+desire, desire's, desired, desires, desiring
+pattern, pattern's, patterned, patterning, patterns
+recommend, recommend's, recommended, recommending, recommends
+audience, audience's, audiences
+limited's, limiteds
+bag's, bagged, bagging, bags
+negative, negative's, negatived, negatives, negativing
+means's
+fellow, fellow's, fellowed, fellowing, fellows
+finger's, fingered, fingering, fingers, fingie
+van's, vanned, vanning
+contribute, contributed, contributes, contributing
+download, download's, downloaded, downloading, downloads
+institution, institution's, institutions
+dinner's, dinnered, dinnering, dinners
+suck, suck's, sucked, sucking, sucks
+mike, mike's, miked, mikes, miking
+mail, mail's, mailed, mailing, mails
+abuse, abuse's, abused, abuses, abusing
+somebody, somebodies, somebody's, somebodys
+reply, replied, replies, reply's, replying
+senate, senate's, senates
+religion, religion's, religioned, religioning, religions
+monday's, mondays
+apparently
+obviously
+client, client's, clients
+television, television's, televisioned, televisioning, televisions
+bond, bond's, bonded, bonding, bonds
+lock, lock's, locked, locken, locking, locks
+forest, forest's, forested, foresting, forests
+chair's, chaired, chairing, chairs
+sample, sample's, sampled, samples, sampling
+platform's, platformed, platforming, platforms
+till, till's, tilled, tilling, tills
+alternative, alternative's, alternatives
+failure, failure's, failures
+dear's, deared, dearer, dearest, dearing, dears
+training's, trainings
+giant, giant's, giants
+description, description's, descriptions
+technique, technique's, techniques
+requirement, requirement's, requirements
+christ, christ's, christs
+path, path's, pathed, pathing, paths
+wine, wine's, wined, wines, wining
+dangerous
+indeed
+extremely
+rare, rare's, rared, rarer, rares, rarest, raring
+debate, debate's, debated, debates, debating
+proud, prouder, proudest
+conflict, conflict's, conflicted, conflicting, conflicts
+fifth, fifth's, fifthed, fifthing, fifths
+deny, denied, denies, denying
+appearance, appearance's, appearances
+joe, joe's, joes
+load, load's, loaded, loading, loads
+egg's, egged, egging
+supposed
+ignore, ignored, ignores, ignoring
+consumer, consumer's, consumers
+transport, transport's, transported, transporting, transports
+blame, blame's, blamed, blames, blaming
+eastern, easternmost
+birthday's, birthdayed, birthdaying, birthdays
+victory, victoried, victories, victory's, victorying
+introduce, introduced, introduces, introducing
+crash, crash's, crashed, crashes, crashing
+skied, skies, sky's, skyed, skying
+flat's, flats, flatted, flatter, flattest, flatting
+nor, nor's, nors
+lucky, luckier, luckiest, lucky's
+impossible, impossible's, impossibles, impossiblest
+chain, chain's, chained, chaining, chains
+apart
+aware, awared, awarer, awares, awarest, awaring
+youth, youth's, youths
+expand, expanded, expanding, expands
+classic, classic's, classics
+pound's, pounded, pounding
+ray, ray's, rayed, raying, rays
+festival, festival's, festivals
+busied, busier, busies, busiest, busy's, busying
+governor, governor's, governors
+medicine's, medicined, medicines, medicining
+facility, facilities, facility's
+frame, frame's, framed, frames, framing
+kiss, kiss's, kissed, kisses, kissing
+shirt's, shirted, shirting, shirts
+liberal, liberal's, liberalest, liberals
+attorney, attorney's, attorneyed, attorneying, attorneys
+truck, truck's, trucked, trucking, trucks
+iron, iron's, ironed, ironing, irons
+planet, planet's, planets
+entries, entry's
+museum's, museumed, museuming, museums
+software, software's, softwares
+leadership, leadership's, leaderships
+collect, collect's, collected, collecting, collects
+threat, threat's, threated, threating, threats
+cycle's, cycled, cycles
+written's, writtens
+possibly
+neither
+onto
+inc
+estimate, estimate's, estimated, estimates, estimating
+belong, belonged, belonging, belongs
+debt, debt's, debted, debts
+bowl's, bowled, bowling, bowls
+beauty, beautied, beauties, beauty's, beautying
+remind, remind's, reminded, reminding, reminds
+lift's, lifted, lifting, lifts
+joint, joint's, jointed, jointing, joints
+studio, studio's, studios
+tear, tear's, teared, tearing, tears, tore, torn
+frank, frank's, franked, franker, frankest, franking, franks
+beer, beer's, beered, beering, beers
+tend, tended, tending, tends
+storm, storm's, stormed, storming, storms
+bay, bay's, bayed, bayer, bayest, baying, bays
+celebrate, celebrated, celebrates, celebrating
+defend, defended, defending, defends
+magic, magic's, magicked, magicking, magics
+newspaper's, newspapered, newspapering, newspapers
+ill's, illed, iller, illest, illing, ills
+category, categories, category's
+trend, trend's, trended, trending, trends
+knowing's, knowinger, knowingest, knowings
+alive
+branch, branch's, branched, branches, branching
+prince, prince's, princed, princes, princing
+sector, sector's, sectors
+rose's, rosed, roses, rosing
+canadian, canadian's, canadians
+core, core's, cored, cores, coring
+aspect, aspect's, aspected, aspecting, aspects
+chapter, chapter's, chaptered, chaptering, chapters
+assistant, assistant's, assistants
+evil, evil's, eviler, evilest, eviller, evillest, evils
+web, web's, webbed, webbing, webs
+crew, crew's, crewed, crewing, crews
+suppose, supposes, supposing
+bottle, bottle's, bottled, bottles, bottling
+weak, weaker, weakest
+tank, tank's, tanked, tanking, tanks
+valley, valley's, valleyed, valleying, valleys
+behavior, behavior's, behaviors
+capture, capture's, captured, captures, capturing
+draft, draft's, drafted, drafting, drafts
+technical, technical's, technicals
+martin, martin's, martins
+parliament, parliament's, parliaments, parly
+mad, madded, madder, maddest, madding, mads
+unique, unique's, uniquer, uniques, uniquest
+violence, violence's, violenced, violences, violencing
+solid, solid's, solider, solidest, solids
+slightly
+cultural
+graduate, graduate's, graduated, graduates, graduating
+emergency, emergencies, emergency's
+element, element's, elemented, elementing, elements
+pool's, pooled, pooling, pools
+license, license's, licensed, licenses, licensing
+select, select's, selected, selectest, selecting, selects
+lovelier, lovelies, loveliest, lovely's
+repeat's, repeated, repeating, repeats
+ocean, ocean's, oceans
+grab, grab's, grabbed, grabbing, grabs
+mess, mess's, messed, messes, messing
+plate's, plated, plates, plating
+regulation, regulation's, regulations
+shock, shock's, shocked, shocking, shocks
+initial, initial's, initialed, initialing, initialled, initialling, initials
+los, los's
+novel, novel's, novels
+tea's, tead, teads, teaed, teaing, teas
+revenue, revenue's, revenued, revenues, revenuing
+henry, henries, henry's, henrys
+forever, forever's, forevers
+somewhere, somewhere's, somewheres
+mount, mount's, mounted, mounting, mounts
+dick, dick's, dicked, dicking, dicks
+apartment, apartment's, apartments
+lee, lee's, lees
+assist, assist's, assisted, assisting, assists
+conservative, conservative's, conservatives
+label, label's, labeled, labeling, labelled, labelling, labellings, labels
+strange, strange's, stranged, stranger, stranges, strangest, stranging
+native, native's, natives
+settle, settle's, settled, settles, settling
+preferred, preferring, prefers
+capacity, capacities, capacity's
+defeat, defeat's, defeated, defeating, defeats
+jones, jones's, jonesed, joneses, jonesing
+presence, presence's, presenced, presences, presencing
+inch, inch's, inched, inches, inching
+participate, participated, participates, participating
+closer's, closers
+democratic, democratic's, democratics
+spanish, spanish's, spanished, spanishes, spanishing
+corporation, corporation's, corporations
+nuclear, nuclear's, nuclears
+honest, honested, honesting, honests
+excellent, excellenter, excellentest
+edit, edit's, edited, editing, edits
+consist, consist's, consisted, consisting, consists
+suspect, suspect's, suspected, suspecting, suspects
+phase, phase's, phased, phases, phasing
+lesson's, lessoned, lessoning, lessonings, lessons
+climate, climate's, climated, climates, climating
+rent, rent's, rented, renting, rents
+split, split's, splits, splitting
+error, error's, errored, erroring, errors
+proof, proof's, proofed, proofing, proofs
+protest, protest's, protested, protesting, protests
+regional, regional's, regionals
+wash's, washed, washes, washing
+harry, harried, harries, harry's, harrying
+talent, talent's, talents
+electric, electric's, electrics
+upper, upper's, uppered, uppering, uppermost, uppers
+flag, flag's, flagged, flagging, flags
+scott, scott's, scotts
+generate, generated, generates, generating
+johnson, johnson's, johnsons
+moon, moon's, mooned, mooning, moons
+editor, editor's, editors
+monitor, monitor's, monitored, monitoring, monitors
+girlfriend, girlfriend's, girlfriended, girlfriending, girlfriends
+hello's, helloed, helloes, helloing, hellos
+britain, britain's, britains
+circle, circle's, circled, circles, circling
+proper, proper's, propers
+afternoon's, afternoons
+plenty, plenties, plenty's
+toward
+usefuller, usefullest
+massive, massive's, massives
+entirely
+providing's, providings
+sub, subbed, subbing, subs
+clothes's
+vice, vice's, viced, vices, vicing
+steel, steel's, steeled, steeling, steels
+nurse's, nursed, nurses, nursing
+soft, soft's, softer, softest, softs
+fake, fake's, faked, faker, fakes, fakest, faking
+asian, asian's, asians
+mode, mode's, moded, modes
+cap, cap's, capped, capping, caps
+equal, equal's, equaled, equaling, equalled, equalling, equals
+industrial, industrial's, industrials
+gate's, gated, gates, gating
+steve, steve's, steved, steves, steving
+extend, extended, extending, extends
+labour, labour's, laboured, labouring, labours
+fantastic, fantastic's, fantastics
+prize, prize's, prized, prizes, prizing
+anywhere, anywhere's, anywheres
+terrible, terribler, terriblest
+connect, connected, connecting, connects
+wheel, wheel's, wheeled, wheeling, wheels
+marry, marries, marrying
+root, root's, rooted, rooting, roots
+possibility, possibilities, possibility's
+favor, favor's, favored, favoring, favors
+sugar's, sugared, sugaring, sugars
+identity, identities, identity's
+senator, senator's, senators
+instance, instance's, instanced, instances, instancing
+ear's, eared, earing, ears
+procedure, procedure's, procedures
+knock, knock's, knocked, knocking, knocks
+drama, drama's, dramas, dramata
+intelligence, intelligence's, intelligences
+yellow's, yellowed, yellower, yellowest, yellowing, yellows
+territory, territories, territory's
+encourage, encouraged, encourages, encouraging
+squad, squad's, squadded, squadding, squads
+guarantee, guarantee's, guaranteed, guaranteeing, guarantees
+jersey, jersey's, jerseys
+afraid
+environmental, environmental's, environmentals
+women's, women's's
+pmed, pming, pms
+italian, italian's, italians
+words's
+tech, tech's, teched, teching, techs
+row, row's, rowed, rowing, rows
+bright, bright's, brighted, brighter, brightest, brighting, brights
+minimum, minima, minimum's, minimums
+journey's, journeyed, journeying, journeys
+im, im's, imed, iming, ims, imses
+programme's, programmes
+reform, reform's, reformed, reforming, reforms
+delay's, delaying, delays
+chicken's, chickened, chickening, chickens, chimken
+topic, topic's, topics
+improvement, improvement's, improvements
+announce, announces, announcing
+sitting's, sittings
+plot, plot's, plots, plotted, plotting
+reflect, reflected, reflecting, reflects
+olympic, olympic's, olympics
+fruit's, fruited, fruiting, fruits
+producer, producer's, producers
+fault, fault's, faulted, faulting, faults
+smell, smell's, smelled, smelling, smells, smelt
+ben, ben's, benmost, benner, bens
+supreme, supreme's, supremed, supremer, supremes, supremest, supreming
+ancient, ancient's, ancienter, ancientest, ancientmost, ancients
+politician, politician's, politicians
+scheme, scheme's, schemed, schemes, scheming
+principle, principle's, principled, principles, principling
+domestic, domestic's, domestics
+illegal, illegal's, illegals
+historical, historical's, historicals
+originally
+suddenly
+honestly
+hunt, hunt's, hunted, hunting, hunts
+appropriate, appropriated, appropriates, appropriating
+package, package's, packaged, packages, packaging
+chemical, chemical's, chemicals
+incident, incident's, incidents
+rush, rush's, rushed, rushes, rushing
+mate, mate's, mated, mates, mating
+snow's, snowed, snows
+decline, decline's, declined, declines, declining
+vision, vision's, visioned, visioning, visions
+lunch's, lunched, lunches, lunching
+pitch, pitch's, pitched, pitcher, pitches, pitchest, pitching
+panel, panel's, paneled, paneling, panelings, panelled, panelling, panels
+fox's, foxed, foxes, foxing
+era, era's, eras
+pilot, pilot's, piloted, piloting, pilots
+component, component's, components
+investigate, investigated, investigates, investigating
+regard, regard's, regarded, regarding
+speaker, speaker's, speakers
+attitude, attitude's, attituded, attitudes, attituding
+define, define's, defined, defines, defining
+milk's, milked, milking, milks
+shake, shake's, shaken, shakes, shaking, shook, shooked
+felt's, felted, felting, felts
+trick, trick's, tricked, tricker, trickest, tricking, tricks
+rape, rape's, raped, rapes, raping
+scientist, scientist's, scientists
+quiet's, quieted, quieter, quietest, quieting, quiets
+cute, cuter, cutest
+art's, arts
+services's
+excuse's, excused, excuses, excusing
+solve, solve's, solved, solves, solving, solvings
+jail, jail's, jailed, jailing, jails
+seed, seed's, seeded, seeding, seeds
+colour, colour's, coloured, colouring, colours
+ya, ya's, yas
+ms's, mses, mss
+twenties, twenty's
+kitchen's, kitchened, kitchening, kitchens
+ruin, ruin's, ruined, ruining, ruins
+swear, swear's, sweared, swearer, swearest, swearing, swears, swore, sworn
+repair, repair's, repaired, repairing, repairs
+distribution, distribution's, distributions
+sight, sight's, sighted, sighting, sights
+golden, golden's, goldened, goldener, goldenest, goldening, goldens
+boston, boston's, bostons
+chase, chase's, chased, chases, chasing
+regarding's, regardings
+heads's
+scientific
+publication, publication's, publications
+minor, minor's, minored, minoring, minors
+combination, combination's, combinations
+chat, chat's, chats, chatted, chatting
+bell, bell's, belled, belling, bells
+ministry, ministries, ministry's
+danger, danger's, dangered, dangering, dangers
+belief, belief's, beliefs
+daniel, daniel's, daniels
+concert's, concerted, concerting, concerts
+max, max's, maxed, maxes, maxing
+origin, origin's, origins
+context, context's, contexted, contexting, contexts
+protein, protein's, proteins
+selection, selection's, selections
+stadium, stadia, stadium's, stadiums
+angried, angrier, angries, angriest, angry's, angrying
+angel, angel's, angeled, angeling, angelled, angelling, angels
+chart, chart's, charted, charting, charts
+built's, builts
+upset, upset's, upsets, upsetting
+invest, invest's, invested, investing, invests
+spin, span, spin's, spinning, spins, spint, spun
+neck's, necked, necking, necks
+establish, establishes, establishing
+relative, relative's, relatives
+volunteer, volunteer's, volunteered, volunteering, volunteers
+surgeries, surgery's
+holiday's, holidayed, holidaying, holidays
+passenger's, passengered, passengering, passengers
+youtube, youtube's, youtubed, youtubes, youtubing
+friendly, friendlier, friendlies, friendliest, friendly's
+height, height's, heights
+won's, woned, wonned, wonning, wons
+motor, motor's, motored, motoring, motors
+meat's, meats
+meal's, mealed, mealing, meals
+monster, monster's, monstered, monstering, monsters
+comfortable, comfortable's, comfortabler, comfortables, comfortablest
+everywhere, everywhere's
+relatively
+emotional, emotional's, emotionals
+ll, ll's
+internal
+pure, pure's, pured, purer, pures, purest, puring
+peak, peak's, peaked, peaking, peaks
+broad, broad's, broader, broadest, broads
+photograph, photograph's, photographed, photographing, photographs
+growing's, growings
+contest, contest's, contested, contesting, contests
+recover, recover's, recovered, recovering, recovers
+mm, mm's, mms
+crisis, crises, crisis's
+ma, ma's, mas
+championship, championship's, championships
+demonstrate, demonstrated, demonstrates, demonstrating
+proposal, proposal's, proposals
+commit, commit's, commits, committed, committing
+reward, reward's, rewarded, rewarding, rewards
+kingdom, kingdom's, kingdoms
+index, index's, indexed, indexes, indexing, indices
+wage, wage's, waged, wager, wages, waging
+button, button's, buttoned, buttoning, buttons
+shoulder's, shouldered, shouldering, shoulders
+spell's, spelled, spelling, spells, spelt
+orange's, oranged, oranger, oranges, orangest, oranging
+warning, warning's, warnings
+zero's, zeroed, zeroes, zeroing, zeros
+lane, lane's, lanes
+tireder, tiredest
+confidence, confidence's, confidences
+cloud's, clouded, clouder, clouding, clouds
+experiment, experiment's, experimented, experimenting, experiments
+crown, crown's, crowned, crowning, crowns
+met's, mets
+urban
+specifically
+numerous
+confirm, confirmed, confirming, confirms
+definition, definition's, definitions
+batteries, battery's
+bone, bone's, boned, bones, boning
+salt, salt's, salted, saltest, salting, salts
+bob, bob's, bobbed, bobbing, bobs
+sam's, sammed, samming, sams
+factories, factory's
+suicide, suicide's, suicided, suicides, suiciding
+electronic, electronic's, electronics
+essential, essential's, essentials
+mayor, mayor's, mayors
+hat's, hats, hatted, hatting
+corporate, corporate's, corporated, corporates, corporating
+tradition, tradition's, traditioned, traditioning, traditions
+bike's, biked, biking
+tower, tower's, towered, towering, towers
+edward, edward's, edwards
+cream, cream's, creamed, creaming, creams
+perspective, perspective's, perspectives
+submit, submits, submitted, submitting
+aircraft, aircraft's, aircrafts
+resolution, resolution's, resolutions
+id, id's, ided, iding, ids, idses, idss
+tony, tonier, tonies, toniest, tony's, tonys
+expression, expression's, expressions
+contribution, contribution's, contributions
+combine, combine's, combined, combines, combining
+assembly, assemblies, assembly's
+able's, abled, abler, ables, ablest, abling
+considering's, considerings
+properly
+approximately
+portion, portion's, portioned, portioning, portions
+layer, layer's, layered, layering, layers
+journalist's, journalists
+circumstance, circumstance's, circumstanced, circumstances, circumstancing
+delivery, deliveries, delivery's
+mill, mill's, milled, milling, mills
+personality, personalities, personality's
+ah, ah's, ahed, ahing, ahs
+solo, soli, solo's, soloed, soloes, soloing, solos
+adam, adam's, adams
+adventure, adventure's, adventured, adventures, adventuring
+tight, tighted, tighter, tightest, tighting, tights
+tournament, tournament's, tournaments
+implement, implement's, implemented, implementing, implements
+diet, diet's, dieted, dieting, diets
+opposite's, opposites
+empty, emptied, emptier, empties, emptiest, empty's, emptying
+pocket, pocket's, pocketed, pocketing, pockets, pocketted, pocketting
+tiny, tinier, tinies, tiniest, tiny's
+counter, counter's, countered, countering, counters
+coverage, coverage's, coverages
+household, household's, households
+academic, academic's, academics
+engineering's, engineerings
+rescue, rescue's, rescued, rescues, rescuing
+enable, enabled, enables, enabling
+motion, motion's, motioned, motioning, motions
+hearing's, hearings
+trap, trap's, trapped, trapping, traps
+cable, cable's, cabled, cables, cabling
+passing's, passings
+tag, tag's, tagged, tagging, tagim, tagin, tagins, tags
+tuesday's, tuesdays
+false, false's, falsed, falser, falsers, falses, falsest, falsing
+slowlier, slowliest
 whenever
-wherever
-whether
-whichever
-while's
-whisper
-whisper's
-whispers
-whispers's
-whistle
-whistle's
-whistles
-whistles's
-whoever
-whole's
-wholes
-wholes's
-widespread
-wildlife
-wildlife's
-wildly
-willingness
-willingness's
-windscreen
-windscreen's
-windscreens
-windscreens's
-windsurfing
-windsurfing's
-wing
-wing's
-wings
-wings's
-wire
-wire's
-wires
-wires's
-wither
-withered
-withering
-withers
-witness
-witnessed
-witnesses
-witnessing
-wizard
-woke
-woken
-wonder's
-wonders's
-workout
-workout's
-workouts
-workouts's
-workplace
-workplace's
-workplaces
-workplaces's
-workshop
-workshop's
-workshops
-workshops's
-worth
-worthier
-worthiest
-worthwhile
-worthy
-wound
-wound's
-wounds
-wounds's
-wrap
-wrap's
-wrapped
-wrapping
-wrapping's
-wrappings
-wrappings's
-wraps
-wraps's
-wrist
-wrist's
-wrists
-wrists's
-wristwatch
-wristwatch's
-wristwatches
-wristwatches's
-yell
-yell's
-yells
-yells's
-yoga
-yoga's
+occasion, occasion's, occasioned, occasioner, occasioning, occasions
+besides
+obvious
+basically
+incredible
+extreme, extreme's, extremer, extremes, extremest
+manner, manner's, mannered, mannering, manners
+catholic, catholic's, catholics
+shower's, showered, showering, showers
+intended, intended's, intendeds
+marine, marine's, marined, marines, marining
+don, don's, donned, donning, dons
+loud, loud's, louder, loudest, louds
+literature, literature's, literatures
+brief, brief's, briefed, briefer, briefest, briefing, briefs
+ve, ve's, ver, vers, verself, ves, vis
+wire, wire's, wired, wires, wiring
+gender, gender's, gendered, gendering, genders
+reject, reject's, rejected, rejecting, rejects
+muscle, muscle's, muscled, muscles, muscling
+republic, republic's, republics
+jim, jim's, jimmed, jimming, jims
+afford, afforded, affording, affords
+drunk's, drunker, drunkest, drunks
+virginia, virginia's, virginias
+usual, usual's, usuals
+boyfriend, boyfriend's, boyfriended, boyfriending, boyfriends
+thursday's, thursdays
+voter, voter's, voters
+typically
+unfortunately
+breakfast's, breakfasted, breakfasting, breakfasts
+quit, quit's, quits, quitted, quitting
+crack, crack's, cracked, cracking, cracks
+recall, recall's, recalled, recalling, recalls
+tall's, taller, tallest, talls
+favourite's, favourited, favouritemost, favourites, favouriting
+cake's, caked, cakes, caking
+gather, gather's, gathered, gathering, gathers
+pet's, pets, petted, petting
+roof, roof's, roofed, roofing, roofs, rooves
+bought's, boughts
+alcohol, alcohol's, alcohols
+encounter, encounter's, encountered, encountering, encounters
+stretch, stretch's, stretched, stretches, stretching
+ha, ha's
+noise, noise's, noised, noises, noising
+trail, trail's, trailed, trailing, trails
+visitor, visitor's, visitors
+learning's, learnings
+pleasure, pleasure's, pleasured, pleasures, pleasuring
+farmer, farmer's, farmers
+maximum, maxima, maximum's, maximums
+da, da's, das, dass
+operating's
+familiar, familiar's, familiars
+calm, calm's, calmed, calmer, calmest, calming, calms
+poll, poll's, polled, polling, polls
+nick, nick's, nicked, nicking, nicks
+guilty, guiltier, guilties, guiltiest, guilty's
+explore, explore's, explored, explores, exploring
+engage, engaged, engages, engaging
+relevant
+jewish, jewish's, jewisher, jewishes, jewishest
+capable
+largely, largelier, largeliest
+unable, unabled, unabler, unables, unablest, unabling
+perfectly
+deputy, deputied, deputies, deputy's, deputying
+relate, relates, relating
+depth, depth's, depths
+supporter, supporter's, supporters
+creative, creative's, creatives
+entertainment, entertainment's, entertainments
+shadow, shadow's, shadowed, shadowing, shadows
+saint, saint's, sainted, sainting, saints
+wale, wale's, waled, waling
+universe, universe's, universes
+tone, tone's, toned, tones, toning
+neighborhood, neighborhood's, neighborhoods
+bite, bite's, bites, biting, bitten
+tweet, tweet's, tweeted, tweeting, tweets
+vary, varied, varies, vary's, varying
+server, server's, servers
+succeed, succeeded, succeeding, succeeds
+roman, roman's, romans
+proposed
+inspired
+debut, debut's, debuted, debuting, debuts
+strip, strip's, stripped, stripping, strips
+appointment's, appointments
+info, info's
+scottish, scottish's
+mainly
+educational, educational's, educationals
+premier, premier's, premiered, premiering, premiers
+shame, shame's, shamed, shames, shamesim, shaming
+ton, ton's, tons
+creation, creation's, creations
+log, log's, logged, logging, logs
+singer's, singers
+prayer, prayer's, prayers
+em, eir, eirs, em's, ems, emself
+academy, academies, academy's
+wearing's, wearings
+bathroom's, bathroomed, bathrooming, bathrooms
+remains's
+compete, competed, competes, competing
+aside, aside's, asides
+instrument, instrument's, instrumented, instrumenting, instruments
+toy, toy's, toyed, toying, toys
+gear, gear's, geared, gearing, gears
+legend, legend's, legended, legending, legends
+prisoner, prisoner's, prisoners
+recovery, recoveries, recovery's
+odd, odd's, odder, oddest, odds
+seal, seal's, sealed, sealing, seals
+dumb, dumbed, dumber, dumbest, dumbing, dumbs
+combat, combat's, combated, combating, combats, combatted, combatting
+rely, relied, relies, relying
+pc, pc's, pced, pcing, pcs
+settlement, settlement's, settlements
+flood, flood's, flooded, flooding, floods
+mirror, mirror's, mirrored, mirroring, mirrors
+cop, cop's, copped, copping, cops
+tape, tape's, taped, tapes, taping
+assistance, assistance's, assistances
+pacific, pacific's, pacifics
+rural, rural's, rurals
+emotion, emotion's, emotions
+wednesday's, wednesdays
+careful, carefuller, carefullest
+mile, mile's
+typical, typical's, typicals
+reasonable
+kinda, kinda's, kindas
+grace, grace's, graced, gracer, graces, gracing
+pray, prayed, praying, prays
+bid, bade, bid's, bidden, bidding, bids
+revolution, revolution's, revolutions
+cheese's, cheesed, cheesing
+bunch, bunch's, bunched, bunches, bunching
+manufacturer, manufacturer's, manufacturers
+soviet, soviet's, soviets
+sheet, sheet's, sheeted, sheeting, sheets
+comparison, comparison's, comparisons
+flash, flash's, flashed, flashes, flashest, flashiest, flashing
+expense, expense's, expensed, expenses, expensing
+highway, highway's, highwayed, highwaying, highways
+reader, reader's, readers
+assault, assault's, assaulted, assaulting, assaults
+assets, asset, assets's
+bother, bother's, bothered, botherer, bothering, bothers
+string, strang, string's, stringing, strings, strung
+dragon, dragon's, dragons
+jackson, jackson's, jacksons
+conclude, concluded, concludes, concluding
+random, random's, randomed, randoming, randoms
+interior, interior's, interiors
+terrorist, terrorist's, terrorists
+dc, dcd, dced, dcing, dcs, dcss
+permit, permit's, permits, permitted, permitting
+blind, blind's, blinded, blinder, blindest, blinding, blinds
+format, format's, formats, formatted, formatting
+veteran, veteran's, veterans
+brazil's, brazils
+turkey's, turkeys
+gallery, galleried, galleries, gallery's, gallerying
+heaven, heaven's, heavened, heavening, heavens
+independence, independence's, independences
+joy, joy's, joyed, joying, joys
+golf, golf's, golfed, golfing, golfs
+commander, commander's, commanders
+complaint, complaint's, complaints
+hook, hook's, hooked, hooking, hooks
+statistics, statistics's
+convince, convinced, convinces, convincing
+navy, navies, navy's
+highlight, highlight's, highlighted, highlighting, highlights
+ally, allied, allies, ally's, allyest, allyeth, allying
+benefits's
+chamber, chamber's, chambered, chambering, chambers
+convention, convention's, conventions
+killer, killer's, killers
+publish, publishes, publishing
+pan's, panned, panning, pans
+penalty, penalties, penalty's
+opposition, opposition's, oppositions
+designer, designer's, designers
+comic, comic's, comics
+weekly, weeklies, weekly's
+gang, gang's, ganged, ganging, gangs
+organisation, organisation's, organisations
+constitution, constitution's, constitutions
+storage, storage's, storaged, storages, storaging
+province, province's, provinces
+steam, steam's, steamed, steaming, steams
+anybody
+retail, retail's, retailed, retailing, retails
+slip, slip's, slipped, slipping, slips
+praise, praise's, praised, praises, praising
+fantasy, fantasied, fantasies, fantasy's, fantasying
+expectation, expectation's, expectations
+unlike, unlike's, unliked, unlikes, unliking
+permanent, permanent's, permanented, permanenting, permanents
+transportation, transportation's, transportations
+teaching's, teachings
+empire, empire's, empires
+wet's, wets, wetted, wetter, wettest, wetting
+bath, bath's, bathed, bathing, baths
+accurate, accurater, accuratest
+ultimately
+normally
+personally
+competitive
+instruction, instruction's, instructions
+fighter, fighter's, fighters
+bro, bro's, bros
+cancel, cancel's, canceled, canceler, canceling, cancelled, cancelling, cancels
+drag, drag's, dragged, dragging, drags
+el, el's, els
+depression, depression's, depressions
+pump, pump's, pumped, pumping, pumps
+exclusive, exclusive's, exclusives
+gap's, gapped, gapping, gaps
+jew, jew's, jewed, jewing, jews, jewz
+knee's, kneed, kneeing, knees
+roger, roger's, rogered, rogering, rogers
+partnership, partnership's, partnerships
+made's, mades
+winning's, winninger, winningest, winnings
+coat's, coated, coating, coats
+harm, harm's, harmed, harming, harms
+thread, thread's, threaded, threading, threads
+custom, custom's, customed, customing, customs
+gene, gene's, genes
+dirtied, dirtier, dirties, dirtiest, dirty's, dirtying
+chip, chip's, chipped, chipping
+greek, greek's, greeked, greeker, greekest, greeking, greeks
+punch, punch's, punched, punches, punching
+theatre's, theatres
+expansion, expansion's, expansions
+coin, coin's, coined, coining, coins
+basketball's, basketballed, basketballing, basketballs
+severe, severer, severest
+invite, invite's, invited, invites, inviting
+employment, employment's, employments
+operator, operator's, operators
+men's
+wise, wise's, wised, wiser, wises, wisest, wising
+personnel, personnel's, personnels
+slave, slave's, slaved, slaves, slaving
+declare, declared, declares, declaring
+latter, latter's
+pregnant, pregnant's, pregnants
+importance, importance's, importances
+frequently
+hopefully
+relief, relief's, reliefs
+approved
+pretend, pretend's, pretended, pretending, pretends
+sank, sink's, sinking, sinkings, sinks, sunk
+campus, campi, campus's, campused, campuses, campusing, campussed, campusses, campussing
+slide, slid, slidden, slide's, slides, sliding
+known's, knowns
+therapy, therapied, therapies, therapy's, therapying
+tune, tune's, tuned, tunes, tuning
+plastic, plastic's, plastics
+amazon, amazon's, amazoned, amazoning, amazons
+principal, principal's, principals
+export, export's, exported, exporting, exports
+sin, sin's, sinned, sinning, sins
+founder, founder's, foundered, foundering, founders
+princess, princess's, princesses
+resistance, resistance's, resistances
+understanding's, understandings
+constant, constant's, constants
