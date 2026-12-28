@@ -28,7 +28,7 @@ Write a card for a friend with *Happy birthday!* Then add one or two lines about
 | {stack}`Lots of love, … \| Lots of love, …` | then your name; or *Best wishes,* |
 
 :::{culture-note}
-Many people in Britain send cards. There are cards for birthdays, for saying thank you and for saying *Get well soon*. Most cards are short and people often write one or two lines by hand.
+In English-speaking countries, many people send cards. There are cards for birthdays, for saying thank you and for saying *Get well soon*. Most cards are short and people often write one or two lines by hand.
 :::
 
 ## Example: A card for a chess friend

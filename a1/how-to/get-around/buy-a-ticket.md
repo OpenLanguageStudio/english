@@ -17,7 +17,7 @@ myst:
 
 When you buy a train ticket in English, a few short phrases are enough. The staff ask you short questions too.
 
-On many buses and city trains you tap a card instead: [use buses and trains](#a1-how-to-use-buses-and-the-tube).
+On many buses and city trains you tap a card instead: [use public transport](#a1-how-to-use-buses-and-the-tube).
 
 ## Asking for a ticket
 
@@ -103,10 +103,6 @@ Staff ask short questions. *Where to?* means *Where do you want to go?* *Single 
 | {stack}`That's … , please. \| That's … , please.` | The staff tell you the price in pounds. |
 | {stack}`Do you have a railcard? \| Do you have a railcard?` | Answer *Yes, I do.* or *No, I don't.* |
 | {stack}`Card or cash? \| Card or cash?` | Answer *Card, please.* |
-
-:::{culture-note}
-A railcard takes about a third off many train fares in Britain. Staff ask *Do you have a railcard?* because the price changes.
-:::
 
 :::{audio-examples}
 :track: a1/how-to/buy-a-ticket-staff

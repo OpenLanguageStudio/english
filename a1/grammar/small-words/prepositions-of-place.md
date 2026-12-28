@@ -226,7 +226,7 @@ Where are you from?
 
 ## *by* & *on foot*
 
-*By* goes with a vehicle: *by bus*, *by train*, *by Tube*, *by car*. There is no *the* or *a* after *by*. For walking, we say *on foot*. These words help to [use buses and the Tube](#a1-how-to-use-buses-and-the-tube).
+*By* goes with a vehicle: *by bus*, *by train*, *by Tube*, *by car*. There is no *the* or *a* after *by*. For walking, we say *on foot*. These words help to [use public transport](#a1-how-to-use-buses-and-the-tube).
 
 :::{ol-examples}
 :presenters: jordan

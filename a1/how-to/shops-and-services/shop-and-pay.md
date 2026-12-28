@@ -178,10 +178,6 @@ The *till* is the place to pay. Pay by card or cash. Say *I'll take it* to decid
 | {stack}`Would you like a receipt? \| Would you like a receipt?` | Answer *Yes, please.* or *No, thanks.* |
 | {stack}`I'll take it. \| I'll take it.` | Say it when you decide to buy. Learn it as one phrase. |
 
-:::{culture-note}
-In England, big shops must charge at least 10p for a carrier bag. Many people bring their own bag to the shop.
-:::
-
 :::{audio-examples}
 :track: a1/how-to/shop-and-pay-till
 :mode: examples

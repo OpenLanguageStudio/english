@@ -1,21 +1,21 @@
 ---
-target-title: "Using buses and trains"
+target-title: "Using public transport"
 skills: ["a1-get-around"]
 tags: ["transport", "in town"]
 myst:
   html_meta:
-    description: "How to use buses and trains in English: ask Does this bus go to …? and Which platform is it? Say I get the bus to work. Pay with a card or a phone."
-    keywords: "does this bus go to, is this the right stop, which line is it, how many stops, i get the bus to work, touch in, which platform is it, contactless, use buses and trains in english"
-    "property=og:title": "Use buses and trains"
-    "property=og:description": "How to use buses and trains in English: ask Does this bus go to …? and Which platform is it? Say I get the bus to work. Pay with a card or a phone."
+    description: "How to use public transport in English: ask Does this bus go to …? and Which platform is it? Say I get the bus to work. Pay with a card or a phone."
+    keywords: "does this bus go to, is this the right stop, which line is it, how many stops, i get the bus to work, touch in, which platform is it, contactless, use public transport in english"
+    "property=og:title": "Use public transport"
+    "property=og:description": "How to use public transport in English: ask Does this bus go to …? and Which platform is it? Say I get the bus to work. Pay with a card or a phone."
     "property=og:type": "article"
     author: "Open Language - English"
 ---
 
 (a1-how-to-use-buses-and-the-tube)=
-# Use buses and trains
+# Use public transport
 
-When you use buses and trains in English, a few short questions are enough.
+When you use public transport in English, a few short questions are enough.
 
 To find a stop, [ask for directions](#a1-how-to-ask-for-and-give-directions). For a train, [buy a ticket](#a1-how-to-buy-a-ticket) first.
 
@@ -165,10 +165,6 @@ On many buses and trains, you pay with a card or a phone. Some systems ask you t
 | {stack}`travel card \| travel card` | You can buy one at a station. |
 | {stack}`contactless \| contactless` | You tap the card. You do not put it in a machine. |
 | {stack}`Can I top up my card? \| Can I top up my card?` | *Top up* means put more money on. |
-
-:::{culture-note}
-In Britain, many buses do not take cash. You pay with a travel card, a contactless card or a phone. Check the sign at the stop.
-:::
 
 :::{audio-examples}
 :track: a1/how-to/use-buses-and-the-tube-paying

@@ -17,7 +17,7 @@ myst:
 
 Signs in English use only one or two words and announcements repeat the same few key words. Once you know them, you can follow most of what you see and hear.
 
-Signs hang on doors, in shops and in stations. Announcements play in stations, on trains and in shops. Many travel announcements come on [buses and trains](#a1-how-to-use-buses-and-the-tube). Shop signs often show [opening times](#a1-how-to-ask-about-opening-times).
+Signs hang on doors, in shops and in stations. Announcements play in stations, on trains and in shops. Many travel announcements come on [public transport](#a1-how-to-use-buses-and-the-tube). Shop signs often show [opening times](#a1-how-to-ask-about-opening-times).
 
 ## Signs
 
@@ -33,7 +33,7 @@ Signs are short. Many are one word: *Push*, *Pull*, *Open*, *Closed*. Others use
 | {stack}`Toilets \| Toilets` | Look for it in stations and shops. |
 | {stack}`No smoking \| No smoking` | You cannot smoke in this place. |
 | {stack}`No entry \| No entry` | You cannot use this door or road. |
-| {stack}`Keep left \| Keep left` | Stay on the left side. In Britain, cars drive on the left. |
+| {stack}`Keep left \| Keep left` | Stay on the left side. Cars drive on the left in Britain and on the right in the USA. |
 | {stack}`Stand on the right \| Stand on the right` | You see it on escalators in stations. People walk on the left. |
 | {stack}`Please do not … \| Please do not …` | It is a polite *no*: *Please do not touch.* |
 

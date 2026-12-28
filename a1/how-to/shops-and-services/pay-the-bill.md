@@ -105,7 +105,7 @@ Here *service* means a tip on the bill. Ask *Is service included?* before paying
 | {stack}`That's for you. \| That's for you.` | A kind way to give a tip. |
 
 :::{culture-note}
-In restaurants, a tip of about 10 to 12.5 percent is often usual. Check the bill first: service is sometimes already on it. In pubs and at counters, people usually do not tip.
+In the USA, a tip of about 15 to 20 percent is expected in a restaurant. In Britain, about 10 to 12.5 percent is usual, and service is sometimes already on the bill, so check it first. In pubs and at counters in Britain, people usually do not tip.
 :::
 
 :::{audio-examples}
