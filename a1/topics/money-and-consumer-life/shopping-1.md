@@ -76,8 +76,8 @@ I go there on Monday evening.
 I take a basket at the door.
 : I take a basket at the door.
 
-A basket is easy to carry.
-: A basket is easy to carry.
+I put the bread in the basket.
+: I put the bread in the basket.
 
 Then I put my shopping in it.
 : Then I put my shopping in it.
@@ -145,8 +145,8 @@ That bag costs a pound.
 It costs fifty pence.
 : It costs fifty pence.
 
-A penny is a very small coin.
-: A penny is a very small coin.
+It's only one penny.
+: It's only one penny.
 
 One pound is a hundred pence.
 : One pound is a hundred pence.

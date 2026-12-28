@@ -58,10 +58,10 @@ myst:
 
 My college is in Lewisham.
 : My college is in Lewisham.
-A school is for children.
-: A school is for children.
-A college is for older students.
-: A college is for older students.
+My son goes to school by bus.
+: My son goes to school by bus.
+I study at the college.
+: I study at the college.
 I'm a student at the college.
 : I'm a student at the college.
 I study biology, chemistry and art.
@@ -120,10 +120,10 @@ I do my homework on the bus.
 : I do my homework on the bus.
 We have a test on Friday.
 : We have a test on Friday.
-A test is short.
-: A test is short.
-An exam is long.
-: An exam is long.
+My test is on Friday.
+: My test is on Friday.
+My exam is on Monday.
+: My exam is on Monday.
 My exams are in the summer.
 : My exams are in the summer.
 I study for the exam every day.

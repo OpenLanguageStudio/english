@@ -93,14 +93,14 @@ A person has two legs and two arms.
 : A person has two legs and two arms.
 A hand has five fingers.
 : A hand has five fingers.
-A tooth is in your mouth.
-: A tooth is in your mouth.
+My tooth hurts.
+: My tooth hurts.
 Teeth are white.
 : Teeth are white.
-A neck is between your head and your shoulders.
-: A neck is between your head and your shoulders.
-A knee is in the middle of your leg.
-: A knee is in the middle of your leg.
+My neck hurts after work.
+: My neck hurts after work.
+My knee hurts when I run.
+: My knee hurts when I run.
 Food goes to your stomach.
 : Food goes to your stomach.
 I eat a big lunch and my stomach is full.

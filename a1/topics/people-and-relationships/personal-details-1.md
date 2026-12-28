@@ -166,8 +166,8 @@ Is this your new address?
 : Is this your new address?
 This is my new address.
 : This is my new address.
-A birthday is a happy day.
-: A birthday is a happy day.
+My birthday is in May.
+: My birthday is in May.
 Tom's birthday is in the summer.
 : Tom's birthday is in the summer.
 We write our names on his birthday card.

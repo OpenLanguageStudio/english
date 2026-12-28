@@ -60,8 +60,8 @@ I take a lot of photos of animals.
 There are foxes in Catford.
 : There are foxes in Catford.
 
-A fox is a wild animal.
-: A fox is a wild animal.
+I see a fox in the garden.
+: I see a fox in the garden.
 
 A fox has red fur and a long tail.
 : A fox has red fur and a long tail.
@@ -132,8 +132,8 @@ There are fish in the river.
 I don't have a pet.
 : I don't have a pet.
 
-A pet is an animal in your home.
-: A pet is an animal in your home.
+My pet is a small dog.
+: My pet is a small dog.
 
 My friend Priya has a pet. She has a dog.
 : My friend Priya has a pet. She has a dog.

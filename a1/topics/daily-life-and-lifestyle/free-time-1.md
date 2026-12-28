@@ -214,8 +214,8 @@ Take a photo of us!
 I go for a walk in the park.
 : I go for a walk in the park.
 
-A walk is good for you.
-: A walk is good for you.
+I go for a walk after dinner.
+: I go for a walk after dinner.
 
 In summer we have a picnic in the park.
 : In summer we have a picnic in the park.
@@ -223,8 +223,8 @@ In summer we have a picnic in the park.
 We take food and drink for the picnic.
 : We take food and drink for the picnic.
 
-A picnic is fun with friends.
-: A picnic is fun with friends.
+We go to the park for a picnic.
+: We go to the park for a picnic.
 
 My friends live near a park.
 : My friends live near a park.

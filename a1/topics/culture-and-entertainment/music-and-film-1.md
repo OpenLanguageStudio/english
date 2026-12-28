@@ -106,8 +106,8 @@ I sing in the shower.
 My friends and I go to a concert on Friday.
 : My friends and I go to a concert on Friday.
 
-A concert is a good night out.
-: A concert is a good night out.
+I go to a concert on Saturday.
+: I go to a concert on Saturday.
 
 The band plays for two hours.
 : The band plays for two hours.
@@ -193,8 +193,8 @@ I like a good picture.
 My college has a theatre.
 : My college has a theatre.
 
-A theatre is a place for a play.
-: A theatre is a place for a play.
+We go to the theatre on Friday.
+: We go to the theatre on Friday.
 
 We go to the theatre in the winter.
 : We go to the theatre in the winter.
@@ -205,8 +205,8 @@ I take photos at a museum.
 There are old pictures in the museum.
 : There are old pictures in the museum.
 
-A museum is a quiet place.
-: A museum is a quiet place.
+We visit the museum on Sunday.
+: We visit the museum on Sunday.
 
 I'm taking a photo of a picture now.
 : I'm taking a photo of a picture now.

@@ -154,8 +154,8 @@ I put the plates on the table.
 Pasta goes in a bowl.
 : Pasta goes in a bowl.
 
-A bowl is good for soup.
-: A bowl is good for soup.
+I have my soup in a bowl.
+: I have my soup in a bowl.
 
 Do you want a fork?
 : Do you want a fork?
@@ -169,8 +169,8 @@ We eat soup with a spoon.
 We eat pasta with a fork.
 : We eat pasta with a fork.
 
-A knife is for bread and cheese.
-: A knife is for bread and cheese.
+Pass me the knife, please.
+: Pass me the knife, please.
 
 Be careful with the knife.
 : Be careful with the knife.

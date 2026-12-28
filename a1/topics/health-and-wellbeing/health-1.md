@@ -79,16 +79,16 @@ The surgery is busy on Monday.
 : The surgery is busy on Monday.
 Meera has an appointment at the surgery.
 : Meera has an appointment at the surgery.
-An appointment is a time to see a doctor.
-: An appointment is a time to see a doctor.
+I have an appointment at ten.
+: I have an appointment at ten.
 Appointments are short.
 : Appointments are short.
 Emeka has a pharmacy on Lewisham High Street.
 : Emeka has a pharmacy on Lewisham High Street.
-A pharmacy is a shop for medicine.
-: A pharmacy is a shop for medicine.
-A chemist is a shop for medicine too.
-: A chemist is a shop for medicine too.
+The pharmacy is near the station.
+: The pharmacy is near the station.
+I go to the chemist for my medicine.
+: I go to the chemist for my medicine.
 Pharmacies are open on Saturday.
 : Pharmacies are open on Saturday.
 I go to the chemist for tablets.
@@ -97,8 +97,8 @@ Emeka gives me medicine.
 : Emeka gives me medicine.
 Medicine is in a small box.
 : Medicine is in a small box.
-A tablet is small.
-: A tablet is small.
+Take one tablet after lunch.
+: Take one tablet after lunch.
 I take a tablet with water.
 : I take a tablet with water.
 She takes a tablet in the morning.
@@ -107,8 +107,8 @@ I'm taking a tablet now.
 : I'm taking a tablet now.
 I've got a headache.
 : I've got a headache.
-A headache is pain in your head.
-: A headache is pain in your head.
+I have a headache today.
+: I have a headache today.
 Her headache is bad.
 : Her headache is bad.
 Headaches aren't nice.
@@ -123,8 +123,8 @@ It's winter and I've got a cold.
 : It's winter and I've got a cold.
 Colds come in the winter.
 : Colds come in the winter.
-A cold isn't a big illness.
-: A cold isn't a big illness.
+I have a cold, so I stay at home.
+: I have a cold, so I stay at home.
 I've got a cough too.
 : I've got a cough too.
 My cough is bad at night.
@@ -143,8 +143,8 @@ He has a lot of pain in his back.
 : He has a lot of pain in his back.
 There's a hospital in Lewisham.
 : There's a hospital in Lewisham.
-A hospital is a big place for very ill people.
-: A hospital is a big place for very ill people.
+My friend is in hospital.
+: My friend is in hospital.
 I'm ill today, so I'm at home.
 : I'm ill today, so I'm at home.
 She's ill too.

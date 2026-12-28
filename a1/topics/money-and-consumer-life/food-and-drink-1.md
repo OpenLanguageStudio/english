@@ -99,17 +99,17 @@ Is there any water on the table?
 Yes, there is.
 : Yes, there is.
 
-A glass of juice is good in the morning.
-: A glass of juice is good in the morning.
+I have a glass of juice with breakfast.
+: I have a glass of juice with breakfast.
 
 We sell orange juice in the café.
 : We sell orange juice in the café.
 
-An orange is a fruit.
-: An orange is a fruit.
+I have an orange for lunch.
+: I have an orange for lunch.
 
-An apple is a fruit too.
-: An apple is a fruit too.
+I take an apple to work.
+: I take an apple to work.
 
 Bananas are a good snack.
 : Bananas are a good snack.
@@ -156,8 +156,8 @@ I'm eating a potato now.
 My mum has some tomatoes in the kitchen.
 : My mum has some tomatoes in the kitchen.
 
-A tomato is soft.
-: A tomato is soft.
+I put a tomato in the salad.
+: I put a tomato in the salad.
 
 Cheese and tomato is a good sandwich.
 : Cheese and tomato is a good sandwich.

@@ -190,8 +190,8 @@ Shorts are for hot days.
 A T-shirt is good for a hot day.
 : A T-shirt is good for a hot day.
 
-A jumper is good for a cold day.
-: A jumper is good for a cold day.
+I wear a jumper today.
+: I wear a jumper today.
 
 Wear a coat in the rain.
 : Wear a coat in the rain.
