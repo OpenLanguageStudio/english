@@ -28,7 +28,7 @@ skills:
     text: "Order food and drink, shop and pay, and see a doctor."
   - id: "a1-get-around"
     kind: can
-    text: "Ask the way, use buses and the Tube, and understand public signs."
+    text: "Ask the way, use buses and trains, and understand public signs."
   - id: "a1-time-and-plans"
     kind: can
     text: "Tell the time, make appointments and plans, and say where they were born."
@@ -40,7 +40,7 @@ skills:
 (a1-index)=
 # A1
 
-A1 is the first level: English for the first weeks in London.
+A1 is the first level: English for the first weeks of everyday life.
 
 ## What learners know
 
@@ -86,7 +86,7 @@ How the language is built, one topic per page.
 :link: writing/index
 :link-type: doc
 
-Model emails, text messages, notes and cards for everyday life in London.
+Model emails, text messages, notes and cards for everyday life.
 :::
 
 :::{grid-item-card} Vocabulary
@@ -100,7 +100,7 @@ Word packs in series: common verbs, adjectives and prepositions.
 :link: topics/index
 :link-type: doc
 
-Word packs on one field of life and Situations: short scenes in London.
+Word packs on one field of life and Situations: short everyday scenes.
 :::
 ::::
 

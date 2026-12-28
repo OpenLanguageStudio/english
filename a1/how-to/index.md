@@ -1,7 +1,7 @@
 ---
 myst:
   html_meta:
-    description: "A1 English how to: one everyday task per page, from greetings and introductions to shopping, the Tube, the doctor and phone calls."
+    description: "A1 English how to: one everyday task per page, from greetings and introductions to shopping, buses and trains, the doctor and phone calls."
     keywords: "english, a1, how to, greetings, asking the way"
 html_theme.sidebar_secondary.remove:
 ---
@@ -50,7 +50,7 @@ Ordering in a café, paying the bill, shopping, opening times and seeing a docto
 :link: get-around/index
 :link-type: doc
 
-The way, buses and the Tube, tickets, signs and announcements.
+The way, buses and trains, tickets, signs and announcements.
 :::
 
 :::{grid-item-card} Time and plans

@@ -3,7 +3,7 @@ skills: [a1-everyday-words, a1-get-around]
 tags: [transport]
 myst:
   html_meta:
-    description: "Learn 23 English words for getting around London: bus, train, Tube, ticket, taxi, and the verbs go, take, change, get on and get off."
+    description: "Learn 23 English words for getting around: bus, train, Tube, ticket, taxi, and the verbs go, take, change, get on and get off."
     keywords: "english, a1, vocabulary, transport, transport words in english, bus, train, tube, ticket, taxi, get on, get off, change trains"
     "property=og:type": "article"
     author: "Open Language - English"

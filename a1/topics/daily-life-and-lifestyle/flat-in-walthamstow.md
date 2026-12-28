@@ -59,7 +59,7 @@ andrei: Yes, of course. Let's go.
 ## What to listen for
 
 - *It's small but nice.* says two things about the flat with *but*.
-- *We say flat here.* tells Ben the word people use in London.
+- *We say flat here.* tells Ben the word people use in Britain.
 - *There's a bedroom, a small kitchen and a bathroom.* lists the rooms.
 - *Is there a garden?* asks about one thing in the home. The answer is *No, but ...*.
 
