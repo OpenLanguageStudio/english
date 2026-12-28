@@ -101,10 +101,6 @@ The postcode is SE6 1AB.
 : The postcode is SE6 1AB.
 :::
 
-:::{culture-note}
-The number for emergencies is 999 in the UK and 911 in the USA. Check the number before you travel.
-:::
-
 :::{audio-examples}
 :track: a1/how-to/get-help-in-an-emergency-999
 :mode: examples
