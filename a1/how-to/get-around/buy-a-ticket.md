@@ -104,6 +104,10 @@ Staff ask short questions. *Where to?* means *Where do you want to go?* *Single 
 | {stack}`Do you have a railcard? \| Do you have a railcard?` | Answer *Yes, I do.* or *No, I don't.* |
 | {stack}`Card or cash? \| Card or cash?` | Answer *Card, please.* |
 
+:::{culture-note}
+A railcard takes about a third off many train fares in Britain. Staff ask *Do you have a railcard?* because the price changes.
+:::
+
 :::{audio-examples}
 :track: a1/how-to/buy-a-ticket-staff
 :mode: examples

@@ -29,6 +29,10 @@ Use *What time …?* for a time. Use *Are you open …?* for a day. Ask *Are you
 | {stack}`When are you open? \| When are you open?` | A general question. |
 | {stack}`Is the surgery open today? \| Is the surgery open today?` | Use *the shop*, *the bank* or *the pharmacy* in the same way. |
 
+:::{culture-note}
+On Sundays, many big shops in England open for only six hours, often 10 am to 4 pm. Small shops and cafés choose their own hours, so ask.
+:::
+
 :::{audio-examples}
 :track: a1/how-to/ask-about-opening-times
 :mode: examples

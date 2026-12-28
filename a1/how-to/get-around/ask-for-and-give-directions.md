@@ -30,6 +30,10 @@ Ask *Excuse me, where's the station?* for one place. Ask *Is there a bank near h
 | {stack}`How do I get to …? \| How do I get to …?` | Say the place after *to*: *How do I get to the park?* |
 | {stack}`Is it far? \| Is it far?` | You can also ask *How far is it?* |
 
+:::{culture-note}
+In London, people say *Sorry* or *Excuse me* to stop a stranger and ask the way. Most people are happy to help, and a short *Thank you* ends it well.
+:::
+
 :::{audio-examples}
 :track: a1/how-to/ask-for-and-give-directions
 :mode: examples
