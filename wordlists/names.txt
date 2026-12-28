@@ -1,0 +1,9 @@
+# Names, places and the like that the English tracks use. Source file for `lexctl wordlist build`; the engine reads a1.txt only.
+# People and presenters
+tom, andrei, emily, sam, jordan, anna, ben, sarah, clarke, okafor, priya, popescu, ngozi, meera, anjali, mark, lea, menon, taylor, hannah, mary
+# Places
+london, lewisham, brixton, manchester, oxford, stratford, catford, kochi, victoria, bethnal, cluj, berlin, amersham, circus, walthamstow, road, leeds, brockley, kraków, hackney, sydney, chilterns, chicago, edinburgh, wendover, thames, marylebone, kerala, india, australia, spain, uk, romania, poland, nigeria, europe, united, queen, south, central, elm, green, kingdom
+# Nationalities and languages
+english, polish, romanian, french, spanish, italian, australian, british, welsh, irish, american, german, chinese, turkish, malayalam, indian
+# Days (plural forms)
+sundays, mondays, tuesdays, wednesdays, thursdays, fridays, saturdays

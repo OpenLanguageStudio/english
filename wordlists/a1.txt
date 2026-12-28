@@ -1,0 +1,1324 @@
+# A1 words. Open Language lexicon (Wiktionary via kaikki.org, CC BY-SA 4.0; frequencies from wordfreq), frequency band, not a CEFR list.
+# Built by `lexctl wordlist build`; one lemma with its forms per line.
+the
+to, tod, toed, toing, tos
+and, and's, anded, anding, ands
+of, ofs
+a, a's
+in, in's, inned, innest, inning, ins
+be, am, are, art, be's, been, being, bes, is, iz, was, were
+i, i's
+isses
+that, that's, thats, those
+for
+have, had, haeing, has, have's, haves, having
+you, you's, youed, youing, your, yours, yourself, yourselves, yous
+it, it's, its, itself, them, they
+on, on's, oned, oning, onned, onning, ons
+this, these, this's, thises
+with, withs
+as, as's, ases, asses
+at, at's, ats, atted, atting
+not, not's, nots
+he, he's, hes, him, himself, his
+by, bys
+but, but's, buts, butted, butting
+from
+can, able, can's, canned, canning, cans, could
+my, mys
+do, did, dids, do's, does, doing, done, doos, dos
+or, or's, ors
+we, our, ours, ourself, ourselves, us
+will, will's, willed, willing, wills, would
+an, an's, ans, anss
+all, all's, alls
+so, so's, sos
+their, theirs, themself, themselves, they's, theyed, theying, theys
+get, get's, gets, getten, getting, gitten, gittim, got, gotten
+one, one's, ones, oneself
+me, me's, mes
+if, if's, ifs, ifss
+like, like's, liked, likes, liking
+just, just's, justed, juster, justers, justest, justing, justings, justs
+make, made, make's, makes, making
+about, abouted, abouting, abouts
+up, up's, upped, upping, ups
+out, out's, outed, outer, outing, outs
+what, what's, whats
+when, when's, whens
+more, more's, mored, mores, moring
+no, no's, noed, noes, noing, nos, noses
+who, who's, whom, whos, whose
+go, go's, goes, going, gone, went
+new, new's, newed, newer, newest, newing, newings, news
+there, there's, theres
+her, her's, hers
+which
+time, time's, timed, times, timing
+she, herself, she's, shes
+how, how's, hows
+take, take's, taken, takes, taking, took
+know, knew, know's, knower, knowing, known, knows
+people, people's, peopled, peoples, peopling
+other, other's, othered, otherest, othering, otherings, others, un-othering
+good, best, better, good's, gooded, gooding, goods
+think, think's, thinking, thinks, thought, thunk
+year, year's, years
+don't, don't's
+some
+them's, thems
+also
+now, now's, nows
+want, want's, wanted, wanting, wants
+work, work's, worked, working, works
+than
+use, use's, used, uses, using
+only, onlies, only's, onlys
+see, saw, see's, seeing, seen, sees
+first, first's, firsted, firsting, firstmost, firsts
+say, said, say's, sayed, sayeds, saying, says
+after, after's, afters
+him's, hims
+into
+would's, woulds
+well, well's, welled, weller, wellest, welling, wells
+two, two's, twos
+look, look's, looked, lookee, looking, looks
+over, over's, overed, overing, overs
+any
+then, then's
+back, back's, backed, backer, backest, backing, backs
+way, way's, wayed, waying, ways
+may, may's, mayed, maying, mays, might
+us's, uss
+need, need's, needed, needing, needs
+because
+right, right's, righted, righter, rightest, righting, rightmost, rights
+even, even's, evened, evener, evenest, evening, evens
+saids
+state, state's, stated, states, stating
+where, where's, wheres
+most, most's, mosts
+very, verier, veriest
+much
+should, should's, shoulded, shoulding, shoulds
+man, man's, manned, manning, mans, men
+off, off's, offed, offer, offing, offs
+thing, thing's, thinged, thinging, things
+here, here's, heres
+really, reallied, reallies, reallying
+give, gave, give's, given, gives, giving
+being's, beings
+great, great's, greater, greatest, greats
+day, day's, dayed, daying, days, dayz
+too
+show, shew, show's, showed, showing, shown, shows
+play, play's, played, playing, plays
+life, life's, lifed, lifes, lifing, lives
+find, find's, finding, finds, found
+why, whied, whies, why's, whyed, whying, whys
+call, call's, called, calling, calls
+before, before's, befores
+still, still's, stilled, stiller, stillest, stilling, stills
+love, love's, loved, loves, loving
+game, game's, gamed, gamer, games, gamest, gaming
+come, came, come's, comen, comes, coming
+tell, teld, tell's, telling, tells, telt, told, toll, tolled, tolt
+never, nevers
+many, many's
+long, long's, longed, longer, longest, longing, longs
+start, start's, started, starting, starts
+high, high's, highed, higher, highest, highing, highs
+world, world's, worlded, worlding, worlds
+down, down's, downed, downest, downing, downs
+last, last's, lasted, lasten, lasting, lasts
+help, help's, helped, helping, helps, helpt
+through, through's, throughs
+while, while's, whiled, whiles, whiling
+feel, feel's, feeling, feels, felt
+part, part's, parted, parting, parts
+place, place's, placed, places, placing
+mean, mean's, meaner, meanest, meaning, means, meant
+home, home's, homed, homes, homing
+try, tried, tries, try's, trying
+best's, bested, besting, bests
+such, such's, suches
+are's, ares
+old, elder, eldest, old's, older, oldest, olds
+keep, keep's, keeping, keeps, kept
+end, end's, ended, ending, ends
+something, something's, somethinged, somethinging, somethings
+change, change's, changed, changes, changing
+school, school's, schooled, schooling, schools
+can't
+same
+own, own's, owned, owning, owns
+house, hice, house's, housed, houses, housing
+both
+every
+live, lived, liver, livest, living
+big, big's, bigged, bigger, biggest, bigging, bigs
+am's, ams
+three, three's, threes
+woman, woman's, womaned, womaning, womanned, womanning, womans, women
+between, between's, betweens
+around
+little, least, less, lesser, little's, littler, littles, littlest
+name, name's, named, names, naming
+always
+team, team's, teamed, teaming, teams
+since
+put, put's, puts, putting
+point, point's, pointed, pointing, points
+another
+company, companied, companies, company's, companying
+family, families, family's
+under, under's, unders
+during
+week, week's, weeks
+number, number's, numbered, numbering, numbers
+talk, talk's, talked, talking, talks
+group, group's, grouped, grouping, groups
+friend, friend's, friended, friending, friends
+become, became, becomen, becomes, becoming
+next, next's
+again
+child, child's, childed, childer, childing, children, childs
+second, second's, seconded, seconding, seconds
+person, person's, personed, personing, personned, personning, persons
+set, set's, sets, setted, setting
+please, pleased, pleases, pleasing
+without, without's, withouts
+each, each's, eaches
+were's, weres
+system, system's, systems
+must, must's, musted, musting, musts
+against
+didn't
+ask, ask's, asked, asking, asks
+city, cities, city's
+open, open's, opened, opener, openest, opening, opens
+service, service's, serviced, services, servicing
+sure, surer, surest
+win, win's, winning, wins, won
+case, case's, cased, cases, casing
+let, let's, lets, letted, letting
+support, support's, supported, supporting, supports
+ever
+run, ran, run's, running, runs
+free, free's, free-er, free-est, freed, freeing, freer, frees, freest
+read, read's, reading, reads
+money, money's, moneys, monies
+stop, stop's, stopped, stopping, stops
+country, countrier, countries, countriest, country's
+happen, happened, happening, happens
+hand, hand's, handed, handing, hands
+move, move's, moved, moves, moving
+post, post's, posted, posting, posts
+area, area's, areae, areas
+someone, someone's, someones
+turn, turn's, turned, turning, turns
+hold, held, hold's, holding, holds
+order, order's, ordered, ordering, orders, testaments
+believe, believed, believes, believing
+report, report's, reported, reporting, reports
+left, left's, lefter, leftest, leftmost, lefts
+away, awayed, awaying, aways
+bring, bringing, brings, brought
+care, care's, cared, cares, caring
+guy, guy's, guyed, guying, guys
+job, job's, jobbed, jobbing, jobs
+book, book's, booked, booking, books
+line, line's, lined, lines, lining
+business, business's, businesses
+lot, lot's, lots, lotted, lotting
+night, night's, nighted, nighting, nights
+until
+days's
+problem, problem's, problemed, probleming, problems
+pay, paid, pay's, payed, paying, pays
+hour, hour's, hours
+power, power's, powered, powering, powers
+lead, lead's, leaded, leading, leads, led
+government, government's, governments
+real, reais, real's, realer, realers, reales, realest, reals, reis, riales, réis
+few, fewer, fewest
+small, small's, smalled, smaller, smallest, smalling, smalls
+doing's, doings
+god, gawd, god's, godded, godding, gods
+plan, plan's, planned, planning, plans
+bad, bad's, badded, badder, baddest, badding, bads, worse, worst
+hard, hard's, harded, harder, harders, hardest, harding, hards
+large, large's, larger, larges, largest
+party, partied, parties, party's, partying
+different, different's, differents
+head, head's, headed, heading, heads
+issue, issue's, issued, issues, issuing
+top, top's, topped, topping, tops
+side, side's, sided, sides, siding
+face, face's, faced, faces, facing
+dones
+however
+american, american's, americans
+cause, cause's, caused, causes, causing
+watch, watch's, watched, watches, watching
+member, member's, membering, members
+result, result's, resulted, resulting, results
+leave, leave's, leaved, leaves, leaving
+public, public's, publicked, publicking, publics
+story, storied, stories, story's, storying
+girl, girl's, girled, girling, girls, girlz
+water, water's, watered, watering, waters
+hope, hope's, hoped, hopes, hoping
+times's, timesed, timeses, timesing
+seem, seemed, seeming, seems
+car, car's, cars
+law, law's, lawed, lawing, laws
+question, question's, questioned, questioning, questions
+full, full's, fulled, fuller, fullest, fulling, fulls
+today, today's, todays
+level, level's, leveled, leveler, levelers, levelest, leveling, levelled, leveller, levellest, levelling, levellings, levels
+nothing, nothing's, nothings
+anything, anything's, anythinged, anythinging, anythings
+already
+player, player's, players
+break, break's, breaked, breaking, breaks, broke, broken
+everything, everythinged, everythinging, everythings
+yet, yet's, yets, yetted, yetting, yot, yoten, yotten
+enough, enough's, enoughs
+write, write's, writes, writing, written, wrote
+die, dice, die's, died, dies, dying
+meet, meet's, meeter, meetest, meeting, meets, met
+four, four's, fours
+season, season's, seasoned, seasoning, seasons
+once, once's, onces
+doesn't
+white, white's, whited, whiter, whites, whitest, whiting
+add, add's, added, adding, adds
+found's, founded, founding, founds
+close, close's, closed, closer, closes, closest, closing
+national, national's, nationals
+music, music's, musicked, musicking, musics
+seen's, seens
+including
+video, video's, videoed, videoes, videoing, videos
+force, force's, forced, forces, forcing
+wait, wait's, waited, waiting, waits
+war, war's, warred, warring, wars
+miss, miss's, missed, misses, missing, mlles
+control, control's, controled, controling, controlled, controlling, controls
+far, far's, farred, farring, fars, farther, farthered, farthering, farthermost, farthers, farthest, further, furthermost, furthest
+based
+young, young's, younged, younger, youngest, younging, youngs
+study, studied, studies, study's, studying
+form, form's, formed, forming, forms
+kind, kind's, kinder, kindest, kinds
+act, act's, acted, acting, acts
+yes, yes's, yeses, yessed, yesses, yessing
+came's, cames
+though
+word, word's, worded, wording, words
+follow, follow's, followed, following, follows
+interest, interest's, interested, interesting, interests
+record, record's, recorded, recording, records
+low, low's, lowed, lower, lowest, lowing, lows
+include, include's, included, includes
+shit, scheisse, shat, shid, shit's, shiten, shits, shitted, shitten, shitter, shittest, shittested, shittesting, shittests, shitting
+thank, thanked, thanking, thanks
+less's, lessed, lesses, lessing
+actually
+later
+kill, kill's, killed, killing, kills
+buy, bought, buy's, buying, buys
+could's, coulds
+hit, hit's, hits, hitself, hitting
+light, light's, lighted, lighter, lightest, lighting, lights, lit
+black, black's, blacked, blacker, blackest, blacking, blacks
+course, course's, coursed, courses, coursing
+kid, kid's, kidded, kidding, kids
+body, bodied, bodies, body's, bodying
+stay, staid, staves, stay's, stayed, stayer, stayest, staying, stays
+deal, deal's, dealing, deals, dealt
+mind, mind's, minded, minding, minds
+term, term's, termed, terming, terms
+general, general's, generaled, generaling, generalled, generalling, generals
+idea, idea's, ideas
+send, send's, sending, sends, sent
+matter, matter's, mattered, mattering, matters
+everyone
+president, president's, presidented, presidenting, presidents
+united
+reason, reason's, reasoned, reasoning, reasons
+might's, mighter, mightest, mights
+class, class's, classed, classes, classing
+fuck, frick, frig, fuck's, fucked, fucken, fucking, fucks, fug
+program, program's, programed, programing, programmed, programming, programs
+following's, followings
+whole, whole's, wholer, wholes, wholest
+together
+court, court's, courted, courting, courts
+single, single's, singled, singles, singling
+death, death's, deaths
+market, market's, marketed, marketing, markets
+five, five's, fived, fives, fiving
+student, student's, students
+age, age's, aged, ageing, ages, aging
+maybe, maybe's, maybes
+per, pers, perself
+room, room's, roomed, rooming, rooms
+early, earlier, earlies, earliest, early's
+office, office's, officed, offices, officing
+check, check's, checked, checking, checks
+share, share's, shared, shares, sharing
+local, local's, locals
+understand, understanding, understands, understood
+remember, remembered, remembering, remembers
+list, list's, listed, listing, lists
+eye, eye's, eyed, eyeing, eyes, eying
+food, food's, foods
+return, return's, returned, returning, returns
+going's, goings
+health, health's, healths
+important
+least's, leasts
+within
+test, test's, tested, testing, tests
+drive, drive's, driven, drives, driving, drove
+fire, fire's, fired, fires, firing
+event, event's, evented, eventing, events
+fight, fight's, fighting, fights, fought
+cost, cost's, costed, costing, costs
+community, communities, community's
+information, information's, informations
+release, release's, released, releases, releasing
+oh, oh's, ohed, ohing, ohs
+thanks's
+i'll
+university, universities, university's
+experience, experience's, experienced, experiences, experiencing
+type, type's, typed, types, typing
+price, price's, priced, prices, pricing
+human, human's, humaned, humaning, humanned, humanning, humans
+wrong, wrong's, wronged, wronger, wrongest, wronging, wrongs
+gots
+increase, increase's, increased, increases, increasing
+build, build's, building, builds, built
+social, social's, socials
+ago, awent
+stand, stand's, standing, stands, stood
+month, month's, months
+half, half's, halfs, halved, halves, halving
+date, date's, dated, dates, dating
+million, millions
+given's, givens
+often, oftener, oftenest
+fact, fact's, facts
+isn't, isn't's
+sound, sound's, sounded, sounder, soundest, sounding, sounds
+research, research's, researched, researches, researching
+view, view's, viewed, viewing, views
+begin, began, begin's, beginning, begins, begun
+true, true's, trued, trueing, truer, trues, truest, truing
+south, south's, southed, souther, southing, souths
+coming's, comings
+song, song's, songs
+sign, sign's, signed, signing, signs
+history, historied, histories, history's, historying
+continue, continue's, continued, continues, continuing
+air, air's, aired, airing, airs
+rate, rate's, rated, rates, rating
+john, john's, johns
+short, short's, shorted, shorter, shortest, shorting, shorts
+anyone
+process, process's, processed, processes, processing
+almost, almost's, almosts
+several, several's, severals
+allow, allowed, allowing, allows
+pretty, prettied, prettier, pretties, prettiest, pretty's, prettying
+action, action's, actioned, actioning, actions
+design, design's, designed, designing, designs
+fall, fall's, fallen, falling, fallings, falls, fell
+bit, bit's, bits, bitted, bitting
+years's
+walk, walk's, walked, walking, walks
+boy, boy's, boyed, boying, boys, boyz
+present, present's, presented, presenting, presents
+nice, nice's, niced, nicer, nices, nicest, nicing
+vote, vote's, voted, votes, voting
+create, created, creates, creating
+account, account's, accounted, accounting, accounts
+else
+along
+happy, happied, happier, happies, happiest, happy's, happying
+project, project's, projected, projecting, projects
+learn, learn's, learned, learning, learns, learnt
+star, star's, starred, starring, stars
+street, street's, streeted, streeting, streets
+heart, heart's, hearted, hearting, hearts
+note, note's, noted, notes, noting
+lose, loses, losing, lost
+cut, cut's, cuts, cutten, cutting
+train, train's, trained, training, trains
+cover, cover's, covered, coverer, covering, covers
+york, yorked, yorking, yorks
+yeah, yeahs
+probably
+international, international's, internationals, intl
+past, past's, pasts
+possible, possible's, possibles
+land, land's, landed, landing, lands
+example, example's, exampled, examples, exampling
+minute, minute's, minuted, minuter, minutes, minutest, minuting
+phone, phone's, phoned, phones, phoning
+film, film's, filmed, filming, films
+thought's, thoughts
+due, due's, dues
+claim, claim's, claimed, claiming, claims
+series, series's
+special, special's, specialed, specialer, specialest, specialing, specialled, specialling, specials
+attack, attack's, attacked, attacking, attacks
+son, son's, sonned, sonning, sons
+eat, ate, ated, eat's, eaten, eating, eats
+site, site's, sited, sites, siting
+saw's, sawed, sawing, sawn, saws
+future, future's, futures
+development, development's, developments
+appear, appeared, appearing, appears
+answer, answer's, answered, answering, answers
+late, late's, lates, latest
+north, north's, northed, northing, norths
+won't
+police, police's, policed, polices, policing
+data, data's
+field, field's, fielded, fielding, fields
+red, red's, redder, reddest, reds
+third, third's, thirded, thirding, thirds
+sell, sell's, selling, sells, sold
+final, final's, finaled, finaling, finalled, finalling, finals
+position, position's, positioned, positioning, positions
+pass, pass's, passed, passes, passing
+moment, moment's, moments
+bank, bank's, banked, banking, banks
+source, source's, sourced, sources, sourcing
+chance, chance's, chanced, chances, chancest, chancing
+grow, grew, grow's, growing, grown, grownt, grows
+clear, clear's, cleared, clearer, clearest, clearing, clears
+fucking's, fuckings, fugging
+morning, morning's, mornings
+either
+picture, picture's, pictured, pictures, picturing
+strong, strong's, stronger, strongest
+rule, rule's, ruled, rules, ruling
+baby, babied, babier, babies, babiest, baby's, baby-er, baby-est, babyer, babyest, babying
+whether
+soon, sooner, soonest
+rather, rather's, rathered, rathering, rathers
+shot, shot's, shots, shotted, shotting
+model, model's, modeled, modeling, modelled, modelling, models
+road, road's, roads
+major, major's, majored, majoring, majors
+step, step's, stepped, stepping, steps
+parent, parent's, parented, parenter, parenting, parents
+furthered, furthering, furthers
+hear, heard, hearing, hears
+character, character's, charactered, charactering, characters
+board, board's, boarded, boarding, boards
+provide, provided, provides, providing
+among
+myself
+college, college's, colleged, colleges, colleging
+charge, charge's, charged, charges, charging
+easy, easied, easier, easies, easiest, easy's, easying
+park, park's, parked, parking, parks
+receive, receive's, received, receives, receiving
+feature, feature's, featured, features, featuring
+pick, pick's, picked, picking, picks
+value, value's, valued, values, valuing
+fun, fun's, funned, funner, funnest, funning, funs
+although
+bear, bear's, beared, bearie, bearing, bears, bore, born, borne
+policy, policied, policies, policy's, policying
+product, product's, producted, producting, products
+near, near's, neared, nearer, nearest, nearing, nears
+fast, fast's, fasted, faster, fastest, fasting, fasts
+reach, reach's, reached, reaches, reaching
+town, town's, towns
+fine, fine's, fined, finer, fines, finest, fining
+front, front's, fronted, fronter, frontest, fronting, fronts
+loster, lostest
+enjoy, enjoyed, enjoying, enjoys
+march, march's, marched, marches, marching
+match, match's, matched, matches, matching
+six, six's, sixes
+west, west's, wested, westing, wests
+figure, figure's, figured, figures, figuring
+mother, mother's, mothered, motherer, mothering, mothers
+behind, behind's, behinds
+review, review's, reviewed, reviewing, reviews
+non, non's, nons
+political, political's, politicals
+father, father's, fathered, fatherer, fathering, fathers
+gonna
+quite, quite's, quites
+space, space's, spaced, spaces, spacing
+trade, trade's, traded, trades, trading
+complete, complete's, completed, completer, completes, completest, completing
+join, join's, joined, joining, joins
+carry, carried, carries, carry's, carrying
+wish, wish's, wished, wishes, wishing, wishings
+ready, readied, readier, readies, readiest, ready's, readying
+fan, fan's, fanned, fanning, fans
+center, center's, centered, centering, centers
+save, save's, saved, saves, saving
+education, education's, educations
+former, former's, formers
+drop, drop's, dropped, dropping, drops
+movie, movie's, movies
+according
+available
+sometimes
+current, current's, currenter, currentest, currents
+couple, couple's, coupled, couples, coupling
+relationship, relationship's, relationships
+club, club's, clubbed, clubbing, clubs
+serve, serve's, served, serves, serving
+tax, tax's, taxed, taxes, taxing
+forget, forgets, forgetting, forgot, forgotten
+de, de's, dein, des, diz, dyun
+consider, considered, considering, considers
+heards
+ab
+ache
+address
+adult
+afternoon
+agree
+airport
+alarm
+allergic
+ambulance
+amersham
+andrei
+angry
+animal
+anjali
+anna
+announcement
+app
+apple
+appointment
+april
+aren't
+arm
+asleep
+attention
+august
+aunt
+australia
+autumn
+bag
+bakery
+ball
+banana
+band
+bar
+basket
+basketball
+bathroom
+battery
+beach
+beard
+beautiful
+bed
+bedroom
+bedrooms
+bike
+bikes
+bill
+biology
+bird
+birth
+birthday
+biscuit
+blue
+boil
+boot
+bored
+boring
+bowl
+box
+boxes
+brazil
+bread
+breakfast
+breathing
+bridge
+brixton
+brother
+brothers
+brown
+builder
+bus
+buses
+busy
+butter
+bye
+c
+c-l-a-r-k-e
+café
+cake
+camden
+camera
+cannot
+capital
+card
+cash
+cat
+catford
+cats
+centre
+cereal
+chair
+cheap
+checkout
+cheers
+cheese
+chemist
+chess
+chicken
+china
+chips
+cinema
+clean
+cleaner
+clothes
+cloud
+cloudy
+coat
+coffee
+cold
+colleague
+computer
+concert
+contactless
+cook
+cooker
+cooking
+cooks
+corner
+cough
+cousin
+cow
+cricket
+crisps
+cross
+cup
+cupboard
+cups
+cycle
+cycling
+dad
+dance
+dark
+dash
+daughter
+dear
+december
+delay
+delayed
+dessert
+dictionary
+difficult
+dinner
+dirty
+doctor
+dog
+dogs
+door
+doors
+dot
+double
+draw
+drawing
+dress
+drink
+driver
+duck
+e
+ear
+egg
+eggs
+eight
+electrician
+eleven
+elm
+email
+emeka
+emily
+emily's
+engineer
+england
+english
+entrance
+entry
+evenings
+exam
+excited
+excuse
+exit
+expensive
+factory
+farm
+favourite
+february
+feed
+fifteen
+fifty
+finger
+finish
+fish
+fishing
+fix
+fixing
+flat
+floor
+fly
+foot
+football
+fork
+forty
+fourteen
+fox
+france
+freezes
+fresh
+fri
+friday
+fridge
+fruit
+funny
+g
+gap
+garden
+gate
+germany
+glass
+glasses
+goal
+goodbye
+gp
+grandfather
+grandmother
+grandparent
+green
+greetings
+grey
+ground
+gym
+h
+hair
+hall
+hasn't
+hat
+hate
+haven't
+headache
+heavy
+hello
+hi
+hobby
+holiday
+homework
+horse
+hospital
+hot
+hotel
+hundred
+hungry
+hurt
+hurts
+husband
+i'd
+i'm
+i've
+ill
+india
+ing
+internet
+invitation
+ireland
+italy
+j
+jacket
+jamaica
+january
+jeans
+journalist
+journey
+juice
+july
+jumper
+june
+k
+kettle
+key
+kitchen
+knee
+knife
+kochi
+kraków
+l
+languages
+laptop
+lecture
+leeds
+leg
+lesson
+letter
+letters
+lewisham
+library
+lift
+listen
+london
+lovely
+lunch
+m
+madam
+magazine
+malayalam
+manager
+manchester
+map
+mark
+married
+mat
+meal
+meat
+medicine
+medium
+meera
+meera's
+menu
+message
+milk
+mine
+mobile
+mon
+monday
+mountain
+mouse
+mouth
+mr
+ms
+mug
+mum
+mum's
+museum
+nationality
+neck
+neighbour
+nervous
+newspaper
+nigeria
+nine
+nineteen
+ninety
+ninety-nine
+ninety-three
+nose
+november
+nurse
+o'clock
+october
+ok
+opposite
+orange
+oven
+oyster
+p
+page
+pain
+pakistan
+pan
+pardon
+passenger
+passport
+password
+pasta
+pen
+pencil
+penny
+pet
+pharmacist
+pharmacy
+photo
+picnic
+pig
+pink
+pizza
+plane
+plate
+platform
+plumber
+pm
+poland
+pool
+postcard
+postcode
+potato
+pound
+pounds
+practise
+prefer
+programme
+pub
+pull
+purple
+push
+q
+quarter
+queue
+quiet
+r
+rabbit
+radio
+railcard
+rain
+raining
+rainy
+receipt
+regards
+relax
+repeat
+rest
+restaurant
+rice
+ride
+romania
+romanian
+sad
+salad
+sam
+sandwich
+saturday
+scarf
+scotland
+se
+sea
+separately
+september
+seven
+sheep
+shirt
+shoe
+shop
+shoppers
+shops
+shoulder
+shower
+sick
+signature
+sing
+singer
+sink
+sir
+sister
+sister's
+sisters
+sit
+sixteen
+size
+skateboard
+skating
+skirt
+sky
+sleep
+slow
+slowly
+smoking
+snow
+snowing
+sock
+sofa
+sorry
+soup
+spain
+speak
+speaking
+spell
+spoon
+sport
+spring
+square
+squirrel
+stairs
+station
+stock
+stomach
+straight
+stratford
+subject
+sugar
+suitcase
+summer
+sun
+sunday
+sundays
+sunny
+supermarket
+surgery
+surname
+swim
+swimming
+sydney
+t-shirt
+table
+tablet
+tablets
+tall
+tap
+taxi
+taylor
+tea
+teach
+teacher
+teaches
+teenager
+temperature
+ten
+tennis
+text
+theatre
+they're
+thirsty
+thirteen
+thirty
+thirty-five
+thirty-three
+thousand
+throat
+thursday
+ticket
+tired
+title
+toast
+toilet
+toilets
+tom
+tomato
+tomorrow
+tools
+tooth
+touch
+tourist
+traffic
+trainer
+travel
+trip
+trousers
+tube
+tuesday
+turkey
+tv
+twelve
+twenty
+twenty-one
+twenty-six
+twice
+uk
+umbrella
+uncle
+useful
+usually
+van
+vans
+vegetable
+vegetarian
+visit
+w
+waiter
+wake
+wales
+warm
+wash
+we're
+wear
+weather
+website
+wednesday
+weekend
+welcome
+wet
+wi-fi
+wife
+wind
+window
+windows
+windy
+winter
+wonderful
+workshop
+worried
+worry
+y
+yellow
+you're
+z
+zero
+zoo
+ain't
+australian
+b
+ben
+berlin
+bethnal
+british
+brockley
+central
+chicago
+chilterns
+chinese
+circus
+clarke
+cluj
+couldn't
+d
+daren't
+edinburgh
+eighteen
+eighty
+eighty-eight
+eighty-five
+eighty-four
+eighty-nine
+eighty-one
+eighty-seven
+eighty-six
+eighty-three
+eighty-two
+europe
+f
+fifty-eight
+fifty-five
+fifty-four
+fifty-nine
+fifty-one
+fifty-seven
+fifty-six
+fifty-three
+fifty-two
+forty-eight
+forty-five
+forty-four
+forty-nine
+forty-one
+forty-seven
+forty-six
+forty-three
+forty-two
+french
+fridays
+german
+hackney
+hadn't
+hannah
+he'd
+he'll
+indian
+irish
+it'll
+italian
+jordan
+kerala
+kingdom
+lea
+mary
+marylebone
+menon
+mondays
+mustn't
+n
+needn't
+ngozi
+ninety-eight
+ninety-five
+ninety-four
+ninety-one
+ninety-seven
+ninety-six
+ninety-two
+o
+okafor
+oxford
+polish
+popescu
+priya
+queen
+s
+sarah
+saturdays
+seventeen
+seventy
+seventy-eight
+seventy-five
+seventy-four
+seventy-nine
+seventy-one
+seventy-seven
+seventy-six
+seventy-three
+seventy-two
+she'd
+she'll
+shouldn't
+sixty
+sixty-eight
+sixty-five
+sixty-four
+sixty-nine
+sixty-one
+sixty-seven
+sixty-six
+sixty-three
+sixty-two
+spanish
+t
+thames
+they'd
+they'll
+they've
+thirty-eight
+thirty-four
+thirty-nine
+thirty-one
+thirty-seven
+thirty-six
+thirty-two
+thursdays
+tuesdays
+turkish
+twenty-eight
+twenty-five
+twenty-four
+twenty-nine
+twenty-seven
+twenty-three
+twenty-two
+u
+v
+victoria
+walthamstow
+wasn't
+we'd
+we'll
+we've
+wednesdays
+welsh
+wendover
+weren't
+wouldn't
+x
+you'd
+you'll
+you've
