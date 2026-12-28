@@ -15,7 +15,7 @@ myst:
 (a1-how-to-ordering-food-and-drink)=
 # Order food and drink
 
-To order food in English, start with a polite question. Add *please* to every order.
+When you order food in English, start with a polite question. Add *please* to every order.
 
 ## Giving the order
 
@@ -25,12 +25,12 @@ A drink or a dish takes [*a*, *an*](#a1-grammar-articles) or a number.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Could I have …, please? \| Could I have …, please?` | the politest way to ask |
-| {stack}`Can I have …, please? \| Can I have …, please?` | very common and friendly |
-| {stack}`I'd like …, please. \| I'd like …, please.` | polite and clear |
-| {stack}`A …, please. \| A …, please.` | short, fine at a counter |
-| {stack}`I'll have …, please. \| I'll have …, please.` | use it when you decide; learn it as one phrase |
-| {stack}`Could I see the menu, please? \| Could I see the menu, please?` | the menu is the list of food |
+| {stack}`Could I have …, please? \| Could I have …, please?` | The politest way to ask. |
+| {stack}`Can I have …, please? \| Can I have …, please?` | Very common and friendly. |
+| {stack}`I'd like …, please. \| I'd like …, please.` | Polite and clear. |
+| {stack}`A …, please. \| A …, please.` | Short, and fine at a counter. |
+| {stack}`I'll have …, please. \| I'll have …, please.` | Use it when you decide. Learn it as one phrase. |
+| {stack}`Could I see the menu, please? \| Could I see the menu, please?` | The menu is the list of food. |
 
 :::{important}
 *I want a coffee* sounds rude when you order. Say *Could I have a coffee, please?*
@@ -103,15 +103,15 @@ Thank you very much.
 
 ## Asking about the food
 
-Ask what a dish is before ordering. Is a food a problem? Then say *I'm allergic to …*.
+Ask what a dish is before ordering. Is a food a problem for you? Then say *I'm allergic to …*.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`What's this? \| What's this?` | point at the menu |
-| {stack}`Is there … in it? \| Is there … in it?` | use it with any food: *milk*, *cheese*, *nuts* |
-| {stack}`Does it have … in it? \| Does it have … in it?` | another way to ask the same |
-| {stack}`Is it vegetarian? \| Is it vegetarian?` | *vegetarian* means no meat or fish |
-| {stack}`I'm allergic to … \| I'm allergic to …` | *allergic*: your body reacts badly to a food |
+| {stack}`What's this? \| What's this?` | Point at the menu. |
+| {stack}`Is there … in it? \| Is there … in it?` | Use any food: *milk*, *cheese*, *nuts*. |
+| {stack}`Does it have … in it? \| Does it have … in it?` | Another way to ask the same. |
+| {stack}`Is it vegetarian? \| Is it vegetarian?` | *Vegetarian* means no meat or fish. |
+| {stack}`I'm allergic to … \| I'm allergic to …` | *Allergic* means your body reacts badly to a food. |
 
 :::{audio-examples}
 :track: a1/how-to/ordering-food-and-drink-food
@@ -160,17 +160,17 @@ Thank you.
 
 ## Staff questions
 
-Staff ask short questions. A few words are enough to answer. *Yes, please* and *No, thanks* are enough.
+Staff ask short questions. A few words are enough to answer: *Yes, please* or *No, thanks*.
 
-*Would you like …?* is a polite way to ask *Do you want …?* Staff say it. Customers answer it.
+*Would you like …?* is a polite way to ask *Do you want …?* Staff say it. You answer it.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`What can I get you? \| What can I get you?` | the usual first question; also *Are you ready to order?* |
-| {stack}`Anything else? \| Anything else?` | answer *No, that's all, thanks.* |
-| {stack}`Eat in or take away? \| Eat in or take away?` | |
-| {stack}`Small, medium or large? \| Small, medium or large?` | answer with one word: *Large, please.* |
-| {stack}`Would you like milk? \| Would you like milk?` | answer *Yes, please.* or *No, thanks.* |
+| {stack}`What can I get you? \| What can I get you?` | The usual first question. You may also hear *Are you ready to order?* |
+| {stack}`Anything else? \| Anything else?` | Answer *No, that's all, thanks.* |
+| {stack}`Eat in or take away? \| Eat in or take away?` | Answer *Eat in* or *Take away*. |
+| {stack}`Small, medium or large? \| Small, medium or large?` | Answer with one word: *Large, please.* |
+| {stack}`Would you like milk? \| Would you like milk?` | Answer *Yes, please.* or *No, thanks.* |
 
 :::{ol-examples}
 :presenters: jordan

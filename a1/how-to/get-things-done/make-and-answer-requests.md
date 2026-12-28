@@ -22,10 +22,10 @@ Ask someone to do something in English with *Could you …, please?* or *Can you
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Could you …, please? \| Could you …, please?` | the most polite form, good with a stranger |
-| {stack}`Can you …, please? \| Can you …, please?` | everyday, fine with most people |
-| {stack}`Can you help me, please? \| Can you help me, please?` | a short way to ask for help |
-| {stack}`Please … \| Please …` | a very short request, with a friend or family |
+| {stack}`Could you …, please? \| Could you …, please?` | The most polite form. Use it with a stranger. |
+| {stack}`Can you …, please? \| Can you …, please?` | Everyday. Fine with most people. |
+| {stack}`Can you help me, please? \| Can you help me, please?` | A short way to ask for help. |
+| {stack}`Please … \| Please …` | A very short request. Use it with a friend or family. |
 
 :::{ol-examples}
 :presenters: mark
@@ -99,11 +99,11 @@ Use *Can I …?* to ask about doing something. *Could I …?* is a little more p
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Could I …, please? \| Could I …, please?` | polite, good with a stranger or a teacher |
-| {stack}`Can I …? \| Can I …?` | everyday and friendly |
-| {stack}`Can I use your phone? \| Can I use your phone?` | a very useful question when you need to call |
-| {stack}`Can I sit here? \| Can I sit here?` | the same pattern for a seat |
-| {stack}`Can I open the window? \| Can I open the window?` | the same pattern for an action |
+| {stack}`Could I …, please? \| Could I …, please?` | Polite. Use it with a stranger or a teacher. |
+| {stack}`Can I …? \| Can I …?` | Everyday and friendly. |
+| {stack}`Can I use your phone? \| Can I use your phone?` | Very useful when you need to call. |
+| {stack}`Can I sit here? \| Can I sit here?` | The same pattern for a seat. |
+| {stack}`Can I open the window? \| Can I open the window?` | The same pattern for an action. |
 
 :::{audio-examples}
 :track: a1/how-to/make-and-answer-requests-can-i
@@ -159,11 +159,11 @@ Say yes with *Yes, of course.*, *Sure.* or *No problem.* To say no, start with *
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Yes, of course. \| Yes, of course.` | polite and warm |
-| {stack}`Sure. \| Sure.` | casual, with friends and in shops |
-| {stack}`No problem. \| No problem.` | friendly, a little casual |
-| {stack}`Sorry, I can't. I'm busy. \| Sorry, I can't. I'm busy.` | add a short reason after *Sorry* |
-| {stack}`Sorry, no. \| Sorry, no.` | a very short, polite no |
+| {stack}`Yes, of course. \| Yes, of course.` | Polite and warm. |
+| {stack}`Sure. \| Sure.` | Casual. Use it with friends and in shops. |
+| {stack}`No problem. \| No problem.` | Friendly and a little casual. |
+| {stack}`Sorry, I can't. I'm busy. \| Sorry, I can't. I'm busy.` | Add a short reason after *Sorry*. |
+| {stack}`Sorry, no. \| Sorry, no.` | A very short, polite no. |
 
 A request can come in writing too. [Send a text to a neighbour](#a1-writing-sms-informal-1) or [write an email](#a1-writing-email-formal-1) as a request.
 

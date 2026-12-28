@@ -15,7 +15,7 @@ myst:
 
 *Can* says what people are able to do. *Can* and *would like* also ask for things and offer them.
 
-A {term}`modal verb` is a helper before another {term}`verb`. It never changes. There is no *-s* after *he*, *she* or *it*. There is no *do* in questions and negatives. The next verb is always in its base form: *She can swim*, never *She can swims*. So there is no table of forms on this page.
+A {term}`modal verb` is a helper before another {term}`verb`. It never changes. There is no *-s* after *he*, *she* or *it*. There is no *do* in questions and negatives. The next verb is always in its base form: *She can swim*, never *She can swims*.
 
 :::{ol-examples}
 :presenters: meera

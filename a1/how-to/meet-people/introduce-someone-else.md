@@ -15,9 +15,9 @@ myst:
 (a1-how-to-introduce-someone-else)=
 # Introduce someone else
 
-To introduce someone in English, start with *This is …*. One short fact then helps the two people talk.
+When you introduce someone in English, start with *This is …* Then add one short fact to help the two people talk.
 
-*Pleased to meet you* and *Nice to meet you* are the usual replies. A reply often adds a name, the way people [introduce themselves](#a1-how-to-introducing-yourself).
+*Pleased to meet you* and *Nice to meet you* are the usual replies. A reply often adds a name, the way you [introduce yourself](#a1-how-to-introducing-yourself).
 
 ## Introducing someone
 

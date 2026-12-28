@@ -15,11 +15,11 @@ myst:
 (a1-how-to-say-what-you-can-do)=
 # Say what you can do
 
-To say what you can do in English, use *can* and an action word. *Can't* says a person is not able to do it.
+When you say what you can do in English, use *can* and an action word. Use *can't* for something you are not able to do.
 
 ## Skills with can
 
-*I can swim* names a skill. *I can't drive* names a skill a person does not have. A skill is not the same as a [like](#a1-how-to-talk-about-likes-and-dislikes): *I can swim* is not *I like swimming*. The {term}`verb` after *can* never changes. There is no *to*. The [modal verb *can*](#a1-grammar-verbs-modal-verbs-can) page shows how to hear *can* from *can't*.
+*I can swim* names a skill. *I can't drive* names a skill you do not have. A skill is not the same as a [like](#a1-how-to-talk-about-likes-and-dislikes): *I can swim* is not *I like swimming*. The {term}`verb` after *can* never changes. There is no *to*. The [modal verb *can*](#a1-grammar-verbs-modal-verbs-can) page shows how to hear *can* from *can't*.
 
 | Phrase | Notes |
 |---|---|
@@ -101,7 +101,7 @@ I can't play the piano.
 |---|---|
 | {stack}`Can you swim? \| Can you swim?` | *Can* comes first. The verb stays plain. |
 | {stack}`Yes, I can. \| Yes, I can.` | The short answer leaves out the main verb. |
-| {stack}`No, I can't. \| No, I can't.` | The short answer for a skill a person does not have. |
+| {stack}`No, I can't. \| No, I can't.` | The short answer for a skill you do not have. |
 | {stack}`Can you speak …? \| Can you speak …?` | Ask about a language. Answer *Yes, a little.* if the skill is small. |
 | {stack}`What can you do? \| What can you do?` | An open question. Answer with *I can …*. |
 

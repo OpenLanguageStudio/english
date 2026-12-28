@@ -15,7 +15,7 @@ myst:
 (a1-how-to-understand-signs-and-announcements)=
 # Understand signs and announcements
 
-Most signs in English use only one or two words. Announcements use a few key words too.
+Signs in English use only one or two words and announcements repeat the same few key words. Once you know them, you can follow most of what you see and hear.
 
 Signs hang on doors, in shops and in stations. Announcements play in stations, on trains and in shops. Many travel announcements come on [buses and the Tube](#a1-how-to-use-buses-and-the-tube). Shop signs often show [opening times](#a1-how-to-ask-about-opening-times).
 
@@ -25,17 +25,17 @@ Signs are short. Many are one word: *Push*, *Pull*, *Open*, *Closed*. Others use
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Push \| Push` | on a door |
-| {stack}`Pull \| Pull` | on a door: the opposite of *Push* |
-| {stack}`Open \| Open` | on a shop door |
-| {stack}`Closed \| Closed` | *shut* means the same as *closed* |
-| {stack}`Way out \| Way out` | British; *Exit* means the same and is common too |
-| {stack}`Toilets \| Toilets` | |
-| {stack}`No smoking \| No smoking` | you cannot smoke in this place |
-| {stack}`No entry \| No entry` | a door or a road you cannot use |
-| {stack}`Keep left \| Keep left` | stay on the left side; in Britain, cars drive on the left |
-| {stack}`Stand on the right \| Stand on the right` | on Tube escalators: people walk on the left |
-| {stack}`Please do not … \| Please do not …` | a polite *no*: *Please do not touch.* |
+| {stack}`Push \| Push` | You see it on a door. |
+| {stack}`Pull \| Pull` | You see it on a door. It is the opposite of *Push*. |
+| {stack}`Open \| Open` | You see it on a shop door. |
+| {stack}`Closed \| Closed` | *Shut* means the same as *closed*. |
+| {stack}`Way out \| Way out` | It is British. *Exit* means the same and is common too. |
+| {stack}`Toilets \| Toilets` | Look for it in stations and shops. |
+| {stack}`No smoking \| No smoking` | You cannot smoke in this place. |
+| {stack}`No entry \| No entry` | You cannot use this door or road. |
+| {stack}`Keep left \| Keep left` | Stay on the left side. In Britain, cars drive on the left. |
+| {stack}`Stand on the right \| Stand on the right` | You see it on Tube escalators. People walk on the left. |
+| {stack}`Please do not … \| Please do not …` | It is a polite *no*: *Please do not touch.* |
 
 :::{ol-examples}
 :presenters: tom
@@ -109,12 +109,12 @@ Announcements say the same few things. Listen for a name, a number or a time. Th
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Mind the gap. \| Mind the gap.` | a Tube announcement; *gap*: an empty space |
-| {stack}`The next station is … \| The next station is …` | listen for the name of the station |
-| {stack}`This train is for … \| This train is for …` | listen for the last stop |
-| {stack}`Change here for … \| Change here for …` | *change*: get off one train, get on another |
-| {stack}`The train to … is ten minutes late. \| The train to … is ten minutes late.` | *late*: not on time; listen for the number |
-| {stack}`Please stand clear of the doors. \| Please stand clear of the doors.` | you hear it before the doors close |
+| {stack}`Mind the gap. \| Mind the gap.` | You hear it on the Tube. A *gap* is an empty space. |
+| {stack}`The next station is … \| The next station is …` | Listen for the name of the station. |
+| {stack}`This train is for … \| This train is for …` | Listen for the last stop. |
+| {stack}`Change here for … \| Change here for …` | *Change* means get off one train and get on another. |
+| {stack}`The train to … is ten minutes late. \| The train to … is ten minutes late.` | *Late* means not on time. Listen for the number. |
+| {stack}`Please stand clear of the doors. \| Please stand clear of the doors.` | You hear it before the doors close. |
 
 :::{audio-examples}
 :track: a1/how-to/understand-signs-and-announcements-announcements
@@ -176,10 +176,10 @@ Shops use announcements too. They start with *Attention, please.* or *Attention 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Attention, please. \| Attention, please.` | the start of an announcement |
-| {stack}`Attention shoppers. \| Attention shoppers.` | a shop announcement |
-| {stack}`The shop closes in ten minutes. \| The shop closes in ten minutes.` | listen for the number |
-| {stack}`Please go to the checkout. \| Please go to the checkout.` | *checkout*: the place to pay |
+| {stack}`Attention, please. \| Attention, please.` | It starts an announcement. |
+| {stack}`Attention shoppers. \| Attention shoppers.` | It starts a shop announcement. |
+| {stack}`The shop closes in ten minutes. \| The shop closes in ten minutes.` | Listen for the number. |
+| {stack}`Please go to the checkout. \| Please go to the checkout.` | A *checkout* is the place to pay. |
 
 :::{audio-examples}
 :track: a1/how-to/understand-signs-and-announcements-shop

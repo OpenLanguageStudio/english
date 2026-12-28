@@ -15,7 +15,7 @@ myst:
 (a1-how-to-introducing-yourself)=
 # Introduce yourself
 
-To introduce yourself in English, give a name, a country and a home. Then the same questions go back the other way.
+When you introduce yourself in English, you give your name, your country and your home. Then you ask the same questions back.
 
 Most of these sentences use the {term}`verb` *be*: *I'm Andrei*, *I'm from Romania*. Only home uses another verb, *live*. Jobs and age have their own pages: [talk about work and study](#a1-how-to-talk-about-work-and-study) and [give your personal details](#a1-how-to-give-your-personal-details).
 

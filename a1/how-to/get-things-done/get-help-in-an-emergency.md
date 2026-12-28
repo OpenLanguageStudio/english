@@ -5,7 +5,7 @@ tags: ["emergencies", "health"]
 myst:
   html_meta:
     description: "How to get help in an emergency in English: Help!, Call an ambulance! and the 999 questions with My address is … Say what is wrong, and where."
-    keywords: "get help in an emergency in english, call an ambulance, call 999, there's a fire, my address is"
+    keywords: "help in an emergency in english, call an ambulance, call 999, there's a fire, my address is"
     "property=og:title": "Get help in an emergency"
     "property=og:description": "How to get help in an emergency in English: Help!, Call an ambulance! and the 999 questions with My address is … Say what is wrong, and where."
     "property=og:type": "article"
@@ -14,7 +14,7 @@ myst:
 (a1-how-to-get-help-in-an-emergency)=
 # Get help in an emergency
 
-In an emergency, say what is wrong, and say where it is. This page has the short phrases to get help in an emergency in English.
+If you need help in an emergency in English, say what is wrong and where you are. A few short phrases are enough.
 
 ## Calling for help
 
@@ -22,12 +22,12 @@ Shout *Help!* first. Then say what is needed. *Call an ambulance!* is an [impera
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Help! \| Help!` | shout it; people come to you |
-| {stack}`Call an ambulance! \| Call an ambulance!` | for a person who is ill or hurt |
-| {stack}`Call the police! \| Call the police!` | for crime or danger |
-| {stack}`Someone is hurt. \| Someone is hurt.` | say it to people near you, or to the operator |
-| {stack}`There's a fire. \| There's a fire.` | *fire* is the word for burning; say it loudly |
-| {stack}`Are you OK? \| Are you OK?` | ask the person who needs help |
+| {stack}`Help! \| Help!` | Shout it. People come to you. |
+| {stack}`Call an ambulance! \| Call an ambulance!` | Use it for a person who is ill or hurt. |
+| {stack}`Call the police! \| Call the police!` | Use it for a crime or danger. |
+| {stack}`Someone is hurt. \| Someone is hurt.` | Say it to people near you or to the operator. |
+| {stack}`There's a fire. \| There's a fire.` | *Fire* is the word for burning. Say it loudly. |
+| {stack}`Are you OK? \| Are you OK?` | Ask the person who needs help. |
 
 :::{audio-examples}
 :track: a1/how-to/get-help-in-an-emergency
@@ -83,14 +83,14 @@ Call 999 in the UK for an ambulance, the police or the fire brigade. The operato
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Which service? \| Which service?` | the operator's first question |
-| {stack}`Ambulance, please. \| Ambulance, please.` | you can also say *Police, please.* or *Fire, please.* |
-| {stack}`What's the address? \| What's the address?` | answer with *The address is …* or *My address is …* |
-| {stack}`What's the postcode? \| What's the postcode?` | say it letter by letter and number by number |
-| {stack}`What's your phone number? \| What's your phone number?` | answer with *My number is …* |
-| {stack}`Is she breathing? \| Is she breathing?` | you only need to understand it, then say *Yes* or *No* |
-| {stack}`She can't get up. \| She can't get up.` | say what you see now, in the present |
-| {stack}`Her leg hurts. \| Her leg hurts.` | name the body part that hurts |
+| {stack}`Which service? \| Which service?` | The operator asks this first. |
+| {stack}`Ambulance, please. \| Ambulance, please.` | You can also say *Police, please.* or *Fire, please.* |
+| {stack}`What's the address? \| What's the address?` | Answer *The address is …* or *My address is …* |
+| {stack}`What's the postcode? \| What's the postcode?` | Say it letter by letter and number by number. |
+| {stack}`What's your phone number? \| What's your phone number?` | Answer *My number is …* |
+| {stack}`Is she breathing? \| Is she breathing?` | You only need to understand it. Then say *Yes* or *No*. |
+| {stack}`She can't get up. \| She can't get up.` | Say what you see now, in the present. |
+| {stack}`Her leg hurts. \| Her leg hurts.` | Name the body part that hurts. |
 
 :::{ol-examples}
 :presenters: anjali

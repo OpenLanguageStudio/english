@@ -27,13 +27,13 @@ Use *at* with a time: *at nine o'clock*. This is one of the [prepositions of tim
 
 | Phrase | Notes |
 |---|---|
-| {stack}`What time is it? \| What time is it?` | also *What's the time?* |
-| {stack}`It's six o'clock. \| It's six o'clock.` | *o'clock* is only for the hour |
-| {stack}`It's half past six. \| It's half past six.` | two ways to say 6.30 |
-| {stack}`It's quarter past seven. \| It's quarter past seven.` | 7.15 |
-| {stack}`It's a quarter to seven. \| It's a quarter to seven.` | 6.45 |
-| {stack}`It's ten past nine. \| It's ten past nine.` | for other times, say the minutes first: *twenty to ten* |
-| {stack}`at seven a.m. \| at seven a.m.` | *p.m.* is the afternoon or evening: *at seven p.m.* |
+| {stack}`What time is it? \| What time is it?` | You can also ask *What's the time?* |
+| {stack}`It's six o'clock. \| It's six o'clock.` | Use *o'clock* only for the hour. |
+| {stack}`It's half past six. \| It's half past six.` | It is one of two ways to say 6.30. |
+| {stack}`It's quarter past seven. \| It's quarter past seven.` | It means 7.15. |
+| {stack}`It's a quarter to seven. \| It's a quarter to seven.` | It means 6.45. |
+| {stack}`It's ten past nine. \| It's ten past nine.` | For other times, say the minutes first: *twenty to ten*. |
+| {stack}`at seven a.m. \| at seven a.m.` | *p.m.* means the afternoon or evening: *at seven p.m.* |
 
 :::{ol-examples}
 :presenters: tom
@@ -118,12 +118,12 @@ Ask *What day is it today?* and answer *It's Tuesday.* Use *on* with a day and *
 
 | Phrase | Notes |
 |---|---|
-| {stack}`What day is it today? \| What day is it today?` | answer *It's Tuesday.* |
-| {stack}`It's Tuesday. \| It's Tuesday.` | also *It's Tuesday today.* |
-| {stack}`on Monday \| on Monday` | *on* with a day |
-| {stack}`in May \| in May` | *in* with a month |
-| {stack}`today, tomorrow \| today, tomorrow` | no preposition |
-| {stack}`at the weekend \| at the weekend` | Saturday and Sunday |
+| {stack}`What day is it today? \| What day is it today?` | Answer *It's Tuesday.* |
+| {stack}`It's Tuesday. \| It's Tuesday.` | You can also say *It's Tuesday today.* |
+| {stack}`on Monday \| on Monday` | Use *on* with a day. |
+| {stack}`in May \| in May` | Use *in* with a month. |
+| {stack}`today, tomorrow \| today, tomorrow` | Do not add a preposition. |
+| {stack}`at the weekend \| at the weekend` | It means Saturday and Sunday. |
 
 :::{audio-examples}
 :track: a1/how-to/tell-the-time-and-day-days
@@ -173,21 +173,21 @@ Come back tomorrow.
 (a1-how-to-tell-the-time-and-day-dates)=
 ## Dates
 
-To say the date in English, use *the* and *of*: *the third of May*. In writing, a date is *3 May* or *3/5*. Ask *What's the date today?* for the date.
+Say the date in English with *the* and *of*: *the third of May*. In writing, a date is *3 May* or *3/5*. Ask *What's the date today?* for the date.
 
 British dates go day first, then month. So *24/12* is 24 December.
 
-A date uses *first*, *second*, *third* and so on: *the first of March*. To say a year in English, say it in two parts: *nineteen ninety*. Say *two thousand and five* for the years 2000 to 2009. After that, say *twenty twenty-six*.
+A date uses *first*, *second*, *third* and so on: *the first of March*. Say a year in English in two parts: *nineteen ninety*. Say *two thousand and five* for the years 2000 to 2009. After that, say *twenty twenty-six*.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`What's the date today? \| What's the date today?` | the question for a date |
-| {stack}`It's the third of May. \| It's the third of May.` | also *the first*, *the second*, *the twenty-first* |
-| {stack}`3 May \| 3 May` | written form; say *the third of May* |
-| {stack}`24/12 \| 24/12` | day first, then month |
-| {stack}`nineteen ninety \| nineteen ninety` | year in two parts |
-| {stack}`two thousand and five \| two thousand and five` | years 2000 to 2009 |
-| {stack}`twenty twenty-six \| twenty twenty-six` | years from 2010 |
+| {stack}`What's the date today? \| What's the date today?` | Ask it for the date. |
+| {stack}`It's the third of May. \| It's the third of May.` | You can also say *the first*, *the second*, *the twenty-first*. |
+| {stack}`3 May \| 3 May` | This is the written form. Say *the third of May*. |
+| {stack}`24/12 \| 24/12` | Day comes first, then month. |
+| {stack}`nineteen ninety \| nineteen ninety` | Say a year in two parts. |
+| {stack}`two thousand and five \| two thousand and five` | Use it for years 2000 to 2009. |
+| {stack}`twenty twenty-six \| twenty twenty-six` | Use it for years from 2010. |
 
 :::{audio-examples}
 :track: a1/how-to/tell-the-time-and-day-dates

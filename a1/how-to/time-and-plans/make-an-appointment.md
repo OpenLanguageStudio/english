@@ -27,12 +27,12 @@ Use *at* with a time and *on* with a day. These are [prepositions of time](#a1-g
 
 | Phrase | Notes |
 |---|---|
-| {stack}`I'd like to make an appointment, please. \| I'd like to make an appointment, please.` | polite; *appointment* is a time to see someone |
-| {stack}`Can I come on Tuesday at ten? \| Can I come on Tuesday at ten?` | day and time in one question |
-| {stack}`Is Tuesday OK? \| Is Tuesday OK?` | *OK* is common in speech |
-| {stack}`Have you got anything on Friday? \| Have you got anything on Friday?` | when your first day is full |
-| {stack}`What time is good for you? \| What time is good for you?` | also *What day is good for you?* |
-| {stack}`Ten thirty is fine. \| Ten thirty is fine.` | say yes to a time |
+| {stack}`I'd like to make an appointment, please. \| I'd like to make an appointment, please.` | Polite. An *appointment* is a time to see someone. |
+| {stack}`Can I come on Tuesday at ten? \| Can I come on Tuesday at ten?` | Ask for the day and the time in one question. |
+| {stack}`Is Tuesday OK? \| Is Tuesday OK?` | *OK* is common in speech. |
+| {stack}`Have you got anything on Friday? \| Have you got anything on Friday?` | Ask it when your first day is full. |
+| {stack}`What time is good for you? \| What time is good for you?` | You can also ask *What day is good for you?* |
+| {stack}`Ten thirty is fine. \| Ten thirty is fine.` | Say it to agree to a time. |
 
 :::{ol-examples}
 :presenters: sam
@@ -102,11 +102,11 @@ At the doctor's, also [give personal details](#a1-how-to-give-your-personal-deta
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Can you come at ten thirty? \| Can you come at ten thirty?` | answer *Yes, that's fine.* |
-| {stack}`Is ten thirty OK? \| Is ten thirty OK?` | the same question, shorter |
-| {stack}`What's your name and date of birth? \| What's your name and date of birth?` | often asked at a surgery |
-| {stack}`Thursday is fine. \| Thursday is fine.` | you agree to a day |
-| {stack}`See you on Tuesday then. \| See you on Tuesday then.` | the end of the call |
+| {stack}`Can you come at ten thirty? \| Can you come at ten thirty?` | Answer *Yes, that's fine.* |
+| {stack}`Is ten thirty OK? \| Is ten thirty OK?` | The same question, shorter. |
+| {stack}`What's your name and date of birth? \| What's your name and date of birth?` | People often ask you this at a surgery. |
+| {stack}`Thursday is fine. \| Thursday is fine.` | Say it to agree to a day. |
+| {stack}`See you on Tuesday then. \| See you on Tuesday then.` | It ends the call. |
 
 :::{audio-examples}
 :track: a1/how-to/make-an-appointment-reception

@@ -5,7 +5,7 @@ tags: ["shopping", "money", "numbers"]
 myst:
   html_meta:
     description: "How to shop and pay in English: say I'm looking for …, ask How much is it? and say prices like £5.50. Pay by card or in cash at the till."
-    keywords: "shopping in english, how much is it, i'm looking for, prices in pounds, pay by card or cash, where can i find, say prices in english"
+    keywords: "shopping in english, how much is it, i'm looking for, pay by card or cash, where can i find, say prices in english"
     "property=og:title": "Shop and pay"
     "property=og:description": "How to shop and pay in English: say I'm looking for …, ask How much is it? and say prices like £5.50. Pay by card or in cash at the till."
     "property=og:type": "article"
@@ -15,7 +15,7 @@ myst:
 (a1-how-to-shop-and-pay)=
 # Shop and pay
 
-Shopping in English means finding the thing, asking the price and paying.
+When you go shopping in English, you find the thing, ask the price and pay.
 
 ## Finding things
 
@@ -23,11 +23,11 @@ Name a thing with *I'm looking for …*. Staff often ask *Can I help you?* Only 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`I'm looking for … \| I'm looking for …` | polite and common |
-| {stack}`Have you got …? \| Have you got …?` | also *Do you sell …?* |
-| {stack}`Where can I find …? \| Where can I find …?` | ask this in a big shop |
-| {stack}`Can I help you? \| Can I help you?` | staff say this; answer *I'm just looking, thanks.* |
-| {stack}`It's over there. \| It's over there.` | staff also say *It's in aisle 4.* (*aisle*: a path between shelves) |
+| {stack}`I'm looking for … \| I'm looking for …` | Polite and common. |
+| {stack}`Have you got …? \| Have you got …?` | You can also say *Do you sell …?* |
+| {stack}`Where can I find …? \| Where can I find …?` | Ask it in a big shop. |
+| {stack}`Can I help you? \| Can I help you?` | Staff say this. Answer *I'm just looking, thanks.* |
+| {stack}`It's over there. \| It's over there.` | Staff may also say *It's in aisle 4.* An *aisle* is a path between shelves. |
 
 A *queue* is a line of people who wait.
 
@@ -84,19 +84,19 @@ Thank you.
 
 ## Prices
 
-To say prices in English, say the pounds first, then the pence. Prices in pounds are easy this way. People often drop the word *pence*. Ask a price with [*how much*](#a1-grammar-sentences-questions-how-much-and-how-many).
+Say prices in English with the pounds first, then the pence. People often drop the word *pence*. Ask a price with [*how much*](#a1-grammar-sentences-questions-how-much-and-how-many).
 
 Prices use the same [numbers](#a1-how-to-count-and-give-numbers) as counting.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`How much is it? \| How much is it?` | for one thing |
-| {stack}`How much are they? \| How much are they?` | for two or more things |
-| {stack}`£5.50 \| £5.50` | people also say *five fifty* |
-| {stack}`99p \| 99p` | say *ninety-nine p*; *p* is short for *pence* |
-| {stack}`£1 \| £1` | also *a pound* |
-| {stack}`£20 \| £20` | notes are £5, £10, £20 and £50 |
-| {stack}`That's £3.20, please. \| That's £3.20, please.` | staff say this at the till |
+| {stack}`How much is it? \| How much is it?` | Ask it for one thing. |
+| {stack}`How much are they? \| How much are they?` | Ask it for two or more things. |
+| {stack}`£5.50 \| £5.50` | You can also say *five fifty*. |
+| {stack}`99p \| 99p` | Say *ninety-nine p*. The *p* is short for *pence*. |
+| {stack}`£1 \| £1` | You can also say *a pound*. |
+| {stack}`£20 \| £20` | Notes are £5, £10, £20 and £50. |
+| {stack}`That's £3.20, please. \| That's £3.20, please.` | Staff say this at the till. |
 
 :::{ol-examples}
 :presenters: emeka
@@ -172,11 +172,11 @@ The *till* is the place to pay. Pay by card or cash. Say *I'll take it* to decid
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Can I pay by card? \| Can I pay by card?` | you can also say *Can I pay in cash?* |
-| {stack}`Can I pay contactless? \| Can I pay contactless?` | *contactless*: you tap the card |
-| {stack}`Do you need a bag? \| Do you need a bag?` | bags often cost a little money |
-| {stack}`Would you like a receipt? \| Would you like a receipt?` | answer *Yes, please.* or *No, thanks.* |
-| {stack}`I'll take it. \| I'll take it.` | learn it as one phrase |
+| {stack}`Can I pay by card? \| Can I pay by card?` | You can also say *Can I pay in cash?* |
+| {stack}`Can I pay contactless? \| Can I pay contactless?` | *Contactless* means you tap the card. |
+| {stack}`Do you need a bag? \| Do you need a bag?` | Staff ask it. Bags often cost a little money. |
+| {stack}`Would you like a receipt? \| Would you like a receipt?` | Answer *Yes, please.* or *No, thanks.* |
+| {stack}`I'll take it. \| I'll take it.` | Say it when you decide to buy. Learn it as one phrase. |
 
 :::{audio-examples}
 :track: a1/how-to/shop-and-pay-till

@@ -25,13 +25,13 @@ A thing or an activity follows *like*: *I like music.* *I love fishing.* The *-i
 
 | Phrase | Notes |
 |---|---|
-| {stack}`I love … \| I love …` | the strongest like: *I love fishing.* |
-| {stack}`I really like … \| I really like …` | *really* makes *like* stronger |
-| {stack}`I like … \| I like …` | a thing (*music*) or an activity (*fishing*) |
-| {stack}`I don't like … very much. \| I don't like … very much.` | a soft way to say no |
-| {stack}`I hate … \| I hate …` | very strong; use it for things, not for people |
-| {stack}`My favourite … is … \| My favourite … is …` | |
-| {stack}`I prefer … \| I prefer …` | a fixed phrase: *I prefer tea.* |
+| {stack}`I love … \| I love …` | The strongest like: *I love fishing.* |
+| {stack}`I really like … \| I really like …` | *Really* makes *like* stronger. |
+| {stack}`I like … \| I like …` | Use a thing (*music*) or an activity (*fishing*). |
+| {stack}`I don't like … very much. \| I don't like … very much.` | A soft way to say no. |
+| {stack}`I hate … \| I hate …` | Very strong. Use it for things, not for people. |
+| {stack}`My favourite … is … \| My favourite … is …` | Name your top choice. |
+| {stack}`I prefer … \| I prefer …` | A fixed phrase: *I prefer tea.* |
 
 :::{ol-examples}
 :presenters: mark
@@ -105,12 +105,12 @@ Start a question with *Do*: *Do you like fishing?* Answer with a {term}`short an
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Do you like …? \| Do you like …?` | the question always starts with *Do* |
-| {stack}`Yes, I do. \| Yes, I do.` | a short answer: repeat *do* |
-| {stack}`No, I don't. \| No, I don't.` | a short answer: *don't* |
-| {stack}`What music do you like? \| What music do you like?` | *what* and a noun |
-| {stack}`What's your favourite …? \| What's your favourite …?` | answer *My favourite … is …* |
-| {stack}`What do you like doing at the weekend? \| What do you like doing at the weekend?` | answer *I like …* with an activity |
+| {stack}`Do you like …? \| Do you like …?` | The question always starts with *Do*. |
+| {stack}`Yes, I do. \| Yes, I do.` | A short answer. Repeat *do*. |
+| {stack}`No, I don't. \| No, I don't.` | A short answer with *don't*. |
+| {stack}`What music do you like? \| What music do you like?` | Use *what* and a noun. |
+| {stack}`What's your favourite …? \| What's your favourite …?` | Answer *My favourite … is …* |
+| {stack}`What do you like doing at the weekend? \| What do you like doing at the weekend?` | Answer *I like …* with an activity. |
 
 :::{audio-examples}
 :track: a1/how-to/talk-about-likes-and-dislikes-asking

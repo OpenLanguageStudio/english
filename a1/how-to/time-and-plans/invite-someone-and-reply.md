@@ -27,11 +27,11 @@ A written invitation is often a short email, like [Inviting a friend](#a1-writin
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Are you free on Saturday? \| Are you free on Saturday?` | *free* means you have no plans |
-| {stack}`Do you want to come to my game night? \| Do you want to come to my game night?` | the usual way to invite a friend |
-| {stack}`Would you like to come on Saturday? \| Would you like to come on Saturday?` | you hear it; you do not need to say it |
-| {stack}`It's at my place on Saturday. \| It's at my place on Saturday.` | say the place and the day; *my place* means my home |
-| {stack}`Come at eight. \| Come at eight.` | *at* with a time |
+| {stack}`Are you free on Saturday? \| Are you free on Saturday?` | *Free* means you have no plans. |
+| {stack}`Do you want to come to my game night? \| Do you want to come to my game night?` | The usual way to invite a friend. |
+| {stack}`Would you like to come on Saturday? \| Would you like to come on Saturday?` | You hear it. You do not need to say it. |
+| {stack}`It's at my place on Saturday. \| It's at my place on Saturday.` | Say the place and the day. *My place* means my home. |
+| {stack}`Come at eight. \| Come at eight.` | Use *at* with a time. |
 
 :::{ol-examples}
 :presenters: ben
@@ -97,12 +97,12 @@ Ask *What time?* and *Where?* before saying yes.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Yes, great. \| Yes, great.` | friendly, for a friend |
-| {stack}`Yes, I'd love to. \| Yes, I'd love to.` | fixed phrase; warm |
-| {stack}`Sorry, I can't. I'm busy. \| Sorry, I can't. I'm busy.` | always give a short reason |
-| {stack}`I'm free on Saturday. \| I'm free on Saturday.` | after *Sorry, I can't.* |
-| {stack}`What time? \| What time?` | ask before you say yes |
-| {stack}`Where? \| Where?` | ask for the place |
+| {stack}`Yes, great. \| Yes, great.` | Friendly. Use it with a friend. |
+| {stack}`Yes, I'd love to. \| Yes, I'd love to.` | A fixed phrase. It sounds warm. |
+| {stack}`Sorry, I can't. I'm busy. \| Sorry, I can't. I'm busy.` | Always give a short reason. |
+| {stack}`I'm free on Saturday. \| I'm free on Saturday.` | Say it after *Sorry, I can't.* |
+| {stack}`What time? \| What time?` | Ask it before you say yes. |
+| {stack}`Where? \| Where?` | Ask for the place. |
 
 :::{audio-examples}
 :track: a1/how-to/invite-someone-and-reply-replying

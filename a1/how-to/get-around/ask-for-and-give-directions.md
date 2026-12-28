@@ -15,7 +15,7 @@ myst:
 (a1-how-to-ask-for-and-give-directions)=
 # Ask for and give directions
 
-Ask for directions in English with a few short questions. To give directions in English, use the same short phrases.
+When you ask for directions in English, a few short questions are enough. To give directions in English, you use the same short phrases.
 
 Start with *Excuse me*. Then ask the question. At the end, [say thank you](#a1-how-to-say-thank-you-and-sorry). For a longer way, [take a bus or the Tube](#a1-how-to-use-buses-and-the-tube).
 
@@ -25,10 +25,10 @@ Ask *Excuse me, where's the station?* for one place. Ask *Is there a bank near h
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Excuse me, where's the …? \| Excuse me, where's the …?` | use a place: *the station*, *the bank*, *the bus stop* |
-| {stack}`Is there a … near here? \| Is there a … near here?` | *near here*: not far from you |
-| {stack}`How do I get to …? \| How do I get to …?` | a fixed phrase: *How do I get to the park?* |
-| {stack}`Is it far? \| Is it far?` | you can also ask *How far is it?* |
+| {stack}`Excuse me, where's the …? \| Excuse me, where's the …?` | Say a place: *the station*, *the bank* or *the bus stop*. |
+| {stack}`Is there a … near here? \| Is there a … near here?` | *Near here* means not far from you. |
+| {stack}`How do I get to …? \| How do I get to …?` | Say the place after *to*: *How do I get to the park?* |
+| {stack}`Is it far? \| Is it far?` | You can also ask *How far is it?* |
 
 :::{audio-examples}
 :track: a1/how-to/ask-for-and-give-directions
@@ -89,21 +89,21 @@ Sorry, where's the toilet?
 
 ## Understanding the answer
 
-People answer with short commands. *Go straight on.* means walk forward. *Turn left.* and *Turn right.* mean a change of way. These are [imperative](#a1-grammar-sentences-imperative) sentences. Then comes the place: *It's on the left.* Small words like *next to* and *between* are [prepositions of place](#a1-grammar-small-words-prepositions-of-place). Check the way: *So, left, then right?*
+You will hear short commands. *Go straight on.* means walk forward. *Turn left.* and *Turn right.* mean a change of way. These are [imperative](#a1-grammar-sentences-imperative) sentences. Then comes the place: *It's on the left.* Small words like *next to* and *between* are [prepositions of place](#a1-grammar-small-words-prepositions-of-place). Check the way: *So, left, then right?*
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Go straight on. \| Go straight on.` | do not turn |
-| {stack}`Turn left. \| Turn left.` | the answer often adds a place: *at the corner* |
-| {stack}`Turn right. \| Turn right.` | listen for *left* or *right* |
-| {stack}`It's on the left. \| It's on the left.` | *on the right* works the same way |
-| {stack}`It's on the right. \| It's on the right.` | people also say *on your right* |
-| {stack}`at the end of the street \| at the end of the street` | you often hear it after *Turn left* or *Turn right* |
-| {stack}`at the corner \| at the corner` | people also say *on the corner* |
-| {stack}`next to the bank \| next to the bank` | say the place after *next to* |
-| {stack}`between … and … \| between … and …` | two places: *between the bank and the shop* |
-| {stack}`opposite the station \| opposite the station` | *opposite*: on the other side of the street |
-| {stack}`It's five minutes from here. \| It's five minutes from here.` | also *It's five minutes on foot.* |
+| {stack}`Go straight on. \| Go straight on.` | Keep walking. Do not turn. |
+| {stack}`Turn left. \| Turn left.` | The answer often adds a place: *at the corner*. |
+| {stack}`Turn right. \| Turn right.` | Listen for *left* or *right*. |
+| {stack}`It's on the left. \| It's on the left.` | *It's on the right* works the same way. |
+| {stack}`It's on the right. \| It's on the right.` | You may also hear *on your right*. |
+| {stack}`at the end of the street \| at the end of the street` | You often hear it after *Turn left* or *Turn right*. |
+| {stack}`at the corner \| at the corner` | You may also hear *on the corner*. |
+| {stack}`next to the bank \| next to the bank` | Say the place after *next to*. |
+| {stack}`between … and … \| between … and …` | Name two places: *between the bank and the shop*. |
+| {stack}`opposite the station \| opposite the station` | *Opposite* means on the other side of the street. |
+| {stack}`It's five minutes from here. \| It's five minutes from here.` | You may also hear *It's five minutes on foot.* |
 
 :::{ol-examples}
 :presenters: jordan

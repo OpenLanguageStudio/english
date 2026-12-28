@@ -15,7 +15,7 @@ myst:
 (a1-how-to-describe-a-daily-routine)=
 # Describe a daily routine
 
-A few short verbs describe a daily routine in English. Say the action, the time and how often.
+You can describe a daily routine in English with a few short verbs. Say the action, the time and how often.
 
 A routine uses the [present simple](#a1-grammar-present-simple). Say the time with [Tell the time and day](#a1-how-to-tell-the-time-and-day).
 
@@ -25,13 +25,13 @@ Say the time with *at*: *I get up at seven.* *Get up* means leave the bed. Join 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`I get up at … \| I get up at …` | *get up*: leave your bed |
-| {stack}`I have breakfast at … \| I have breakfast at …` | also *have lunch* and *have dinner* |
-| {stack}`I go to work at … \| I go to work at …` | *go to work*, not *go to the work* |
-| {stack}`I get home at … \| I get home at …` | *get home*: arrive at home |
-| {stack}`I go to bed at … \| I go to bed at …` | *go to bed*: no *the* |
-| {stack}`Then I … \| Then I …` | *then* joins the next step |
-| {stack}`I run in the morning. \| I run in the morning.` | also *in the afternoon* and *in the evening*, but *at night* |
+| {stack}`I get up at … \| I get up at …` | *Get up* means leave your bed. |
+| {stack}`I have breakfast at … \| I have breakfast at …` | You can also say *have lunch* and *have dinner*. |
+| {stack}`I go to work at … \| I go to work at …` | Say *go to work*, not *go to the work*. |
+| {stack}`I get home at … \| I get home at …` | *Get home* means arrive at home. |
+| {stack}`I go to bed at … \| I go to bed at …` | Say *go to bed*, with no *the*. |
+| {stack}`Then I … \| Then I …` | *Then* joins the next step. |
+| {stack}`I run in the morning. \| I run in the morning.` | You can also say *in the afternoon* and *in the evening*, but *at night*. |
 
 :::{ol-examples}
 :presenters: sam
@@ -102,12 +102,12 @@ A frequency word says how often a thing happens. It comes before the main verb: 
 
 | Phrase | Notes |
 |---|---|
-| {stack}`I always … \| I always …` | 100 percent |
-| {stack}`I usually … \| I usually …` | nearly always |
-| {stack}`I sometimes … \| I sometimes …` | not every time |
-| {stack}`I never … \| I never …` | 0 percent |
-| {stack}`How often do you …? \| How often do you …?` | answer with *always*, *usually*, *sometimes* or *never* |
-| {stack}`every day \| every day` | also *every Sunday*, *every week* |
+| {stack}`I always … \| I always …` | It means 100 percent. |
+| {stack}`I usually … \| I usually …` | It means nearly always. |
+| {stack}`I sometimes … \| I sometimes …` | It means not every time. |
+| {stack}`I never … \| I never …` | It means 0 percent. |
+| {stack}`How often do you …? \| How often do you …?` | Answer with *always*, *usually*, *sometimes* or *never*. |
+| {stack}`every day \| every day` | You can also say *every Sunday* or *every week*. |
 
 :::{audio-examples}
 :track: a1/how-to/describe-a-daily-routine-how-often
@@ -163,10 +163,10 @@ Ask for a time with *What time …?* or *When …?* Answer with *at* and the tim
 
 | Phrase | Notes |
 |---|---|
-| {stack}`What time do you get up? \| What time do you get up?` | answer *I get up at …* |
-| {stack}`When do you go to work? \| When do you go to work?` | *when* asks for a time or a day |
-| {stack}`What do you do in the evening? \| What do you do in the evening?` | answer with a short list |
-| {stack}`How do you get to work? \| How do you get to work?` | answer *by bus*, *by bike*, *on foot* |
+| {stack}`What time do you get up? \| What time do you get up?` | Answer *I get up at …* |
+| {stack}`When do you go to work? \| When do you go to work?` | *When* asks for a time or a day. |
+| {stack}`What do you do in the evening? \| What do you do in the evening?` | Answer with a short list. |
+| {stack}`How do you get to work? \| How do you get to work?` | Answer *by bus*, *by bike* or *on foot*. |
 
 :::{audio-examples}
 :track: a1/how-to/describe-a-daily-routine-asking

@@ -15,7 +15,7 @@ myst:
 (a1-how-to-use-buses-and-the-tube)=
 # Use buses and the Tube
 
-Use the Tube in English with a few short questions. London buses need the same questions.
+When you use the Tube in English, a few short questions are enough. London buses need the same questions.
 
 *The Tube* is the London Underground. To find a stop, [ask for directions](#a1-how-to-ask-for-and-give-directions). For a train, [buy a ticket](#a1-how-to-buy-a-ticket) first.
 
@@ -25,12 +25,12 @@ Ask the driver or a person at the stop. Start with *Excuse me*. *Does this bus g
 
 | Phrase | Notes |
 |---|---|
-| {stack}`Does this bus go to …? \| Does this bus go to …?` | say a place: *Does this bus go to Lewisham?* |
-| {stack}`Is this the right stop for …? \| Is this the right stop for …?` | *the right stop*: the correct stop |
-| {stack}`Which line is it? \| Which line is it?` | *the Victoria line*, *the Central line* |
-| {stack}`Where's the bus stop? \| Where's the bus stop?` | for a train, ask *Where's the station?* |
-| {stack}`How many stops? \| How many stops?` | *get off*: leave the bus or the train |
-| {stack}`Where do I change? \| Where do I change?` | *change*: get off one train, get on another |
+| {stack}`Does this bus go to …? \| Does this bus go to …?` | Say a place: *Does this bus go to Lewisham?* |
+| {stack}`Is this the right stop for …? \| Is this the right stop for …?` | *The right stop* means the correct stop. |
+| {stack}`Which line is it? \| Which line is it?` | You may hear *the Victoria line* or *the Central line*. |
+| {stack}`Where's the bus stop? \| Where's the bus stop?` | For a train, ask *Where's the station?* |
+| {stack}`How many stops? \| How many stops?` | Ask it to know when to *get off*, which means leave the bus or the train. |
+| {stack}`Where do I change? \| Where do I change?` | *Change* means get off one train and get on another. |
 
 :::{ol-examples}
 :presenters: emily
@@ -101,13 +101,13 @@ Use *I get the bus* or *I get the Tube* for a trip. Say *I walk* or *I cycle* fo
 
 | Phrase | Notes |
 |---|---|
-| {stack}`I get the bus to work. \| I get the bus to work.` | also *I get the bus to school* |
-| {stack}`I get the Tube. \| I get the Tube.` | |
-| {stack}`I walk. \| I walk.` | also *I walk to work.* |
-| {stack}`I cycle. \| I cycle.` | people also say *I go by bike* |
-| {stack}`by bus \| by bus` | also *by train*; no *the* after *by*: not *by the bus* |
-| {stack}`on foot \| on foot` | the usual way to say it for walking |
-| {stack}`How do you get to work? \| How do you get to work?` | a friendly question |
+| {stack}`I get the bus to work. \| I get the bus to work.` | You can also say *I get the bus to school*. |
+| {stack}`I get the Tube. \| I get the Tube.` | Use it for any trip on the Tube. |
+| {stack}`I walk. \| I walk.` | You can also say *I walk to work.* |
+| {stack}`I cycle. \| I cycle.` | You can also say *I go by bike*. |
+| {stack}`by bus \| by bus` | You can also say *by train*. Do not put *the* after *by*: not *by the bus*. |
+| {stack}`on foot \| on foot` | It is the usual way to say you walk. |
+| {stack}`How do you get to work? \| How do you get to work?` | A friendly question to ask a colleague. |
 
 :::{audio-examples}
 :track: a1/how-to/use-buses-and-the-tube-travel
@@ -156,15 +156,15 @@ It's ten minutes by bus.
 
 ## Paying
 
-On London buses and the Tube, most people pay with a card or a phone. Passengers *touch in* at the start of a trip. On the Tube, they *touch out* at the end too. Tap the card on the yellow reader. An *Oyster card* is a London travel card. *Contactless* means paying with a bank card or a phone. *Top up* means put money on the card.
+On London buses and the Tube, you pay with a card or a phone. You *touch in* at the start of a trip. On the Tube, you *touch out* at the end too. Tap the card on the yellow reader. An *Oyster card* is a London travel card. *Contactless* means paying with a bank card or a phone. *Top up* means put money on the card.
 
 | Phrase | Notes |
 |---|---|
-| {stack}`touch in \| touch in` | on the bus and at the Tube gate |
-| {stack}`touch out \| touch out` | on the Tube only; on a bus, you only touch in |
-| {stack}`Oyster card \| Oyster card` | you can buy one at a station |
-| {stack}`contactless \| contactless` | you tap, you do not put the card in a machine |
-| {stack}`Can I top up my card? \| Can I top up my card?` | *top up*: put more money on |
+| {stack}`touch in \| touch in` | Do it on the bus and at the Tube gate. |
+| {stack}`touch out \| touch out` | Do it on the Tube only. On a bus, you only touch in. |
+| {stack}`Oyster card \| Oyster card` | You can buy one at a station. |
+| {stack}`contactless \| contactless` | You tap the card. You do not put it in a machine. |
+| {stack}`Can I top up my card? \| Can I top up my card?` | *Top up* means put more money on. |
 
 :::{culture-note}
 At the time of writing, London buses do not take cash. You pay with an Oyster card, a contactless card or a phone. Check the sign at the stop.
