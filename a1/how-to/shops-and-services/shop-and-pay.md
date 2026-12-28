@@ -5,7 +5,7 @@ tags: ["shopping", "money", "numbers"]
 myst:
   html_meta:
     description: "How to shop and pay in English: say I'm looking for …, ask How much is it? and say prices like £5.50. Pay by card or in cash at the till."
-    keywords: "shopping in english, how much is it, i'm looking for, the pounds first, pay by card or cash, where can i find, say prices in english"
+    keywords: "shopping in english, how much is it, i'm looking for, pay by card or cash, where can i find, say prices in english"
     "property=og:title": "Shop and pay"
     "property=og:description": "How to shop and pay in English: say I'm looking for …, ask How much is it? and say prices like £5.50. Pay by card or in cash at the till."
     "property=og:type": "article"
