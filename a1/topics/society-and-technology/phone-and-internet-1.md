@@ -138,8 +138,8 @@ Is there Wi-Fi here?
 : Is there Wi-Fi here?
 Yes, there is.
 : Yes, there is.
-The Wi-Fi is not good in my room.
-: The Wi-Fi is not good in my room.
+The Wi-Fi isn't good in my room.
+: The Wi-Fi isn't good in my room.
 The password is on a card.
 : The password is on a card.
 My password is long.

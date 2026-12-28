@@ -150,8 +150,8 @@ A mouse is a little animal.
 A kitten is a little cat.
 : A kitten is a little cat.
 
-There is a little shop near my college.
-: There is a little shop near my college.
+There's a little shop near my college.
+: There's a little shop near my college.
 
 Look at the little dog!
 : Look at the little dog!

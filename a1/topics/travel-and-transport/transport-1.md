@@ -92,8 +92,8 @@ I take the Victoria line to Brixton.
 It's a long journey.
 : It's a long journey.
 
-The journey is not boring.
-: The journey is not boring.
+The journey isn't boring.
+: The journey isn't boring.
 
 The train is full in the morning.
 : The train is full in the morning.
@@ -164,8 +164,8 @@ Do you get on at the front?
 Yes, I get on at the front.
 : Yes, I get on at the front.
 
-A taxi is not cheap.
-: A taxi is not cheap.
+A taxi isn't cheap.
+: A taxi isn't cheap.
 
 I take a taxi when it rains.
 : I take a taxi when it rains.
@@ -182,8 +182,8 @@ Yes, he's waiting at the station.
 I have a ticket for the train.
 : I have a ticket for the train.
 
-Where is my ticket?
-: Where is my ticket?
+Where's my ticket?
+: Where's my ticket?
 
 My ticket is in my bag.
 : My ticket is in my bag.
@@ -203,8 +203,8 @@ Heathrow is a big airport.
 My cousin takes a plane to Spain.
 : My cousin takes a plane to Spain.
 
-She goes by plane because it is fast.
-: She goes by plane because it is fast.
+She goes by plane because it's fast.
+: She goes by plane because it's fast.
 
 I like a train journey.
 : I like a train journey.

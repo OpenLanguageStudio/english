@@ -111,20 +111,20 @@ A headache is pain in your head.
 : A headache is pain in your head.
 Her headache is bad.
 : Her headache is bad.
-Headaches are not nice.
-: Headaches are not nice.
+Headaches aren't nice.
+: Headaches aren't nice.
 Meera has a stomach ache.
 : Meera has a stomach ache.
 I haven't got a stomach ache.
 : I haven't got a stomach ache.
-Stomach aches are not nice.
-: Stomach aches are not nice.
+Stomach aches aren't nice.
+: Stomach aches aren't nice.
 It's winter and I've got a cold.
 : It's winter and I've got a cold.
 Colds come in the winter.
 : Colds come in the winter.
-A cold is not a big illness.
-: A cold is not a big illness.
+A cold isn't a big illness.
+: A cold isn't a big illness.
 I've got a cough too.
 : I've got a cough too.
 My cough is bad at night.
@@ -137,8 +137,8 @@ A nurse checks my temperature.
 : A nurse checks my temperature.
 I haven't got any pain.
 : I haven't got any pain.
-Pain is not nice.
-: Pain is not nice.
+Pain isn't nice.
+: Pain isn't nice.
 He has a lot of pain in his back.
 : He has a lot of pain in his back.
 There's a hospital in Lewisham.

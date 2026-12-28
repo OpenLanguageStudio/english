@@ -38,8 +38,8 @@ sam: You all right?
 : You all right?
 tom: Yes, I'm fine. Is there any coffee?
 : Yes, I'm fine. Is there any coffee?
-sam: Yes, there is some in the kitchen.
-: Yes, there is some in the kitchen.
+sam: Yes, there's some in the kitchen.
+: Yes, there's some in the kitchen.
 sam: Good game yesterday!
 : Good game yesterday!
 tom: Thanks! We're a good team.

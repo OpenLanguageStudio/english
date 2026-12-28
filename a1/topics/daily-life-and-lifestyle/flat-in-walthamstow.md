@@ -46,8 +46,8 @@ ben: Is there a garden?
 andrei: No, but there's a park near here.
 : No, but there's a park near here.
 
-ben: Where is your workshop?
-: Where is your workshop?
+ben: Where's your workshop?
+: Where's your workshop?
 andrei: It's in the railway arches, five minutes from here.
 : It's in the railway arches, five minutes from here.
 ben: Can I see it?

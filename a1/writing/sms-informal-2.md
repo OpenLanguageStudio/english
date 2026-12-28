@@ -51,11 +51,11 @@ Tom asks about the day first. Then he gives the place and the time. Jordan says 
 
 tom:
 Hi Jordan! Are you free on Saturday? It's my day off from work.
-: Hi Jordan! Are you free on Saturday? It is my day off, a day with no work.
+: Hi Jordan! Are you free on Saturday? It's my day off, a day with no work.
 
 jordan:
 Hi Tom. I work until 3, then I'm free.
-: Hi Tom. I work until 3, then I am free.
+: Hi Tom. I work until 3, then I'm free.
 
 tom:
 Can we meet at Brixton market at 4? I've got football in the morning.
@@ -89,19 +89,19 @@ Emily starts with *Sorry*. The [present continuous](#a1-grammar-verbs-present-co
 
 ben:
 Hi Emily, I'm at the station now. Where are you? The train is at 9.15.
-: Hi Emily, I am at the station now. Where are you? The train is at 9.15.
+: Hi Emily, I'm at the station now. Where are you? The train is at 9.15.
 
 emily:
 Sorry, I'm late! I'm on the bus. The traffic is very bad. Please wait for me. I'm there in ten minutes.
-: Sorry, I am late! I am on the bus. The traffic is very bad. Please wait for me. I am there in ten minutes.
+: Sorry, I'm late! I'm on the bus. The traffic is very bad. Please wait for me. I'm there in ten minutes.
 
 ben:
 OK, no problem. I'm on platform 2. I've got the tickets and I'm buying the coffee.
-: OK, it is not a problem. I am on platform 2 (where the train stops). I have got the tickets and I am buying the coffee.
+: OK, it isn't a problem. I'm on platform 2 (where the train stops). I have got the tickets and I'm buying the coffee.
 
 emily:
 Thank you so much! You're the best x
-: Thank you very much! You are the best x
+: Thank you very much! You're the best x
 :::
 
 ## Summary

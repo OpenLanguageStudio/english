@@ -85,8 +85,8 @@ No, not yet. Hello!
 This is my friend. She's from India.
 : This is my friend. She's from India.
 
-Where is he from?
-: Where is he from?
+Where's he from?
+: Where's he from?
 
 Is she a nurse?
 : Is she a nurse?

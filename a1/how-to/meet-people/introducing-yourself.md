@@ -142,8 +142,8 @@ I speak English and Polish. And you?
 My mum is from Poland.
 : My mum is from Poland.
 
-Where is your family from?
-: Where is your family from?
+Where's your family from?
+: Where's your family from?
 
 Is your name Polish?
 : Is your name Polish?

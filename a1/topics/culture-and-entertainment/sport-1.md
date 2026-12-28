@@ -141,8 +141,8 @@ We don't always win.
 Good game yesterday!
 : Good game yesterday!
 
-My team wins and I am happy.
-: My team wins and I am happy.
+My team wins and I'm happy.
+: My team wins and I'm happy.
 
 My housemate plays tennis on Saturday.
 : My housemate plays tennis on Saturday.

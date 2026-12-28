@@ -106,8 +106,8 @@ I'm putting on my coat.
 My coat is warm.
 : My coat is warm.
 
-Where is my hat?
-: Where is my hat?
+Where's my hat?
+: Where's my hat?
 
 It's on the chair.
 : It's on the chair.

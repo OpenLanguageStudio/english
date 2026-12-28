@@ -218,8 +218,8 @@ She says, "It's a lovely day."
 The weather is good today.
 : The weather is good today.
 
-The weather in London is not always good.
-: The weather in London is not always good.
+The weather in London isn't always good.
+: The weather in London isn't always good.
 
 :::
 

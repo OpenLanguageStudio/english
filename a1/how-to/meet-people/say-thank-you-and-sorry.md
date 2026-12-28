@@ -181,8 +181,8 @@ Say *Excuse me* before speaking to someone or passing them. Say *Sorry* after a 
 Excuse me.
 : Excuse me.
 
-Excuse me, where is the station?
-: Excuse me, where is the station?
+Excuse me, where's the station?
+: Excuse me, where's the station?
 
 Excuse me, can I get past?
 : Excuse me, can I get past?

@@ -138,8 +138,8 @@ I sign the form at the bottom.
 : I sign the form at the bottom.
 My signature is at the bottom too.
 : My signature is at the bottom too.
-My signature is not easy to read.
-: My signature is not easy to read.
+My signature isn't easy to read.
+: My signature isn't easy to read.
 My landlord signs the form and I sign it.
 : My landlord signs the form and I sign it.
 Tom's signing the form at his desk.

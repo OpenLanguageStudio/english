@@ -170,8 +170,8 @@ He's Turkish.
 : He's Turkish.
 He speaks Turkish.
 : He speaks Turkish.
-Where is Ben from?
-: Where is Ben from?
+Where's Ben from?
+: Where's Ben from?
 He's from the United States.
 : He's from the United States.
 Is Sam English?

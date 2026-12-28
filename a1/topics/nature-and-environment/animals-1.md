@@ -72,8 +72,8 @@ I see a fox in our street at night.
 It's looking in the bins.
 : It's looking in the bins.
 
-Foxes are not pets.
-: Foxes are not pets.
+Foxes aren't pets.
+: Foxes aren't pets.
 
 Do you like foxes?
 : Do you like foxes?

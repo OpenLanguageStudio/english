@@ -95,8 +95,8 @@ Is it a cold?
 What can I do?
 : What can I do?
 
-Where is the pharmacy?
-: Where is the pharmacy?
+Where's the pharmacy?
+: Where's the pharmacy?
 
 Thank you, doctor.
 : Thank you, doctor.
