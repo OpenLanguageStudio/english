@@ -3,3 +3,6 @@ _build/
 __pycache__/
 *.pyc
 .env
+
+# Scratch files written by local tooling inside the checkout
+.openclaw/
